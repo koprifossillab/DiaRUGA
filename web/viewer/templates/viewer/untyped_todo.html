@@ -1,0 +1,62 @@
+{% extends "viewer/base.html" %}
+{% comment %}
+  유형 미지정 · 합성본에 없음을 슬라이드 전체로 모은다 (242 · 임시).
+
+  수는 카탈로그 칩(225·226)과 같은 함수로 센다 — 칸을 누르면 그 거르개를 건
+  카탈로그로 가서 같은 수의 카드를 본다. **0 인 칸은 링크를 안 단다** — 눌러서
+  빈 화면을 보면 자료가 없어진 줄 안다.
+
+  YOLO 4차 자료를 내고 나면 걷는다.
+{% endcomment %}
+{% block title %}유형 미지정 모아 보기 — DiaRUGA{% endblock %}
+{% block subtitle %}<a href="{% url 'index' %}">데이터셋</a> / <b>유형 미지정 모아 보기</b>{% endblock %}
+
+{% block content %}
+<style>
+  .uthead { font-size: 13px; opacity: .85; margin: 0 0 12px; line-height: 1.7; }
+  table.uttab { max-width: 1100px; }
+  table.uttab td:nth-child(2), table.uttab th:nth-child(2) { text-align: right; }
+  table.uttab td.zero { color: var(--dim); }
+  table.uttab td.sum { font-weight: 600; }
+  table.uttab tfoot td { border-top: 2px solid var(--line); font-weight: 600; }
+</style>
+
+<p class="uthead">
+  {% if batch %}검토 대상 묶음 <span class="mono">{{ batch.label }}</span> 의 카탈로그에서
+  사람이 유형을 안 고른 개체와 합성본에 없는 개체를 셉니다.{% endif %}
+  칸을 누르면 그 거르개를 건 카탈로그가 열립니다.
+  {% if n_clear %}<br>남은 것이 없는 관찰 {{ n_clear }}개는 뺐습니다(검토 전이거나 카드가 없는 관찰 포함).{% endif %}
+</p>
+
+{% if slides %}
+<div class="scroll">
+<table class="uttab">
+  <thead><tr>
+    <th>관찰</th><th>유형 미지정 합</th>
+    {% for h in heads %}<th>{{ h }}</th>{% endfor %}
+  </tr></thead>
+  <tbody>
+  {% for s in slides %}
+    <tr>
+      <td><a href="{% url 'catalog' s.slug %}">{{ s.label }}</a></td>
+      <td class="sum">{{ s.untyped }}</td>
+      {% for c in s.cells %}
+        {% if c.n %}
+          <td><a href="{% url 'catalog' s.slug %}?cls={{ c.key }}">{{ c.n }}</a></td>
+        {% else %}
+          <td class="zero">0</td>
+        {% endif %}
+      {% endfor %}
+    </tr>
+  {% endfor %}
+  </tbody>
+  <tfoot><tr>
+    <td>합</td><td>{{ untyped_total }}</td>
+    {% for t in totals %}<td>{{ t }}</td>{% endfor %}
+  </tr></tfoot>
+</table>
+</div>
+{% else %}
+  <p class="uthead">남은 것이 없습니다.</p>
+{% endif %}
+{% endblock %}

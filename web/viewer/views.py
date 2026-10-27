@@ -9,7 +9,7 @@ from urllib.parse import urlencode
 
 from django.conf import settings
 from django.db import IntegrityError, transaction
-from django.db.models import Count
+from django.db.models import Count, Max
 from django.http import (FileResponse, Http404, HttpResponse,
                          HttpResponseBadRequest, JsonResponse)
 from django.shortcuts import redirect, render
@@ -1487,6 +1487,68 @@ def catalog(request, slug):
         "prev_url": page_url(max(0, offset - CATALOG_PER_PAGE)) if offset else None,
         "next_url": (page_url(offset + CATALOG_PER_PAGE)
                      if offset + CATALOG_PER_PAGE < total else None),
+    })
+
+
+# 관찰마다 지난 수를 들고 있다 — `catalog_rows` 가 369cm 하나에 9초다(손그림
+# 다각형 재기). 프로세스마다 따로라 워커마다 처음 한 번은 다 센다.
+_UNTYPED_SEEN = {}
+
+
+def _untyped_counts(slide):
+    """한 관찰의 칩 수. **그 관찰에 바뀐 것이 없으면 지난 수를 쓴다.**
+
+    바뀐 것은 교정·개체·검토 완료의 마지막 시각과 줄 수로 본다 — 줄을 지우면
+    시각은 안 바뀌어도 수가 바뀐다. 검토 대상 묶음을 갈면 통째로 다시 센다.
+    """
+    stamp = (data.review_batch_info() or {}).get("id"),
+    for model in (ObjectReview, DiatomObject, ViewpointReview):
+        stamp += tuple(model.objects.filter(viewpoint__slide=slide)
+                       .aggregate(n=Count("id"), t=Max("updated_at")).values())
+    hit = _UNTYPED_SEEN.get(slide.slug)
+    if hit and hit[0] == stamp:
+        return hit[1]
+    rows = data.catalog_rows(slide.slug)
+    n = {k: sum(1 for r in rows if CATALOG_FILTERS[k][1](r))
+         for k in COUNTED_FILTERS}
+    _UNTYPED_SEEN[slide.slug] = (stamp, n)
+    return n
+
+
+def untyped_todo(request):
+    """카탈로그 칩의 수(225·226)를 슬라이드 전체로 모은 임시 화면 (242).
+
+    YOLO 4차 자료를 내기 전에 채울 것이 **어느 슬라이드에 몇 개 남았나**를 한
+    번에 본다. 칩은 카탈로그를 슬라이드마다 열어야 보여서, 남은 곳을 찾으려면
+    스무 개를 다 열어야 했다. **수는 카탈로그의 칩과 같은 함수로 센다** — 따로
+    세면 두 화면이 다른 수를 낸다. 칸을 누르면 그 거르개를 건 카탈로그로 간다.
+
+    **4차를 내고 나면 걷는다.** 그래서 머리줄 메뉴에 안 놓고 카탈로그에서만 온다.
+    """
+    slides = (Slide.objects.live()
+              .select_related("sample__locality__site")
+              .order_by("sample__locality__site__area",
+                        "sample__locality__site__code",
+                        "sample__locality__code", "sample__depth_cm",
+                        "sample__code", "obs_no", "slug"))
+    out, n_clear = [], 0
+    for s in slides:
+        n = _untyped_counts(s)
+        if not any(n.values()):
+            # 카드가 없는 슬라이드(검토 전 · 다른 엔진)도 여기 든다
+            n_clear += 1
+            continue
+        out.append({"slug": s.slug, "label": data.slide_label(s.slug),
+                    "cells": [{"key": k, "n": n[k]} for k in COUNTED_FILTERS],
+                    "untyped": sum(n[k] for k in UNTYPED_FILTERS)})
+    return render(request, "viewer/untyped_todo.html", {
+        "slides": out,
+        "n_clear": n_clear,
+        "heads": [CATALOG_FILTERS[k][0] for k in COUNTED_FILTERS],
+        "totals": [sum(r["cells"][i]["n"] for r in out)
+                   for i in range(len(COUNTED_FILTERS))],
+        "untyped_total": sum(r["untyped"] for r in out),
+        "batch": data.review_batch_info(),
     })
 
 

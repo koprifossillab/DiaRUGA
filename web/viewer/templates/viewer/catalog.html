@@ -332,6 +332,9 @@
     <a class="chip{% if cls == f.key %} on{% endif %}"
        href="?cls={{ f.key }}{% if q %}&q={{ q }}{% endif %}{% if show_frag %}&frag=1{% endif %}{% if show_gone %}&gone=1{% endif %}">{{ f.label }}{% if f.n is not None %} <span class="dim">{{ f.n }}</span>{% endif %}</a>
   {% endfor %}
+  {% comment %}유형 미지정을 관찰 전체로 모아 본다 (242 · 4차 뒤 걷는다){% endcomment %}
+  <a class="chip" href="{% url 'untyped_todo' %}"
+     title="유형 미지정 · 합성본에 없음이 어느 관찰에 몇 개 남았는지 모아 봅니다">모든 관찰 ↗</a>
   {% comment %}
     **파편은 기본으로 감춘다** (사용자 2026-08-11). 처음부터 다 내면 카드가
     파편으로 덮여 동정할 것이 안 보인다 — 실측으로 살아 있는 교정의 65%가 파편이다.

@@ -89,6 +89,8 @@ urlpatterns = [
     # **저장은 개체 하나만 고치는 좁은 문이다** (`save_catalog`) — `/review` 처럼
     # 범위를 갈아치우지 않으므로 017·027·053 계열의 사고가 안 생긴다.
     path("d/<slug:slug>/catalog/", views.catalog, name="catalog"),
+    # 유형 미지정·합성본에 없음을 슬라이드 전체로 모은다 (242 · 4차 뒤 걷는다)
+    path("catalog/untyped/", views.untyped_todo, name="untyped_todo"),
     path("d/<slug:slug>/catalog/save", views.save_catalog, name="save_catalog"),
     # 도감 도판 (P15 §6 · 129). **DB 를 안 본다** — 파일이 곧 자료다
     # (`viewer/atlas.py`). 글자 자료(`AtlasEntry`)가 아직 없어도 이 화면은 선다.
