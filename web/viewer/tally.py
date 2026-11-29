@@ -27,7 +27,7 @@
 import math
 from collections import Counter
 
-from . import data
+from . import data, microcount
 
 
 def column(summary: dict) -> dict:
@@ -193,6 +193,9 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
             "n_obs": len(sls),
             "slugs": [sl.slug for sl in sls],
             "depth_cm": sm.depth_cm if sm else None,
+            # 현미경 계수 (P37) — **끊은 범위와 상관없다.** 관찰에 사람이 적은
+            # 수를 그대로 더한다
+            "mc": microcount.column(sls),
         })
         cols.append(c)
 
@@ -217,8 +220,10 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
                      "total_pct": round(100.0 * total / n_id, 1) if n_id else None})
         prev = name
     tot = merge(cols) if cols else None
+    mc_any = any(c["mc"]["n_entered"] for c in cols)
     return {"loc": loc, "site": loc.site, "is_outcrop": outcrop,
             "cols": cols, "rows": rows, "total": tot,
+            "mc_any": mc_any, "mc_const": microcount.constants(),
             "split_obs": split_obs, "goal": goal, "target": goal["key"],
             "n_excluded": len(slides) - len(used)}
 
@@ -393,6 +398,26 @@ def table_csv(t: dict, unit: str = "n") -> str:
                                         for c in cols], ""])
         w.writerow([f"(goal attainment %)",
                     *[c["target_pct"] for c in cols], ""])
+    # 현미경 계수 (P37) — 위의 셈과 별개. **안 셌으면 빈칸이다**(0 이 아니다 —
+    # 0 은 세었더니 없었다는 뜻이라 받는 쪽이 둘을 갈라 읽어야 한다)
+    if any(c.get("mc", {}).get("n_entered") for c in cols):
+        k = microcount.constants()
+        mc = [c["mc"] for c in cols]
+        def cell(m, key):
+            return "" if m[key] is None else m[key]
+        w.writerow(["(microscope count - separate from the viewer count)",
+                    *["" for _ in cols], ""])
+        w.writerow(["(mc whole valves - no fragments)", *[cell(m, "valves") for m in mc], ""])
+        w.writerow(["(mc fields)", *[cell(m, "fields") for m in mc], ""])
+        w.writerow(["(mc valves per g)",
+                    *["" if m["vpg"] is None else f"{m['vpg']:.4g}" for m in mc], ""])
+        w.writerow(["(mc relative error %)", *[cell(m, "err_pct") for m in mc], ""])
+        w.writerow(["(mc observations entered / in column)",
+                    *[f"{m['n_entered']}/{m['n_obs']}" for m in mc], ""])
+        w.writerow([f"(mc constants: {k['dry_g']:g} g / {k['susp_ml']:g} mL / "
+                    f"{k['aliquot_ul']:g} uL; beaker {k['beaker_mm']:g} mm"
+                    f"{' PROVISIONAL' if k['beaker_provisional'] else ''}; "
+                    f"field {k['fov_mm2']} mm2)", *["" for _ in cols], ""])
     return buf.getvalue()
 
 

@@ -1,4 +1,5 @@
 {% extends "viewer/base.html" %}
+{% load viewer_extras %}
 {% block title %}{{ label }} 정보 편집 — DiaRUGA{% endblock %}
 {% block subtitle %}<a href="{% url 'index' %}">데이터셋</a> /
   <a href="{% url 'dataset' slug %}">{{ label }}</a> / <b>정보 편집</b>{% endblock %}
@@ -93,6 +94,38 @@
             여러 번 관찰했을 때 개체 수가 겹쳐 세지는 것을 막습니다.
             줄 자체는 목록에 그대로 보이고 개체 수 옆에
             <span class="exmark">*</span> 가 붙습니다.</span></span></label>
+    </fieldset>
+
+    {% comment %}
+      현미경 계수 (P37) — 뷰어 셈과 별개. 칸 이름(`mc_*`)이 POST 에 안 오면 저장이
+      그 칸을 그대로 둔다(옛 화면이 적은 수를 지우지 않게).
+    {% endcomment %}
+    <fieldset class="obsbox mcbox">
+      <legend>현미경 계수 <span class="dim">뷰어의 셈과 별개</span></legend>
+      <label>센 시야 수
+        <input type="number" name="mc_fields" min="1" step="1" size="6"
+               value="{{ slide.mc_fields }}">
+        <span class="hint">빈 시야(각 0 개)도 셉니다. 기본 {{ mc_const.default_fields }}.</span></label>
+      <label>완형 각 수 (파편 제외)
+        <input type="number" name="mc_valves" min="0" step="1" size="6"
+               value="{{ slide.mc_valves|default_if_none:'' }}" placeholder="안 셌으면 비워 둡니다">
+        <span class="hint"><b>비워 두면 "안 셌다"</b>, 0 은 "세었더니 없었다" 입니다.
+          파편은 넣지 않습니다.</span></label>
+      <label>메모
+        <input type="text" name="mc_note" value="{{ slide.mc_note }}" size="30"
+               placeholder="센 날 · 커버글라스 위치 등"></label>
+      {% if mc.n_entered %}
+      <p class="mcout">1 g 당 <b>{{ mc.vpg|vpg }}</b> valves/g
+        {% if mc.err_pct is not None %}<span class="dim">± {{ mc.err_pct }}%</span>{% endif %}
+        {% if mc.low %}<span class="short">적음</span>{% endif %}</p>
+      {% endif %}
+      <span class="hint">처리 조건(상수 · <code class="mono">viewer/microcount.py</code>):
+        건조 {{ mc_const.dry_g|floatformat:"-2" }} g → {{ mc_const.susp_ml|floatformat:"-1" }} mL 중
+        {{ mc_const.aliquot_ul|floatformat:"-1" }} µL = {{ mc_const.settled_g }} g ·
+        비커 안지름 {{ mc_const.beaker_mm|floatformat:"-1" }} mm{% if mc_const.beaker_provisional %}
+        <span class="short">임시값</span>{% endif %} ·
+        시야 {{ mc_const.fov_mm2 }} mm² (FN {{ mc_const.fn|floatformat:"-1" }} ÷ {{ mc_const.obj|floatformat:"-1" }}x{% if mc_const.optovar != 1 %} × {{ mc_const.optovar }}{% endif %}).
+        오차는 1/√각 수(포아송)입니다.</span>
     </fieldset>
     <div class="ro">
       <span>폴더</span><code class="mono">{{ slide.image_dir }}</code>
@@ -509,6 +542,8 @@
     background: var(--field-bg); color: var(--fg); border: 1px solid var(--line);
   }
   .obsform .hint { display: block; margin-top: 3px; font-size: 11px; color: var(--dim); }
+  .mcbox .mcout { margin: 6px 0 2px; }
+  .mcbox .short { color: var(--warn-fg); background: var(--warn-bg); border-radius: 3px; padding: 0 3px; font-size: 11px; }
   .obsform .warn { color: var(--warn); }
   .obsform .vplist { max-height: 320px; overflow-y: auto; margin-bottom: 10px; }
   .obsform p.dim { font-size: 12px; margin: 0; }

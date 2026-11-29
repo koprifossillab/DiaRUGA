@@ -1,4 +1,5 @@
 {% extends "viewer/base.html" %}
+{% load viewer_extras %}
 {% comment %}
   지점 하나의 **산출표** (P34 4단계) — 규조 논문의 옛 방식 표(연일층군 Table 2 처럼).
   열은 시료(깊이·단면 위치 차례), 줄은 종(속 알파벳순). **0 은 빈칸**이고 속명은
@@ -122,6 +123,19 @@
     {% endif %}
     <tr><td class="sp">파편 비율 % (검출 중)</td>{% for c in cols %}<td class="n">{% if c.frag_pct is not None %}{{ c.frag_pct }}{% endif %}</td>{% endfor %}<td class="tot">{% if total.frag_pct is not None %}{{ total.frag_pct }}{% endif %}</td></tr>
   </tbody>
+  {% if mc_any %}
+  {% comment %}
+    현미경 계수 (P37) — **위의 셈과 별개다.** 사람이 현미경에서 시야를 정해 두고
+    (빈 시야 포함) 센 완형 각 수. 목표·산출 대상 시야·보충 시야와 상관없다.
+  {% endcomment %}
+  <tbody class="foot mc">
+    <tr><td class="sp" colspan="{{ cols|length|add:2 }}"><b>현미경 계수</b> <span class="dim">— 뷰어의 셈과 별개 · 빈 시야 포함 · 파편 제외</span></td></tr>
+    <tr><td class="sp">완형 각 수 / 시야</td>{% for c in cols %}<td class="n">{% if c.mc.n_entered %}{{ c.mc.valves }}/{{ c.mc.fields }}{% if c.mc.n_entered < c.mc.n_obs %} <span class="short" title="관찰 {{ c.mc.n_obs }}개 중 {{ c.mc.n_entered }}개만 적었다">일부</span>{% endif %}{% endif %}</td>{% endfor %}<td class="tot"></td></tr>
+    <tr><td class="sp" title="(각 수 × 비커 바닥 면적) ÷ (시야 수 × 시야 면적) ÷ 슬라이드의 건조 시료 무게">1 g 당 각 수</td>{% for c in cols %}<td class="n">{% if c.mc.n_entered %}{{ c.mc.vpg|vpg }}{% if c.mc.low %} <span class="short">적음</span>{% endif %}{% endif %}</td>{% endfor %}<td class="tot"></td></tr>
+    <tr><td class="sp" title="포아송 상대 오차 1/√각 수">± %</td>{% for c in cols %}<td class="n">{% if c.mc.err_pct is not None %}{{ c.mc.err_pct }}{% endif %}</td>{% endfor %}<td class="tot"></td></tr>
+    <tr><td class="sp dim" colspan="{{ cols|length|add:2 }}">처리 조건 {{ mc_const.dry_g|floatformat:"-2" }} g · {{ mc_const.susp_ml|floatformat:"-1" }} mL 중 {{ mc_const.aliquot_ul|floatformat:"-1" }} µL · 비커 안지름 {{ mc_const.beaker_mm|floatformat:"-1" }} mm{% if mc_const.beaker_provisional %} <span class="short">임시값</span>{% endif %} · 시야 {{ mc_const.fov_mm2 }} mm²</td></tr>
+  </tbody>
+  {% endif %}
 </table>
 </div>
 {% endif %}

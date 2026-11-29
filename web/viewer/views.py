@@ -21,6 +21,7 @@ from django.views.decorators.http import require_POST
 from . import (antarctica, atlas as atlas_mod, biodatum as bd_mod, data, korea,
                ross, manage_data, offline, outcrop, regroup, thresholds as th)
 from . import observations as obs
+from . import microcount
 from .models import (Candidate, Detection, DiatomObject,  # noqa: E501
                      Frame, Image as ImageModel,
                      Locality,
@@ -1058,6 +1059,21 @@ def dataset_edit(request, slug):
             # 체크박스는 안 켜면 아무것도 안 보낸다 — 없는 것이 곧 꺼짐이다.
             slide.hide_in_list = bool(p.get("hide_in_list"))
             slide.exclude_from_totals = bool(p.get("exclude_from_totals"))
+            # 현미경 계수 (P37). **칸이 안 오면 그대로 둔다** — 이 칸을 모르는
+            # 옛 화면이 저장하면서 적은 수를 지우면 안 된다. 칸이 와서 비어
+            # 있으면 "안 셌다" 로 되돌린다(0 과 다르다).
+            if "mc_valves" in p:
+                v = _num(p.get("mc_valves"), int)
+                if v is not None and v < 0:
+                    raise ValueError("현미경 계수의 각 수는 0 이상이어야 합니다")
+                slide.mc_valves = v
+            if "mc_fields" in p:
+                f = _num(p.get("mc_fields"), int)
+                if f is not None and not (1 <= f <= 32767):
+                    raise ValueError("현미경 계수의 시야 수는 1 이상이어야 합니다")
+                slide.mc_fields = f if f is not None else microcount.DEFAULT_FIELDS
+            if "mc_note" in p:
+                slide.mc_note = (p.get("mc_note") or "").strip()
 
             # **붙이기만 할 때는 위 세 층의 칸을 안 쓴다** (`own`).
             if sample and own["sample"]:
@@ -1183,6 +1199,8 @@ def dataset_edit(request, slug):
         "n_slides_site": (Slide.objects.live().filter(
             sample__locality__site=site).count() if site and site.pk else 0),
         "n_viewpoints": slide.viewpoints.count(),
+        "mc": microcount.column([slide]),
+        "mc_const": microcount.constants(),
         "n_frames": slide.frames.count(),
         # 관찰 합치기·가르기 (216)
         "merge_candidates": obs.merge_candidates(slide),

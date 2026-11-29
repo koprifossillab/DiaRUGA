@@ -9,6 +9,13 @@ register = template.Library()
 
 
 @register.filter
+def vpg(v):
+    """1 g 당 각 수를 `1.23×10⁶` 꼴로 (P37 · `microcount.fmt_vpg`)."""
+    from viewer import microcount
+    return microcount.fmt_vpg(v)
+
+
+@register.filter
 def json_dumps(value):
     """
     <script type="application/json"> 안에 넣을 JSON.

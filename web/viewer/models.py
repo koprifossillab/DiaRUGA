@@ -421,6 +421,19 @@ class Slide(models.Model):
     # 가 이유 없는 어긋남으로 보인다).
     hide_in_list = models.BooleanField(default=False, db_default=False)
     exclude_from_totals = models.BooleanField(default=False, db_default=False)
+
+    # --- 현미경 계수 (P37) -------------------------------------------------
+    # 사람이 현미경에서 시야를 정해 두고 센 **완형 각 수**(파편 제외). 빈 시야도
+    # 센 시야 수에 든다. **뷰어의 셈과 별개다** — 산출표의 목표·산출 대상 시야·
+    # 보충 시야가 이 칸을 안 보고, 이 칸도 검출·교정을 안 본다. 1 g 당 값은
+    # 저장하지 않고 `microcount` 의 처리 조건 상수로 그때마다 계산한다.
+    #
+    # **`mc_valves` 가 비어 있으면 "안 셌다" 이고 0 은 "세었더니 없었다" 다.**
+    # 한 칸으로 섞지 않으려고 null 을 쓴다. `db_default` 는 다른 칸과 같은
+    # 이유(옛 파이프라인 이미지의 INSERT)다.
+    mc_fields = models.PositiveSmallIntegerField(default=300, db_default=300)
+    mc_valves = models.PositiveIntegerField(null=True, blank=True)
+    mc_note = models.TextField(blank=True, default="", db_default="")
     # 사람이 적는 설명. state_note 와 갈라 둔다 — 그쪽은 자동 처리가 덮어쓴다.
     description = models.TextField(blank=True, default="")
     # 배율을 사람이 못 박는다. 비어 있으면 zen_meta 가 40x 로 가정해 계산한다.
