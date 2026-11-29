@@ -1,4 +1,5 @@
 {% extends "viewer/base.html" %}
+{% load viewer_extras %}
 {% comment %}
   산출 비교 (202 · 204). 슬라이드 몇 장의 검출 수를 분류(그 아래 종명)별로
   나란히 놓는다 — 열이 슬라이드, 줄이 분류다. 목록 화면은 슬라이드가 줄이라
@@ -123,6 +124,9 @@
   .tlyopts .seg a { padding: 3px 10px; color: var(--dim); text-decoration: none; }
   .tlyopts .seg a + a { border-left: 1px solid var(--line); }
   .tlyopts .seg a.on { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+  /* 머리 줄 토글 — 기본 [hidden] 은 특이도가 낮아 다른 규칙에 질 수 있다 */
+  .cmp thead tr.hv[hidden] { display: none; }
+  .cmp thead tr.sub th.mcnote { font-size: 11px; color: var(--dim); font-weight: 400; text-align: left; }
   .tlyopts .goalform { display: inline-flex; gap: 4px; align-items: center; margin: 0; }
   .tlyopts .goalform input { width: 5.5em; }
   .tlyopts .goalform input.on { border-color: var(--accent); }
@@ -172,7 +176,16 @@
   산출 범위의 목표 (P36). 열마다 그 지점의 해상도로 끊는 것이 기본이다 — 비교하는
   열이 다른 지점이면 목표도 다를 수 있어 아래 「목표」 줄에 열마다 적는다.
 {% endcomment %}
-<div class="tlyopts">{% include "viewer/_tally_target.html" %}</div>
+<div class="tlyopts">{% include "viewer/_tally_target.html" %}
+  {% comment %}
+    머리 줄 토글 — 뷰어의 셈(시야·목표·시야당 개체·파편 비율)과 현미경 계수
+    (P37 · 정보 편집에 사람이 적은 시야 300개 각 수). 둘은 다른 셈이라 한 번에
+    하나만 놓는다. 고른 쪽은 브라우저에만 남는다(`localStorage`).
+  {% endcomment %}
+  <span class="seg cmphead" aria-label="머리 줄">
+    <a class="lab" style="pointer-events:none">머리 줄</a><a href="#" data-head="view" class="on" title="검토 결과로 센 수 — 시야 · 목표·보충 시야 · 시야당 개체 · 파편 비율">뷰어 셈</a><a href="#" data-head="mc" title="현미경에서 시야를 정해 두고 센 완형 각 수 (정보 편집 · 관찰 탭)">현미경 계수</a>
+  </span>
+</div>
 <div class="cmp-layout">
 <div class="scroll cmp">
 <table style="min-width: calc(230px + {% widthratio cols|length 1 165 %}px)">
@@ -190,29 +203,51 @@
       수를 그대로 견줄 수 없고 비율로 봐야 한다 — 그 사실이 표 머리에 있어야
       한다. 검토 수는 안 낸다: 검토가 끝난 것을 놓고 비교하는 화면이다.
     {% endcomment %}
-    <tr class="sub">
+    <tr class="sub hv" data-head="view">
       <th>시야</th>
       {% for c in cols %}
         <th title="시야 {{ c.n_groups }}개{% if c.detected_groups < c.n_groups %} 중 산출에 든 시야 {{ c.detected_groups }}개(검토 완료 {{ c.n_reviewed }}){% endif %}"><b>{% if c.detected_groups < c.n_groups %}{{ c.detected_groups }}/{% endif %}{{ c.n_groups }}</b><span class="u">시야</span></th>
       {% endfor %}
     </tr>
-    <tr class="sub">
+    <tr class="sub hv" data-head="view">
       <th title="g0 부터 검토를 마친 시야를 따라가 완형이 목표에 닿는 시야까지 센다 — 그 뒤는 보충 시야">목표 · 보충 시야</th>
       {% for c in cols %}
         <th title="목표 {{ c.goal_label }}{% if c.n_supp %} · 보충 시야 {{ c.n_supp }}개는 안 셌다{% endif %}">{% if c.goal_n %}<b>{{ c.goal_hit }}/{{ c.goal_n }}</b>{% if not c.reached %}<span class="short">미달</span>{% endif %}{% else %}<b>전체</b>{% endif %}{% if c.n_supp %}<span class="u">보충 {{ c.n_supp }}</span>{% endif %}</th>
       {% endfor %}
     </tr>
-    <tr class="sub">
+    <tr class="sub hv" data-head="view">
       <th title="세는 분류의 개체 ÷ 산출 대상 시야 — 파편·미분류는 안 든다">시야당 개체 (파편 제외)</th>
       {% for c in cols %}
         <th>{% if c.per_view is not None %}<b>{{ c.per_view }}</b><span class="u">개/시야</span>{% else %}<span class="u">—</span>{% endif %}</th>
       {% endfor %}
     </tr>
-    <tr class="sub">
+    <tr class="sub hv" data-head="view">
       <th title="파편 분류의 개체 ÷ 남는 개체 전부(파편·미분류 포함)">파편 비율</th>
       {% for c in cols %}
         <th>{% if c.frag_pct is not None %}<b>{{ c.frag_pct }}%</b><span class="u">{{ c.n_frag }}/{{ c.n_detected }}</span>{% else %}<span class="u">—</span>{% endif %}</th>
       {% endfor %}
+    </tr>
+    {% comment %} 현미경 계수 (P37) — 「머리 줄」 토글로 위 네 줄과 바꿔 본다 {% endcomment %}
+    <tr class="sub hv" data-head="mc" hidden>
+      <th title="정보 편집 · 관찰 탭에 적은 완형 각 수와 센 시야 수 (빈 시야 포함 · 파편 제외)">완형 각 수 / 시야</th>
+      {% for c in cols %}
+        <th>{% if c.mc.n_entered %}<b>{{ c.mc.valves }}</b><span class="u">/ {{ c.mc.fields }}시야</span>{% if c.mc.low %}<span class="short" title="30개 미만 — 상대 오차가 크다">적음</span>{% endif %}{% else %}<span class="u" title="정보 편집 · 관찰 탭에서 적는다">안 셌다</span>{% endif %}</th>
+      {% endfor %}
+    </tr>
+    <tr class="sub hv" data-head="mc" hidden>
+      <th title="(각 수 × 비커 바닥 면적) ÷ (시야 수 × 시야 면적) ÷ 슬라이드의 건조 시료 무게">1 g 당 각 수</th>
+      {% for c in cols %}
+        <th>{% if c.mc.n_entered %}<b>{{ c.mc.vpg|vpg }}</b><span class="u">valves/g</span>{% else %}<span class="u">—</span>{% endif %}</th>
+      {% endfor %}
+    </tr>
+    <tr class="sub hv" data-head="mc" hidden>
+      <th title="포아송 상대 오차 1/√각 수">± %</th>
+      {% for c in cols %}
+        <th>{% if c.mc.err_pct is not None %}<b>{{ c.mc.err_pct }}</b><span class="u">%</span>{% else %}<span class="u">—</span>{% endif %}</th>
+      {% endfor %}
+    </tr>
+    <tr class="sub hv" data-head="mc" hidden>
+      <th colspan="{{ cols|length|add:1 }}" class="mcnote">처리 조건 {{ mc_const.dry_g|floatformat:"-2" }} g · {{ mc_const.susp_ml|floatformat:"-1" }} mL 중 {{ mc_const.aliquot_ul|floatformat:"-1" }} µL · 비커 안지름 {{ mc_const.beaker_mm|floatformat:"-1" }} mm{% if mc_const.beaker_provisional %} <span class="short">임시값</span>{% endif %} · 시야 {{ mc_const.fov_mm2 }} mm²{% if not mc_any %} · 고른 관찰 중 적은 것이 없습니다{% endif %}</th>
     </tr>
   </thead>
   <tbody>
@@ -315,6 +350,27 @@
   <b>*</b> 는 「집계 제외」 관찰 — 같은 시료의 다른 관찰과 함께 더하면 두 배가 되는 것이라 목록 합계에서만 뺍니다. 여기서는 더하지 않으니 그대로 놓습니다.
 </p>
 
+<script>
+(function () {
+  // 머리 줄 토글 — 뷰어 셈 ↔ 현미경 계수 (P37)
+  const KEY = 'diaruga.compare.head';
+  const seg = document.querySelector('.cmphead');
+  if (!seg) return;
+  const trs = document.querySelectorAll('.cmp thead tr.hv[data-head]');
+  function show(h) {
+    if (h !== 'mc') h = 'view';
+    trs.forEach(tr => { tr.hidden = tr.dataset.head !== h; });
+    seg.querySelectorAll('a[data-head]').forEach(a => a.classList.toggle('on', a.dataset.head === h));
+    try { localStorage.setItem(KEY, h); } catch (e) {}
+  }
+  seg.querySelectorAll('a[data-head]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); show(a.dataset.head);
+  }));
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  show(saved);
+})();
+</script>
 <script>
 (function () {
   const panel = document.querySelector('.cmp-filter');

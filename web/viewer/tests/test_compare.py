@@ -161,6 +161,27 @@ class ComparePageTest(DiaRUGATestCase):
         self.assertIn("둘 이상 고르세요", html)
         self.assertNotIn("<table", html)
 
+    def test_머리_줄_토글로_현미경_계수를_본다(self):
+        """뷰어 셈 네 줄과 현미경 계수 줄이 함께 실리고, 현미경 계수는 감춘 채 뜬다 (P37).
+
+        적은 관찰(a)만 각 수와 1 g 당 값이 뜨고, 안 적은 관찰(b)은 「안 셌다」.
+        """
+        import re
+        sl = self.a.slide
+        sl.mc_valves, sl.mc_fields = 120, 300
+        sl.save()
+        r = self.client.get(reverse("compare"), {"s": ["a", "b"]})
+        html = r.content.decode()
+        self.assertIn('data-head="mc"', html)
+        self.assertEqual(len(re.findall(r'<tr class="sub hv" data-head="view">', html)), 4)
+        self.assertEqual(len(re.findall(r'<tr class="sub hv" data-head="mc" hidden>', html)), 4)
+        self.assertIn("<b>120</b>", html)
+        self.assertIn("valves/g", html)
+        self.assertEqual(html.count("안 셌다"), 1)
+        ctx = data.compare_slides(["a", "b"])
+        self.assertTrue(ctx["mc_any"])
+        self.assertEqual([c["mc"]["valves"] for c in ctx["cols"]], [120, None])
+
     def test_모르는_slug_는_404_가_아니다(self):
         r = self.client.get(reverse("compare"), {"s": ["a", "nope"]})
         self.assertEqual(r.status_code, 200)

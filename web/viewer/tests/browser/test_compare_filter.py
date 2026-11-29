@@ -66,3 +66,38 @@ class CompareFilterTest(BrowserTestCase):
         # 그리면 안 보인다(204).
         self.assertIn("rgba(70, 140, 255", bg)
         self.assertNotIn("rgba(139, 147, 163", bg)
+
+
+class CompareHeadToggleTest(CompareFilterTest):
+    """머리 줄 토글 — 뷰어 셈 ↔ 현미경 계수 (P37). 고른 쪽이 새로고침 뒤에도 남는다."""
+
+    def make_data(self):
+        super().make_data()
+        sl = self.a.slide
+        sl.mc_valves, sl.mc_fields = 120, 300
+        sl.save()
+
+    test_체크를_끄면_줄이_빠지고_분류를_끄면_종명이_잠긴다 = None
+    test_막대가_분류의_색으로_그려진다 = None
+
+    def _n_visible(self, page, head):
+        rows = page.locator(f'.cmp thead tr.hv[data-head="{head}"]')
+        return sum(rows.nth(i).is_visible() for i in range(rows.count()))
+
+    def test_토글로_현미경_계수와_바꿔_보고_새로고침해도_남는다(self):
+        page = self.open(self._url())
+        self.assertEqual(self._n_visible(page, "view"), 4)
+        self.assertEqual(self._n_visible(page, "mc"), 0)
+
+        page.click('.cmphead a[data-head="mc"]')
+        self.assertEqual(self._n_visible(page, "view"), 0)
+        self.assertEqual(self._n_visible(page, "mc"), 4)
+        self.assertIn("120", page.inner_text('.cmp thead tr.hv[data-head="mc"] >> nth=0'))
+
+        page.reload()
+        self.assertEqual(self._n_visible(page, "mc"), 4)
+        self.assertIn("on", page.get_attribute('.cmphead a[data-head="mc"]', "class"))
+
+        page.click('.cmphead a[data-head="view"]')
+        self.assertEqual(self._n_visible(page, "view"), 4)
+        self.assertEqual(self._n_visible(page, "mc"), 0)

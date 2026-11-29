@@ -3684,7 +3684,7 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
     # **열은 산출 범위로 끊은 것이다** (P36). 관찰마다 그 지점의 해상도로 — 비교하는
     # 열이 서로 다른 지점이면 목표도 다를 수 있다. `goal_key` 가 `all` 이면 끊지
     # 않는다(202·204 의 셈). 셈은 `tally.cut_column` 하나 — 산출표와 같은 수다.
-    from . import tally
+    from . import microcount, tally
     ids = [sl.id for sl in slides]
     scoped = scope_rows(slides)
     n_groups = dict(Viewpoint.objects.filter(slide_id__in=ids)
@@ -3708,6 +3708,9 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
                      **cc,
                      "per_view": (round(cc["n_counted"] / dg, 1) if dg else None),
                      "refs": refs[sl.id],
+                     # 현미경 계수 (P37) — 머리의 「현미경 계수」 토글이 보여 준다.
+                     # 뷰어의 셈과 별개라 목표·산출 대상 시야와 상관없다
+                     "mc": microcount.column([sl]),
                      "_per_cls": tc["per_cls"], "_per_sp": tc["_per_sp"]})
 
     def cells(get, pct: bool):
@@ -3795,6 +3798,8 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
         del c["_per_cls"], c["_per_sp"]
     return {"cols": cols, "rows": rows, "extra_rows": extra,
             "unknown": unknown, "ref_rows": ref_rows,
+            "mc_any": any(c["mc"]["n_entered"] for c in cols),
+            "mc_const": microcount.constants(),
             "n_species": sum(len(r["species"]) for r in rows + extra)}
 
 
