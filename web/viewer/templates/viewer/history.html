@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 — DiaRUGA</title>
+<meta name="theme-color" content="#0a0d12">
+{% comment %}
+  소개 — DiaRUGA 가 걸어온 길 (268 · 사용자 2026-11-30). GSM 의 소개 화면을 본떴다.
+
+  장면(`section.scene`)마다 화면에 붙는 무대(`.stage`)가 있고, 스크롤이 그 장면 안에서
+  단계(`data-step`)를 넘긴다. 장면의 높이는 단계 수(`data-steps`)를 따른다. 스크롤하지
+  않아도 저절로 넘어간다(자동 재생) — 휠·터치·키로 움직이면 멈춘다.
+
+  **`base.html` 을 안 쓴다** — 화면 전체를 장면이 쓴다(GSM 과 같다). 그래서 머리줄 대신
+  왼쪽 위에 관리로 돌아가는 길을 둔다. 수는 `history.py` 가 준다 — 지금의 수는 DB 에서,
+  그때의 수는 devlog 에서(칸마다 출처 번호).
+{% endcomment %}
+<style>
+  :root {
+    --bg: #0a0d12; --bg2: #10151d; --panel: #151b25; --line: #263042;
+    --fg: #e8edf4; --dim: #8b97a8; --accent: #5ac8fa; --sam: #c9a45b;
+    --yolo: #5ac8fa; --good: #6fd08c; --bad: #f07a6a; --warn: #f2c14e;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: auto; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 15px/1.6 "Pretendard", "Noto Sans KR", system-ui, sans-serif; }
+  a { color: var(--accent); }
+  b { color: #fff; font-weight: 650; }
+  .dim { color: var(--dim); }
+
+  /* 머리줄 — 관리로 돌아가기 · 장면 차례 · 자동 재생 */
+  .bar { position: fixed; z-index: 20; inset: 0 0 auto 0; display: flex; align-items: center;
+         gap: 14px; padding: 10px 18px; background: linear-gradient(var(--bg) 40%, transparent); }
+  .bar .back { font-size: 13px; text-decoration: none; color: var(--dim); }
+  .bar .back:hover { color: var(--fg); }
+  .bar .brand { font-weight: 700; letter-spacing: .02em; }
+  .chapters { display: flex; gap: 2px; margin-left: auto; flex-wrap: wrap; }
+  .chapters a { font-size: 12px; padding: 3px 9px; border-radius: 999px; color: var(--dim);
+                text-decoration: none; border: 1px solid transparent; }
+  .chapters a.on { color: var(--fg); border-color: var(--line); background: var(--panel); }
+  .play { font: inherit; font-size: 12px; color: var(--dim); background: var(--panel);
+          border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+  .play[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+
+  /* 장면 — 단계 수만큼 높고, 무대가 화면에 붙는다 */
+  .scene { position: relative; height: calc(var(--steps, 1) * 100vh); }
+  .stage { position: sticky; top: 0; height: 100vh; display: grid;
+           grid-template-columns: minmax(300px, 5fr) 7fr; gap: 40px; align-items: center;
+           padding: 70px 6vw 40px; overflow: hidden; }
+  .scene.center .stage { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .kicker { margin: 0 0 6px; font-size: 12.5px; letter-spacing: .08em; color: var(--accent); }
+  .kicker .when { color: var(--dim); margin-left: 6px; letter-spacing: 0; }
+  h1 { margin: 0; font-size: clamp(40px, 7vw, 84px); line-height: 1.05; letter-spacing: -.01em; }
+  h1 .cap { color: var(--accent); }
+  h2 { margin: 0 0 14px; font-size: clamp(24px, 3vw, 36px); line-height: 1.25; }
+  .lead { font-size: 18px; color: var(--dim); margin: 14px 0 0; }
+  .step-text { display: none; margin: 0 0 10px; }
+  .step-text.on { display: block; animation: rise .45s ease; }
+  .src { margin-top: 16px; font-size: 12px; color: var(--dim); }
+  .src code { font-size: 11.5px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  /* 오른쪽 — 단계마다 바뀌는 그림 */
+  .frame { position: relative; min-height: 360px; }
+  .frame > .pane { display: none; }
+  .frame > .pane.on { display: block; animation: rise .45s ease; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+  .card h3 { margin: 0 0 12px; font-size: 14px; color: var(--dim); font-weight: 600; }
+
+  .chips { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px;
+           justify-content: center; }
+  .chips li { background: var(--panel); border: 1px solid var(--line); border-radius: 999px;
+              padding: 5px 13px; font-size: 13px; color: var(--dim); }
+  .chips li b { margin-right: 4px; }
+  .logo { width: min(520px, 80vw); height: auto; margin-bottom: 18px; }
+
+  /* 표 */
+  table.t { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  table.t th, table.t td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+  table.t th { color: var(--dim); font-weight: 600; font-size: 12px; }
+  table.t td.n, table.t th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.t tr.hi td { background: rgba(90,200,250,.08); }
+
+  /* 막대 */
+  .bars { display: grid; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: 150px 1fr 64px; gap: 10px; align-items: center;
+             font-size: 13px; }
+  .bar-row .lab { color: var(--dim); text-align: right; }
+  .bar-row .track { height: 16px; background: var(--bg2); border-radius: 4px; overflow: hidden; }
+  .bar-row .track, .bar-row .fill { display: block; }
+  .bar-row .fill { height: 100%; width: var(--w); background: var(--c, var(--accent)); border-radius: 4px;
+                   transition: width .6s ease; }
+  .bar-row .v { font-variant-numeric: tabular-nums; }
+  .legend { display: flex; gap: 14px; font-size: 12px; color: var(--dim); margin: 0 0 10px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px;
+              background: var(--c); vertical-align: -1px; }
+
+  /* 흐름 — 파이프라인 단계 */
+  .flow { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .flow li { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--c, var(--accent));
+             border-radius: 8px; padding: 10px 14px; font-size: 13.5px; }
+  .flow li b { display: block; font-size: 14px; }
+
+  /* 연표 */
+  .timeline { list-style: none; padding: 0; margin: 0; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 62px; top: 4px; bottom: 4px; width: 1px; background: var(--line); }
+  .timeline li { display: grid; grid-template-columns: 52px 1fr; gap: 22px; padding: 6px 0; font-size: 13.5px; }
+  .timeline .d { color: var(--dim); text-align: right; font-variant-numeric: tabular-nums; }
+  .timeline li.on .d { color: var(--accent); }
+  .timeline li.on b { color: var(--accent); }
+
+  .big-num { display: flex; gap: 26px; flex-wrap: wrap; margin: 6px 0 14px; }
+  .big-num div { min-width: 120px; }
+  .big-num .x { font-size: 40px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .big-num .x small { font-size: 16px; color: var(--dim); font-weight: 500; }
+  .big-num .k { font-size: 12px; color: var(--dim); }
+  .up { color: var(--good); } .down { color: var(--bad); }
+
+  .doors { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 22px; }
+  .doors a { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+             padding: 12px 18px; text-decoration: none; color: var(--fg); min-width: 170px; }
+  .doors a span { display: block; font-size: 12px; color: var(--dim); }
+  .credit { font-size: 12px; color: var(--dim); margin-top: 28px; }
+
+  @media (max-width: 860px) {
+    .stage { grid-template-columns: 1fr; gap: 18px; align-content: center; padding-top: 80px; overflow-y: auto; }
+    .chapters { display: none; }
+    .bar-row { grid-template-columns: 100px 1fr 54px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .step-text.on, .frame > .pane.on { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="back" href="{% url 'system_settings' %}">← 시스템 설정</a>
+  <span class="brand">DiaRUGA</span>
+  <nav class="chapters" id="chapters" aria-label="장면">
+    <a href="#title" data-for="title">처음</a>
+    <a href="#start" data-for="start">시작</a>
+    <a href="#sam" data-for="sam">SAM2</a>
+    <a href="#yolo1" data-for="yolo1">YOLO</a>
+    <a href="#yolo4" data-for="yolo4">4차</a>
+    <a href="#yolo41" data-for="yolo41">4.1차</a>
+    <a href="#ops" data-for="ops">운영</a>
+    <a href="#now" data-for="now">지금</a>
+    <a href="#next" data-for="next">다음</a>
+  </nav>
+  <button type="button" class="play" id="play" aria-pressed="true">자동 재생 ■</button>
+</header>
+
+<main>
+
+{# ── 처음 ── #}
+<section class="scene center" id="title" data-steps="1" style="--steps:1">
+  <div class="stage">
+    <div>
+      <img class="logo" src="{% url 'splash_asset' 'logo.png' %}" alt="DiaRUGA" width="680" height="280">
+      <p class="kicker">극지연구소 고생물진화연구실</p>
+      <h1><span class="cap">Dia</span>tom <span class="cap">R</span>efocusing<br><span class="cap">U</span>sing <span class="cap">G</span>enus-level <span class="cap">A</span>I</h1>
+      <p class="lead">현미경 사진 몇 장에서 시작해, SAM2 를 거쳐 4.1차 YOLO 까지 온 길.</p>
+      <ul class="chips" aria-label="지금 이 뷰어에 있는 것">
+        <li><b>{{ live_f.localities }}</b>지점</li>
+        <li><b>{{ live_f.slides }}</b>관찰</li>
+        <li><b>{{ live_f.viewpoints }}</b>시야 · 검토 완료 <b>{{ live_f.reviewed }}</b></li>
+        <li><b>{{ live_f.frames }}</b>프레임</li>
+        <li><b>{{ live_f.reviews }}</b>사람의 교정</li>
+        <li><b>{{ live_f.objects }}</b>개체 · 종명 <b>{{ live_f.named }}</b></li>
+        {% if live.review_batch %}<li>지금 검토하는 묶음 <b>{{ live.review_batch }}</b></li>{% endif %}
+      </ul>
+      <p class="src">지금의 수는 이 화면을 연 순간의 운영 DB 에서 셉니다.</p>
+    </div>
+  </div>
+</section>
+
+{# ── 시작 ── #}
+<section class="scene" id="start" data-steps="3" style="--steps:3">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">시작<span class="when">2026-07-29</span></p>
+      <h2>시추코어 세 시료, 사진 345장.</h2>
+      <p class="step-text" data-step="0">남극 퇴적물 코어(WAP13-GC47 116·450 cm, RS23-GC03 71 cm)에서 뽑은 규조류를 ZEISS Axio Imager 40× 로 찍은 사진이었습니다. 처음 정한 요구는 셋이었습니다.</p>
+      <p class="step-text" data-step="1">한 자리를 초점만 바꿔 여러 장 찍습니다. 그 묶음을 <b>시야</b>로 알아보고, 초점을 합쳐 <b>합성본</b> 한 장을 만듭니다.</p>
+      <p class="step-text" data-step="2">사진·검출·교정이 <b>SQLite DB 하나</b>로 모였습니다(006). 이 DB 가 검토 화면과 NAS 반입, 시간별 백업의 바탕이 됐습니다.</p>
+      <p class="src">devlog 001 · 002 · 006 · 010~014</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>처음 정한 요구 (001)</h3>
+          <ol class="flow">
+            <li style="--c:var(--sam)"><b>개체가 있는 자리를 찾는다</b>후보가 많거나 부정확해도 된다</li>
+            <li style="--c:var(--accent)"><b>초점 시리즈를 한 묶음으로 안다</b>같은 자리를 초점만 바꿔 찍은 사진</li>
+            <li style="--c:var(--good)"><b>초점을 합쳐 입체 형태를 본다</b>focus stacking</li>
+          </ol>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>파이프라인</h3>
+          <ol class="flow">
+            <li><b>group_focus_series</b>초점 시리즈를 시야로 묶는다</li>
+            <li><b>focus_stack</b>all-in-focus 합성본</li>
+            <li style="--c:var(--sam)"><b>segment_diatoms</b>검출 + 지표 (처음엔 SAM2)</li>
+            <li style="--c:var(--good)"><b>judge · refilter</b>판정 규칙은 judge.py 하나 — 문턱만 다시 적용</li>
+          </ol>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>검출 위에 사람의 판단을 얹는다</h3>
+          <ol class="flow">
+            <li><b>검출은 덮어쓰지 않고 쌓는다</b>묶음(RunBatch)마다 나란히 — 엔진끼리 비교할 수 있게</li>
+            <li style="--c:var(--good)"><b>교정은 mask_key 에 붙는다</b>다시 검출해도 사람의 판단이 사라지지 않는다</li>
+            <li style="--c:var(--warn)"><b>지운 것도 남긴다</b>학습의 음성 표본이 된다</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── SAM2 ── #}
+<section class="scene" id="sam" data-steps="3" style="--steps:3">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">SAM2 전수<span class="when">07-29 ~ 08-03</span></p>
+      <h2>먼저 전부 잘라 놓고, 사람이 골랐습니다.</h2>
+      <p class="step-text" data-step="0">SAM2 가 사진의 모든 덩어리를 마스크로 잘랐습니다(원본 해상도 · 점 48×48 · 10~150 µm). 그다음 <b>형태·텍스처 판정</b>(judge)이 규조각다운 것만 남겼습니다.</p>
+      <p class="step-text" data-step="1">검토 화면에서 사람이 <b>264 시야</b>를 봤습니다. 남은 것 중 아닌 것은 지우고, 탈락한 것 중 맞는 것은 되살렸습니다.</p>
+      <p class="step-text" data-step="2">SAM2 는 놓치는 것이 적었습니다(재현율 79.6%). 그러나 통과한 것의 85% 가 규조각이 아니었고, 시야 하나에 23초가 걸렸습니다. <b>사람이 지운 4,039개</b>가 다음 단계의 재료가 됐습니다.</p>
+      <p class="src">devlog 002 · 003 · 005 · 007 · 023 · 025</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>SAM2 원시 마스크 → 후보 (023)</h3>
+          <div class="bars">
+            <div class="bar-row"><span class="lab">원시 마스크</span><span class="track"><span class="fill" style="--w:100%;--c:var(--sam)"></span></span><span class="v">58,389</span></div>
+            <div class="bar-row"><span class="lab">크기 관문 통과</span><span class="track"><span class="fill" style="--w:58.7%;--c:var(--sam)"></span></span><span class="v">34,250</span></div>
+          </div>
+          <p class="src">관문에서 사라진 24,139개는 DB 에 남지 않아 되살릴 수 없었습니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>264 시야 검토가 남긴 것 (P04)</h3>
+          <div class="big-num">
+            <div><div class="x">1,503</div><div class="k">사람이 인정한 개체 (양성)</div></div>
+            <div><div class="x">4,039</div><div class="k">사람이 지운 것 (음성)</div></div>
+            <div><div class="x">376</div><div class="k">판정이 버렸는데 되살린 것</div></div>
+          </div>
+          <p class="dim" style="font-size:13px">"무엇이 규조각이 <b>아닌가</b>" 를 사람이 판단한 기록이 이 자료의 핵심이었습니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>같은 자(WAP450 val_slide)로 잰 SAM2 + judge (025)</h3>
+          <div class="big-num">
+            <div><div class="x">79.6<small>%</small></div><div class="k">재현율 *</div></div>
+            <div><div class="x down">14.8<small>%</small></div><div class="k">정밀도</div></div>
+            <div><div class="x down">23<small>초</small></div><div class="k">시야당 시간</div></div>
+          </div>
+          <p class="src">* SAM2 가 마스크를 만든 범위 안에서의 재현율입니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── YOLO 첫 판 · 3차 ── #}
+<section class="scene" id="yolo1" data-steps="3" style="--steps:3">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">YOLO 첫 판 · yolo-3차<span class="when">08-03 ~ 10-27</span></p>
+      <h2>사람의 검토를 그대로 학습 자료로.</h2>
+      <p class="step-text" data-step="0">전수 표시는 버렸습니다. 대신 검토를 마친 264 시야로 YOLO 꾸러미를 만들어 <b>11m · imgsz 1280</b> 으로 첫 판을 학습했습니다. 목표는 한 바퀴를 도는 것이었고, 돌았습니다.</p>
+      <p class="step-text" data-step="1">YOLO 는 <b>정밀도 4.3배, 속도 600배</b>를 얻었습니다. 대신 재현율을 22%p 잃었습니다. 그래도 방향이 달랐습니다. YOLO 의 재현율은 문턱으로 살 수 있지만, SAM2 의 낮은 정밀도는 문턱으로 살 수 없었습니다.</p>
+      <p class="step-text" data-step="2">1·2차 묶음은 조건이 섞여 있어 들어냈습니다. 첫 판 가중치로 한 조건에서 다시 뽑은 것이 <b>yolo-3차</b>입니다(046). 검토 화면에서 SAM ↔ YOLO 를 라디오로 비교하며 10월 말까지 정답을 쌓았습니다.</p>
+      <p class="src">devlog 023 · 025 · 028 · 046 · 051 · 070 · P04 · P10</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>첫 판 성적 (025)</h3>
+          <table class="t">
+            <tr><th>검증</th><th class="n">이미지</th><th class="n">개체</th><th class="n">P</th><th class="n">R</th><th class="n">mAP50</th></tr>
+            <tr><td>val (시야 20%)</td><td class="n">44</td><td class="n">256</td><td class="n">0.68</td><td class="n">0.60</td><td class="n">0.68</td></tr>
+            <tr class="hi"><td>val_slide (슬라이드 통째)</td><td class="n">43</td><td class="n">201</td><td class="n">0.62</td><td class="n">0.56</td><td class="n">0.61</td></tr>
+          </table>
+          <p class="src">안 본 슬라이드에서도 성적이 크게 무너지지 않았습니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>같은 자로 잰 두 엔진 (025)</h3>
+          <p class="legend"><span><i style="--c:var(--sam)"></i>SAM2 + judge</span><span><i style="--c:var(--yolo)"></i>YOLO 첫 판</span></p>
+          <div class="bars">
+            {% for e in first %}
+              <div class="bar-row"><span class="lab">재현율 · {{ e.name|truncatechars:14 }}</span><span class="track"><span class="fill" style="--w:{{ e.recall }}%;--c:{% if forloop.first %}var(--sam){% else %}var(--yolo){% endif %}"></span></span><span class="v">{{ e.recall }}%</span></div>
+            {% endfor %}
+            {% for e in first %}
+              <div class="bar-row"><span class="lab">정밀도 · {{ e.name|truncatechars:14 }}</span><span class="track"><span class="fill" style="--w:{{ e.precision }}%;--c:{% if forloop.first %}var(--sam){% else %}var(--yolo){% endif %}"></span></span><span class="v">{{ e.precision }}%</span></div>
+            {% endfor %}
+          </div>
+          <p class="src">시야당 시간 — SAM2 {{ first.0.sec }} · YOLO {{ first.1.sec }}</p>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>묶음 — 검출을 덮지 않고 나란히 쌓는다</h3>
+          <table class="t">
+            <tr><th>묶음</th><th class="n">검토 완료 시야</th><th></th></tr>
+            {% for b in live.batches %}
+              <tr{% if b.for_review %} class="hi"{% endif %}><td>{{ b.label }}</td><td class="n">{{ b.n_done }}</td><td>{% if b.for_review %}지금 검토 대상{% endif %}</td></tr>
+            {% endfor %}
+          </table>
+          <p class="src">yolo-3차 는 운영의 이미지 1,799장을 빠짐없이 덮었습니다(070). 10-28 에 3차 정답을 얼려 4차 학습의 원본으로 삼았습니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 4차 ── #}
+<section class="scene" id="yolo4" data-steps="2" style="--steps:2">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">YOLO 4차<span class="when">10-21 계획 · 10-28 학습</span></p>
+      <h2>클래스 일곱, 합성본만, 빽빽한 시야까지.</h2>
+      <p class="step-text" data-step="0">3차는 빽빽한 시야에서 셋 중 둘을 놓쳤습니다. 4차는 3차 정답 사본(DB)에서 뽑은 꾸러미로, 원형·봉상·파편·Chaetoceros 등 <b>클래스 일곱</b>을 <b>합성본만으로</b> 배웠습니다. 11m·11l·11x 를 같은 조건으로 학습했습니다.</p>
+      <p class="step-text" data-step="1">빽빽한 시야(정답 30개 이상)의 재현율이 <b>35% → 77%</b> 로 뛰었습니다. 모델 크기는 성적을 거의 가르지 않았습니다(m·l·x 차이 0.005~0.03).</p>
+      <p class="src">devlog P29 · P30 · P31 · 242</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>4차 val 위의 성적 — 클래스 무시 (242 §2)</h3>
+          <table class="t">
+            <tr><th>가중치</th><th class="n">mask mAP50</th><th class="n">mask mAP50-95</th><th class="n">R</th></tr>
+            <tr><td>3차 11m (첫 판)</td><td class="n">0.500</td><td class="n">0.315</td><td class="n">0.48</td></tr>
+            <tr><td>4차 11m</td><td class="n">0.730</td><td class="n">0.470</td><td class="n">0.70</td></tr>
+            <tr class="hi"><td>4차 11l</td><td class="n">0.750</td><td class="n">0.493</td><td class="n">0.71</td></tr>
+            <tr><td>4차 11x</td><td class="n">0.762</td><td class="n">0.492</td><td class="n">0.72</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>밀도별 재현율 — 시야의 정답 개체 수로 나눔 (242 §2)</h3>
+          <p class="legend"><span><i style="--c:var(--sam)"></i>{{ density.rows.0.name }}</span><span><i style="--c:var(--yolo)"></i>{{ density.rows.1.name }}</span></p>
+          <div class="bars">
+            {% for bin in density.bins %}
+              {% for r in density.rows %}
+                {% for v in r.vals %}{% if forloop.counter0 == forloop.parentloop.parentloop.counter0 %}
+                  <div class="bar-row"><span class="lab">{% if forloop.parentloop.first %}{{ bin }}{% endif %}</span><span class="track"><span class="fill" style="--w:{{ v }}%;--c:{% if forloop.parentloop.first %}var(--sam){% else %}var(--yolo){% endif %}"></span></span><span class="v">{{ v }}%</span></div>
+                {% endif %}{% endfor %}
+              {% endfor %}
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 4.1차 ── #}
+<section class="scene" id="yolo41" data-steps="3" style="--steps:3">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">정답의 구멍 · YOLO 4.1차<span class="when">10-28 ~ 10-30</span></p>
+      <h2>모델이 틀린 줄 알았는데, 정답이 빠져 있었습니다.</h2>
+      <p class="step-text" data-step="0">정답에 없는 검출 430개를 사람이 하나씩 봤습니다. <b>366개가 실제 규조</b>였습니다. val 정답의 27% 가 빠져 있었던 셈입니다.</p>
+      <p class="step-text" data-step="1">train 에도 같은 구멍이 있다면, 모델은 그 개체들을 <b>배경으로 배운</b> 것입니다. train 을 반으로 갈라 서로를 예측하게 해 누락을 찾았고, 사람이 클래스까지 골라 채웠습니다(4,308 → 5,841). 이렇게 다시 학습한 것이 <b>4.1차</b>입니다.</p>
+      <p class="step-text" data-step="2">두 번 보완한 val 에서 4.1차는 모든 칸에서 4차보다 나았습니다. 놓친 정답은 <b>590 → 273</b> 으로 절반 아래가 됐습니다. 다만 완형/파편의 경계(7클래스)는 +0.01~0.04 에 그쳤습니다.</p>
+      <p class="src">devlog 242 §4·6·8 · val 이 모델과 함께 자랐으므로 같은 val 위의 수끼리만 비교합니다</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>정답에 없는 검출 430개를 사람이 표시 (242 §6)</h3>
+          <div class="bars">
+            <div class="bar-row"><span class="lab">실제 규조</span><span class="track"><span class="fill" style="--w:85.1%;--c:var(--good)"></span></span><span class="v">366</span></div>
+            <div class="bar-row"><span class="lab">아님</span><span class="track"><span class="fill" style="--w:12.8%;--c:var(--bad)"></span></span><span class="v">55</span></div>
+            <div class="bar-row"><span class="lab">모르겠음</span><span class="track"><span class="fill" style="--w:2.1%;--c:var(--dim)"></span></span><span class="v">9</span></div>
+          </div>
+          <p class="src">val 정답 980 → 1,346. 4차의 실제 성적은 클래스 무시 mAP50 0.85~0.88 이었습니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>train 의 누락을 교차 예측으로</h3>
+          <ol class="flow">
+            <li><b>train 278 시야를 A·B 로 가른다</b>A(141 시야)로 배운 모델이 B 를, B 로 배운 모델이 A 를 예측</li>
+            <li style="--c:var(--warn)"><b>정답 밖 검출을 사람이 표시한다</b>실제면 클래스까지 고른다 — 학습 라벨이 되므로</li>
+            <li style="--c:var(--good)"><b>yolo-v4.1-seg</b>train 개체 4,308 → 5,841 · 4차와 같은 설정 100 에폭</li>
+          </ol>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>두 번 보완한 val(1,723) 위의 4차 ↔ 4.1차 (242 §8.6)</h3>
+          <table class="t">
+            <tr><th>가중치</th><th class="n">클래스 무시 mAP50-95</th><th class="n">mAP50</th><th class="n">놓친 정답</th><th class="n">정답 밖</th></tr>
+            {% for r in v41 %}
+              <tr{% if "4.1" in r.name %} class="hi"{% endif %}><td>{{ r.name }}</td><td class="n">{{ r.map|floatformat:3 }}</td><td class="n">{{ r.map50|floatformat:3 }}</td><td class="n">{{ r.miss }}</td><td class="n">{{ r.extra }}</td></tr>
+            {% endfor %}
+          </table>
+          <div class="bars" style="margin-top:14px">
+            {% for r in v41 %}
+              <div class="bar-row"><span class="lab">놓침 · {{ r.name }}</span><span class="track"><span class="fill" style="--w:{{ r.w_miss }}%;--c:{% if '4.1' in r.name %}var(--good){% else %}var(--bad){% endif %}"></span></span><span class="v">{{ r.miss }}</span></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 운영에 들이기 ── #}
+<section class="scene" id="ops" data-steps="3" style="--steps:3">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">운영에 들이기<span class="when">10-30 ~</span></p>
+      <h2>8 GB 카드 하나에서, 폴러 곁에서.</h2>
+      <p class="step-text" data-step="0">학습한 서버(48 GB)와 운영 서버(3060 Ti 8 GB)는 다릅니다. 운영과 같은 컨테이너로 재 보니 4.1차는 <b>빽빽한 합성본 15장 중 대부분을 건너뛰었습니다</b>. 4차가 가장 크게 나아진 바로 그 자리였습니다.</p>
+      <p class="step-text" data-step="1">원인은 가중치가 아니라 마스크를 한꺼번에 원본 크기로 만드는 방식이었습니다. <b>16개씩 나눠 만들도록</b> 고쳤고, 값은 바이트까지 같았습니다(245). 그 뒤로 <b>yolo-4.1차</b>가 검토 대상 묶음입니다.</p>
+      <p class="step-text" data-step="2">권역마다 방침이 다릅니다. 남극 시료는 YOLO, 한국 시료와 Smear 관찰은 SAM 으로만 셉니다. 프레임을 다 넣어 배운 5차는 과적합으로 합성본 성적이 낮아, 운영은 4.1차를 유지합니다.</p>
+      <p class="src">devlog 245 · 246 · 248 · 251 · P31 · P33</p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>합성본 25장(빽빽한 15장 포함) 중 건너뛴 수 — 고치기 전 (245)</h3>
+          <div class="bars">
+            <div class="bar-row"><span class="lab">3차 11m (그때 운영)</span><span class="track"><span class="fill" style="--w:36%;--c:var(--warn)"></span></span><span class="v">9</span></div>
+            <div class="bar-row"><span class="lab">4.1차 11m</span><span class="track"><span class="fill" style="--w:60%;--c:var(--bad)"></span></span><span class="v">15</span></div>
+            <div class="bar-row"><span class="lab">4.1차 11l</span><span class="track"><span class="fill" style="--w:68%;--c:var(--bad)"></span></span><span class="v">17</span></div>
+          </div>
+          <p class="src">conf 0.01 이라 검출이 상한 300 까지 차고, 그 마스크를 전부 원본 크기로 한꺼번에 만들었습니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>운영 조리법 — yolo-4.1차</h3>
+          <ol class="flow">
+            <li><b>가중치</b>4.1차 11l · imgsz 1280 · conf 0.01</li>
+            <li><b>합성본에만</b>시야마다 대표 이미지 한 장(P31)</li>
+            <li style="--c:var(--good)"><b>판정이 YOLO 클래스로 유형을 정한다</b>246</li>
+            <li style="--c:var(--warn)"><b>3차 완료 시야는 답지로 얼린다</b>4차 검사 출력은 읽기 전용(P31)</li>
+          </ol>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>검출 방침</h3>
+          <table class="t">
+            <tr><th>무엇</th><th>엔진</th><th>까닭</th></tr>
+            <tr class="hi"><td>남극 시추코어</td><td>YOLO 4.1차</td><td>학습 자료가 남극 시료에서 왔다</td></tr>
+            <tr><td>한국 노두</td><td>SAM2</td><td>권역마다 방침을 정했다(08-26)</td></tr>
+            <tr><td>Smear 관찰</td><td>SAM2</td><td>남극 시료지만 SAM 으로만 센다(248) · 산출표에서도 뺀다(266)</td></tr>
+            <tr><td>RS21-GC02</td><td>YOLO 4.1차</td><td>검출·검토는 하되 학습 자료에는 안 넣는다</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 지금 — 256 · 267 ── #}
+<section class="scene" id="now" data-steps="4" style="--steps:4">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">지금의 성적<span class="when">RS14-GC04 6cm · {{ eval_now.when }} · {{ eval_now.views }} 시야</span></p>
+      <h2>학습에 한 번도 안 쓴 슬라이드로 잽니다.</h2>
+      <p class="step-text" data-step="0">RS14-GC04 6cm 는 4.1차 학습 자료에 없습니다. 4.1차가 낸 검출을 사람이 검토해 남긴 결과가 곧 <b>처음 보는 자료에서의 성적</b>입니다. 안 지운 것은 맞음, 지운 것은 오검출, 새로 그리거나 되살린 것은 놓침으로 셉니다.</p>
+      <p class="step-text" data-step="1">클래스마다 차이가 큽니다. 원형·봉상은 60~70% 대인데, <b>Eucampia 는 22%, 기타는 7%</b> 입니다. 두 클래스를 합치면 통과 124개 중 103개가 오검출입니다. Chaetoceros 는 46개 중 6개만 잡았습니다.</p>
+      <p class="step-text" data-step="2">놓친 393개 중 <b>292개(74%)는 근처에 후보 자체가 없었습니다</b>. 판정이 버린 것이 아니라, 검출이 내지 못한 것입니다.</p>
+      <p class="step-text" data-step="3">신뢰도 문턱을 올리면 정밀도는 오르지만 재현율이 그만큼 떨어집니다. 지금은 놓치는 쪽이 더 큰 문제라 <b>문턱으로 풀 일이 아닙니다</b>.</p>
+      <p class="src">devlog 256 (11-12) · 267 (11-30) · <code>tools/eval_batch_by_review.py</code></p>
+    </div>
+    <div class="frame">
+      <div class="pane" data-step="0">
+        <div class="card"><h3>4.1차 · RS14-GC04 6cm 검토 결과</h3>
+          <div class="big-num">
+            <div><div class="x">{{ eval_now.precision }}<small>%</small></div><div class="k">정밀도</div></div>
+            <div><div class="x">{{ eval_now.recall }}<small>%</small></div><div class="k">재현율</div></div>
+            <div><div class="x">{{ eval_now.whole }}<small>%</small></div><div class="k">완형 재현율</div></div>
+            <div><div class="x">{{ eval_now.agree }}<small>%</small></div><div class="k">유형 일치</div></div>
+          </div>
+          <table class="t">
+            <tr><th>잰 날</th><th class="n">시야</th><th class="n">정밀도</th><th class="n">재현율</th><th class="n">완형</th><th class="n">파편</th><th class="n">인정 개체</th><th>devlog</th></tr>
+            {% for e in eval_rounds %}
+              <tr{% if forloop.last %} class="hi"{% endif %}><td>{{ e.when }}</td><td class="n">{{ e.views }}</td><td class="n">{{ e.precision }}%</td><td class="n">{{ e.recall }}%</td><td class="n">{{ e.whole }}%</td><td class="n">{{ e.frag }}%</td><td class="n">{{ e.people }}</td><td>{{ e.src }}</td></tr>
+            {% endfor %}
+          </table>
+          <p class="src">재현율이 오른 것은 가중치가 나아져서가 아닙니다. 뒤쪽 시야에 사람이 새로 그린 개체가 적어서입니다. 시야마다 차이가 큽니다.</p>
+        </div>
+      </div>
+      <div class="pane" data-step="1">
+        <div class="card"><h3>4.1차가 낸 클래스마다의 정밀도 (267)</h3>
+          <div class="bars">
+            {% for c in eval_class %}
+              <div class="bar-row"><span class="lab">{{ c.label }} <span class="dim">({{ c.n }})</span></span><span class="track"><span class="fill" style="--w:{{ c.p }}%;--c:{% if c.p < 40 %}var(--bad){% else %}var(--yolo){% endif %}"></span></span><span class="v">{{ c.p }}%</span></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      <div class="pane" data-step="2">
+        <div class="card"><h3>놓친 393개 — 가장 가까운 후보 (267)</h3>
+          <div class="bars">
+            {% for m in eval_miss %}
+              <div class="bar-row"><span class="lab">{{ m.label }}</span><span class="track"><span class="fill" style="--w:{{ m.w }}%;--c:{% if forloop.first %}var(--bad){% else %}var(--warn){% endif %}"></span></span><span class="v">{{ m.n }}</span></div>
+            {% endfor %}
+          </div>
+          <p class="src">긴 변이 10 µm 미만인 것이 82개입니다(크기 하한에 걸렸을 수 있다 · bbox 근사).</p>
+        </div>
+      </div>
+      <div class="pane" data-step="3">
+        <div class="card"><h3>신뢰도 문턱을 올리면 (267)</h3>
+          <p class="legend"><span><i style="--c:var(--good)"></i>정밀도</span><span><i style="--c:var(--yolo)"></i>재현율</span></p>
+          <div class="bars">
+            {% for c in eval_conf %}
+              <div class="bar-row"><span class="lab">conf ≥ {{ c.conf }}</span><span class="track"><span class="fill" style="--w:{{ c.p }}%;--c:var(--good)"></span></span><span class="v">{{ c.p }}%</span></div>
+              <div class="bar-row"><span class="lab"></span><span class="track"><span class="fill" style="--w:{{ c.r }}%;--c:var(--yolo)"></span></span><span class="v">{{ c.r }}%</span></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 다음 ── #}
+<section class="scene" id="next" data-steps="1" style="--steps:1">
+  <div class="stage">
+    <div class="copy">
+      <p class="kicker">다음 차수에서 볼 것</p>
+      <h2>남은 자리는 넷입니다.</h2>
+      <ol class="flow">
+        <li style="--c:var(--bad)"><b>Chaetoceros</b>46개 중 6개(13%) — 표본이 늘어도 낮다. 학습 자료에 이 모양이 얼마나 있었는지부터</li>
+        <li style="--c:var(--bad)"><b>Eucampia · 기타의 오검출</b>통과 124개 중 103개가 오검출 — 기타를 통과시키지 않는 것만으로 39개가 준다</li>
+        <li style="--c:var(--warn)"><b>후보가 아예 없는 292개</b>놓친 것의 74% — 크기 하한과 상관없는 것이 어떤 개체인지</li>
+        <li style="--c:var(--warn)"><b>오검출이 몰린 시야</b>g6 · g12 · g33 — 배경·밀도·초점 가운데 무엇이 다른지</li>
+      </ol>
+      <p class="src">RS14-GC04 6cm 의 남은 38 시야를 검토하면 다시 셉니다(400 개체 목표).</p>
+    </div>
+    <div class="frame">
+      <div class="card"><h3>연표</h3>
+        <ol class="timeline">
+          <li><span class="d">07-29</span><span><b>시작</b> · 사진 345장 · SAM2 전수 · 판정 규칙 · 검토 화면</span></li>
+          <li><span class="d">07-30</span><span><b>SQLite DB 로</b> · 검토 도구 손질</span></li>
+          <li><span class="d">07-31</span><span><b>컨테이너 · NAS 반입 · 폴러</b></span></li>
+          <li><span class="d">08-03</span><span><b>YOLO 첫 판</b> · 264 시야 → 꾸러미</span></li>
+          <li><span class="d">08-04</span><span><b>yolo-3차</b> · 한 조건으로 다시 뽑음</span></li>
+          <li><span class="d">08-23</span><span><b>도감 화면</b> · 뒤로 한국 도감·Schmidt·논문 도판</span></li>
+          <li><span class="d">10-28</span><span><b>4차 학습</b> · 3차 정답을 얼림</span></li>
+          <li><span class="d">10-30</span><span><b>4.1차 운영</b> · 마스크 나눠 만들기</span></li>
+          <li><span class="d">11-15</span><span><b>산출표</b> · 종별 산출 · 산출 그래프</span></li>
+          <li class="on"><span class="d">11-30</span><span><b>현미경 계수 · 4.1차 다시 셈</b> · 35 시야</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ── 끝 ── #}
+<section class="scene center" id="doors" data-steps="1" style="--steps:1">
+  <div class="stage">
+    <div>
+      <p class="kicker">이제 직접 볼 차례입니다</p>
+      <h2>어디부터 볼까요?</h2>
+      <div class="doors">
+        <a href="{% url 'index' %}"><b>데이터셋 목록</b><span>지점·시료·관찰</span></a>
+        <a href="{% url 'compare' %}"><b>산출 비교</b><span>관찰을 나란히</span></a>
+        <a href="{% url 'system_settings_ops' %}"><b>운영</b><span>검토할 묶음과 조리법</span></a>
+        <a href="{% url 'system_settings_dataset' %}"><b>학습 자료</b><span>검토에서 정답을 뽑는다</span></a>
+      </div>
+      <p class="credit">만든 곳 — 극지연구소 고생물진화연구실 · 코드는 AGPL-3.0{% if image_tag %} · {{ image_tag }}{% endif %}</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function () {
+  // 장면마다 스크롤 위치로 단계를 고른다 — `data-step` 에 그 단계 번호가 적힌 것만 켠다
+  const scenes = Array.from(document.querySelectorAll('section.scene'));
+  const chips = document.querySelectorAll('#chapters a');
+  function stepOf(sc) {
+    const n = +sc.dataset.steps || 1;
+    const r = sc.getBoundingClientRect();
+    const span = Math.max(1, sc.offsetHeight - innerHeight);
+    const p = Math.min(0.9999, Math.max(0, -r.top / span));
+    return Math.floor(p * n);
+  }
+  function update() {
+    let cur = scenes[0];
+    scenes.forEach(sc => {
+      const r = sc.getBoundingClientRect();
+      if (r.top <= innerHeight * 0.4) cur = sc;
+      const s = String(stepOf(sc));
+      sc.querySelectorAll('[data-step]').forEach(el => {
+        el.classList.toggle('on', el.dataset.step.split(' ').includes(s));
+      });
+    });
+    chips.forEach(a => a.classList.toggle('on', a.dataset.for === cur.id));
+  }
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+
+  // 자동 재생 — 단계마다 읽을 틈을 두고 다음 단계로. 휠·터치·키로 움직이면 멈춘다
+  const btn = document.getElementById('play');
+  const DWELL = 6500;
+  let timer = null;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function stops() {
+    const out = [];
+    scenes.forEach(sc => {
+      const n = +sc.dataset.steps || 1;
+      const span = Math.max(1, sc.offsetHeight - innerHeight);
+      for (let i = 0; i < n; i++) out.push(sc.offsetTop + span * (i + 0.5) / n);
+    });
+    return out;
+  }
+  function next() {
+    const y = scrollY + 4, s = stops().find(v => v > y);
+    if (s === undefined) { setPlay(false); return; }
+    scrollTo({ top: s, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  function setPlay(on) {
+    clearInterval(timer); timer = null;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '자동 재생 ■' : '자동 재생 ▶';
+    if (on) timer = setInterval(next, DWELL);
+  }
+  btn.addEventListener('click', () => setPlay(btn.getAttribute('aria-pressed') !== 'true'));
+  const stop = () => { if (timer) setPlay(false); };
+  addEventListener('wheel', stop, { passive: true });
+  addEventListener('touchstart', stop, { passive: true });
+  addEventListener('keydown', e => { if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', ' ', 'Home', 'End'].includes(e.key)) stop(); });
+  chips.forEach(a => a.addEventListener('click', stop));
+  setPlay(!reduce);
+})();
+</script>
+</body>
+</html>

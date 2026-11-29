@@ -283,6 +283,16 @@ def system_settings_pipeline(request):
                   {"p": data.pipeline_status()})
 
 
+def system_settings_history(request):
+    """시스템 설정 · 소개 — DiaRUGA 가 걸어온 길 (268). 수는 `history.py` 머리말.
+
+    **`base.html` 을 안 쓴다** — 장면이 화면 전체를 쓴다(GSM 의 소개를 본떴다).
+    읽기만 한다.
+    """
+    from . import history
+    return render(request, "viewer/history.html", history.context())
+
+
 def system_settings_dataset(request):
     """관리 · 학습 자료 — 검토가 끝난 결과에서 **정답을 뽑는** 자리 (083).
 

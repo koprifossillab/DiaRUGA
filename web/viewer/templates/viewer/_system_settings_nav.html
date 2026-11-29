@@ -16,6 +16,11 @@
   <a href="{% url 'system_settings_dataset' %}"{% if here == "dataset" %} class="on"{% endif %}>학습 자료</a>
   <a href="{% url 'system_settings_pipeline' %}"{% if here == "pipeline" %} class="on"{% endif %}>파이프라인</a>
   {% comment %}
+    **소개** (268) — DiaRUGA 가 시작부터 SAM2·YOLO 4.1차까지 온 길. 화면 전체를 장면이
+    쓰는 따로 된 화면이라(탭줄이 없다) 돌아오는 길은 그 화면 왼쪽 위에 있다.
+  {% endcomment %}
+  <a href="{% url 'system_settings_history' %}" title="DiaRUGA 가 걸어온 길 — 시작부터 SAM2 · YOLO 4.1차까지">소개</a>
+  {% comment %}
     **미리보기** — 머리줄에 있던 것을 여기로 옮겼다 (사용자 요청 2026-08-08).
     늘 떠 있을 만큼 자주 보는 자리가 아니고, 성격이 "설정·운영 쪽에서 한 번씩
     여는 것" 이라 이 탭줄이 제자리다.
