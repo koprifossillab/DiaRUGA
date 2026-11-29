@@ -166,7 +166,13 @@ class LocalityTableTest(DiaRUGATestCase):
         fx.add_review(x.vp, x.keys()[0], species="Eucampia antarctica")
         x.slide.exclude_from_totals = True
         x.slide.save()
-        for w in (a1, a2, b, x):
+        # Smear 관찰 — 집계 제외를 안 켜도 산출표에서 빠진다 (11-30)
+        sm = fx.make_world(slug="sm", depth_cm=231.0, sample_code="231cm",
+                           n_candidates=4)
+        fx.add_review(sm.vp, sm.keys()[0], species="Eucampia antarctica")
+        sm.slide.obs_label = " smear "
+        sm.slide.save()
+        for w in (a1, a2, b, x, sm):
             _done(w)
 
     def t(self, **kw):
@@ -177,6 +183,13 @@ class LocalityTableTest(DiaRUGATestCase):
         self.assertEqual([c["head"] for c in t["cols"]], ["71 cm", "231 cm"])
         self.assertEqual([c["n_obs"] for c in t["cols"]], [2, 1])
         self.assertEqual(t["n_excluded"], 1)
+
+    def test_Smear_관찰은_빠진다(self):
+        t = self.t()
+        self.assertEqual(t["n_obs_excluded"], 1)
+        self.assertNotIn("sm", [s for c in t["cols"] for s in c["slugs"]])
+        self.assertNotIn("Eucampia antarctica", [r["name"] for r in t["rows"]])
+        self.assertNotIn("Eucampia antarctica", tally.table_csv(t))
 
     def test_줄은_속_알파벳순이고_윗줄과_같은_속은_줄인다(self):
         rows = self.t()["rows"]

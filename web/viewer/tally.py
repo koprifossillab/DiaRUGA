@@ -29,6 +29,18 @@ from collections import Counter
 
 from . import data, microcount
 
+# 산출표에 아예 안 넣는 관찰 이름표 (사용자 2026-11-30). **Smear 는 SAM 으로만
+# 센 도말 관찰이라** 처리 방법이 달라 같은 깊이의 다른 관찰과 더하면 안 된다.
+# `집계 제외` 를 켜는 것과 달리 사람이 관찰마다 기억할 필요가 없다 — 앞으로
+# 들어오는 Smear 도 빠진다. 대소문자·앞뒤 공백을 안 가린다(`batch_scope` 와 같다).
+# 목록·합계·비교 화면은 그대로 둔다 — 빼는 것은 산출표·CSV·그래프뿐이다.
+TALLY_EXCLUDE_OBS = ("smear",)
+
+
+def excluded_obs(slide) -> bool:
+    """이 관찰을 이름표 때문에 산출표에서 빼는가."""
+    return (slide.obs_label or "").strip().lower() in TALLY_EXCLUDE_OBS
+
 
 def column(summary: dict) -> dict:
     """슬라이드 하나의 집계(`data._slide_summary`)를 산출표 열 하나로 접는다.
@@ -147,6 +159,7 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
 
     **`집계 제외` 관찰은 뺀다**(목록·합계·`derived_series` 와 같은 규칙).
     **`숨김` 은 센다** — 보기 상태이지 자료의 성질이 아니다.
+    **이름표가 Smear 인 관찰도 뺀다**(`TALLY_EXCLUDE_OBS` · 11-30).
 
     `split_obs` 면 관찰마다 열을 가른다(사용자가 나중에 조정할 수 있게).
 
@@ -161,7 +174,8 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
         return None
     slides = sorted((sl for sm in loc.samples.select_related("locality").all()
                      for sl in sm.slides.live()), key=data._slide_order)
-    used = [sl for sl in slides if not sl.exclude_from_totals]
+    smear = [sl for sl in slides if excluded_obs(sl)]
+    used = [sl for sl in slides if not sl.exclude_from_totals and not excluded_obs(sl)]
     goal = goal_for(goal_key, loc)
     scoped = data.scope_rows(used)
     outcrop = loc.kind == "outcrop"
@@ -225,7 +239,8 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
             "cols": cols, "rows": rows, "total": tot,
             "mc_any": mc_any, "mc_const": microcount.constants(),
             "split_obs": split_obs, "goal": goal, "target": goal["key"],
-            "n_excluded": len(slides) - len(used)}
+            "n_excluded": len(slides) - len(used) - len(smear),
+            "n_obs_excluded": len(smear)}
 
 
 # ─────────────────────────────────────────── 산출 대상 시야 (260 → P36)

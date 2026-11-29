@@ -83,6 +83,7 @@
   {% if goal.n %}목표 <b>{{ goal.label }}</b> — g0 부터 검토를 마친 시야를 따라가 {% if goal.mode == 'E' %}완형 Eucampia 수가{% else %}완형 수가{% endif %} 목표에 닿는 시야까지 셉니다(뒤는 보충 시야) ·
   {% else %}목표 없음 — 검토를 마친 시야를 전부 셉니다 · {% endif %}<b>파편은 세지 않습니다</b>{% if unit == 'pct' %} · % 의 분모는 <b>그 열에서 종명이 붙은 개체</b>{% endif %}
   {% if n_excluded %} · 집계 제외 관찰 {{ n_excluded }}개는 뺐습니다{% endif %}
+  {% if n_obs_excluded %} · Smear 관찰 {{ n_obs_excluded }}개는 뺐습니다{% endif %}
   · 칸을 누르면 그 관찰의 개체 카탈로그를 그 종명으로 찾습니다(관찰이 하나인 열만)
 </p>
 
