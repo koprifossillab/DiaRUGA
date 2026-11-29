@@ -594,11 +594,26 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
     panels.append({"title": "시야당 개체", "italic": False, "sub": "개/시야",
                    "kind": "pct", "vals": pv,
                    "xmax": _nice_max(max([v for v in pv if v is not None] + [0]))})
+    # 현미경 계수 (P37) — **뷰어의 셈과 별개다.** 한 열도 안 적었으면 패널이 없다.
+    # 1 g 당 값은 자릿수가 커서 가장 큰 값의 자릿수(×10ⁿ)로 나눠 그린다. 안 적은
+    # 열은 None 이라 선이 끊긴다(0 이 아니다 — 0 은 세었더니 없었다는 뜻이다).
+    if t.get("mc_any"):
+        mcs = [c["mc"] for c in cols]
+        top = max([m["vpg"] for m in mcs if m["vpg"] is not None] + [0])
+        e = int(math.floor(math.log10(top))) if top > 0 else 0
+        sc = 10 ** e
+        panels.append({"title": "현미경 계수", "italic": False,
+                       "sub": f"×10{microcount.sup(e)} valves/g", "kind": "mc",
+                       "vals": [None if m["vpg"] is None else m["vpg"] / sc
+                                for m in mcs],
+                       "xmax": _nice_max(top / sc) if top > 0 else 1, "mc": mcs})
 
     # ── 그리기
     PW, GAP, LEFT, TOP, H, BOT = 96, 12, 64, 58, 440, 26
     W = LEFT + len(panels) * (PW + GAP) + 8
-    HH = TOP + H + BOT
+    BASE = TOP + H + BOT
+    # 현미경 계수 각주 한 줄을 더 적을 자리
+    HH = BASE + (12 if t.get("mc_any") else 0)
 
     def Y(v):
         return TOP + (v - lo) / (hi - lo) * H
@@ -673,10 +688,37 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
                 pts.append(pt)
             if run:
                 runs.append(run)
+            is_mc = pn["kind"] == "mc"
+            # 현미경 계수는 점선 — 뷰어의 셈과 다른 수라는 것이 그림에서 갈려야 한다
+            dash = ' stroke-dasharray="3 2"' if is_mc else ""
             for r in runs:
                 if len(r) > 1:
-                    o.append('<polyline fill="none" stroke="#000" stroke-width="0.9" points="'
+                    o.append(f'<polyline fill="none" stroke="#000" stroke-width="0.9"{dash} points="'
                              + " ".join(f"{x:.1f},{y:.1f}" for x, y, _ in r) + '"/>')
+            if is_mc:
+                k = 0
+                for y, v, m in zip(ys, pn["vals"], pn["mc"]):
+                    if y is None or v is None:
+                        continue
+                    x, yy, _ = pts[k]
+                    k += 1
+                    if m["err_pct"] is not None:
+                        # 포아송 ±1/√A — 칸 밖으로 나가는 쪽은 칸 끝에서 자른다
+                        x1 = x0 + max(v * (1 - m["err_pct"] / 100), 0) / xm * PW
+                        x2 = x0 + min(v * (1 + m["err_pct"] / 100), xm) / xm * PW
+                        o.append(f'<line class="err" x1="{x1:.1f}" x2="{x2:.1f}" y1="{yy:.1f}" '
+                                 f'y2="{yy:.1f}" stroke="#000" stroke-width="0.6"/>')
+                    tip = (f"{microcount.fmt_vpg(m['vpg'])} valves/g · 완형 각 "
+                           f"{m['valves']} / 시야 {m['fields']}"
+                           + (f" · ±{m['err_pct']:g}%" if m["err_pct"] is not None else "")
+                           + (" · 적음" if m["low"] else "")
+                           + (f" · 일부(관찰 {m['n_entered']}/{m['n_obs']})"
+                              if m["n_entered"] < m["n_obs"] else ""))
+                    o.append(f'<circle class="mcpt" cx="{x:.1f}" cy="{yy:.1f}" r="2.6" '
+                             f'fill="#fff" stroke="#000" stroke-width="0.8">'
+                             f'<title>{escape(tip)}</title></circle>')
+                o.append("</g>")
+                continue
             labs = pn.get("labels")
             k = 0
             for y, v, lab in zip(ys, pn["vals"], labs or [None] * len(ys)):
@@ -705,7 +747,7 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
                              f'font-size="8" fill="#555">{lab[2]:g}%'
                              + ("" if lab[3] else " 미달") + '</text>')
         o.append("</g>")
-    o.append(f'<text x="{LEFT}" y="{HH - 8}" fill="#555">{escape(loc.code)} · '
+    o.append(f'<text x="{LEFT}" y="{BASE - 8}" fill="#555">{escape(loc.code)} · '
              f'% 의 분모: 종 = 종명이 붙은 개체 · 분류 항목 = 세는 개체 · 파편은 세지 않는다 · '
              f'검토를 마친 시야만'
              + (f' · 목표 {escape(goal.get("label", ""))} — g0 부터 검토를 마친 시야를 따라가'
@@ -714,6 +756,13 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
              + "".join(f' · {escape(taxon_label(x)["name"])} = {escape(taxon_label(x)["note"])}'
                        for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in GROUPS)
              + '</text>')
+    if t.get("mc_any"):
+        k = microcount.constants()
+        o.append(f'<text x="{LEFT}" y="{BASE + 4}" fill="#555">현미경 계수 = 사람이 '
+                 f'현미경에서 센 완형 각 수(빈 시야 포함 · 파편 제외 · 뷰어의 셈과 별개) → '
+                 f'1 g 당 · 점선 · 막대는 ±1/√각 수 · 비커 안지름 {k["beaker_mm"]:g} mm'
+                 + (" (임시값)" if k["beaker_provisional"] else "")
+                 + f' · 시야 {k["fov_mm2"]} mm²</text>')
     o.append("</svg>")
     return {"svg": "".join(o), "panels": len(panels),
             "n_points": sum(1 for pn in panels if pn["kind"] == "pct"

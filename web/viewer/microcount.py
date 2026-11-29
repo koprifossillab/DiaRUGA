@@ -128,5 +128,9 @@ def fmt_vpg(v) -> str:
     if v == 0:
         return "0"
     e = int(math.floor(math.log10(abs(v))))
-    sup = str(e).translate(str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"))
-    return f"{v / 10 ** e:.2f}×10{sup}"
+    return f"{v / 10 ** e:.2f}×10{sup(e)}"
+
+
+def sup(e: int) -> str:
+    """지수를 윗첨자로 — `6` → `⁶`."""
+    return str(e).translate(str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"))

@@ -167,3 +167,54 @@ class MicrocountTallyTest(DiaRUGATestCase):
                                + "?format=csv").content.decode("utf-8-sig")
         self.assertIn("(mc whole valves - no fragments),120", body)
         self.assertIn("(mc fields),300", body)
+
+
+class MicrocountPlotTest(DiaRUGATestCase):
+    """산출 그래프의 현미경 계수 패널 — 1 g 당 각 수 (P37 · 사용자 11-30 「(a)」)."""
+
+    @classmethod
+    def setUpTestData(cls):
+        fx.make_classes()
+        a = fx.make_world(slug="a", depth_cm=71.0, n_candidates=4)
+        b = fx.make_world(slug="b", depth_cm=231.0, sample_code="231cm",
+                          n_candidates=4)
+        for w in (a, b):
+            for vp in w.viewpoints:
+                fx.review_done(vp)
+
+    def mc_panels(self):
+        import re
+        import xml.etree.ElementTree as ET
+        html = self.client.get(reverse("tally", args=["RS23", "GC03"])
+                               + "?view=plot").content.decode()
+        m = re.search(r"<svg [^>]*font-family=.*?</svg>", html, re.S)
+        self.assertIsNotNone(m)
+        root = ET.fromstring(m.group(0))      # 파싱해서 본다 — 문자열이 있다 ≠ 그려진다
+        ns = "{http://www.w3.org/2000/svg}"
+        return [g for g in root.findall(f"{ns}g") if g.get("data-kind") == "mc"], ns
+
+    def test_안_적었으면_패널이_없다(self):
+        ps, _ = self.mc_panels()
+        self.assertEqual(ps, [])
+
+    def test_적은_열에만_점이_찍히고_단위가_자릿수를_따른다(self):
+        Slide.objects.filter(slug="a").update(mc_valves=120, mc_fields=300)
+        ps, ns = self.mc_panels()
+        self.assertEqual(len(ps), 1)
+        pts = ps[0].findall(f"{ns}circle[@class='mcpt']")
+        self.assertEqual(len(pts), 1)                     # 231 cm 는 안 셌다 — 점 없음
+        v = mc.valves_per_g(120, 300)
+        e = int(math.floor(math.log10(v)))
+        texts = "".join(t.text or "" for t in ps[0].findall(f"{ns}text"))
+        self.assertIn(f"×10{mc.sup(e)} valves/g", texts)
+        tip = pts[0].find(f"{ns}title").text
+        self.assertIn(mc.fmt_vpg(v), tip)
+        self.assertIn("120 / 시야 300", tip)
+        self.assertEqual(len(ps[0].findall(f"{ns}line[@class='err']")), 1)
+
+    def test_0개를_센_열은_점이_찍힌다(self):
+        """0 은 "세었더니 없었다" 다 — 안 센 것(None)처럼 빠지면 안 된다."""
+        Slide.objects.filter(slug="a").update(mc_valves=0, mc_fields=300)
+        Slide.objects.filter(slug="b").update(mc_valves=50, mc_fields=300)
+        ps, ns = self.mc_panels()
+        self.assertEqual(len(ps[0].findall(f"{ns}circle[@class='mcpt']")), 2)
