@@ -128,6 +128,8 @@ class MicrocountEditTest(DiaRUGATestCase):
         self.assertContains(r, "valves/g")
         if mc.BEAKER_DIAMETER_PROVISIONAL:
             self.assertContains(r, "임시값")
+        else:
+            self.assertNotContains(r, "임시값")
 
 
 class MicrocountTallyTest(DiaRUGATestCase):
