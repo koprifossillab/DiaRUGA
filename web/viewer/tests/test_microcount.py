@@ -28,6 +28,13 @@ class MicrocountFormulaTest(DiaRUGATestCase):
         d = mc.EYEPIECE_FN_MM / (mc.OBJECTIVE_MAG * mc.OPTOVAR)
         self.assertAlmostEqual(mc.fov_area_mm2(), math.pi * (d / 2) ** 2)
 
+    def test_옵토바는_사진_배율과_같은_메타데이터에서_온다(self):
+        """사진 배율 0.112599206 µm/px = 카메라 화소 4.54 ÷ (대물 × 옵토바 × 어댑터 0.63) — XML 의
+        Optovar 1.6x (devlog 001 · 015 · 사용자 11-30). 접안 시야도 같은 옵토바로 줄어든다 —
+        옵토바를 다른 값으로 바꾸면 사진 배율과 어긋나 여기서 걸린다."""
+        self.assertAlmostEqual(4.54 / (mc.OBJECTIVE_MAG * mc.OPTOVAR * 0.63), 0.112599206, places=8)
+        self.assertAlmostEqual(mc.fov_area_mm2(), 0.1198, places=4)
+
     def test_식이_Scherer_꼴이다(self):
         a, c = 120, 300
         want = (a * mc.beaker_area_mm2()) / (c * mc.fov_area_mm2()) / mc.settled_g()
