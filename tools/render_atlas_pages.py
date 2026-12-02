@@ -112,6 +112,7 @@ LEFT_PARITY = {
     "1991-baldauf-kerguelen": "odd",        # P38 · 스캔 낱장
     "1990-gersonde-taxonomy": "odd",        # P38 · 스캔 낱장
     "1991-fenner-atlantic": "odd",          # P38 · 스캔 낱장
+    "1990-gersonde-cretaceous": "odd",      # P38 · 스캔 낱장
     "1976-schrader-southpacific": "odd",    # P38 · 스캔 낱장
     "1975-mccollum-southernocean": "odd",   # P38 · 스캔 낱장
     "1983-ciesielski-subantarctic": "odd",  # P38 · 스캔 낱장
@@ -183,6 +184,8 @@ SOURCES = [
      PAPERS_NAS, "1991_baldauf_barron_odp119_kerguelen_prydz.pdf"),
     ("1990-gersonde-taxonomy", "1990 Gersonde 분류", "main", "본문",
      PAPERS_NAS, "1990_gersonde_odp113_taxonomy.pdf"),
+    ("1990-gersonde-cretaceous", "1990 Gersonde 백악기", "main", "본문",
+     PAPERS_NAS, "1990_gersonde_harwood_odp113_cretaceous_vegetative.pdf"),
     ("1991-fenner-atlantic", "1991 Fenner 남대서양", "main", "본문",
      PAPERS_NAS, "1991_fenner_odp114_pliocene_quaternary.pdf"),
     ("1976-schrader-southpacific", "1976 Schrader 남태평양", "main", "본문",

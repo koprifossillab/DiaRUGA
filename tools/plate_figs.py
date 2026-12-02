@@ -143,6 +143,11 @@ SOURCE = {
     "1990_gersonde_odp113_taxonomy": {
         n: (n + 6, n + 6) for n in range(1, 7)
     },
+    # P38 · 113 ch.25 — 백악기 규조 영양세포(Gersonde & Harwood). 캡션이 도판 아래
+    # 같은 쪽에 있다. Plate 1 이 pdf p.20
+    "1990_gersonde_harwood_odp113_cretaceous_vegetative": {
+        n: (n + 19, n + 19) for n in range(1, 20)
+    },
     # P38 다섯째 편. 114 ch.5 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.23
     "1991_fenner_odp114_pliocene_quaternary": {
         n: (n + 22, n + 22) for n in range(1, 4)
@@ -1767,6 +1772,31 @@ CAPTIONS = {
    4: "Actinocyclus ingens var. ovalis var. nov.", 7: "Actinocyclus ingens var. ovalis var. nov.", 8: "Thalassiosira spumellaroides", 9: "Thalassiosira spumellaroides"},
   6: {**{k: "Actinocyclus ingens var. ovalis var. nov." for k in (1, 4, 5)}, 2: "Asteromphalus kennettii sp. nov.", 3: "Asteromphalus inaequabilis sp. nov."},
  },
+ # 1990 Gersonde & Harwood (113 ch.25 · 백악기 영양세포) — 원문 그대로, 저자명은 뺀다.
+ # 텍스트 레이어(ABBYY)가 깨끗했다. `Gladiusperfectus`·`Rhynchopyxissiphonoides` 처럼 붙은
+ # 낱말과 Plate 18 의 `IMicroorbis`(= `?Microorbis`)는 렌더해 바로잡았다.
+ # Plate 10 fig.1 은 원문이 "Kerkis pseudoseptal plate" — 종을 안 적어 `Kerkis sp.` 로 둔다
+ "1990_gersonde_harwood_odp113_cretaceous_vegetative": {
+  1: {1: 'Praethalassiosiropsis hasleae sp. nov.', 2: 'Praethalassiosiropsis hasleae sp. nov.', 3: 'Praethalassiosiropsis hasleae sp. nov.', 4: 'Praethalassiosiropsis hasleae sp. nov.', 5: 'Praethalassiosiropsis hasleae sp. nov.', 6: 'Praethalassiosiropsis hasleae sp. nov.', 7: 'Praethalassiosiropsis hasleae sp. nov.', 8: 'Praethalassiosiropsis hasleae sp. nov.', 9: 'Praethalassiosiropsis hasleae sp. nov.'},
+  2: {1: 'Praethalassiosiropsis hasleae sp. nov.', 2: 'Praethalassiosiropsis hasleae sp. nov.', 3: 'Rhynchopyxis siphonoides sp. nov.', 4: 'Rhynchopyxis siphonoides sp. nov.', 5: 'Rhynchopyxis siphonoides sp. nov.', 6: 'Rhynchopyxis siphonoides sp. nov.', 7: 'Microorbis convexus sp. nov.', 8: 'Microorbis convexus sp. nov.', 9: 'Microorbis undulatus sp. nov.', 10: 'Microorbis undulatus sp. nov.', 11: 'Basilicostephanus mirabilis sp. nov.', 12: 'Basilicostephanus mirabilis sp. nov.'},
+  3: {1: 'Rhynchopyxis siphonoides sp. nov.', 2: 'Rhynchopyxis siphonoides sp. nov.', 3: 'Rhynchopyxis siphonoides sp. nov.', 4: 'Basilicostephanus ornatus sp. nov.', 5: 'Basilicostephanus mirabilis sp. nov.', 6: 'Kerkis bispinosa sp. nov.', 7: 'Basilicostephanus mirabilis sp. nov.', 8: 'Basilicostephanus mirabilis sp. nov.', 9: 'Kerkis bispinosa sp. nov.'},
+  4: {1: 'Ancylopyrgus reticulatus sp. nov.', 2: 'Ancylopyrgus reticulatus sp. nov.', 3: 'Ancylopyrgus reticulatus sp. nov.', 4: 'Ancylopyrgus reticulatus sp. nov.', 5: 'Basilicostephanus ornatus sp. nov.', 6: 'Basilicostephanus ornatus sp. nov.', 7: 'Basilicostephanus ornatus sp. nov.', 8: 'Basilicostephanus ornatus sp. nov.', 9: 'Basilicostephanus ornatus sp. nov.', 10: 'Basilicostephanus ornatus sp. nov.', 11: 'Basilicostephanus ornatus sp. nov.', 12: 'Basilicostephanus ornatus sp. nov.', 13: 'Basilicostephanus mirabilis sp. nov.', 14: 'Basilicostephanus mirabilis sp. nov.', 15: 'Basilicostephanus ornatus sp. nov.', 16: 'Basilicostephanus ornatus sp. nov.', 17: 'Basilicostephanus ornatus sp. nov.', 18: 'Gladius perfectus sp. nov.', 19: 'Ancylopyrgus reticulatus var. elongatus var. nov.', 20: 'Ancylopyrgus reticulatus var. elongatus var. nov.', 21: 'Basilicostephanus mirabilis sp. nov.', 22: 'Basilicostephanus mirabilis sp. nov.', 23: 'Ancylopyrgus reticulatus var. elongatus var. nov.', 24: 'Ancylopyrgus reticulatus var. elongatus var. nov.'},
+  5: {1: 'Basilicostephanus ornatus sp. nov.', 2: 'Basilicostephanus ornatus sp. nov.', 3: 'Basilicostephanus ornatus sp. nov.', 4: 'Basilicostephanus ornatus sp. nov.', 5: 'Basilicostephanus ornatus sp. nov.', 6: 'Basilicostephanus ornatus sp. nov.', 7: 'Basilicostephanus ornatus sp. nov.', 8: 'Basilicostephanus ornatus sp. nov.'},
+  6: {1: 'Ancylopyrgus reticulatus sp. nov.', 2: 'Ancylopyrgus reticulatus var. elongatus var. nov.', 3: 'Ancylopyrgus reticulatus sp. nov.', 4: 'Ancylopyrgus reticulatus sp. nov.', 5: 'Ancylopyrgus reticulatus sp. nov.', 6: 'Ancylopyrgus reticulatus sp. nov.', 7: 'Ancylopyrgus reticulatus sp. nov.'},
+  7: {1: 'Gladius antiquus', 2: 'Gladius antiquus', 3: 'Gladius antiquus var. tenuis var. nov.', 4: 'Gladius antiquus var. tenuis var. nov.', 5: 'Gladius trispinosus sp. nov.', 6: 'Gladius trispinosus sp. nov.', 7: 'Gladius trispinosus var. tenuis var. nov.', 8: 'Gladius trispinosus var. tenuis var. nov.', 9: 'Gladius antiquus var. nodosus var. nov.', 10: 'Gladius antiquus var. tenuis var. nov.', 11: 'Gladius antiquus var. tenuis var. nov.', 12: 'Gladius rhizophorus sp. nov.', 13: 'Gladius rhizophorus sp. nov.', 14: 'Gladius rhizophorus sp. nov.', 15: 'Gladius antiquus var. tenuis var. nov.'},
+  8: {1: 'Gladius antiquus', 2: 'Gladius antiquus', 3: 'Gladius antiquus var. tenuis var. nov.', 4: 'Gladius antiquus var. tenuis var. nov.', 5: 'Gladius antiquus', 6: 'Gladius antiquus', 7: 'Gladius antiquus var. tenuis var. nov.'},
+  9: {1: 'Gladius trispinosus sp. nov.', 2: 'Gladius trispinosus sp. nov.', 3: 'Gladius trispinosus var. tenuis var. nov.', 4: 'Gladius trispinosus var. tenuis var. nov.', 5: 'Gladius rhizophorus sp. nov.', 6: 'Gladius rhizophorus sp. nov.', 7: 'Gladius rhizophorus sp. nov.'},
+  10: {1: 'Kerkis sp.', 2: 'Archepyrgus melosiroides sp. nov.', 3: 'Archepyrgus melosiroides sp. nov.', 4: 'Archepyrgus melosiroides sp. nov.', 5: 'Archepyrgus melosiroides sp. nov.', 6: 'Archepyrgus melosiroides sp. nov.', 7: 'Kerkis bispinosa sp. nov.', 8: 'Kerkis sp.', 9: 'Kerkis sp.', 10: 'Gladiopsis lagenoides sp. nov.', 11: 'Gladiopsis lagenoides sp. nov.', 12: 'Gladiopsis modica sp. nov.', 13: 'Gladiopsis modica sp. nov.', 14: 'Archepyrgus melosiroides sp. nov.', 15: 'Archepyrgus melosiroides sp. nov.', 16: 'Kerkis bispinosa sp. nov.'},
+  11: {1: 'Gladiopsis modica sp. nov.', 2: 'Gladiopsis modica sp. nov.', 3: 'Gladiopsis modica sp. nov.', 4: 'Gladiopsis aff. modica', 5: 'Gladiopsis aff. modica', 6: 'Gladiopsis lagenoides sp. nov.', 7: 'Gladiopsis lagenoides sp. nov.', 8: 'Gladiopsis lagenoides sp. nov.'},
+  12: {1: 'Amblypyrgus campanellus sp. nov.', 2: 'Amblypyrgus campanellus sp. nov.', 3: 'Amblypyrgus campanellus sp. nov.', 4: 'Amblypyrgus campanellus sp. nov.', 5: 'Amblypyrgus campanellus sp. nov.', 6: 'Amblypyrgus campanellus sp. nov.', 7: 'Amblypyrgus campanellus sp. nov.', 8: 'Amblypyrgus campanellus sp. nov.', 9: 'Amblypyrgus campanellus sp. nov.'},
+  13: {1: 'Archepyrgus melosiroides sp. nov.', 2: 'Archepyrgus melosiroides sp. nov.', 3: 'Archepyrgus melosiroides sp. nov.', 4: 'Archepyrgus melosiroides sp. nov.', 5: 'Archepyrgus melosiroides sp. nov.', 6: 'Archepyrgus melosiroides sp. nov.', 7: 'Archepyrgus melosiroides sp. nov.', 8: 'Archepyrgus melosiroides sp. nov.'},
+  14: {1: 'Trochus elegantulus sp. nov.', 2: 'Trochus elegantulus sp. nov.', 3: 'Microorbis convexus sp. nov.', 4: 'Trochus elegantulus sp. nov.', 5: 'Microorbis undulatus sp. nov.', 6: 'Microorbis convexus sp. nov.', 7: 'Trochus elegantulus sp. nov.', 8: 'Microorbis undulatus sp. nov.', 9: 'Microorbis convexus sp. nov.'},
+  15: {1: 'Trochus elegantulus sp. nov.', 2: 'Trochus elegantulus sp. nov.', 3: 'Gladius perfectus sp. nov.', 4: 'Amblypyrgus campanellus sp. nov.', 5: 'Amblypyrgus campanellus sp. nov.', 6: 'Gladius antiquus', 7: 'Gladius antiquus', 8: 'Gladius perfectus sp. nov.', 9: 'Amblypyrgus campanellus sp. nov.', 10: 'Amblypyrgus campanellus sp. nov.', 11: 'Trochus elegantulus sp. nov.', 12: 'Amblypyrgus campanellus sp. nov.', 13: 'Amblypyrgus campanellus sp. nov.'},
+  16: {1: 'Kreagra tripartita sp. nov.', 2: 'Kreagra forfex f. serrata n. f.', 3: 'Kreagra forfex sp. nov.', 4: 'Kreagra forfex sp. nov.', 5: 'Kreagra forfex sp. nov.', 6: 'Kreagra bifalcata sp. nov.', 7: 'Kreagra sp. A', 8: 'Kreagra forfex sp. nov.', 9: 'Kreagra forfex sp. nov.', 10: 'Kreagra forfex sp. nov.', 11: 'Kreagra forfex sp. nov.'},
+  17: {1: 'Rhynchopyxis siphonoides sp. nov.', 2: 'Gladius trispinosus var. tenuis var. nov.', 3: 'Gladius trispinosus var. tenuis var. nov.', 4: 'Gladius trispinosus var. tenuis var. nov.', 5: 'Ancylopyrgus reticulatus sp. nov.', 6: 'Ancylopyrgus reticulatus sp. nov.', 7: 'Gladiopsis modica sp. nov.', 8: 'Gladiopsis modica sp. nov.', 9: 'Bilingua rossii sp. nov.', 10: 'Gladius trispinosus sp. nov.', 11: 'Gladius trispinosus sp. nov.', 12: 'Gladius antiquus'},
+  18: {1: '?Microorbis convexus', 2: '?Microorbis convexus', 3: '?Microorbis convexus', 4: '?Microorbis convexus', 5: 'Bilingua rossii sp. nov.', 6: 'Bilingua rossii sp. nov.', 7: 'Bilingua rossii sp. nov.', 8: '?Microorbis convexus', 9: 'Bilingua rossii sp. nov.'},
+  19: {1: 'Gladius trispinosus var. tenuis var. nov.', 2: 'Gladius trispinosus var. tenuis var. nov.', 3: 'Amblypyrgus campanellus sp. nov.', 4: 'Amblypyrgus campanellus sp. nov.', 5: 'Microorbis convexus sp. nov.', 6: 'Microorbis convexus sp. nov.', 7: 'Basilicostephanus mirabilis sp. nov.', 8: 'Basilicostephanus mirabilis sp. nov.', 9: 'Gladius trispinosus sp. nov.', 10: 'Gladius trispinosus sp. nov.', 11: 'Gladius perfectus sp. nov.', 12: 'Gladius perfectus sp. nov.', 13: 'Gladius perfectus sp. nov.'},
+ },
  # 1991 Baldauf & Barron (P38 셋째 편) — 원문 그대로, 저자명은 앞선 편들처럼 뺀다.
  # 텍스트 레이어가 OCR 이라(`fiyxellae`·`Barren`·Plate 1 의 `7.` 이 `1.` 로) 캡션을
  # 렌더해 읽었다. Plate 3·4 는 SEM(겉모습·부분 확대)이다
@@ -2483,6 +2513,27 @@ ASSIGN = {
  ("1991_baldauf_barron_odp119_kerguelen_prydz", 52): [1, None, 3, 4, 5, 6, 7, None, None, 8, 9, 11, 10, 13, None, 12, None, 15, None, None],
  # 1990 Gersonde (P38) — 같은 스캔 권. 두 초점 면을 나란히 붙인 그림(Plate 1 의 6,
  # Plate 2 의 1~5, Plate 6 의 3)은 한 상자로 잡혀 그대로 쓴다
+ # 113 ch.25·26 — 스캔 권. 바탕이 회색인 광학 사진판은 상자가 도판째로 잡히거나(ch.25 Plate 2)
+ # 닿은 그림이 하나로 잡혀 손 상자로 그렸다(`MANUAL_BOXES`). 축척 막대 상자는 `None`
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 20): [1, 2, 3, None, 4, 6, 5, None, 7, 8, 9, None, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 21): [None, None, None, None, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 22): [1, 2, 3, None, 4, 5, 6, None, 7, 8, None, None, None, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 23): [1, 2, 3, 4, 7, 8, 5, 6, 9, 10, 11, 12, 13, 15, 14, 16, 19, 20, 22, None, 17, 18, 21],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 24): [1, 2, None, 3, 4, 5, None, 6, 7, 8],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 25): [1, 2, 3, 4, 5, 6, 7, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 26): [6, 7, 1, 2, 3, 4, 5, 8, 11, 10, 9, 14, 13, 15, 12],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 27): [1, 2, 3, 4, 7, 5, None, 6],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 28): [3, 1, 2, 5, 4, 7, 6],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 29): [None, 4, None, 16, 14, 15, 10, 11, 12, 13],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 30): [None, None, 1, 2, None, 6, 4, 5, None, None, None, 8, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 31): [3, 1, 2, 4, 5, 6, 8, 9, 7],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 32): [1, 2, 3, 4, 5, 6, 7, 8, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 33): [None, None, 3, 1, None, 5, 6, 4, None, None, 9, 7, None, None, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 34): [1, 2, 3, None, 6, 7, 8, 9, 10, 11, 12, 13],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 35): [1, 3, 2, 4, 5, 11, 10, 7, None, 8, 6, 9],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 36): [1, 2, 3, 4, 10, 12, 5, 9, 7, 11, 6, 8],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 37): [1, 2, 5, 6, 3, 4, 7, 8, None, None, 9, None, None],
+ ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 38): [None, 1, 2, 3, 4, None, None, 7, 9, 10, 8, None, None, None, 13, None, None],
  ("1990_gersonde_odp113_taxonomy", 7): [1, 2, 4, 5, 3, 6, 7],
  ("1990_gersonde_odp113_taxonomy", 8): [1, 2, 3, 4, 5],
  ("1990_gersonde_odp113_taxonomy", 9): [1, 2, 3, 4, 5, 6, 7, 8, 9],
@@ -2647,6 +2698,18 @@ MANUAL_BOXES.update({
     ("1992_harwood_maruyama_odp120_kerguelen", 51): {5: (76, 372, 312, 632)},
 })
 
+# 113 ch.25·26 — 도판째로 잡혔거나 닿아 하나가 된 그림. 여백 걷은 쪽(200 dpi)에 100px 격자를 얹어 읽었다
+MANUAL_BOXES.update({
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 21): {1: (30, 170, 762, 986), 2: (624, 170, 1434, 986), 3: (37, 938, 171, 1594), 4: (181, 927, 336, 1594), 5: (357, 1077, 522, 1594), 6: (528, 1055, 693, 1594), 7: (709, 1007, 1013, 1365), 8: (975, 1007, 1327, 1370), 9: (704, 1375, 842, 1588), 10: (837, 1380, 1007, 1588), 11: (1029, 1380, 1199, 1583), 12: (1215, 1380, 1386, 1588)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 22): {9: (957, 1125, 1530, 1489)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 23): {23: (1057, 1020, 1218, 1484), 24: (1208, 1020, 1390, 1484)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 29): {1: (204, 117, 393, 570), 2: (400, 120, 516, 430), 3: (526, 117, 640, 445), 7: (47, 117, 692, 807), 8: (723, 267, 1226, 760), 9: (896, 105, 1415, 671), 5: (1074, 110, 1158, 393), 6: (1161, 117, 1253, 393)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 30): {3: (1058, 147, 1510, 497), 7: (108, 1091, 547, 1508)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 33): {2: (522, 139, 946, 554), 8: (528, 1100, 1122, 1493)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 34): {4: (1160, 150, 1470, 405), 5: (1160, 358, 1465, 600)},
+    ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 38): {5: (1019, 146, 1367, 469), 6: (1151, 302, 1500, 656), 11: (519, 568, 1156, 995), 12: (516, 1005, 1011, 1511)},
+})
+
 # 1991 Baldauf & Barron — 밝은 띠에서 위아래로 갈렸거나 가운데 홈만 잡힌 그림
 MANUAL_BOXES.update({
     ("1991_baldauf_barron_odp119_kerguelen_prydz", 50): {7: (780, 656, 936, 1316), 9: (1190, 798, 1266, 1330)},
@@ -2713,6 +2776,8 @@ CROP_TAG = {
     "1990_gersonde_odp113_taxonomy": "1990gtx",
     # Gombos 1983 이 같은 권에 둘(ch.23 단독 · ch.24 Ciesielski 와) — 둘 다 `1983gom`
     "1983_gombos_ciesielski_dsdp71_eocene_miocene": "1983gci",
+    # 같은 권 ch.25 의 Gersonde & Harwood — 역시 `1990ger` 와 겹친다
+    "1990_gersonde_harwood_odp113_cretaceous_vegetative": "1990gcr",
 }
 
 # **검출 설정이 쪽마다 다르다.** 도판마다 그림이 붙은 정도가 달라서 한 값으로
@@ -2808,6 +2873,10 @@ PARAMS = {
     **{("1990_gersonde_odp113_taxonomy", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((7, 0.220), (8, 0.222), (9, 0.228), (10, 0.236), (11, 0.240), (12, 0.210))},
+    # 1990 Gersonde & Harwood · Harwood & Gersonde(113 ch.25·26) — 같은 권, 같은 방식
+    **{("1990_gersonde_harwood_odp113_cretaceous_vegetative", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((20, 0.213), (21, 0.213), (22, 0.243), (23, 0.250), (24, 0.218), (25, 0.220), (26, 0.216), (27, 0.219), (28, 0.228), (29, 0.226), (30, 0.230), (31, 0.205), (32, 0.220), (33, 0.213), (34, 0.228), (35, 0.199), (36, 0.239), (37, 0.221), (38, 0.239))},
     # 1991 Fenner — 같은 방식
     **{("1991_fenner_odp114_pliocene_quaternary", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
