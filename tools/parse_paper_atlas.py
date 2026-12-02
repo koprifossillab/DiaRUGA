@@ -319,6 +319,15 @@ PAPER_META = {
         short="1991 Fryxell Eucampia",
         crop_prefix="1991fry",
     ),
+    # 114 ch.6 — 273(ch.5)과 같은 권·같은 저자. 남대서양·인도양 팔레오세 규조의 분류.
+    # 새 종 열하나·새 변종 하나(`sp. nov.`·`var. nov.`). 크롭 표시는 `1991fpc`(CROP_TAG)
+    "1991_fenner_odp114_paleocene": dict(
+        atlas_key="1991-fenner-paleocene",
+        title="Fenner, J.M. (1991) 팔레오세 규조의 분류·층서와 고해양학적 의미 "
+              "(Proc. ODP Sci. Results 114, ch.6 · doi:10.2973/odp.proc.sr.114.137.1991)",
+        short="1991 Fenner 팔레오세",
+        crop_prefix="1991fpc",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
