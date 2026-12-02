@@ -6120,3 +6120,47 @@ ASSIGN.update({
     (_SK96, 9): [None, 1, 2, 3, 4, None],
     (_SK96, 10): [1, 2, 3, 4, None, None],
 })
+
+
+# ─── 1991 Fourtanier (P38 · ODP 121 ch.6 · 동인도양 Site 752 팔레오세·에오세) ───
+# 스캔 권. 캡션이 도판 아래 같은 쪽(Plate 1~5 = p.13~17). 텍스트 레이어 OCR 이 이름 끝
+# `?` 를 `l` 로 읽었다(`Hemiaulusl` · `Thalassiosiral` · `inaequilateralusl`) — 150 dpi 로
+# 렌더해 `?` 를 확인하고 원문 자리에 붙였다. 같은 권 ch.7(적도 인도양 Site 758)도 Fourtanier
+# 1991 이라 크롭 표시가 `1991fou` 로 겹친다 — 이 장은 `CROP_TAG` 로 `1991fpe`
+_F91 = "1991_fourtanier_odp121_eastern_indian"
+CROP_TAG[_F91] = "1991fpe"
+_SB = "Stictodiscus bipolaris n. sp."
+_HL = "Hemiaulus peripterus var. longispinus n. var."
+_HP = "Hemiaulus peripterus var. peripterus"
+_TGA = "Triceratium gombosii var. A"
+_AF = "Anaulus fennerae n. sp."
+SOURCE[_F91] = {n: (12 + n, 12 + n) for n in range(1, 6)}
+CAPTIONS[_F91] = {
+    1: {1: _SB, 2: _SB, 3: _SB, 4: "Pseudopodosira sp. 1", 5: "Stellarima sp. 1",
+        6: "Hyalodiscus scoticus", 7: "Hyalodiscus aculeatus", 8: "Pseudopodosira bella",
+        9: "Hyalodiscus sp. 1", 10: "Hyalodiscus spp.", 11: "Hyalodiscus spp.",
+        12: "Thalassiosira? sp. 1", 13: "Trochosira sp.", 14: "Trochosira radiata",
+        15: "Skeletonema sp.", 16: "Trochosira sp.", 17: "Trochosira? sp."},
+    2: {1: "Triceratium cheneveri", 2: "Triceratium cf. tesselatum sensu Gombos 1976",
+        3: "Triceratium orbiculatum", 4: "Triceratium mirabile", 5: "Triceratium mirabile",
+        6: _TGA, 7: _TGA, 8: "Triceratium gombosii", 9: "Trinacria excavata f. tetragona",
+        10: "Triceratium sp.", 11: "Triceratium brachiatum", 12: "Trinacria aries",
+        13: "Triceratium sp. 1"},
+    3: {1: "Hemiaulus inaequilateralus?", 2: "Hemiaulus sp.", 3: "Hemiaulus sp. 2",
+        4: "Hemiaulus polycystinorum", 5: _HL, 6: _HP, 7: _HP, 8: _HL, 9: _HL},
+    4: {1: "Hemiaulus? sp. 3", 2: "Rhizosolenia sp. aff. R. hebetata",
+        3: "Hemiaulus? velatus", 4: "Hemiaulus? conicus", 5: _AF, 6: _AF, 7: _AF,
+        8: "Hemiaulus? velatus", 9: "Hemiaulus? ciesielskii", 10: "Pyxilla gracilis",
+        11: "Hemiaulus incurvus"},
+    5: {1: _AF, 2: _SB, 3: _SB, 4: _SB, 5: _TGA, 6: _TGA, 7: "Triceratium gombosii"},
+}
+ASSIGN.update({
+    (_F91, 13): [None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 10, 11, 17, 15, 16, 13, 14] + [None] * 6,
+    (_F91, 14): [None, 2, 3, 4, 1, 5, 6, 7, 8, 9, 10, 11, 13, 12, None, None],
+    # 고리 꼴 *Hemiaulus* 가 서로 끼어 놓여 사각형마다 이웃의 팔이 든다 — 피할 수 없다
+    (_F91, 15): [None, 1, 2, 4, 5, 3, 8, 6, 7, 9, None],
+    (_F91, 16): [None, 1, 2, 3, 4, 5, 7, 6, 10, 11, 9, 8, None],
+    (_F91, 17): [None, 1, 2, 3, 4, 5, 6, 7, None, None, None],
+})
+# Plate 5 SEM 판은 틈이 좁아 기본 여백(40)이면 이웃 판 가장자리와 캡션 줄이 든다
+PARAMS[(_F91, 17)] = dict(pad=6)
