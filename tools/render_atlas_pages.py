@@ -161,6 +161,7 @@ LEFT_PARITY = {
     "1989-baldauf-labrador": "odd",         # P38 · 디지털 낱장(캡션이 도판 아래)
     "1989-monjanel-baffin": "odd",          # P38 · 디지털 낱장(캡션이 도판 아래)
     "1984-sancetta-benguela": "odd",        # P38 · 스캔 낱장(캡션이 도판 아래)
+    "1984-gombos-southatlantic": "odd",     # P38 · 스캔 낱장(캡션이 도판 아래)
 }
 
 SOURCES = [
@@ -326,6 +327,8 @@ SOURCES = [
      PAPERS_NAS, "1989_monjanel_baldauf_odp105_baffin_labrador.pdf"),
     ("1984-sancetta-benguela", "1984 Sancetta 벵겔라", "main", "본문",
      PAPERS_NAS, "1984_sancetta_dsdp75_benguela.pdf"),
+    ("1984-gombos-southatlantic", "1984 Gombos 남대서양", "main", "본문",
+     PAPERS_NAS, "1984_gombos_dsdp73_south_atlantic.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

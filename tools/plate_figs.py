@@ -6731,3 +6731,25 @@ ASSIGN.update({
     (_SA84, 7): [1, 2, None, None, 3, 4, None, None, None, None],
     (_SA84, 8): [1, 2, None, None, 3, 4, None, None, None, None],
 })
+
+# 1984 Gombos (DSDP 73 ch.15, 남대서양 중앙 Hole 520) — 스캔 낱장, 캡션이 도판 아래 같은 쪽.
+# **Plate 1(p.6) 만 넣었다** — Plate 2·3 은 *Ethmodiscus rex* 조각이 쌓인 연니의 시야
+# (퇴적물 사진)라 개체가 아니다. 크롭 표시 `1984gom` 은 같은 권 ch.16(1984 Gombos 케이프 분지)이
+# 쓴다 — `1984gsa` 로 비켰다
+_GO84a = "1984_gombos_dsdp73_south_atlantic"
+CROP_TAG[_GO84a] = "1984gsa"
+SOURCE[_GO84a] = {1: (6, 6)}
+CAPTIONS[_GO84a] = {
+    1: {**{k: "Coscinodiscus vetustissimus var. javanica" for k in (1, 2, 3, 4, 8)},
+        5: "Hemidiscus cuneiformis", 6: "Asteromphalus arachne",
+        7: "Triceratium cinnamomeum", 9: "Actinocyclus ellipticus",
+        10: "Neobrunia mirabilis"},
+}
+# Plate 1 의 10(*Neobrunia mirabilis* 껍질 조각들의 시야)은 조각이라 안 잘랐다(313 Barron 1980 선례)
+UNCROPPED[(_GO84a, 6, 10)] = "Neobrunia mirabilis 껍질 조각이 흩어진 시야(원문 \"fragments of valves\") — 조각은 안 넣는다"
+PARAMS.update({
+    (_GO84a, 6): dict(margin="0.03,0.05,0.03,0.2"),
+})
+ASSIGN.update({
+    (_GO84a, 6): [1, 2, 3, 4, 7, 8, 5, 6, 9, None, None, None],
+})

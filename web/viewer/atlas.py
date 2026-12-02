@@ -140,6 +140,7 @@ AREA_OF = {
     "1989-baldauf-labrador": "global",         # ODP Leg 105 래브라도해 Hole 647A (P38 C 묶음)
     "1989-monjanel-baffin": "global",          # ODP Leg 105 배핀만·래브라도해 (P38 C 묶음)
     "1984-sancetta-benguela": "global",        # DSDP Leg 75 벵겔라 해류 (P38 C 묶음)
+    "1984-gombos-southatlantic": "global",     # DSDP Leg 73 남대서양 중앙 Hole 520 (P38 C 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }
