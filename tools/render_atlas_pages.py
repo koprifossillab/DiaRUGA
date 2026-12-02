@@ -163,6 +163,7 @@ LEFT_PARITY = {
     "1984-sancetta-benguela": "odd",        # P38 · 스캔 낱장(캡션이 도판 아래)
     "1984-gombos-southatlantic": "odd",     # P38 · 스캔 낱장(캡션이 도판 아래)
     "1982-martini-philippine": "odd",       # P38 · 스캔 낱장(캡션이 도판 아래)
+    "1978-schrader-messinian": "odd",       # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
 }
 
 SOURCES = [
@@ -332,6 +333,8 @@ SOURCES = [
      PAPERS_NAS, "1984_gombos_dsdp73_south_atlantic.pdf"),
     ("1982-martini-philippine", "1982 Martini 필리핀해", "main", "본문",
      PAPERS_NAS, "1982_martini_dsdp60_philippine_sea.pdf"),
+    ("1978-schrader-messinian", "1978 Schrader 메시니안", "main", "본문",
+     PAPERS_NAS, "1978_schrader_gersonde_dsdp42a_messinian.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

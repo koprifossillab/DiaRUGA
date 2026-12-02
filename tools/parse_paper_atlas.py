@@ -699,6 +699,16 @@ PAPER_META = {
         short="1982 Martini 필리핀해",
         crop_prefix="1982mar",
     ),
+    # 메시니안 말 지중해 기수·담수 환경 규조(P38 · C 묶음). 스캔 — 캡션 짝수 쪽 · 도판 홀수 쪽.
+    # `1978sch` 는 1978 Schrader 흑해가 써서 CROP_TAG `1978sge` 다
+    "1978_schrader_gersonde_dsdp42a_messinian": dict(
+        atlas_key="1978-schrader-messinian",
+        title="Schrader, H.-J. & Gersonde, R. (1978) 메시니안 말 지중해 기수~담수 환경의 "
+              "규조 증거 "
+              "(Init. Rep. DSDP 42A, ch.34 · doi:10.2973/dsdp.proc.42-1.134.1978)",
+        short="1978 Schrader 메시니안",
+        crop_prefix="1978sge",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

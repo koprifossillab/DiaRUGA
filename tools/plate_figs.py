@@ -6779,3 +6779,52 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_MA82, 8): {3: (107, 713, 580, 1149), 4: (618, 713, 1089, 1147), 6: (111, 1158, 547, 1509), 8: (1058, 1153, 1484, 1509)},
 })
+
+# 1978 Schrader & Gersonde (DSDP 42A ch.34, 메시니안 말 지중해 기수·담수 환경) — 스캔,
+# 캡션이 짝수 쪽 · 도판이 홀수 쪽(p.10/11 · 12/13 · 14/15 = Plate 1~3). 저자명·시료·배율은 뺐다.
+# `Cycylotella` 는 같은 쪽의 `Cyclotella` 로 맞췄다(283 선례). `Mastogloia (?) sp.` 는 `?` 를
+# 원문 자리(속 뒤)에 붙여 `Mastogloia? sp.` 로 적었다. Plate 2 의 24 는 *Asterionella japonica*
+# 로 꽉 찬 배설 알갱이(fecal pellet) — 개체가 아니라 안 잘랐다. 크롭 표시 `1978sch` 는
+# 1978 Schrader 흑해가 쓴다 — `1978sge` 로 비켰다
+_SG78 = "1978_schrader_gersonde_dsdp42a_messinian"
+CROP_TAG[_SG78] = "1978sge"
+SOURCE[_SG78] = {1: (10, 11), 2: (12, 13), 3: (14, 15)}
+CAPTIONS[_SG78] = {
+    1: {**{k: "Cyclotella striata" for k in (1, 2, 3)},
+        4: "Cyclotella comensis", 5: "Cyclotella comensis",
+        **{k: "Cyclotella aff. meneghiniana" for k in (6, 7, 8, 33)},
+        **{k: "Cyclotella aff. kuetzingiana" for k in range(9, 17)},
+        17: "Melosira cf. dickei", 18: "Melosira cf. dickei",
+        **{k: "Melosira dubia" for k in range(19, 23)},
+        23: "Melosira granulata",
+        **{k: "Thalassiosira sp. a" for k in range(24, 29)},
+        **{k: "Stephanodiscus astraea" for k in range(29, 33)}},
+    2: {1: "Mastogloia? sp.", 2: "Mastogloia? sp.",
+        **{k: "Asterionella japonica" for k in range(3, 8)},
+        **{k: "Stephanodiscus astraea" for k in range(8, 13)},
+        **{k: "Thalassiosira sp. d" for k in range(13, 19)},
+        **{k: "Synedra indica" for k in range(19, 24)},
+        24: "Asterionella japonica"},
+    3: {**{k: "Thalassiosira visurgis" for k in range(1, 5)},
+        **{k: "Mastogloia brauni" for k in (5, 6, 7, 8, 9, 10, 11, 17, 18)},
+        **{k: "Mastogloia sp. a" for k in range(12, 17)},
+        19: "Mastogloia aff. brauni", 20: "Mastogloia aff. brauni",
+        21: "Mastogloia elliptica", 22: "Mastogloia elliptica",
+        23: "Mastogloia smithi", 24: "Mastogloia smithi",
+        25: "Mastogloia sp. b", 26: "Synedra indica", 27: "Opephora martyi"},
+}
+UNCROPPED[(_SG78, 13, 24)] = "Asterionella japonica 로 꽉 찬 배설 알갱이 — 개체가 아니다"
+# Plate 2 의 4 는 옅은 회색 바탕이라 조각으로 갈려 손 상자다
+PARAMS.update({
+    (_SG78, 11): dict(margin="0.03,0.05,0.03,0.05"),
+    (_SG78, 13): dict(margin="0.03,0.05,0.03,0.05"),
+    (_SG78, 15): dict(margin="0.03,0.05,0.03,0.05"),
+})
+ASSIGN.update({
+    (_SG78, 11): [1, 2, 3, 4, 5, 9, 10, 6, 7, 8, 11, 12, 15, 16, 17, 18, 13, 14, 19, 20, 21, 22, 23, 27, 28, 26, 24, 25, 31, 32, 33, 29, 30],
+    (_SG78, 13): [1, 2, 3, None, 5, 6, 7, None, 12, 10, 11, 9, 8, 13, 14, 15, 16, 17, 18, None, 19, 20, 21, 22, 23],
+    (_SG78, 15): [1, 2, 3, 4, 11, 9, 5, 6, 7, 8, 10, 12, 16, 13, 15, 14, 17, 18, 23, 24, 25, 26, 19, 20, 21, 22, 27],
+})
+MANUAL_BOXES.update({
+    (_SG78, 13): {4: (698, 128, 791, 640)},
+})
