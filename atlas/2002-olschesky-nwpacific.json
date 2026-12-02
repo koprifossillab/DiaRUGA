@@ -1,0 +1,1901 @@
+{
+ "atlas": {
+  "key": "2002-olschesky-nwpacific",
+  "title": "Olschesky, K.S. & Laws, R.A. (2002) 북서태평양 ODP Leg 185 Hole 1149A 플라이오세~후기 플라이스토세 규조 생층서 자료 (Proc. ODP Sci. Results 185, ch.2 · doi:10.2973/odp.proc.sr.185.007.2002)",
+  "short": "2002 Olschesky 북서태평양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "648c977c853f632fb92ba85914034cfbe63e6ca723f0b2dca4d8bca73dd69572",
+  "note": "도판 9장 · 그림 79개 · 종 항목 68개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Thalassiosira antiqua",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira antiqua",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Thalassiosira convexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassiosira decipiens",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira decipiens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Thalassiosira eccentrica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira eccentrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Thalassiosira gravida",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira gravida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Thalassiosira jouseae",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Thalssiosira leptopus",
+   "genus": "Thalssiosira",
+   "binomial": "Thalssiosira leptopus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Thalassiosira lineata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira lineata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Thalassiosira plicata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira plicata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Thalassiosira symbolophora",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira symbolophora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Thalassiosira symmetrica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira symmetrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Thalassiosira trifulta",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira trifulta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Thalassiosira sp. A",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Coscinodiscus asteromphalus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus asteromphalus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus curvatulus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Azpeitia nodulifera var. cyclopus",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia nodulifera",
+   "rank": "infraspecies",
+   "infra": "var. cyclopus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Azpeitia nodulifera",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia nodulifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Coscinodiscus radiatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus radiatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Coscinodiscus tabularis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tabularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Actinocyclus cubitus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus cubitus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Actinocyclus curvatulus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. elongatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. elongatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Actinocyclus octonarius",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Actinocyclus oculatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus oculatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Actinoptychus senarius",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus senarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Actinoptychus splendens",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus splendens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Arachnoidiscus schmidtii",
+   "genus": "Arachnoidiscus",
+   "binomial": "Arachnoidiscus schmidtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Asteromphalus arachne",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus arachne",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Asteromphalus hepatis",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus hepatis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Azpeitia neocrenulata",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia neocrenulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Rhizosolenia praebergonii",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia praebergonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Roperioa tesselate",
+   "genus": "Roperioa",
+   "binomial": "Roperioa tesselate",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Rosiella tatsunokuchiensis",
+   "genus": "Rosiella",
+   "binomial": "Rosiella tatsunokuchiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Rosiella cf. tatsunokuchiensis",
+   "genus": "Rosiella",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Rouxia californica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Gomphonema cf. affine",
+   "genus": "Gomphonema",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Simonseniella barboi",
+   "genus": "Simonseniella",
+   "binomial": "Simonseniella barboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Simonseniella curvirostris",
+   "genus": "Simonseniella",
+   "binomial": "Simonseniella curvirostris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Bacteriosira bathyomphala",
+   "genus": "Bacteriosira",
+   "binomial": "Bacteriosira bathyomphala",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Cocconeis cf. pseudomarginata",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Surirella cf. ovada",
+   "genus": "Surirella",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Delphineis simonsenii",
+   "genus": "Delphineis",
+   "binomial": "Delphineis simonsenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Delphineis surirella",
+   "genus": "Delphineis",
+   "binomial": "Delphineis surirella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Navicula cf. flanatica",
+   "genus": "Navicula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Epithemia sp. A",
+   "genus": "Epithemia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Gen. et sp. indet. A",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Diploneis smithii",
+   "genus": "Diploneis",
+   "binomial": "Diploneis smithii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Navicula lyrella",
+   "genus": "Navicula",
+   "binomial": "Navicula lyrella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Nitzschia fossilis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Nitzschia interruptestriata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia interruptestriata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Nitzschia jouseae",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Nitzschia kolackzeckii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia kolackzeckii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Nitzschia marina",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia marina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Nitzschia pliocena",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pliocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Nitzschia rolandii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia rolandii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Nitzschia cf. sicula",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Nitschia cf. sisula",
+   "genus": "Nitschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Pseudoeunotia doliolus",
+   "genus": "Pseudoeunotia",
+   "binomial": "Pseudoeunotia doliolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Denticulopsis simonsenii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis simonsenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Denticulopsis hyalina",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Neodenticula koizumii",
+   "genus": "Neodenticula",
+   "binomial": "Neodenticula koizumii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Neodenticula seminae",
+   "genus": "Neodenticula",
+   "binomial": "Neodenticula seminae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-olschesky-nwpacific/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  }
+ ]
+}
