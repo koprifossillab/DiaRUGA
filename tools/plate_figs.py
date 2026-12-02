@@ -238,6 +238,10 @@ SOURCE = {
     "1991_fryxell_odp119_eucampia": {
         n: (n + 7, n + 7) for n in range(1, 5)
     },
+    # P38 B 묶음. DSDP 87 ch.6 Akiba 1986 — 캡션이 도판 아래에 같이 있다(pdf p.60~89)
+    "1986_akiba_dsdp87_north_pacific": {
+        n: (n + 59, n + 59) for n in range(1, 31)
+    },
     # P38 DSDP 36 ch.11 (Gombos 1977 · 포클랜드 고원) — 277 처럼 캡션은 짝수 쪽
     # (Plate 1 이 pdf p.30), 도판은 다음 홀수 쪽이다. Plate 41 은 퇴적물 시야
     # (×300) 두 장이라 뺐다 — 낱개 그림이 아니다
@@ -2071,6 +2075,43 @@ CAPTIONS = {
   3: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. antarctica', 4: 'Eucampia antarctica var. antarctica', 5: 'Eucampia antarctica var. antarctica'},
   4: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. antarctica', 4: 'Eucampia antarctica var. recta', 5: 'Eucampia antarctica var. recta'},
  },
+# 1986 Akiba (P38 B 묶음 · DSDP 87 ch.6) — 텍스트 레이어(깨끗하다)를 저자명 빼고 옮겼다.
+# OCR 깨짐 `manifβsta`·`Planktoniβlla`·`βccentrica`·`nordenskioeldn`·`reynoldsü` 와 붙은 낱말
+# (`Thalassiosirapraenidulus` 등)을 고쳤다. 새 이름 꼬리 `n. sp.`·`n. comb.` 는 남긴다.
+# 꼴 설명("Quaternary type"·"short form"·"resting spores"·"s.l.")은 이름에 안 넣는다.
+# Plate 29 의 3 은 원문 캡션에 없다(인쇄 누락) — ASSIGN 에서 버린다
+ "1986_akiba_dsdp87_north_pacific": {
+  1: {1: 'Coscinodiscus marginatus', 2: 'Coscinodiscus marginatus', 3: 'Coscinodiscus marginatus', 4: 'Coscinodiscus marginatus', 5: 'Coscinodiscus cf. radiatus', 6: 'Coscinodiscus cf. radiatus'},
+  2: {1: 'Coscinodiscus symbolophorus', 2: 'Coscinodiscus endoi', 3: 'Coscinodiscus tabularis', 4: 'Coscinodiscus tabularis', 5: 'Coscinodiscus crenulatus', 6: 'Coscinodiscus nodulifer', 7: 'Coscinodiscus nodulifer', 8: 'Coscinodiscus wailesii'},
+  3: {1: 'Coscinodiscus sp. A', 2: 'Coscinodiscus sp. A', 3: 'Coscinodiscus sp. A', 4: 'Coscinodiscus sp. A', 5: 'Coscinodiscus sp. A', 6: 'Coscinodiscus nodulifer'},
+  4: {1: 'Bacterosira fragilis', 2: 'Bacterosira fragilis', 3: 'Bacterosira fragilis', 4: 'Bacterosira fragilis', 5: 'Pseudopodosira elegans', 6: 'Pseudopodosira elegans', 7: 'Pseudopodosira elegans', 8: 'Cyclotella striata', 9: 'Cyclotella striata', 10: 'Cyclotella striata', 11: 'Melosira albicans', 12: 'Melosira albicans', 13: 'Stephanopyxis dimorpha'},
+  5: {1: 'Thalassiosira urahoroensis n. sp.', 2: 'Thalassiosira urahoroensis n. sp.', 3: 'Thalassiosira urahoroensis n. sp.', 4: 'Thalassiosira urahoroensis n. sp.', 5: 'Thalassiosira urahoroensis n. sp.', 6: 'Thalassiosira urahoroensis n. sp.', 7: 'Thalassiosira praenidulus n. sp.', 8: 'Thalassiosira nordenskioeldii', 9: 'Thalassiosira hyalina'},
+  6: {1: 'Thalassiosira praenidulus n. sp.', 2: 'Thalassiosira praenidulus n. sp.', 3: 'Thalassiosira praenidulus n. sp.', 4: 'Thalassiosira nidulus', 5: 'Thalassiosira nidulus', 6: 'Thalassiosira nidulus', 7: 'Thalassiosira nidulus', 8: 'Thalassiosira jouseae n. sp.', 9: 'Thalassiosira jouseae n. sp.', 10: 'Thalassiosira jouseae n. sp.'},
+  7: {1: 'Thalassiosira sancettae n. sp.', 2: 'Thalassiosira sancettae n. sp.', 3: 'Thalassiosira sancettae n. sp.', 4: 'Thalassiosira temperei', 5: 'Thalassiosira yabei', 6: 'Thalassiosira yabei'},
+  8: {1: 'Thalassiosira convexa', 2: 'Thalassiosira miocenica', 3: 'Thalassiosira miocenica', 4: 'Thalassiosira cf. miocenica', 5: 'Thalassiosira cf. praeconvexa', 6: 'Thalassiosira aff. zabelinae', 7: 'Thalassiosira aff. zabelinae', 8: 'Thalassiosira cf. fraga', 9: 'Thalassiosira aff. zabelinae', 10: 'Thalassiosira aff. zabelinae', 11: 'Thalassiosira zabelinae', 12: 'Thalassiosira fraga', 13: 'Thalassiosira fraga'},
+  9: {1: 'Thalassiosira manifesta', 2: 'Thalassiosira manifesta', 3: 'Thalassiosira manifesta', 4: 'Thalassiosira undulosa', 5: 'Thalassiosira punctata', 6: 'Thalassiosira punctata'},
+  10: {1: 'Thalassiosira gravida', 2: 'Thalassiosira gravida', 3: 'Thalassiosira gravida', 4: 'Thalassiosira gravida', 5: 'Thalassiosira trifulta', 6: 'Thalassiosira trifulta', 7: 'Thalassiosira trifulta'},
+  11: {1: 'Thalassiosira cf. jacksonii', 2: 'Thalassiosira jacksonii', 3: 'Thalassiosira sp. E', 4: 'Thalassiosira sp. E', 5: 'Thalassiosira cf. jacksonii', 6: 'Thalassiosira sp. B', 7: 'Thalassiosira sp. C', 8: 'Thalassiosira sp. D', 9: 'Thalassiosira sp. B'},
+  12: {1: 'Thalassiosira antiqua', 2: 'Thalassiosira sp. F', 3: 'Thalassiosira antiqua', 4: 'Thalassiosira antiqua', 5: 'Thalassiosira burckliana', 6: 'Thalassiosira singularis', 7: 'Thalassiosira singularis', 8: 'Thalassiosira singularis'},
+  13: {1: 'Thalassiosira marujamica', 2: 'Thalassiosira marujamica', 3: 'Thalassiosira marujamica', 4: 'Thalassiosira marujamica', 5: 'Thalassiosira marujamica', 6: 'Thalassiosira marujamica', 7: 'Thalassiosira marujamica', 8: 'Thalassiosira umaoiensis n. sp.', 9: 'Thalassiosira umaoiensis n. sp.', 10: 'Thalassiosira umaoiensis n. sp.', 11: 'Thalassiosira umaoiensis n. sp.'},
+  14: {1: 'Thalassiosira oestrupii', 2: 'Thalassiosira oestrupii', 3: 'Thalassiosira oestrupii', 4: 'Thalassiosira oestrupii', 5: 'Thalassiosira oestrupii', 6: 'Thalassiosira oestrupii', 7: 'Thalassiosira lineata', 8: 'Planktoniella sol', 9: 'Thalassiosira lineata', 10: 'Thalassiosira cf. eccentrica', 11: 'Thalassiosira cf. eccentrica', 12: 'Thalassiosira leptopus', 13: 'Thalassiosira eccentrica'},
+  15: {1: 'Thalassiosira sp.', 2: 'Thalassiosira aff. eccentrica', 3: 'Thalassiosira aff. marujamica', 4: 'Thalassiosira aff. marujamica', 5: 'Thalassiosira cf. decipiens', 6: 'Thalassiosira cf. decipiens', 7: 'Thalassiosira ? sp.', 8: 'Asterolampra acutiloba'},
+  16: {1: 'Hemidiscus ovalis', 2: 'Hemidiscus ovalis', 3: 'Hemidiscus cuneiformis', 4: 'Hemidiscus cuneiformis', 5: 'Actinocyclus ellipticus', 6: 'Actinocyclus ingens', 7: 'Roperia tesselata', 8: 'Actinocyclus sp. A', 9: 'Actinocyclus ingens', 10: 'Actinocyclus ellipticus f. lanceolata', 11: 'Actinocyclus ellipticus var. elongatus'},
+  17: {1: 'Cosmiodiscus insignis', 2: 'Odontella aurita', 3: 'Odontella aurita', 4: 'Chaetoceros spp.', 5: 'Chaetoceros spp.', 6: 'Chaetoceros spp.', 7: 'Genus et species indet. sp. 2', 8: 'Rhizosolenia sp. A', 9: 'Rhizosolenia sp. A', 10: 'Rhizosolenia cf. hebetata f. hiemalis', 11: 'Rhizosolenia cf. hebetata f. hiemalis', 12: 'Lithodesmium reynoldsii', 13: 'Chaetoceros spp.', 14: 'Rhizosolenia sp.', 15: 'Rhizosolenia sp.', 16: 'Rhizosolenia sp.'},
+  18: {1: 'Rhizosolenia praebarboi', 2: 'Rhizosolenia barboi', 3: 'Rhizosolenia curvirostris', 4: 'Rhizosolenia styliformis', 5: 'Rhizosolenia setigera', 6: 'Rhizosolenia alata', 7: 'Rhizosolenia miocenica', 8: 'Rhizosolenia cf. hebetata f. semispina', 9: 'Rhizosolenia hebetata f. hiemalis', 10: 'Rhizosolenia hebetata f. hiemalis', 11: 'Rhizosolenia sp. A'},
+  19: {1: 'Ikebea tenuis n. comb.', 2: 'Ikebea tenuis n. comb.', 3: 'Ikebea tenuis n. comb.', 4: 'Ikebea tenuis n. comb.', 5: 'Ikebea tenuis n. comb.', 6: 'Rossiella praepaleacea', 7: 'Rossiella tatsunokuchiensis', 8: 'Rossiella tatsunokuchiensis', 9: 'Rossiella tatsunokuchiensis', 10: 'Rossiella cf. tatsunokuchiensis', 11: 'Rossiella cf. tatsunokuchiensis', 12: 'Rossiella cf. tatsunokuchiensis', 13: 'Kisseleviella ezoensis n. sp.', 14: 'Kisseleviella ezoensis n. sp.', 15: 'Kisseleviella ezoensis n. sp.', 16: 'Kisseleviella ezoensis n. sp.', 17: 'Kisseleviella carina', 18: 'Kisseleviella carina', 19: 'Cymatosira debyi', 20: 'Cymatosira debyi'},
+  20: {1: 'Delphineis kippae', 2: 'Delphineis surirella', 3: 'Delphineis surirella', 4: 'Delphineis cf. angustata', 5: 'Delphineis cf. angustata', 6: 'Delphineis cf. angustata', 7: 'Delphineis cf. angustata', 8: 'Rhaphoneis cf. ischaboensis', 9: 'Rhaphoneis cf. ischaboensis', 10: 'Rhaphoneis cf. ischaboensis', 11: 'Rhaphoneis cf. ischaboensis', 12: 'Delphineis simonsenii n. comb.', 13: 'Delphineis simonsenii n. comb.', 14: 'Neodelphineis pelagica', 15: 'Neodelphineis pelagica', 16: 'Delphineis sheshukovae n. sp.', 17: 'Delphineis sheshukovae n. sp.', 18: 'Rhaphoneis cf. sachalinensis', 19: 'Rhaphoneis amphiceros'},
+  21: {1: 'Thalassionema hirosakiensis', 2: 'Thalassionema hirosakiensis', 3: 'Thalassionema hirosakiensis', 4: 'Thalassiothrix robusta n. comb.', 5: 'Rouxia californica', 6: 'Rouxia californica', 7: 'Synedra miocenica', 8: 'Synedra jouseana f. linearis', 9: 'Synedra jouseana', 10: 'Rouxia cf. diploneides', 11: 'Thalassionema nitzschioides', 12: 'Thalassionema bacillaris', 13: 'Thalassionema schraderi', 14: 'Thalassionema schraderi', 15: 'Thalassionema schraderi', 16: 'Thalassionema schraderi', 17: 'Rouxia cf. peragalli', 18: 'Thalassiothrix longissima', 19: 'Thalassionema cf. nitzschioides'},
+  22: {1: 'Pseudoeunotia doliolus', 2: 'Pseudoeunotia doliolus', 3: 'Nitzschia cf. fossilis', 4: 'Nitzschia reinholdii', 5: 'Nitzschia reinholdii', 6: 'Nitzschia fossilis', 7: 'Nitzschia fossilis', 8: 'Nitzschia fossilis', 9: 'Nitzschia cf. cylindrica', 10: 'Nitzschia sp.', 11: 'Nitzschia sp.', 12: 'Nitzschia marina'},
+  23: {1: 'Nitzschia umaoiensis n. sp.', 2: 'Nitzschia umaoiensis n. sp.', 3: 'Nitzschia heteropolica', 4: 'Nitzschia jouseae', 5: 'Nitzschia jouseae', 6: 'Nitzschia pliocena', 7: 'Nitzschia pliocena', 8: 'Nitzschia pliocena', 9: 'Nitzschia pliocena', 10: 'Nitzschia miocenica', 11: 'Nitzschia jouseae', 12: 'Nitzschia cf. cylindrica', 13: 'Nitzschia cf. cylindrica', 14: 'Nitzschia miocenica'},
+  24: {1: 'Nitzschia cf. seriata', 2: 'Nitzschia interruptestriata', 3: 'Nitzschia capuluspalae', 4: 'Nitzschia cf. sicula', 5: 'Nitzschia kolaczekii', 6: 'Nitzschia sp. 1 group', 7: 'Nitzschia sp. 1 group', 8: 'Nitzschia sp. 1 group', 9: 'Nitzschia sp. 1 group', 10: 'Nitzschia sp. 1 group', 11: 'Nitzschia sp. 1 group', 12: 'Nitzschia cf. challengeri', 13: 'Nitzschia cf. rolandii', 14: 'Nitzschia cf. extincta', 15: 'Nitzschia cf. extincta', 16: 'Nitzschia cf. extincta', 17: 'Genus et species indet. sp. 1', 18: 'Genus et species indet. sp. 1', 19: 'Nitzschia grunowii', 20: 'Nitzschia grunowii', 21: 'Nitzschia grunowii'},
+  25: {1: 'Nitzschia rolandii', 2: 'Nitzschia rolandii', 3: 'Nitzschia rolandii', 4: 'Nitzschia rolandii', 5: 'Nitzschia rolandii', 6: 'Nitzschia rolandii', 7: 'Neodenticula kamtschatica', 8: 'Neodenticula kamtschatica', 9: 'Neodenticula kamtschatica', 10: 'Neodenticula kamtschatica', 11: 'Neodenticula kamtschatica', 12: 'Neodenticula kamtschatica', 13: 'Neodenticula kamtschatica', 14: 'Neodenticula kamtschatica', 15: 'Neodenticula kamtschatica', 16: 'Neodenticula kamtschatica', 17: 'Neodenticula kamtschatica', 18: 'Neodenticula kamtschatica', 19: 'Neodenticula kamtschatica', 20: 'Neodenticula kamtschatica', 21: 'Neodenticula kamtschatica', 22: 'Neodenticula kamtschatica', 23: 'Neodenticula kamtschatica', 24: 'Neodenticula kamtschatica', 25: 'Neodenticula kamtschatica', 26: 'Neodenticula kamtschatica', 27: 'Neodenticula kamtschatica', 28: 'Neodenticula seminae', 29: 'Neodenticula seminae', 30: 'Neodenticula seminae', 31: 'Neodenticula seminae', 32: 'Neodenticula seminae'},
+  26: {1: 'Crucidenticula nicobarica', 2: 'Crucidenticula nicobarica', 3: 'Crucidenticula nicobarica', 4: 'Crucidenticula nicobarica', 5: 'Crucidenticula cf. kanayae', 6: 'Crucidenticula cf. kanayae', 7: 'Crucidenticula paranicobarica', 8: 'Denticulopsis praedimorpha', 9: 'Denticulopsis dimorpha', 10: 'Denticulopsis praelauta n. sp.', 11: 'Denticulopsis praelauta n. sp.', 12: 'Denticulopsis praelauta n. sp.', 13: 'Denticulopsis praelauta n. sp.', 14: 'Denticulopsis praelauta n. sp.', 15: 'Denticulopsis lauta', 16: 'Denticulopsis lauta', 17: 'Denticulopsis lauta', 18: 'Denticulopsis lauta', 19: 'Denticulopsis lauta', 20: 'Denticulopsis hyalina', 21: 'Denticulopsis hyalina', 22: 'Denticulopsis hyalina', 23: 'Denticulopsis hyalina', 24: 'Denticulopsis hyalina', 25: 'Denticulopsis hyalina', 26: 'Denticulopsis miocenica', 27: 'Denticulopsis miocenica'},
+  27: {1: 'Denticulopsis dimorpha', 2: 'Denticulopsis dimorpha', 3: 'Denticulopsis dimorpha', 4: 'Denticulopsis dimorpha', 5: 'Denticulopsis dimorpha', 6: 'Denticulopsis dimorpha', 7: 'Denticulopsis dimorpha', 8: 'Denticulopsis dimorpha', 9: 'Denticulopsis dimorpha', 10: 'Denticulopsis dimorpha', 11: 'Denticulopsis dimorpha', 12: 'Denticulopsis dimorpha', 13: 'Denticulopsis dimorpha', 14: 'Denticulopsis praedimorpha', 15: 'Denticulopsis praedimorpha', 16: 'Denticulopsis praedimorpha', 17: 'Denticulopsis praedimorpha', 18: 'Denticulopsis praedimorpha', 19: 'Denticulopsis praedimorpha', 20: 'Denticulopsis praedimorpha', 21: 'Denticulopsis praedimorpha', 22: 'Denticulopsis praedimorpha', 23: 'Denticulopsis praedimorpha', 24: 'Denticulopsis praedimorpha', 25: 'Denticulopsis praedimorpha', 26: 'Denticulopsis praedimorpha'},
+  28: {1: 'Denticulopsis katayamae', 2: 'Denticulopsis katayamae', 3: 'Denticulopsis katayamae', 4: 'Denticulopsis katayamae', 5: 'Denticulopsis hustedtii', 6: 'Denticulopsis hustedtii', 7: 'Denticulopsis hustedtii', 8: 'Denticulopsis hustedtii', 9: 'Denticulopsis hustedtii', 10: 'Denticulopsis hustedtii', 11: 'Denticulopsis hustedtii', 12: 'Denticulopsis hustedtii', 13: 'Denticulopsis hustedtii', 14: 'Denticulopsis hustedtii', 15: 'Denticulopsis hustedtii', 16: 'Denticulopsis hustedtii', 17: 'Denticulopsis hustedtii', 18: 'Denticulopsis hustedtii'},
+  29: {1: 'Actinoptychus vulgaris', 2: 'Actinoptychus senarius', 4: 'Paralia sulcata', 5: 'Paralia sulcata', 6: 'Aulacosira granulata', 7: 'Aulacosira granulata', 8: 'Aulacosira granulata', 9: 'Aulacosira granulata', 10: 'Grammatophora angulosa', 11: 'Grammatophora arcuata', 12: 'Grammatophora hamulifera', 13: 'Triceratium alternans', 14: 'Triceratium alternans', 15: 'Hyalodiscus obsoletus', 16: 'Grammatophora cf. oceanica', 17: 'Grammatophora cf. oceanica'},
+  30: {1: 'Cocconeis costata', 2: 'Cocconeis cf. scutellum', 3: 'Cocconeis scutellum', 4: 'Cocconeis sp.', 5: 'Diploneis cf. bombus', 6: 'Cocconeis antiqua', 7: 'Amphora costata', 8: 'Diploneis smithii', 9: 'Achnanthes groenlandica', 10: 'Achnanthes groenlandica', 11: 'Cocconeis scutellum', 12: 'Plagiogramma staurophorum', 13: 'Diploneis bombus'},
+ },
 }
 
 
@@ -3204,6 +3245,54 @@ MANUAL_BOXES.update({
     ("1977_gombos_dsdp36_falkland", 107): {1: (852, 258, 1464, 789), 2: (258, 560, 888, 1083), 3: (758, 1093, 1489, 1654), 4: (440, 1121, 624, 1868)},
 })
 
+# 1986 Akiba (DSDP 87 ch.6 · P38 B) — 같은 개체의 두 면(LM 초점 둘)이 나란히
+# 붙은 그림이 많다. 자동이 둘로 가른 자리는 `Na`·`Nb`(왼쪽부터)로 따로 둔다(1985 와
+# 같은 방식). Plate 29 의 3 은 인쇄돼 있는데 캡션에 없어 버린다(`None`)
+ASSIGN.update({
+    ("1986_akiba_dsdp87_north_pacific", 60): [1, 2, 3, 5, 4, 6],
+    ("1986_akiba_dsdp87_north_pacific", 61): [1, 2, 3, 4, 5, 8, 6, 7],
+    ("1986_akiba_dsdp87_north_pacific", 62): [3, 1, 2, 4, 5, 6],
+    ("1986_akiba_dsdp87_north_pacific", 63): [1, None, None, None, 3, 5, 6, 4, 7, 9, 11, 13, 8, 10, 12],
+    ("1986_akiba_dsdp87_north_pacific", 64): [1, 3, 2, 4, 6, None, None, 8, 9],
+    ("1986_akiba_dsdp87_north_pacific", 65): [1, 2, 3, 4, 9, 8, 6, None, 10, None, 7],
+    ("1986_akiba_dsdp87_north_pacific", 66): ['1a', '1b', '2a', '2b', '3a', '3b', 4, '5a', '5b', '6a', '6b'],
+    ("1986_akiba_dsdp87_north_pacific", 67): [1, 3, 2, 6, 4, 5, 7, 8, 10, 9, 11, 12, 13],
+    ("1986_akiba_dsdp87_north_pacific", 68): [1, 2, '4a', '4b', 3, 5, 6],
+    ("1986_akiba_dsdp87_north_pacific", 69): [1, 2, 3, 4, 7, '5a', '5b', 6],
+    ("1986_akiba_dsdp87_north_pacific", 70): [1, 2, 6, '3a', '3b', 5, 7, 4, None, '9a', '9b', None],
+    ("1986_akiba_dsdp87_north_pacific", 71): [2, 1, 4, 3, 5, 8, 6, 7],
+    ("1986_akiba_dsdp87_north_pacific", 72): [1, 2, 5, '4a', '4b', 3, '6a', '6b', 8, '7a', '7b', 11, 9, 10],
+    ("1986_akiba_dsdp87_north_pacific", 73): [1, 3, 5, 6, '2a', '2b', 4, 7, 8, '10b', '10a', 9, '11a', '11b', 13, '12b', '12a'],
+    ("1986_akiba_dsdp87_north_pacific", 74): [1, 2, 3, '4a', '4b', '5a', '5b', 6, 8, '7a', '7b'],
+    ("1986_akiba_dsdp87_north_pacific", 75): [1, 2, 3, 6, 4, 5, 11, 10, 7, 8, 9],
+    ("1986_akiba_dsdp87_north_pacific", 76): [1, 2, 3, 7, 8, 4, 5, None, 6, 9, 16, 10, 14, 15, 11, 12, 13],
+    ("1986_akiba_dsdp87_north_pacific", 77): [1, 3, 10, 2, 4, 9, 11, 5, 7, 6, 8],
+    ("1986_akiba_dsdp87_north_pacific", 78): ['2a', '2b', 4, 5, 6, 1, None, '8b', 10, '7a', '7b', '8a', 9, 11, '12a', '12b', 13, 14, 17, '16a', '16b', 19, 20, 18, '15a', '15b'],
+    ("1986_akiba_dsdp87_north_pacific", 79): [1, 2, 7, 3, '4a', '4b', '5a', '5b', '6a', '6b', '10a', '10b', '11c', '11a', '11b', '8a', '8b', 9, '18a', '18b', '12a', '12b', 15, 16, '13a', '13b', 14, '17a', '17b', 19],
+    ("1986_akiba_dsdp87_north_pacific", 80): ['1a', '1b', 2, 6, 9, 3, 4, 5, 8, 7, 10, 11, 13, 12, 14, 18, 15, 16, 17, '19a', '19b'],
+    ("1986_akiba_dsdp87_north_pacific", 81): [1, '3a', '3b', '4a', '4b', 5, '2a', '2b', '2c', 8, 12, '7a', '7b', '9a', '9b', 6, '10a', '10b', '11a', '11b'],
+    ("1986_akiba_dsdp87_north_pacific", 82): ['1a', '1b', '2a', '2b', 3, 4, '5a', '5b', '9a', '9b', '6a', '6b', 7, 8, '14a', '14b', '11a', '11b', 12, 13, '10a', '10b'],
+    ("1986_akiba_dsdp87_north_pacific", 83): [2, 3, 5, 7, 8, 9, 6, 1, 10, 4, 13, 11, '12a', '12b', '17a', '17b', 18, 19, 15, '20a', '20b', 21, 14, 16],
+    ("1986_akiba_dsdp87_north_pacific", 84): [2, '3a', '3b', 4, 5, 6, '7a', '7b', 8, 9, 10, 1, 14, '15a', '15b', '16a', '16b', 17, 11, 12, 13, 23, 24, 26, 27, 19, 20, 21, 22, 25, 18, 31, '28a', '28b', 32, '30a', '30b', '29a', '29b'],
+    ("1986_akiba_dsdp87_north_pacific", 85): [1, 2, 4, 5, 6, '7a', '7b', 8, 9, 3, '16a', '16b', 17, '14a', '14b', '15a', '15b', '10a', '10b', '12a', '12b', '13a', '13b', 24, 18, 19, '11a', '11b', 23, '27a', '27b', 22, '26a', '26b', 20, 21, 25],
+    ("1986_akiba_dsdp87_north_pacific", 86): [1, '2a', '2b', 3, '5a', '5b', '6a', '6b', 4, '9a', '9b', 10, '11a', '11b', 7, 8, '12a', '12b', '13a', '13b', '14a', '14b', 17, None, '15a', '15b', 16, None, 21, 19, 20, 24, '23a', '23b', '25a', '25b', '26a', '26b', 22],
+    ("1986_akiba_dsdp87_north_pacific", 87): ['1a', '1b', '2a', '2b', 3, 4, '5a', '5b', '5c', 6, '7a', '7b', 8, '9a', '9b', 11, '12a', '12b', '13a', '13b', 10, '18a', '18b', '16a', '16b', '17a', '17b', 15, 14],
+    ("1986_akiba_dsdp87_north_pacific", 88): [1, '11a', '11b', 2, 10, 6, 4, None, 8, 7, 12, 5, 9, 13, 15, '16a', '16b', 17, 14],
+    ("1986_akiba_dsdp87_north_pacific", 89): [1, 2, 4, 5, 7, 3, 6, 11, 10, 13, 8, 9, 12],
+})
+
+# 1986 Akiba — 옅은 원반이 안 잡히거나(Plate 5 의 5) 조각으로 갈린 자리, 끼워 넣은 확대
+# (Plate 11 의 8)는 그림 하나를 감싸게 손으로 잰다
+MANUAL_BOXES.update({
+    ("1986_akiba_dsdp87_north_pacific", 63): {2: (701, 255, 1375, 642)},
+    ("1986_akiba_dsdp87_north_pacific", 64): {5: (1270, 655, 1440, 850), 7: (815, 929, 1248, 1127)},
+    ("1986_akiba_dsdp87_north_pacific", 65): {5: (141, 1162, 488, 1507)},
+    ("1986_akiba_dsdp87_north_pacific", 70): {8: (952, 992, 1438, 1527)},
+    ("1986_akiba_dsdp87_north_pacific", 78): {3: (675, 200, 745, 537)},
+    ("1986_akiba_dsdp87_north_pacific", 86): {18: (1282, 936, 1371, 1172)},
+})
+
+
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.
 # **같은 해 같은 첫 저자의 논문이 둘일 때만** 적는다 — 기본값이 겹치면
 # `crop_prefix` 로 크롭을 찾는 쪽이 두 논문의 것을 함께 집는다
@@ -3338,6 +3427,11 @@ PARAMS = {
     # 첫 `Plate` 높이, 위는 머리말 줄을 걷는다
     **{("1991_fryxell_odp119_eucampia", pg): dict(margin=f"0,0.07,0,{b}")
        for pg, b in ((8, 0.227), (9, 0.244), (10, 0.235), (11, 0.228))},
+    # 1986 Akiba (DSDP 87 ch.6) — 275 와 같은 방식. 아래 여백은 쪽마다 텍스트 레이어의
+    # 첫 `Plate` 높이, 위는 머리말 줄(`F. AKIBA`·`DIATOM BIOSTRATIGRAPHY`)을 걷는다
+    **{("1986_akiba_dsdp87_north_pacific", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((60, 0.227), (61, 0.236), (62, 0.21), (63, 0.237), (64, 0.246), (65, 0.239), (66, 0.253), (67, 0.242), (68, 0.228), (69, 0.219), (70, 0.234), (71, 0.244), (72, 0.224), (73, 0.244), (74, 0.238), (75, 0.237), (76, 0.236), (77, 0.248), (78, 0.261), (79, 0.253), (80, 0.263), (81, 0.246), (82, 0.242), (83, 0.276), (84, 0.257), (85, 0.268), (86, 0.251), (87, 0.243), (88, 0.247), (89, 0.245))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

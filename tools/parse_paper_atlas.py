@@ -280,6 +280,18 @@ PAPER_META = {
     # 포클랜드 고원·말비나스 외분지 DSDP Leg 36 팔레오세~신제3기 규조(P38). 새 이름 다섯
     # (*Coscinodiscus vulnificus*·*Nitzschia clementei*·*Hemiaulus inaequilaterus*·
     # *Stephanopyxis superba* var. *bispinosa*·var. *trispinosa*)의 원기재 도판이다
+    # 난카이 해곡·일본 해구 DSDP Leg 87 중기 마이오세~제4기 규조와 북태평양 중·고위도
+    # 규조대(NPD1~12)(P38). 같은 권 ch.7 의 Akiba & Yanagisawa(1985)와는 다른 장이다.
+    # 새 종 아홉(*Thalassiosira urahoroensis*·*T. jouseae*·*Kisseleviella ezoensis* 등)의
+    # 원기재 도판이다
+    "1986_akiba_dsdp87_north_pacific": dict(
+        atlas_key="1986-akiba-northpacific",
+        title="Akiba, F. (1986) 난카이 해곡·일본 해구 중기 마이오세~제4기 규조 생층서와 "
+              "북태평양 중·고위도 규조대 "
+              "(Init. Rep. DSDP 87, ch.6 · doi:10.2973/dsdp.proc.87.106.1986)",
+        short="1986 Akiba 북태평양",
+        crop_prefix="1986aki",
+    ),
     "1977_gombos_dsdp36_falkland": dict(
         atlas_key="1977-gombos-falkland",
         title="Gombos, A.M., Jr. (1977) 포클랜드 고원·말비나스 외분지 DSDP Leg 36 "
@@ -620,7 +632,7 @@ def build(paper: str) -> dict:
               f"{', '.join(missing_crops[:10])}"
               + (" …" if len(missing_crops) > 10 else ""), file=sys.stderr)
     source_note = ("tools/data/ak85_captions.json (자동 파싱, "
-                    "parse_dsdp87_captions.py)" if "akiba" in paper
+                    "parse_dsdp87_captions.py)" if paper.startswith("1985_akiba")
                     else "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)")
     # `caps` 는 도판마다 정수·글자 딸린 키가 섞여 `sort_keys` 가 못 견딘다 —
     # 키를 문자열로 내려 우리가 직접 정렬한 튜플로 해시한다
