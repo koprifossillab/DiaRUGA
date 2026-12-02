@@ -126,6 +126,7 @@ LEFT_PARITY = {
     "1978-dzinoridze-norwegian": "odd",     # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
     "1984-baldauf-rockall": "odd",          # P38 · 스캔 낱장(캡션이 도판 아래)
     "1985-barron-equatorial": "odd",        # P38 · 스캔 낱장(캡션이 도판 아래)
+    "1980-barron-eastpacific-tropical": "odd",  # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
     "1991-fryxell-eucampia": "odd",         # P38 · 스캔 낱장
     "1991-fenner-paleocene": "odd",         # P38 · 스캔 낱장
@@ -239,6 +240,8 @@ SOURCES = [
      PAPERS_NAS, "1984_baldauf_dsdp81_rockall.pdf"),
     ("1985-barron-equatorial", "1985 Barron 적도 태평양", "main", "본문",
      PAPERS_NAS, "1985_barron_dsdp85_equatorial_pacific.pdf"),
+    ("1980-barron-eastpacific-tropical", "1980 Barron 열대 동태평양", "main", "본문",
+     PAPERS_NAS, "1980_barron_dsdp54_tropical_eastern_pacific.pdf"),
     ("2003-bohaty-kerguelen", "2003 Bohaty 케르겔렌", "main", "본문",
      PAPERS_NAS, "2003_bohaty_odp183_kerguelen_neogene.pdf"),
     ("1991-fryxell-eucampia", "1991 Fryxell Eucampia", "main", "본문",

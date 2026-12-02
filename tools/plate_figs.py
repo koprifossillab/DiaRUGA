@@ -5302,3 +5302,102 @@ MANUAL_BOXES.update({
                  15: (550, 515, 630, 1435), 16: (680, 660, 765, 1450), 21: (1222, 1040, 1302, 1450)},
     (_B85, 44): {7: (670, 695, 750, 1210)},
 })
+
+# 1980 Barron (DSDP 54 ch.17, 열대 동태평양) — 텍스트 레이어가 있는 스캔. 캡션은 짝수 쪽,
+# 도판은 다음 홀수 쪽이다(pdf p.10~31 · 274 와 같은 꼴). 저자명과 꼴·찍은 방식 표시
+# ("coarse form"·"fine form"·"elongate"·"heavily silicified form"·"multi-nodule form"·
+# "without central nodule"·"focal change"·"reworked specimen"·"Valve center"·"Fragment")는
+# 이름에 안 넣는다. 다만 원문이 같은 종을 갈라 놓은 `s. ampl.` 은 둔다.
+# `Thalassiosira sp. 6 of Schrader, 1974` 는 `sensu Schrader` 로 · `(group)` 은 `group` 으로 적었다.
+# Plate 7 의 14 `Chaetoceros spine`(가시 하나)은 각 껍질이 아니고 종도 없어 뺐다.
+# Plate 10 의 6 은 원문이 `Fragment` 라 적은 *Ethmodiscus rex* 조각이라 뺐다(3 의 `Valve center` 는 둔다).
+# `syliformis`(*styliformis*)·`oculusiridis`·`excentrica`·`ferelineata` 는 인쇄 그대로다
+_B80b = "1980_barron_dsdp54_tropical_eastern_pacific"
+CROP_TAG[_B80b] = "1980bep"   # `1980bar` 는 Barron 1980 DSDP 57(같은 해·같은 저자)이 쓴다
+SOURCE[_B80b] = {n: (8 + 2 * n, 9 + 2 * n) for n in range(1, 12)}
+CAPTIONS[_B80b] = {
+    1: {1: "Actinocyclus curvatulus", 2: "Actinocyclus sp. aff. A. neogradensis",
+        3: "Actinocyclus ellipticus", 6: "Actinocyclus ellipticus",
+        4: "Actinocyclus sp. cf. A. curvatulus", 5: "Actinocyclus ehrenbergii",
+        7: "Actinocyclus ellipticus f. lanceolata",
+        **{k: "Hemidiscus cuneiformis" for k in (8, 9, 10)}},
+    2: {1: "Asterolampra marylandica", 2: "Asteromphalus arachne", 3: "Asteromphalus hookeri",
+        4: "Asteromphalus sp. cf. A. flabellatus", 6: "Asteromphalus sp. cf. A. flabellatus",
+        **{k: "Asteromphalus imbricatus" for k in (5, 7, 8)},
+        9: "Asteromphalus hiltonianus", 10: "Bacteriastrum hyalinum", 11: "Asteromphalus elegans"},
+    3: {**{k: "Coscinodiscus tabularis var. egregius" for k in (1, 2, 3)},
+        4: "Coscinodiscus crenulatus", 6: "Coscinodiscus crenulatus",
+        5: "Coscinodiscus africanus",
+        **{k: "Coscinodiscus curvatulus" for k in (7, 11, 12)},
+        8: "Roperia tesselata", 10: "Roperia tesselata",
+        9: "Coscinodiscus sp. cf. C. perforatus", 13: "Roperia tesselata var. ovata"},
+    4: {**{k: "Coscinodiscus nodulifer" for k in (1, 2, 4, 5)},
+        3: "Coscinodiscus nodulifer var. cyclopus",
+        **{k: "Coscinodiscus nodulifer var. apiculata" for k in (6, 7, 8)}},
+    5: {1: "Coscinodiscus sp. cf. C. oculusiridis",
+        **{k: "Coscinodiscus radiatus" for k in (2, 5, 7)},
+        3: "Thalassiosira pacifica", 4: "Thalassiosira pacifica",
+        6: "Thalassiosira sp. 6 sensu Schrader",
+        **{k: "Coscinodiscus plicatus group" for k in (8, 9, 10)}},
+    6: {**{k: "Pseudoeunotia doliolus" for k in (1, 2, 3, 9)},
+        **{k: "Nitzschia fossilis" for k in (4, 5, 6, 7)},
+        8: "Nitzschia fossilis s. ampl.",
+        10: "Nitzschia reinholdii", 11: "Nitzschia reinholdii",
+        12: "Nitzschia sp. cf. N. reinholdii",
+        13: "Nitzschia interrupta", 19: "Nitzschia interrupta", 14: "Nitzschia miocenica",
+        15: "Thalassionema nitzschioides", 21: "Thalassionema nitzschioides",
+        16: "Nitzschia marina", 17: "Thalassiothrix longissima",
+        18: "Cussia sp. cf. C. lancettula", 20: "Nitzschia sp."},
+    7: {1: "Rhizosolenia bergonii", 2: "Rhizosolenia bergonii",
+        3: "Rhizosolenia praebergonii", 4: "Rhizosolenia praebergonii",
+        **{k: "Rhizosolenia praebergonii var. robusta" for k in (5, 6, 7, 8)},
+        **{k: "Rhizosolenia matuyamai" for k in (9, 10, 11, 12)},
+        13: "Rhizosolenia syliformis"},
+    8: {1: "Thalassiosira convexa", 2: "Thalassiosira sp. 1",
+        3: "Thalassiosira convexa var. aspinosa", 4: "Thalassiosira miocenica",
+        5: "Thalassiosira sp. 2",
+        **{k: "Thalassiosira plicata" for k in (6, 9, 10)},
+        **{k: "Thalassiosira symbolophora" for k in (7, 8, 11)}},
+    9: {1: "Thalassiosira excentrica",
+        **{k: "Thalassiosira oestrupii" for k in (2, 4, 5, 7)},
+        3: "Thalassiosira sp. cf. T. excentrica", 6: "Thalassiosira leptopus",
+        8: "Thalassiosira ferelineata", 11: "Thalassiosira ferelineata",
+        9: "Thalassiosira sp. aff. T. symbolophora",
+        10: "Thalassiosira leptopus var. elliptica n. comb.", 12: "Thalassiosira sp. 3"},
+    10: {1: "Actinoptychus bipunctatus", 2: "Actinoptychus bipunctatus",
+         3: "Ethmodiscus rex", 4: "Actinoptychus undulatus",
+         5: "Triceratium cinnamomeum", 10: "Triceratium cinnamomeum",
+         7: "Triceratium cinnamomeum var. minor", 8: "Triceratium cinnamomeum var. minor",
+         9: "Navicula hennedyi", 11: "Biddulphia alternans", 12: "Biddulphia alternans"},
+    11: {1: "Thalassiosira excentrica",
+         **{k: "Coscinodiscus nodulifer" for k in (2, 3, 4)},
+         5: "Coscinodiscus nodulifer var. apiculata", 6: "Coscinodiscus nodulifer var. apiculata"},
+}
+UNCROPPED.update({(_B80b, 23, 14): "Chaetoceros 가시 하나 — 각 껍질이 아니고 종이 없다",
+                  (_B80b, 29, 6): "Ethmodiscus rex 의 조각(원문 \"Fragment\") — 조각은 안 넣는다"})
+PARAMS.update({(_B80b, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.05,0.03,0.05")
+               for pg in range(11, 32, 2)})
+ASSIGN.update({
+    (_B80b, 11): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    (_B80b, 13): [1, 2, 3, 5, 4, 6, 7, 9, 8, 10, 11],
+    (_B80b, 15): [1, 2, 5, 4, 3, 6, None, 7, 9, 12, 11],
+    (_B80b, 17): [1, 2, 3, 5, 4, 6, 8, 7],
+    (_B80b, 19): [None, None, None, None, None, 2, None, None, 5, 3, 4, 7, 6, 8, 9, 10],
+    (_B80b, 21): [1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 15, 10, 11, 12, 13, 16, 17, 19, 18, 20, 21],
+    (_B80b, 23): [1, 3, 4, 6, 2, 5, 7, 8, 9, 11, 10, 12, None, 13],
+    (_B80b, 25): [1, 2, 3, 5, 4, 6, 7, 8, None, None, 10, 11],
+    (_B80b, 27): [1, 2, 3, 4, 5, 6, 7, 9, 8, 10, 11, None, None],
+    (_B80b, 29): [1, 2, 3, None, 5, 4, None, 7, 9, 8, 10, 12, 11],
+    (_B80b, 31): [1, 2, 3, 4, 5, 6, None, None, None],
+})
+# 초점을 바꿔 겹쳐 찍은 두 장(`focal change`)과 한 상자에 든 셋을 잰 사각형으로 자른다
+MANUAL_BOXES.update({
+    # Plate 3 — 8·10·13 이 세로로 붙어 한 상자가 됐다
+    (_B80b, 15): {8: (1060, 758, 1400, 1100), 10: (1070, 1120, 1400, 1445), 13: (1060, 1465, 1435, 1815)},
+    # Plate 5 — 1 은 겹친 두 장이 옅어 여덟 조각이 났다
+    (_B80b, 19): {1: (115, 140, 870, 665)},
+    # Plate 8 — 9 는 겹친 두 장
+    (_B80b, 25): {9: (130, 1455, 625, 1770)},
+    # Plate 9 — 12 는 겹친 두 장
+    (_B80b, 27): {12: (915, 1455, 1435, 1810)},
+})

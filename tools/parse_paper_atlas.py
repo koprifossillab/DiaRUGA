@@ -348,6 +348,15 @@ PAPER_META = {
         short="1985 Barron 적도 태평양",
         crop_prefix="1985bar",
     ),
+    # 열대 동태평양 DSDP Leg 54(Site 419~427 · 동태평양 해팽·갈라파고스) 상부 플라이오세~
+    # 제4기 규조(P38 C 묶음). 같은 해 같은 저자의 DSDP 57 편(`1980bar`)과 크롭 표시를 가른다
+    "1980_barron_dsdp54_tropical_eastern_pacific": dict(
+        atlas_key="1980-barron-eastpacific-tropical",
+        title="Barron, J.A. (1980) 열대 동태평양 DSDP Leg 54 상부 플라이오세·제4기 규조 생층서 "
+              "(Init. Rep. DSDP 54, ch.17 · doi:10.2973/dsdp.proc.54.117.1980)",
+        short="1980 Barron 열대 동태평양",
+        crop_prefix="1980bep",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
