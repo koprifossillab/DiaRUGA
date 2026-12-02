@@ -1,6 +1,6 @@
-# NNN Akiba 1986 북태평양 도판 — P38 DSDP 87 ch.6
+# 288 Akiba 1986 북태평양 도판 — P38 DSDP 87 ch.6
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp87-06`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp87-06` 에서 옮겼다)
 
 P38 B 묶음의 **DSDP 87 ch.6**(Akiba 1986, 난카이 해곡·일본 해구 중기 마이오세~제4기 규조
 생층서와 북태평양 중·고위도 규조대 NPD1~12). 새 종 아홉(*Delphineis sheshukovae* ·
