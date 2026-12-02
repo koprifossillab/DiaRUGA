@@ -672,6 +672,14 @@ PAPER_META = {
         short="1989 Monjanel 배핀만",
         crop_prefix="1989mon",
     ),
+    # 벵겔라 해류 DSDP Leg 75 규조(P38 · C 묶음). 스캔 낱장 SEM — 부분 확대가 많다
+    "1984_sancetta_dsdp75_benguela": dict(
+        atlas_key="1984-sancetta-benguela",
+        title="Sancetta, C. (1984) 벵겔라 해류 DSDP Leg 75 규조 "
+              "(Init. Rep. DSDP 75, ch.15 · doi:10.2973/dsdp.proc.75.115.1984)",
+        short="1984 Sancetta 벵겔라",
+        crop_prefix="1984san",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
