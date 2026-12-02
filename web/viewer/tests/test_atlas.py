@@ -169,7 +169,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # B 묶음 작은 일곱(P38 · 291~297 · 항목 46·58·69·55·40·24·28) — 마흔아홉.
         # ODP 191·185·186·145(P38 · 298~301 · 항목 65·68·7·79) — 쉰셋
         # P38 · 1978-dzinoridze-norwegian 147 — 54
-        self.assertEqual(Atlas.objects.count(), 54)
+        # P38 · 1978-schrader-blacksea 81 · 1978-jouse-blacksea 68 — 56
+        self.assertEqual(Atlas.objects.count(), 56)
         # 2,751 이었다가 **논문 캡션의 속명 약자를 펴면서 셋이 합쳐졌다**(211 ·
         # 2001 브랜스필드의 `C. fasciolata`·`T. antarctica`·`F. ritscheri` 가
         # 같은 논문의 온전한 이름과 한 항목이 됐다). P38 의 179 를 더해 2,927,
@@ -184,7 +185,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # 320 을 더해 4,731,
         # 219 를 더해 4,950
         # 항목 147 더해 5,097
-        self.assertEqual(total_e, 5097)
+        # 항목 149 더해 5,246
+        self.assertEqual(total_e, 5246)
         # **속 자리에 약자가 남아 있으면 안 된다** (211). `C.` 가 속 필터에
         # 속처럼 뜨고 `binomial` 이 `C. centralis` 라 학명·산출·기준면을 하나도
         # 못 짚는다 — 14건이 그랬다. 파서가 못 편 것은 여기서 잡힌다

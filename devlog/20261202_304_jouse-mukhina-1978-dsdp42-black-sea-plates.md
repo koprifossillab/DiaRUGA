@@ -1,6 +1,6 @@
-# NNN Jousé & Mukhina 1978 흑해 DSDP 42B 도판 — P38 C 묶음
+# 304 Jousé & Mukhina 1978 흑해 DSDP 42B 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp42`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp42` 에서 옮겼다)
 
 P38 C 묶음(그 밖의 바다)의 **DSDP 42 part 2 ch.42**(Jousé & Mukhina 1978, 흑해 후기
 신생대의 규조대와 고지리). 같은 권 앞 장(Schrader, ch.41)과 바다·시추공(Site 379·380·381)이

@@ -1,6 +1,6 @@
-# NNN Schrader 1978 흑해 DSDP 42B 도판 — P38 C 묶음
+# 303 Schrader 1978 흑해 DSDP 42B 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp42`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp42` 에서 옮겼다)
 
 P38 C 묶음(그 밖의 바다)의 **DSDP 42 part 2 ch.41**(Schrader 1978, 흑해 제4기~신제3기를
 규조·규질편모조·ebridian·황금색조류의 고생태로 읽은 장). 흑해는 담수·기수·해수 국면이
