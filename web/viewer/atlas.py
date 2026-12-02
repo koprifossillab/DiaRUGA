@@ -106,6 +106,7 @@ AREA_OF = {
     "1985-koizumi-westpacific": "global",      # 1985 Koizumi 북서태평양 (P38 B 묶음)
     "1980-barron-japantrench": "global",       # 1980 Barron 일본 동북 앞바다 (P38 B 묶음)
     "1975-koizumi-westmargin": "korea",       # DSDP Leg 31 · 도판 시료가 전부 동해 Site 299·301·302 (P38 B 묶음)
+    "1975-koizumi-nwpacific": "global",        # 1975 Koizumi 북서태평양 (P38 B 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }

@@ -1,0 +1,1899 @@
+{
+ "atlas": {
+  "key": "1975-koizumi-nwpacific",
+  "title": "Koizumi, I. (1975) 북서태평양 DSDP Leg 32 신제3기 규조 (Init. Rep. DSDP 32, ch.36 · doi:10.2973/dsdp.proc.32.136.1975)",
+  "short": "1975 Koizumi 북서태평양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "56de530a4bc239d72689f93f397b85db19375ae23edb26bfb4a2b6ca14e4528d",
+  "note": "도판 4장 · 그림 117개 · 종 항목 40개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Actinocyclus curvatulus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer var. cyclopus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "infraspecies",
+   "infra": "var. cyclopus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Coscinodiscus vetustissimus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vetustissimus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 17,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl1_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Coscinodiscus africanus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus africanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Roperia tesselata",
+   "genus": "Roperia",
+   "binomial": "Roperia tesselata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Coscinodiscus lineatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lineatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Coscinodiscus anguste-lineatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus anguste-lineatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Thalassiosira lineata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira lineata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Thalassiosira oestrupi",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Coscinodiscus tabularis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tabularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Macrora stella",
+   "genus": "Macrora",
+   "binomial": "Macrora stella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus plicatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig19.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig20.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig21.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl2_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Asteromphalus robustus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Asterolampra marylandica",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra marylandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Coscinodiscus temperi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus temperi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Hemidiscus simplicissimus",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus simplicissimus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Hemidiscus cuneiformis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus cuneiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Actinocyclus ochotensis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ochotensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Stephanopyxis horridus",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis horridus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Thalassiosira antiqua",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira antiqua",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Thalassiosira convexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig17.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig18.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig19.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Thalassiosira praeconvexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira praeconvexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig21.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig22.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig23.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig24.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig25.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig26.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig27.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 21,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl3_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Pseudoeunotia doliolus",
+   "genus": "Pseudoeunotia",
+   "binomial": "Pseudoeunotia doliolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Nitzschia fossilis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig13.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig15.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig16.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Nitzschia jouseae",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig18.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig19.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig20.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig21.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig22.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig23.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig24.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig25.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig26.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig27.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Nitzschia pliocena",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pliocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig28.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig29.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig31.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig32.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Nitzschia pliocene",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pliocene",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig30.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Cussia tatsunokuchiensis",
+   "genus": "Cussia",
+   "binomial": "Cussia tatsunokuchiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "33",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig33.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "34",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig34.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "35",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig35.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Cussia praepaleacea",
+   "genus": "Cussia",
+   "binomial": "Cussia praepaleacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "36",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig36.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "37",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig37.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Nitzschia porteri",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia porteri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "38",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig38.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "39",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig39.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "40",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig40.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "41",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig41.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "42",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig42.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "43",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig43.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Denticula seminae var. fossilis",
+   "genus": "Denticula",
+   "binomial": "Denticula seminae",
+   "rank": "infraspecies",
+   "infra": "var. fossilis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "44",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig44.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "45",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig45.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "46",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig46.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Denticula kamtschatica",
+   "genus": "Denticula",
+   "binomial": "Denticula kamtschatica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "47",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig47.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "48",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig48.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "49",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig49.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Rhizosolenia bergonii",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia bergonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "50",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig50.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "51",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig51.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Rhizosolenia barboi",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia barboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "52",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig52.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "53",
+     "book_page": 23,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-koizumi-nwpacific/crops/pl4_fig53.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  }
+ ]
+}

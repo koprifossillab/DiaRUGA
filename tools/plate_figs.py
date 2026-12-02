@@ -3712,3 +3712,70 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_K75, 32): {38: (1168, 948, 1242, 1308), 39: (1258, 1032, 1337, 1332)},
 })
+
+# 1975 Koizumi (DSDP 32 ch.36) — 캡션은 홀수 쪽(p.17·19·21·23), 도판은 그 다음 짝수 쪽.
+# 저자명은 빼고 옮겼다. 원문 철자 `Coscinodiscus temperi`·`Thalassiosira oestrupi`·
+# Plate 4 의 30 `Nitzschia pliocene`(28·29·31·32 는 `pliocena`)는 그대로 둔다.
+# Leg 31 편과 같은 해·같은 첫 저자라 크롭 표시를 `1975kon` 으로 갈랐다
+_K32 = "1975_koizumi_dsdp32_northwestern_pacific"
+SOURCE[_K32] = {n: (15 + 2 * n, 16 + 2 * n) for n in range(1, 5)}
+CROP_TAG[_K32] = "1975kon"
+CAPTIONS[_K32] = {
+    1: {1: "Actinocyclus curvatulus", 2: "Actinocyclus curvatulus",
+        **{k: "Coscinodiscus nodulifer" for k in range(3, 11)},
+        11: "Coscinodiscus nodulifer var. cyclopus", 12: "Coscinodiscus nodulifer var. cyclopus",
+        13: "Coscinodiscus vetustissimus", 14: "Coscinodiscus vetustissimus"},
+    2: {1: "Coscinodiscus africanus", 2: "Coscinodiscus africanus",
+        3: "Roperia tesselata", 4: "Roperia tesselata",
+        5: "Coscinodiscus lineatus", 6: "Coscinodiscus lineatus",
+        7: "Coscinodiscus anguste-lineatus", 8: "Coscinodiscus anguste-lineatus",
+        **{k: "Thalassiosira lineata" for k in (9, 10, 11, 12)},
+        13: "Thalassiosira oestrupi",
+        14: "Coscinodiscus tabularis", 15: "Coscinodiscus tabularis",
+        16: "Coscinodiscus endoi",
+        17: "Macrora stella",
+        18: "Coscinodiscus marginatus",
+        **{k: "Coscinodiscus plicatus" for k in (19, 20, 21, 22)}},
+    3: {1: "Actinocyclus ellipticus", 2: "Actinocyclus ellipticus", 3: "Actinocyclus ellipticus",
+        4: "Asteromphalus robustus",
+        5: "Asterolampra marylandica",
+        6: "Coscinodiscus temperi", 7: "Coscinodiscus temperi",
+        8: "Hemidiscus simplicissimus", 9: "Hemidiscus simplicissimus",
+        10: "Hemidiscus cuneiformis", 11: "Hemidiscus cuneiformis",
+        12: "Actinocyclus ochotensis", 13: "Actinocyclus ochotensis",
+        14: "Stephanopyxis horridus", 15: "Stephanopyxis horridus",
+        16: "Thalassiosira antiqua",
+        **{k: "Thalassiosira convexa" for k in (17, 18, 19, 20)},
+        **{k: "Thalassiosira praeconvexa" for k in range(21, 29)}},
+    4: {**{k: "Pseudoeunotia doliolus" for k in (1, 2, 3, 4)},
+        **{k: "Nitzschia fossilis" for k in range(5, 13)},
+        **{k: "Nitzschia reinholdii" for k in range(13, 18)},
+        **{k: "Nitzschia jouseae" for k in range(18, 28)},
+        28: "Nitzschia pliocena", 29: "Nitzschia pliocena",
+        30: "Nitzschia pliocene",
+        31: "Nitzschia pliocena", 32: "Nitzschia pliocena",
+        **{k: "Cussia tatsunokuchiensis" for k in (33, 34, 35)},
+        36: "Cussia praepaleacea", 37: "Cussia praepaleacea",
+        **{k: "Nitzschia porteri" for k in range(38, 44)},
+        **{k: "Denticula seminae var. fossilis" for k in (44, 45, 46)},
+        47: "Denticula kamtschatica",
+        48: "Denticula hustedtii", 49: "Denticula hustedtii",
+        50: "Rhizosolenia bergonii", 51: "Rhizosolenia bergonii",
+        52: "Rhizosolenia barboi", 53: "Rhizosolenia barboi"},
+}
+PARAMS.update({(_K32, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in (18, 20, 22, 24)})
+ASSIGN.update({
+    (_K32, 18): [3, 4, 1, 2, 7, 5, 6, 8, 9, 11, 12, 10, 13, 14],
+    (_K32, 20): [1, 2, 3, 4, 5, 7, 6, 9, 8, 10, 13, 14, 15, 11, 12, 18, 16, 17, 21, 22, 19, 20],
+    (_K32, 22): [1, 3, 4, 5, 2, 8, 9, 10, 11, 6, 7, 12, 13, 14, 15, 16, 19, 20, 17, 18, 27, 28,
+                 21, 22, 23, 24, 25, 26],
+    (_K32, 24): [*range(1, 12), None, 18, 19, None, 14, 15, 16, 17, 20, 21, 22, 26, 27, 37, 36,
+                 24, 25, 53, 52, 34, 35, 28, 29, 33, 30, 31, 32, 50, 44, 45, 48, 49, 51, None,
+                 40, 41, 39, 46, 47, 42, 43],
+})
+# Plate 4 — 12·23 이 세로로 붙어 한 상자가 됐고, 13·38 은 옅은 끝이 잘렸다
+MANUAL_BOXES.update({
+    (_K32, 24): {12: (1333, 88, 1422, 652), 23: (1338, 678, 1422, 928),
+                 13: (56, 436, 166, 938), 38: (30, 1466, 100, 1842)},
+})
