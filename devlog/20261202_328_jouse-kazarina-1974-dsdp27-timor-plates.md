@@ -1,6 +1,6 @@
-# NNN Jousé & Kazarina 1974 티모르 해구 도판 — P38 DSDP 27 ch.42
+# 328 Jousé & Kazarina 1974 티모르 해구 도판 — P38 DSDP 27 ch.42
 
-2026-12-02 · sclee · 브랜치 `p38/c-small1`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small1` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 27 ch.42**(Jousé & Kazarina 1974, 동인도양 티모르 해구 DSDP Site 262 의
 플라이스토세 규조). 같은 장의 도감은 없었다. 권역은 `global` 이다.

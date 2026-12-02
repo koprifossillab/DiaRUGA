@@ -1,6 +1,6 @@
-# NNN Hajós 1973 지중해 도판 — P38 DSDP 13 ch.34.5
+# 329 Hajós 1973 지중해 도판 — P38 DSDP 13 ch.34.5
 
-2026-12-02 · sclee · 브랜치 `p38/c-small1`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small1` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 13 pt.2 ch.34.5**(Hajós 1973, 지중해 DSDP Leg 13 의 제4기·플라이오세
 규조). 같은 장의 도감은 없었다. 권역은 `global` 이다.
