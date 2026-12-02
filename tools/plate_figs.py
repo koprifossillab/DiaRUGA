@@ -6557,3 +6557,36 @@ MANUAL_BOXES.update({
     (_WA85, 17): {3: (955, 180, 1195, 775), 4: (1255, 188, 1435, 968)},
     (_WA85, 18): {7: (90, 1015, 260, 1185)},
 })
+
+# ─── 2003 Sanfilippo & Fourtanier (P38 · ODP 182 ch.2 · 그레이트 오스트레일리안 바이트 Site 1128) ───
+# 디지털 권. 방산충(P1·P2)·규조(P3·P4) 도판 — 규조 둘만 넣는다. 캡션이 도판 위 같은 쪽.
+# 사진 타일이 회색 바탕으로 틈 없이 맞붙어 자동 상자가 쪽 전체를 하나로 잡는다 — 타일마다
+# 손 상자로 자른다. 원문 `Gen. & sp. indet.` 은 파서가 읽는 `Gen. et sp. indet.` 로 적었다
+_SF03 = "2003_sanfilippo_fourtanier_odp182_australian_bight"
+SOURCE[_SF03] = {3: (23, 23), 4: (24, 24)}
+CAPTIONS[_SF03] = {
+    3: {1: "Macrora stella", 2: "Cavitatus jouseanus", 3: "Cavitatus jouseanus",
+        4: "Gen. et sp. indet.", 5: "Distephanosira architecturalis", 6: "Pyxilla sp.",
+        7: "Pterotheca aculeifera", 8: "Biddulphia sp.", 9: "Rutilaria sp.",
+        10: "Xanthiopyxis sp.", 11: "Thalassiothrix sp. ?", 12: "Cavitatus miocenicus",
+        13: "Campyloneis totarae", 14: "Cocconeis vitrea", 15: "Cocconeis sp."},
+    4: {1: "Cestodiscus sp.", 2: "Cestodiscus sp.", 3: "Azpeitia oligocenica",
+        4: "Cestodiscus aff. intersectus", 5: "Azpeitia oligocenica", 6: "Rocella vigilans"},
+}
+ASSIGN.update({
+    (_SF03, 23): [None] * 22,
+    (_SF03, 24): [None] * 17,
+})
+MANUAL_BOXES.update({
+    (_SF03, 23): {
+        1: (234, 421, 539, 701), 2: (539, 421, 696, 1073), 3: (696, 421, 842, 1205),
+        4: (842, 421, 1040, 1001), 5: (842, 1001, 1040, 1205), 6: (1040, 421, 1315, 1205),
+        7: (1315, 421, 1590, 1309), 8: (234, 701, 539, 1411), 9: (539, 1073, 696, 1411),
+        10: (696, 1205, 1168, 1408), 11: (1168, 1205, 1315, 1309), 12: (1168, 1309, 1590, 1408),
+        13: (234, 1408, 735, 1931), 14: (735, 1408, 1124, 1931), 15: (1124, 1408, 1590, 1931)},
+    (_SF03, 24): {
+        1: (234, 321, 953, 1344), 2: (953, 321, 1587, 816), 3: (953, 816, 1587, 1461),
+        4: (234, 1344, 704, 1835), 5: (720, 1344, 1166, 1835), 6: (1166, 1461, 1587, 1835)},
+})
+# 타일이 맞붙어 기본 여백(40)이면 이웃 타일이 들어온다
+PARAMS.update({(_SF03, pg): dict(pad=2) for pg in (23, 24)})

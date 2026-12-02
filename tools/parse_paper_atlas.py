@@ -636,6 +636,13 @@ PAPER_META = {
         short="1985 Winsborough 중미 해구",
         crop_prefix="1985win",
     ),
+    # 남오스트레일리아 앞바다 ODP Leg 182 Site 1128 의 올리고세 규조(P38 C 묶음). 방산충 도판 P1·P2 는 뺐고 규조 P3·P4 만 넣는다
+    "2003_sanfilippo_fourtanier_odp182_australian_bight": dict(
+        atlas_key="2003-sanfilippo-australianbight",
+        title="Sanfilippo, A. & Fourtanier, E. (2003) 그레이트 오스트레일리안 바이트 ODP Leg 182 Site 1128 올리고세 방산충·규조·에브리디안 — 규조 도판 (Proc. ODP Sci. Results 182, ch.2)",
+        short="2003 Sanfilippo·Fourtanier 오스트레일리안 바이트",
+        crop_prefix="2003san",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
