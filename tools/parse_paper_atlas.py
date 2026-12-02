@@ -816,6 +816,16 @@ PAPER_META = {
         short="1984 Sancetta 벵겔라",
         crop_prefix="1984san",
     ),
+    # 남대서양 중앙 DSDP Hole 520 후기 신제3기 규조·규조 연니(P38 · C 묶음).
+    # 같은 권 ch.16(1984 Gombos 케이프 분지)이 `1984gom` 을 써서 CROP_TAG `1984gsa` 다
+    "1984_gombos_dsdp73_south_atlantic": dict(
+        atlas_key="1984-gombos-southatlantic",
+        title="Gombos, A.M. Jr. (1984) 남대서양 중앙 DSDP Hole 520 "
+              "후기 신제3기 규조와 규조 연니 "
+              "(Init. Rep. DSDP 73, ch.15 · doi:10.2973/dsdp.proc.73.115.1984)",
+        short="1984 Gombos 남대서양",
+        crop_prefix="1984gsa",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
