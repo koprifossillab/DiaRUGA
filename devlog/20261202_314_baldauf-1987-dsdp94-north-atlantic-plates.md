@@ -1,6 +1,6 @@
-# NNN Baldauf 1987 북대서양 도판 — P38 DSDP 94 ch.15
+# 314 Baldauf 1987 북대서양 도판 — P38 DSDP 94 ch.15
 
-2026-12-02 · sclee · 브랜치 `p38/c-small2`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small2` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 94 ch.15**(Baldauf 1987, 북대서양 중·고위도 DSDP Leg 94 하부 마이오세~
 제4기 규조 생층서). 온대 북대서양 원양 규조 — *Coscinodiscus*·*Thalassiosira*·*Nitzschia*·

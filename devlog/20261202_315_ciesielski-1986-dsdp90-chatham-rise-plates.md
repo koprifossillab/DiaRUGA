@@ -1,6 +1,6 @@
-# NNN Ciesielski 1986 채텀 라이즈 도판 — P38 DSDP 90 ch.15
+# 315 Ciesielski 1986 채텀 라이즈 도판 — P38 DSDP 90 ch.15
 
-2026-12-02 · sclee · 브랜치 `p38/c-small2`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small2` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 90 ch.15**(Ciesielski 1986, 남서태평양 채텀 라이즈 DSDP Site 594 중기
 마이오세~제4기 규조 생층서). *Denticulopsis*·*Nitzschia*·*Cosmiodiscus*·*Coscinodiscus* 가

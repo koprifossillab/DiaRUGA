@@ -1,6 +1,6 @@
-# NNN Winsborough & Abbott 1985 중미 해구 도판 — P38 DSDP 84 ch.12
+# 316 Winsborough & Abbott 1985 중미 해구 도판 — P38 DSDP 84 ch.12
 
-2026-12-02 · sclee · 브랜치 `p38/c-small2`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small2` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 84 ch.12**(Winsborough & Abbott 1985, 중미 해구·사면 DSDP Leg 84 Site
 565~570 에오세~상부 플라이스토세 규조 생층서). 저위도 동태평양 원양 규조와 연안 규조
