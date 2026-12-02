@@ -1,0 +1,1209 @@
+{
+ "atlas": {
+  "key": "1991-fourtanier-eastindian",
+  "title": "Fourtanier, E. (1991) 동인도양 ODP Site 752 팔레오세·에오세 규조 생층서와 분류 (Proc. ODP Sci. Results 121, ch.6 · doi:10.2973/odp.proc.sr.121.136.1991)",
+  "short": "1991 Fourtanier 동인도양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "4295f75f960e63bb25ac386c6e2fb29f6b1de1154eb0696a175b3611b48dd2d6",
+  "note": "도판 5장 · 그림 57개 · 종 항목 38개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Stictodiscus bipolaris n. sp.",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus bipolaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Pseudopodosira sp. 1",
+   "genus": "Pseudopodosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Stellarima sp. 1",
+   "genus": "Stellarima",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Hyalodiscus scoticus",
+   "genus": "Hyalodiscus",
+   "binomial": "Hyalodiscus scoticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Hyalodiscus aculeatus",
+   "genus": "Hyalodiscus",
+   "binomial": "Hyalodiscus aculeatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Pseudopodosira bella",
+   "genus": "Pseudopodosira",
+   "binomial": "Pseudopodosira bella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Hyalodiscus sp. 1",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Hyalodiscus spp.",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Thalassiosira? sp. 1",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Trochosira sp.",
+   "genus": "Trochosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Trochosira radiata",
+   "genus": "Trochosira",
+   "binomial": "Trochosira radiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Skeletonema sp.",
+   "genus": "Skeletonema",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Trochosira? sp.",
+   "genus": "Trochosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 13,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl1_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Triceratium cheneveri",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cheneveri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Triceratium cf. tesselatum sensu Gombos 1976",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Triceratium orbiculatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium orbiculatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Triceratium mirabile",
+   "genus": "Triceratium",
+   "binomial": "Triceratium mirabile",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Triceratium gombosii var. A",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gombosii",
+   "rank": "infraspecies",
+   "infra": "var. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Triceratium gombosii",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gombosii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Trinacria excavata f. tetragona",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "infraspecies",
+   "infra": "f. tetragona",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Triceratium sp.",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Triceratium brachiatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium brachiatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Trinacria aries",
+   "genus": "Trinacria",
+   "binomial": "Trinacria aries",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Triceratium sp. 1",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Hemiaulus inaequilateralus?",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Hemiaulus sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Hemiaulus sp. 2",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Hemiaulus peripterus var. longispinus n. var.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus peripterus",
+   "rank": "infraspecies",
+   "infra": "var. longispinus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Hemiaulus peripterus var. peripterus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus peripterus",
+   "rank": "infraspecies",
+   "infra": "var. peripterus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Hemiaulus? sp. 3",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Rhizosolenia sp. aff. R. hebetata",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Hemiaulus? velatus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Hemiaulus? conicus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Anaulus fennerae n. sp.",
+   "genus": "Anaulus",
+   "binomial": "Anaulus fennerae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 17,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Hemiaulus? ciesielskii",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Pyxilla gracilis",
+   "genus": "Pyxilla",
+   "binomial": "Pyxilla gracilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Hemiaulus incurvus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incurvus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 16,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fourtanier-eastindian/crops/pl4_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  }
+ ]
+}

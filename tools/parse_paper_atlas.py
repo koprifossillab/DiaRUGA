@@ -650,6 +650,13 @@ PAPER_META = {
         short="1996 Stabell·Koç 아이슬란드 고원",
         crop_prefix="1996sta",
     ),
+    # 동인도양 브로큰 리지 ODP Site 752 의 팔레오세·에오세 규조(P38 C 묶음). 같은 권 ch.7(적도 인도양)도 Fourtanier 1991 이라 크롭 표시를 1991fpe 로 비켰다
+    "1991_fourtanier_odp121_eastern_indian": dict(
+        atlas_key="1991-fourtanier-eastindian",
+        title="Fourtanier, E. (1991) 동인도양 ODP Site 752 팔레오세·에오세 규조 생층서와 분류 (Proc. ODP Sci. Results 121, ch.6 · doi:10.2973/odp.proc.sr.121.136.1991)",
+        short="1991 Fourtanier 동인도양",
+        crop_prefix="1991fpe",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
