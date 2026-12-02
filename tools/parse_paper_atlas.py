@@ -202,6 +202,17 @@ PAPER_META = {
     # 케르겔렌 고원·프리즈만 ODP Leg 119 규조 생층서(P38 셋째 편). Barron 의 새 종
     # 셋(*Actinocyclus fryxellae*·*Thalassiosira gersondei*·*T. mahoodii*)의 원기재
     # 도판이다. Plate 3·4 는 SEM
+    # 웨델해 ODP Leg 113 의 분류편(P38 넷째 편). 209(Gersonde & Burckle 1990)와
+    # 같은 권이고, 새 종 둘(*Asteromphalus kennettii*·*A. inaequabilis*)과
+    # *Actinocyclus ingens* var. *ovalis* 의 원기재다. 크롭 표시가 209 와 겹쳐
+    # `1990gtx` 로 갈랐다(`plate_figs.CROP_TAG`)
+    "1990_gersonde_odp113_taxonomy": dict(
+        atlas_key="1990-gersonde-taxonomy",
+        title="Gersonde, R. (1990) 남극해 ODP Leg 113 신제3기 규조의 분류와 형태 구조 "
+              "(Proc. ODP Sci. Results 113, ch.44 · doi:10.2973/odp.proc.sr.113.128.1990)",
+        short="1990 Gersonde 분류",
+        crop_prefix="1990gtx",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "
@@ -328,7 +339,11 @@ def build(paper: str) -> dict:
     # 우연히 겹친다.** "새 종" 표시인데 "종까지 못 내려간 것" 으로 떨어져
     # 학명이 있는데도 `rank: genus_only` 가 됐다 — 분류용으로만 꼬리를 뗀다.
     # 화면에 보일 `name` 은 원문 그대로(꼬리 포함) 둔다
-    ACT_TAIL = re.compile(r"\s*,?\s*n\.\s*(?:sp|comb|gen)\.?\s*$", re.IGNORECASE)
+    # 라틴어 순서(`sp. nov.`)도 같다 — 1936 Skvortzov 넷과 1990 Gersonde(P38)
+    # 의 *Asteromphalus* 둘이 이것 때문에 학명 없이 `genus_only` 로 떨어졌다.
+    # `var. nov.`·`stat. nov.`·`comb. nov.` 는 `GENUS_ONLY` 에 안 걸려 그대로 둔다
+    ACT_TAIL = re.compile(
+        r"\s*,?\s*(?:n\.\s*(?:sp|comb|gen)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
 
     def merge_comma(name: str) -> str:
         return COMMA_BEFORE_ACT.sub(r"\1", name).strip()

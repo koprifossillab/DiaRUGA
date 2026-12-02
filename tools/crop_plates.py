@@ -39,7 +39,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from harvest_worms import DIADICTION  # noqa: E402
-from plate_figs import (ASSIGN, CAPTIONS, MANUAL_BOXES, PARAMS, SOURCE,  # noqa: E402
+from plate_figs import (ASSIGN, CAPTIONS, CROP_TAG, MANUAL_BOXES, PARAMS, SOURCE,  # noqa: E402
                         UNCROPPED)
 
 PAPERS = DIADICTION / "papers"
@@ -177,6 +177,13 @@ def caption_lookup(caps: dict, fig) -> str | None:
     return None
 
 
+def crop_tag(paper: str) -> str:
+    """크롭 파일 이름의 논문 표시. 보통은 해 + 첫 저자 세 글자(`1991bal`)다.
+    **같은 해 같은 첫 저자의 논문이 둘이면 겹친다** — Gersonde 1990 이 둘이라
+    `1990ger` 가 두 논문의 크롭을 함께 집었다(P38). 그럴 때만 `CROP_TAG` 에 적는다"""
+    return CROP_TAG.get(paper) or f"{paper.split('_')[0]}{paper.split('_')[1][:3]}"
+
+
 def figtag(fig) -> str:
     """파일 이름에 쓸 그림 번호. **정수는 두 자리로, `1a`·`5A` 같은 글자
     딸린 라벨은 그대로 쓴다** — 1985(도판 52장)부터 그런 라벨이 나온다."""
@@ -221,7 +228,7 @@ def cut_plate(im, bs, paper, page, pad, outdir):
         x0, y0, x1, y1 = box
         # **번호 라벨이 잘리면 안 된다**(Diadiction README 의 작업 순서) — 여유를 둔다
         b = (max(0, x0 - pad), max(0, y0 - pad), min(w, x1 + pad), min(h, y1 + pad))
-        tag = f"{paper.split('_')[0]}{paper.split('_')[1][:3]}"
+        tag = crop_tag(paper)
         f = outdir / f"plate_{tag}_pl{plate}_fig{figtag(fig)}_{slug(name)}.png"
         im.crop(b).save(f)
         made += 1
@@ -231,7 +238,7 @@ def cut_plate(im, bs, paper, page, pad, outdir):
         x0, y0, x1, y1 = box
         b = (max(0, x0 - pad), max(0, y0 - pad), min(w, x1 + pad), min(h, y1 + pad))
         name = caption_lookup(caps, fig) or "__unnamed"
-        tag = f"{paper.split('_')[0]}{paper.split('_')[1][:3]}"
+        tag = crop_tag(paper)
         f = outdir / f"plate_{tag}_pl{plate}_fig{figtag(fig)}_{slug(name)}.png"
         im.crop(b).save(f)
         made += 1

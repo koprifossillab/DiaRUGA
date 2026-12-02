@@ -86,6 +86,7 @@ AREA_OF = {
     "2002-iwai-peninsula": "antarctic",     # ODP Leg 178 남극반도 (P38)
     "1992-harwood-kerguelen": "antarctic",  # ODP Leg 120 케르겔렌 고원 (P38)
     "1991-baldauf-kerguelen": "antarctic",  # ODP Leg 119 케르겔렌·프리즈만 (P38)
+    "1990-gersonde-taxonomy": "antarctic",  # ODP Leg 113 웨델해 분류편 (P38)
     "2017-yun-ulleung": "korea",
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다

@@ -139,6 +139,10 @@ SOURCE = {
     "1991_baldauf_barron_odp119_kerguelen_prydz": {
         n: (n + 45, n + 45) for n in range(1, 8)
     },
+    # P38 넷째 편. 113 ch.44 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.7
+    "1990_gersonde_odp113_taxonomy": {
+        n: (n + 6, n + 6) for n in range(1, 7)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1594,6 +1598,21 @@ CAPTIONS = {
    **{k: "Chaetoceros sp. A" for k in (9, 10, 11)},
    **{k: "Corethron criophilum" for k in (12, 13, 14, 15)}},
  },
+ # 1990 Gersonde (P38 넷째 편) — 원문 그대로, 저자명은 뺀다. 새 이름 꼬리
+ # (`sp. nov.`·`var. nov.`·`stat. nov.`·`comb. nov.`)는 원문 그대로 남긴다.
+ # Plate 3·4·5 는 SEM 이 섞였다(5 의 4·7 만 LM). Plate 1 의 2 는 원문이 꼬리 없이
+ # `Thalassiosira kolbei` 라 적었다 — 새 조합은 Plate 5 에서만 `comb. nov.` 를 단다
+ "1990_gersonde_odp113_taxonomy": {
+  1: {**{k: "Actinocyclus ingens" for k in (1, 3, 4, 5)}, 2: "Thalassiosira kolbei",
+   6: "Actinocyclus ingens var. nodus stat. nov.", 7: "Actinocyclus ingens var. ovalis var. nov."},
+  2: {1: "Asteromphalus kennettii sp. nov.", 2: "Thalassiosira convexa var. aspinosa", 5: "Thalassiosira convexa var. aspinosa", 3: "Thalassiosira fraga", 4: "Asteromphalus inaequabilis sp. nov."},
+  3: {**{k: "Actinocyclus ingens var. ovalis var. nov." for k in (1, 2, 3)}, **{k: "Actinocyclus ingens var. nodus stat. nov." for k in (4, 5, 6, 7)},
+   8: "Actinocyclus ingens", 9: "Actinocyclus ingens"},
+  4: {1: "Actinocyclus ingens", **{k: "Thalassiosira convexa var. aspinosa" for k in (2, 3, 4)}, 5: "Thalassiosira fraga", 6: "Thalassiosira fraga"},
+  5: {1: "Thalassiosira fraga", 2: "Thalassiosira fraga", **{k: "Thalassiosira kolbei comb. nov." for k in (3, 5, 6)},
+   4: "Actinocyclus ingens var. ovalis var. nov.", 7: "Actinocyclus ingens var. ovalis var. nov.", 8: "Thalassiosira spumellaroides", 9: "Thalassiosira spumellaroides"},
+  6: {**{k: "Actinocyclus ingens var. ovalis var. nov." for k in (1, 4, 5)}, 2: "Asteromphalus kennettii sp. nov.", 3: "Asteromphalus inaequabilis sp. nov."},
+ },
  # 1991 Baldauf & Barron (P38 셋째 편) — 원문 그대로, 저자명은 앞선 편들처럼 뺀다.
  # 텍스트 레이어가 OCR 이라(`fiyxellae`·`Barren`·Plate 1 의 `7.` 이 `1.` 로) 캡션을
  # 렌더해 읽었다. Plate 3·4 는 SEM(겉모습·부분 확대)이다
@@ -2308,6 +2327,15 @@ ASSIGN = {
  ("1991_baldauf_barron_odp119_kerguelen_prydz", 51): [1, 3, 2, 5, 6, 4, 8, 9, 7],
  # 2 와 14 는 밝은 띠에서 상자가 위아래로 갈렸다 — MANUAL_BOXES
  ("1991_baldauf_barron_odp119_kerguelen_prydz", 52): [1, None, 3, 4, 5, 6, 7, None, None, 8, 9, 11, 10, 13, None, 12, None, 15, None, None],
+ # 1990 Gersonde (P38) — 같은 스캔 권. 두 초점 면을 나란히 붙인 그림(Plate 1 의 6,
+ # Plate 2 의 1~5, Plate 6 의 3)은 한 상자로 잡혀 그대로 쓴다
+ ("1990_gersonde_odp113_taxonomy", 7): [1, 2, 4, 5, 3, 6, 7],
+ ("1990_gersonde_odp113_taxonomy", 8): [1, 2, 3, 4, 5],
+ ("1990_gersonde_odp113_taxonomy", 9): [1, 2, 3, 4, 5, 6, 7, 8, 9],
+ # 6 은 오른쪽 밝은 테두리에서 상자가 끊겼다 — MANUAL_BOXES. 7~10 은 그 조각·축척 막대
+ ("1990_gersonde_odp113_taxonomy", 10): [1, 2, 3, 4, 5, None, None, None, None, None],
+ ("1990_gersonde_odp113_taxonomy", 11): [1, 2, 3, None, 6, 4, 5, 8, 9, 7, None],
+ ("1990_gersonde_odp113_taxonomy", 12): [2, 1, 3, 4, 5],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2379,6 +2407,19 @@ MANUAL_BOXES.update({
     ("1991_baldauf_barron_odp119_kerguelen_prydz", 50): {7: (780, 656, 936, 1316), 9: (1190, 798, 1266, 1330)},
     ("1991_baldauf_barron_odp119_kerguelen_prydz", 52): {2: (350, 56, 528, 586), 14: (1038, 854, 1224, 1432)},
 })
+
+# 1990 Gersonde — SEM 부분 확대의 오른쪽 밝은 테두리에서 상자가 끊겼다
+MANUAL_BOXES.update({
+    ("1990_gersonde_odp113_taxonomy", 10): {6: (798, 1080, 1482, 1498)},
+})
+
+# 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.
+# **같은 해 같은 첫 저자의 논문이 둘일 때만** 적는다 — 기본값이 겹치면
+# `crop_prefix` 로 크롭을 찾는 쪽이 두 논문의 것을 함께 집는다
+CROP_TAG = {
+    # 1990 Gersonde & Burckle(209 · `1990ger`)와 같은 권의 Gersonde 단독 분류편
+    "1990_gersonde_odp113_taxonomy": "1990gtx",
+}
 
 # **검출 설정이 쪽마다 다르다.** 도판마다 그림이 붙은 정도가 달라서 한 값으로
 # 안 된다 — PLATE IV 는 `grow=9` 로 여섯이 한 덩어리가 됐고, PLATE I 은
@@ -2469,6 +2510,10 @@ PARAMS = {
     **{("1991_baldauf_barron_odp119_kerguelen_prydz", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((46, 0.324), (47, 0.296), (48, 0.272), (49, 0.280), (50, 0.304), (51, 0.289), (52, 0.276))},
+    # 1990 Gersonde — 같은 스캔 권(ABBYY), 같은 방식
+    **{("1990_gersonde_odp113_taxonomy", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((7, 0.220), (8, 0.222), (9, 0.228), (10, 0.236), (11, 0.240), (12, 0.210))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면
