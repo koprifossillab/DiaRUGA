@@ -6613,3 +6613,58 @@ ASSIGN.update({
     (_LB93, 14): [1, 2, 3, 4, 5, 7, 8, 9, 6, None, None, None, None, None, None, None, None, None, None],
     (_LB93, 15): [1, 2, 3, 4, 5, 6, None, None, None, None, None, None, None, None],
 })
+
+# 1989 Baldauf & Monjanel (ODP 105 ch.20, 래브라도해 올리고세 DSDP 112·ODP 647A) — 디지털
+# 낱장, 검은 바탕 사진에 캡션이 도판 아래 같은 쪽(p.22~25 = Plate 1~4). 저자명·시료·크기는 뺐다.
+# **속명 오식은 같은 논문이 다른 자리에서 바로 쓴 철자로 맞췄다**(283 선례) —
+# `Trincarica`·`Trinacraia`→`Trinacria`(본문 12번) · `Screptroneis`→`Sceptroneis`(Plate 3 의 8) ·
+# 종소명 `polycystinorium`→`polycystinorum`(본문 3번) · `unguiulatum`→`unguiculatum`(본문).
+# OCR 이 깬 `Triceratium cf. concfeco/ww` 는 본문의 `Triceratium cf. condecorum` 이다
+_BM89 = "1989_baldauf_monjanel_odp105_labrador_oligocene"
+SOURCE[_BM89] = {n: (21 + n, 21 + n) for n in range(1, 5)}
+CAPTIONS[_BM89] = {
+    1: {1: "Cestodiscus robustus", 2: "Cestodiscus sp. 9", 5: "Cestodiscus sp. 9",
+        3: "Triceratium groningensis", 4: "Cestodiscus sp. 3", 6: "Craspedodiscus sp. 1",
+        7: "Actinoptychus senarius", 8: "Triceratium sp. 2", 9: "Triceratium cf. megapora",
+        10: "Trinacria sp. 1", 11: "Coscinodiscus lewisianus", 12: "Triceratium sp. 1",
+        13: "Stephanogonia sp. 2", 14: "Trinacria excavata"},
+    2: {1: "Stephanogonia sp. 1", 2: "Azpeitia oligocenica", 13: "Azpeitia oligocenica",
+        3: "Coscinodiscus marginatus", 4: "Stephanopyxis cf. superba",
+        5: "Coscinodiscus argus", 6: "Cestodiscus pulchellus", 7: "Cestodiscus sp. 8",
+        8: "Coscinodiscus sp. 3", 9: "Cestodiscus sp. 9", 10: "Pseudorocella barbadensis",
+        11: "Stephanopyxis turris group", 19: "Stephanopyxis turris group",
+        12: "Azpeitia voluta", **{k: "Hemiaulus polycystinorum" for k in (14, 15, 16, 17)},
+        18: "Azpeitia tuberculata var. atlantica"},
+    3: {1: "Triceratium unguiculatum", 2: "Coscinodiscus obscurus",
+        3: "Asterolampra schmidtii", 4: "Sceptroneis grunowii",
+        5: "Stephanopyxis marginata", 6: "Triceratium cf. condecorum",
+        7: "Stephanogonia sp. 2", 8: "Sceptroneis humunica", 9: "Stephanopyxis grunowii",
+        10: "Stephanopyxis sp. 3", 11: "Hemiaulus sp. 3", 12: "Hemiaulus sp. 1",
+        13: "Hemiaulus taurus", 14: "Thalassiosira leptopus"},
+    4: {1: "Cestodiscus sp. 10", 2: "Thalassiosira aff. irregulata", 3: "Hemiaulus sp. 4",
+        4: "Hemiaulus crenulatus", 5: "Genus and species indet. 10",
+        6: "Pseudotriceratium chenevieri", 7: "Hemiaulus porteus", 8: "Sceptroneis tenue",
+        9: "Pyxilla gracilis", 10: "Pyxilla gracilis", 11: "Rhizosolenia oligocaenica",
+        12: "Hemiaulus kittonii", 13: "Hemiaulus sp. 2", 14: "Hemiaulus sp. 1"},
+}
+# 검은 바탕 한 판이라 상자가 판 전체로 잡힌다 — 273 처럼 그림마다 손 상자다(ASSIGN 은
+# 전부 None). 초점·겹침으로 두 장인데 번호가 하나인 자리(Plate 1 의 6·9·12·13 · Plate 2 의 6 ·
+# Plate 3 의 5)는 한 상자로 묶었다
+PARAMS.update({
+    (_BM89, 22): dict(margin="0.03,0.05,0.03,0.2"),
+    (_BM89, 23): dict(margin="0.03,0.05,0.03,0.2"),
+    (_BM89, 24): dict(margin="0.03,0.05,0.03,0.2"),
+    (_BM89, 25): dict(margin="0.03,0.05,0.03,0.2"),
+})
+ASSIGN.update({
+    (_BM89, 22): [None, None, None, None, None, None],
+    (_BM89, 23): [None, None, None, None, None, None],
+    (_BM89, 24): [None, None, None],
+    (_BM89, 25): [None, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_BM89, 22): {1: (115, 181, 451, 481), 2: (467, 181, 791, 481), 3: (801, 181, 1151, 481), 4: (1167, 167, 1467, 507), 5: (111, 511, 451, 851), 6: (481, 511, 1201, 831), 7: (1211, 535, 1467, 851), 8: (107, 875, 481, 1191), 9: (487, 881, 951, 1121), 10: (931, 871, 1251, 1191), 11: (1271, 867, 1491, 1221), 12: (111, 1235, 561, 1561), 13: (545, 1141, 1111, 1571), 14: (1131, 1201, 1461, 1571)},
+    (_BM89, 23): {1: (56, 181, 342, 391), 2: (342, 141, 722, 461), 3: (742, 141, 1062, 451), 4: (1082, 141, 1448, 471), 5: (56, 471, 412, 761), 6: (412, 521, 712, 971), 7: (722, 471, 1102, 811), 8: (1102, 481, 1448, 801), 9: (56, 781, 412, 1121), 10: (402, 1001, 542, 1141), 11: (588, 1031, 772, 1231), 12: (742, 831, 1112, 1151), 13: (1102, 831, 1448, 1191), 14: (62, 1135, 272, 1511), 15: (272, 1171, 502, 1511), 16: (502, 1211, 622, 1511), 17: (642, 1271, 842, 1511), 18: (862, 1141, 1242, 1511), 19: (1242, 1181, 1442, 1511)},
+    (_BM89, 24): {1: (136, 181, 442, 491), 2: (462, 151, 862, 501), 3: (892, 151, 1322, 501), 4: (1332, 201, 1442, 651), 5: (122, 501, 452, 1061), 6: (522, 581, 912, 791), 7: (1022, 541, 1332, 821), 8: (1352, 691, 1452, 971), 9: (542, 851, 1052, 1131), 10: (1088, 891, 1332, 1101), 11: (142, 1131, 342, 1511), 12: (402, 1147, 612, 1511), 13: (682, 1191, 1112, 1511), 14: (1142, 1181, 1442, 1511)},
+    (_BM89, 25): {1: (62, 171, 382, 491), 2: (412, 171, 682, 601), 3: (812, 171, 1062, 551), 4: (1108, 181, 1428, 521), 5: (82, 541, 342, 781), 6: (512, 471, 942, 841), 7: (1112, 571, 1402, 971), 8: (72, 847, 172, 1481), 9: (188, 851, 376, 1481), 10: (402, 831, 552, 1481), 11: (562, 851, 742, 1481), 12: (802, 851, 952, 1481), 13: (972, 951, 1262, 1481), 14: (1262, 1051, 1432, 1481)},
+})
