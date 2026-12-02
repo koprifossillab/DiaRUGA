@@ -461,6 +461,16 @@ PAPER_META = {
         short="1984 Gombos 케이프 분지",
         crop_prefix="1984gom",
     ),
+    # 동인도양 티모르 해구 DSDP Site 262 플라이스토세 규조(P38 · C 묶음).
+    # 스캔 권 — 캡션은 짝수 쪽, 도판은 다음 홀수 쪽. Plate 4~7 은 전자현미경
+    "1974_jouse_kazarina_dsdp27_timor": dict(
+        atlas_key="1974-jouse-timor",
+        title="Jousé, A.P. & Kazarina, G.H. (1974) 티모르 해구 DSDP Leg 27 Site 262 "
+              "플라이스토세 규조 "
+              "(Init. Rep. DSDP 27, ch.42 · doi:10.2973/dsdp.proc.27.142.1974)",
+        short="1974 Jousé 티모르 해구",
+        crop_prefix="1974jou",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
