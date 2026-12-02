@@ -222,6 +222,15 @@ PAPER_META = {
         short="1991 Fenner 남대서양",
         crop_prefix="1991fen",
     ),
+    # 남태평양 DSDP Leg 35 신생대 부유 규조 생층서(P38 여섯째 편). 캡션은 짝수 쪽,
+    # 도판은 홀수 쪽이다. 새 종이 많다(`sp. nov.`)
+    "1976_schrader_dsdp35_southern_pacific": dict(
+        atlas_key="1976-schrader-southpacific",
+        title="Schrader, H.-J. (1976) 남태평양 DSDP Leg 35 신생대 부유 규조 생층서 "
+              "(Init. Rep. DSDP 35, ch.36 · doi:10.2973/dsdp.proc.35.136.1976)",
+        short="1976 Schrader 남태평양",
+        crop_prefix="1976sch",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "

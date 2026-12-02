@@ -154,13 +154,15 @@ class AtlasImportTest(DiaRUGATestCase):
         # **ODP 남극반도 논문 하나가 더 왔다**(P38 · Iwai & Winter 2002 항목 179) — 스물.
         # **케르겔렌 논문 하나가 더 왔다**(P38 · Harwood & Maruyama 1992 항목 132) — 스물하나.
         # **또 하나**(P38 · Baldauf & Barron 1991 항목 35) — 스물둘.
-        # Gersonde 1990 분류편(P38 · 항목 10) — 스물셋. Fenner 1991(P38 · 항목 7) — 스물넷
-        self.assertEqual(Atlas.objects.count(), 24)
+        # Gersonde 1990 분류편(P38 · 항목 10) — 스물셋. Fenner 1991(P38 · 항목 7) — 스물넷.
+        # Schrader 1976(P38 · 항목 115) — 스물다섯
+        self.assertEqual(Atlas.objects.count(), 25)
         # 2,751 이었다가 **논문 캡션의 속명 약자를 펴면서 셋이 합쳐졌다**(211 ·
         # 2001 브랜스필드의 `C. fasciolata`·`T. antarctica`·`F. ritscheri` 가
         # 같은 논문의 온전한 이름과 한 항목이 됐다). P38 의 179 를 더해 2,927,
-        # 132 를 더해 3,059, 35 를 더해 3,094, 10 을 더해 3,104, 7 을 더해 3,111
-        self.assertEqual(total_e, 3111)
+        # 132 를 더해 3,059, 35 를 더해 3,094, 10 을 더해 3,104, 7 을 더해 3,111,
+        # 115 를 더해 3,226
+        self.assertEqual(total_e, 3226)
         # **속 자리에 약자가 남아 있으면 안 된다** (211). `C.` 가 속 필터에
         # 속처럼 뜨고 `binomial` 이 `C. centralis` 라 학명·산출·기준면을 하나도
         # 못 짚는다 — 14건이 그랬다. 파서가 못 편 것은 여기서 잡힌다

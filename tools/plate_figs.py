@@ -147,6 +147,11 @@ SOURCE = {
     "1991_fenner_odp114_pliocene_quaternary": {
         n: (n + 22, n + 22) for n in range(1, 4)
     },
+    # P38 여섯째 편. DSDP 35 ch.36 — 캡션은 짝수 쪽(Plate 1 이 pdf p.38), 도판은
+    # 다음 홀수 쪽이다
+    "1976_schrader_dsdp35_southern_pacific": {
+        n: (36 + 2 * n, 37 + 2 * n) for n in range(1, 16)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1602,6 +1607,28 @@ CAPTIONS = {
    **{k: "Chaetoceros sp. A" for k in (9, 10, 11)},
    **{k: "Corethron criophilum" for k in (12, 13, 14, 15)}},
  },
+ # 1976 Schrader (P38 여섯째 편 · DSDP 35 ch.36) — 캡션은 짝수 쪽, 도판은 다음 홀수 쪽.
+ # 텍스트 레이어를 배치 보존(`pdftotext -layout`)으로 긁고 저자명을 뗐다. OCR 오식
+ # 넷은 렌더해 읽고 고쳤다 — `ported`→`porteri` · `califomica`→`californica` ·
+ # `Cosciµodiscus`→`Coscinodiscus` · `Macrora Stella`→`stella`. Plate 13 의 4 는
+ # 원문이 `4a`·`4b` 로 나눠 적었다
+ "1976_schrader_dsdp35_southern_pacific": {
+  1: {1: "Synedra miocenica sp. nov.", 2: "Thalassiothrix primitiva sp. nov.", 3: "Thalassiothrix primitiva sp. nov.", 4: "Thalassiothrix primitiva sp. nov.", 5: "Thalassiothrix longissima", 6: "Thalassiothrix longissima", 7: "Thalassiothrix frauenfeldii", 8: "Thalassiothrix frauenfeldii", 9: "Thalassiothrix frauenfeldii", 10: "Thalassiothrix frauenfeldii", 11: "Synedra jouseana", 12: "Synedra jouseana", 13: "Synedra jouseana", 14: "Thalassionema hirosakiensis", 15: "Thalassionema hirosakiensis", 16: "Thalassionema hirosakiensis", 17: "Thalassiothrix longissima"},
+  2: {1: "Nitzschia efferans sp. nov.", 2: "Nitzschia claviceps sp. nov.", 3: "Nitzschia efferans sp. nov.", 4: "Nitzschia claviceps sp. nov.", 5: "Nitzschia efferans sp. nov.", 6: "Nitzschia efferans sp. nov.", 7: "Nitzschia efferans sp. nov.", 8: "Nitzschia sp. 14", 9: "Nitzschia maleinterpretaria sp. nov.", 10: "Nitzschia sp. 17", 11: "Nitzschia maleinterpretaria sp. nov.", 12: "Nitzschia maleinterpretaria sp. nov.", 13: "Nitzschia maleinterpretaria sp. nov.", 14: "Nitzschia maleinterpretaria sp. nov.", 15: "Nitzschia maleinterpretaria sp. nov.", 16: "Nitzschia maleinterpretaria sp. nov.", 17: "Nitzschia maleinterpretaria sp. nov.", 18: "Nitzschia maleinterpretaria sp. nov.", 19: "Nitzschia maleinterpretaria sp. nov.", 20: "Nitzschia pusilla sp. nov.", 21: "Nitzschia maleinterpretaria sp. nov.", 22: "Nitzschia evenescens sp. nov.", 23: "Nitzschia evenescens sp. nov.", 24: "Nitzschia maleinterpretaria sp. nov.", 25: "Nitzschia januaria sp. nov.", 26: "Nitzschia januaria sp. nov.", 27: "Nitzschia januaria sp. nov.", 28: "Nitzschia januaria sp. nov.", 29: "Nitzschia januaria sp. nov.", 30: "Nitzschia donahuensis sp. nov.", 31: "Nitzschia sicula var. rostrata", 32: "Nitzschia aff. porteri", 33: "Nitzschia porteri", 34: "Nitzschia porteri", 35: "Nitzschia porteri", 36: "Nitzschia sp. 14", 37: "Nitzschia sp. 16"},
+  3: {1: "Nitzschia grossepunctata sp. nov.", 2: "Nitzschia grossepunctata sp. nov.", 3: "Nitzschia grossepunctata sp. nov.", 4: "Nitzschia grossepunctata sp. nov.", 5: "Nitzschia interfrigidaria", 6: "Nitzschia interfrigidaria", 7: "Nitzschia denticuloides sp. nov.", 8: "Nitzschia denticuloides sp. nov.", 9: "Denticula antarctica", 10: "Nitzschia denticuloides sp. nov.", 11: "Denticula antarctica", 12: "Nitzschia denticuloides sp. nov.", 13: "Nitzschia sp. 17", 14: "Nitzschia sp. 17", 15: "Nitzschia sp. 17", 16: "Denticula aff. antarctica", 17: "Nitzschia sp. 17", 18: "Nitzschia denticuloides sp. nov.", 19: "Nitzschia denticuloides sp. nov.", 20: "Nitzschia denticuloides sp. nov.", 21: "Nitzschia denticuloides sp. nov.", 22: "Nitzschia denticuloides sp. nov.", 23: "Nitzschia denticuloides sp. nov.", 24: "Nitzschia denticuloides sp. nov."},
+  4: {1: "Denticula aff. antarctica", 2: "Denticula hustedtii", 3: "Denticula antarctica", 4: "Denticula hustedtii", 5: "Denticula hustedtii var. ovata var. nov.", 6: "Denticula hustedtii var. ovata var. nov.", 7: "Denticula lauta var. ovata var. nov.", 8: "Denticula hustedtii", 9: "Denticula hustedtii", 10: "Denticula lauta", 11: "Denticula lauta", 12: "Denticula hustedtii var. ovata var. nov.", 13: "Denticula lauta", 14: "Denticula hustedtii var. ovata var. nov.", 15: "Denticula hustedtii var. ovata var. nov.", 16: "Denticula punctata", 17: "Denticula hyalina", 18: "Denticula aff. kamtschatica", 19: "Denticula nicobarica", 20: "Denticula nicobarica", 21: "Denticula nicobarica", 22: "Denticula antarctica", 23: "Denticula antarctica", 24: "Denticula hyalina", 25: "Denticula antarctica", 26: "Denticula sp. 1", 27: "Denticula dimorpha", 28: "Denticula lauta", 29: "Denticula dimorpha", 30: "Denticula dimorpha", 31: "Denticula dimorpha", 32: "Denticula dimorpha"},
+  5: {1: "Rouxia antarctica", 2: "Rouxia antarctica", 3: "Rouxia antarctica", 4: "Rouxia antarctica", 5: "Rouxia antarctica", 6: "Rouxia antarctica", 7: "Rouxia antarctica", 8: "Rouxia antarctica", 9: "Rouxia isopolica sp. nov.", 10: "Navicula sp. 1", 11: "Rouxia sp. 2", 12: "Rouxia sp. 2", 13: "Rouxia naviculoides", 14: "Rouxia isopolica sp. nov.", 15: "Rouxia isopolica sp. nov.", 16: "Genus et species indet.", 17: "Cestodiscus sp. 1", 18: "Rouxia naviculoides", 19: "Raphidodiscus marylandicus", 20: "Rouxia isopolica sp. nov.", 21: "Rouxia californica", 22: "Bogorovia veniamini", 23: "Bogorovia veniamini"},
+  6: {1: "Thalassiosira spumellaroides sp. nov.", 2: "Thalassiosira spumellaroides sp. nov.", 3: "Thalassiosira spinosa var. aspinosa var. nov.", 4: "Coscinodiscus ruboides sp. nov.", 5: "Thalassiosira spinosa sp. nov.", 6: "Thalassiosira spinosa sp. nov.", 7: "Thalassiosira spinosa sp. nov.", 8: "Coscinodiscus ruboides sp. nov.", 9: "Coscinodiscus sp. 4"},
+  7: {1: "Coscinodiscus symbolophorus group 1", 2: "Coscinodiscus symbolophorus group 2", 3: "Coscinodiscus symbolophorus group 3"},
+  8: {1: "Asteromphalus sp. 2", 2: "Asterolampra sp. 2", 3: "Asteromphalus parvulus", 4: "Asteromphalus sp. 3", 5: "Asteromphalus aff. hyalinus", 6: "Asteromphalus parvulus", 7: "Asteromphalus hyalinus"},
+  9: {1: "Rhizosolenia hebetata f. hiemalis-spinosa", 2: "Rhizosolenia hebetata f. hiemalis-spinosa", 3: "Rhizosolenia hebetata f. hiemalis", 4: "Rhizosolenia styliformis", 5: "Rhizosolenia sp. 1", 6: "Rhizosolenia sp. 2", 7: "Rhizosolenia oligocaenica sp. nov.", 8: "Chaetoceros sp. bristle", 9: "Chaetoceros sp. bristle", 10: "Rhizosolenia alata", 11: "Rhizosolenia barboi", 12: "Rhizosolenia barboi", 13: "Rhizosolenia barboi", 14: "Rhizosolenia praebarboi"},
+  10: {1: "Coscinodiscus symbolophorus group 4", 2: "Cestodiscus robustus", 3: "Coscinodiscus aff. marginatus", 4: "Coscinodiscus symbolophorus group 5", 5: "Coscinodiscus symbolophorus group 6"},
+  11: {1: "Coscinodiscus deformans sp. nov.", 2: "Coscinodiscus deformans sp. nov.", 3: "Coscinodiscus nodulifer", 4: "Coscinodiscus endoi", 5: "Coscinodiscus tabularis", 6: "Actinocyclus aff. ingens", 7: "Actinocyclus aff. ingens", 8: "Coscinodiscus endoi", 9: "Coscinodiscus endoi", 10: "Coscinodiscus endoi", 11: "Coscinodiscus vetustissimus", 12: "Coscinodiscus endoi"},
+  12: {1: "Cestodiscus sp. 4", 2: "Coscinodiscus marginatus", 3: "Cestodiscus sp. 5", 4: "Cestodiscus sp. 6", 5: "Coscinodiscus vigilans", 6: "Cestodiscus sp. 1", 7: "Cestodiscus sp. 2", 8: "Thalassiosira nativa", 9: "Thalassiosira nativa", 10: "Thalassiosira nativa", 11: "Thalassiosira nativa", 12: "Thalassiosira sp. 8", 13: "Cosmiodiscus intersectus", 14: "Genus et species indet.", 15: "Cestodiscus sp. 3"},
+  13: {1: "Coscinodiscus aff. lineatus", 2: "Coscinodiscus aff. lineatus", 3: "Cestodiscus sp. 7", '4a': "Thalassiosira sp. 9", '4b': "Thalassiosira sp. 9", 5: "Cestodiscus pulchellus", 6: "Cestodiscus sp. 8", 7: 'Stephanopyxis "turris"', 8: "Actinocyclus ingens"},
+  14: {1: "Bruniopsis mirabilis", 2: "Hemidiscus karstenii", 3: "Coscinodiscus lewisianus", 4: "Xanthiopyxis oblonga", 5: "Goniothecium odontella", 6: "Goniothecium odontella", 7: "Eucampia balaustium", 8: "Hemiaulus sp. 5", 9: "Genus et species indet.", 10: "Pterotheca sp. 1", 11: "Macrora stella", 12: "Macrora stella", 13: "Rhaphoneis sp. 1", 14: "Genus et species indet.", 15: "Trinacria excavata"},
+  15: {1: "Rhizosolenia minima sp. nov.", 2: "Rhizosolenia minima sp. nov.", 3: "Rhizosolenia minima sp. nov.", 4: "Rouxia elongata sp. nov.", 5: "Rouxia elongata sp. nov.", 6: "Thalassiosira sp. 10", 7: "Thalassiosira sp. 10", 8: "Thalassiosira sp. 10", 9: "Thalassiosira convexa var. aspinosa", 10: "Thalassiosira convexa var. aspinosa", 11: "Thalassiosira sp. 9", 12: "Thalassiosira sp. 9", 13: "Nitzschia pseudokerguelensis sp. nov.", 14: "Nitzschia pseudokerguelensis sp. nov.", 15: "Nitzschia pseudokerguelensis sp. nov.", 16: "Raphidodiscus marylandicus", 17: "Hemidiscus karstenii", 18: "Hemidiscus karstenii", 19: "Nitzschia sp. 18", 20: "Nitzschia sp. 19", 21: "Nitzschia curta", 22: "Nitzschia denticuloides sp. nov.", 23: "Nitzschia curta", 24: "Nitzschia curta"},
+ },
  # 1991 Fenner (P38 다섯째 편) — 원문 그대로. Plate 1 의 `kolbei` 두 꼴(볼록·납작)은
  # 원문이 유형으로 적은 것이라 이름에 넣지 않는다. Plate 2·3 은 SEM
  "1991_fenner_odp114_pliocene_quaternary": {
@@ -2355,6 +2382,24 @@ ASSIGN = {
  ("1991_fenner_odp114_pliocene_quaternary", 23): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 24): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 25): [None],
+ # 1976 Schrader (P38) — DSDP 스캔. 쪽마다 앞의 상자 둘(셋)은 머리말 글자라 버린다.
+ # **한 번호가 두 장(초점·면을 달리한 짝)을 가리키는 자리가 많다** — 번호가 두 장
+ # 사이에 찍혀 있다. 따로 잡히면 `a`·`b` 를 단다(Plate 13 의 `4a`·`4b` 는 원문 표기)
+ ("1976_schrader_dsdp35_southern_pacific", 39): [None, None, 1, None, 2, 3, None, 5, 6, None, 9, 10, None, '1b', 11, 16, 15, 13],
+ ("1976_schrader_dsdp35_southern_pacific", 41): [None, None, '1a', '1b', '2a', 4, '2b', 3, 5, 6, 7, 19, 17, 18, 14, 15, 16, 9, 10, '11a', '11b', 12, 13, '8a', '8b', 20, 21, 22, 23, 24, '30a', '30b', '31a', '31b', None, '26a', '26b', 27, 28, None, '25a', '25b', 32, 33, 34, 35, '36a', '36b'],
+ ("1976_schrader_dsdp35_southern_pacific", 43): [None, None, 1, 2, 3, 4, 5, 6, 17, 13, 14, 15, 16, None, 11, 12, None, 8, 7, '18a', 20, 21, 22, None, 23, 24],
+ ("1976_schrader_dsdp35_southern_pacific", 45): [None, None, None, '2a', '2b', '3a', '3b', 4, 5, 6, 7, 15, 14, 16, 13, 9, 10, 11, 12, None, 20, 19, 21, 22, 32, '25a', 17, 18, 30, 31, None, 29, 23, '24b', 28, '25b', 26, 27],
+ ("1976_schrader_dsdp35_southern_pacific", 47): [None, None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 12, 13, 11, 22, 21, 23, 20, 18, None, 17, '16a', '16b', 19],
+ ("1976_schrader_dsdp35_southern_pacific", 49): [None, None, 1, 2, '5a', 3, '4a', '4b', '5b', 6, None, '8a', '9a', '7a', '7b', '8b', '9b'],
+ ("1976_schrader_dsdp35_southern_pacific", 51): [None, None, 1, 2, '3a', None, '3b'],
+ ("1976_schrader_dsdp35_southern_pacific", 53): [None, None, 1, 2, 4, 3, None, 6, 5, 7],
+ ("1976_schrader_dsdp35_southern_pacific", 55): [None, None, None, 1, 3, 4, 5, 6, 13, 12, 14, 11, 7, 8, None],
+ ("1976_schrader_dsdp35_southern_pacific", 57): [None, None, 1, None, 4, None, 5],
+ ("1976_schrader_dsdp35_southern_pacific", 59): [None, None, None, 10, 9, 8, None, 12, 11],
+ ("1976_schrader_dsdp35_southern_pacific", 61): [None, None, 1, 2, 4, 3, None, 6, 7, 5, '12a', '12b', 13, 8, None],
+ ("1976_schrader_dsdp35_southern_pacific", 63): [None, None, 1, 2, 3, '4a', '4b', 5, 8, 7, 6, None],
+ ("1976_schrader_dsdp35_southern_pacific", 65): [None, None, 1, 2, 3, None, None, 5, '7a', '7b', '8b', 9, 13, None, 12, 14, 11],
+ ("1976_schrader_dsdp35_southern_pacific", 67): [None, 1, 2, 3, 6, 7, 8, 11, 9, 10, 13, None, 12, None, None, 14, 15, 19, 20, None, 24, 22, 23, '21a', '21b', 16, 17, 18],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2441,6 +2486,21 @@ MANUAL_BOXES.update({
     ("1991_fenner_odp114_pliocene_quaternary", 25): {1: (70, 20, 715, 560), 2: (775, 20, 1430, 570),
                 3: (70, 600, 525, 1410), 4: (630, 565, 820, 1410),
                 5: (830, 680, 1430, 1350)},
+})
+
+# 1976 Schrader — 이웃 그림끼리 붙어 한 상자가 된 자리와, 끝이 옅어 상자가
+# 잘린 자리. 프로브(축소해 보인 것)를 읽어 원래 좌표로 옮겼다
+MANUAL_BOXES.update({
+    ("1976_schrader_dsdp35_southern_pacific", 39): {'1a': (238, 147, 334, 636), 4: (584, 155, 702, 1078), 17: (706, 160, 807, 1311), 12: (796, 1045, 885, 1919), 7: (1006, 160, 1115, 1371), 8: (1106, 160, 1230, 1073), 14: (1023, 1311, 1134, 1919)},
+    ("1976_schrader_dsdp35_southern_pacific", 41): {29: (1344, 1316, 1415, 1558), 37: (1316, 1580, 1415, 1964)},
+    ("1976_schrader_dsdp35_southern_pacific", 43): {9: (408, 688, 507, 1085), '18b': (317, 1079, 487, 1930), 10: (529, 644, 674, 1063), 19: (509, 1074, 661, 1919)},
+    ("1976_schrader_dsdp35_southern_pacific", 45): {1: (155, 180, 271, 1012), '8a': (155, 1023, 271, 1543), '8b': (280, 1026, 393, 1537), '24a': (280, 1537, 376, 1924)},
+    ("1976_schrader_dsdp35_southern_pacific", 55): {2: (456, 187, 687, 1049), 9: (467, 1060, 577, 1912), 10: (569, 1162, 643, 1615)},
+    ("1976_schrader_dsdp35_southern_pacific", 57): {2: (156, 900, 897, 1442), 3: (902, 986, 1448, 1415)},
+    ("1976_schrader_dsdp35_southern_pacific", 59): {1: (152, 182, 629, 674), 2: (627, 188, 1043, 607), 3: (1038, 182, 1435, 607), 4: (152, 679, 569, 1104), 5: (569, 618, 966, 1021), 6: (999, 618, 1182, 817), 7: (1215, 624, 1380, 801)},
+    ("1976_schrader_dsdp35_southern_pacific", 61): {9: (574, 1368, 684, 1484), 10: (706, 1368, 819, 1484), 11: (841, 1368, 954, 1484), 14: (466, 1506, 899, 1942), 15: (899, 1418, 1423, 1942)},
+    ("1976_schrader_dsdp35_southern_pacific", 65): {4: (153, 640, 410, 1212), '8a': (153, 1195, 304, 1710), 6: (761, 684, 1046, 1262), 10: (811, 1286, 1168, 1514), 15: (813, 1289, 1428, 1970)},
+    ("1976_schrader_dsdp35_southern_pacific", 67): {4: (154, 599, 220, 1572), 5: (234, 594, 343, 1574)},
 })
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.

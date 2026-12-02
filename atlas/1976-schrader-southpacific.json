@@ -1,0 +1,4443 @@
+{
+ "atlas": {
+  "key": "1976-schrader-southpacific",
+  "title": "Schrader, H.-J. (1976) 남태평양 DSDP Leg 35 신생대 부유 규조 생층서 (Init. Rep. DSDP 35, ch.36 · doi:10.2973/dsdp.proc.35.136.1976)",
+  "short": "1976 Schrader 남태평양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "cca1247639411d47d6196da76596c08ed2928701821ac867dee1b8b1e8de52d7",
+  "note": "도판 15장 · 그림 246개 · 종 항목 115개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Synedra miocenica sp. nov.",
+   "genus": "Synedra",
+   "binomial": "Synedra miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Thalassiothrix primitiva sp. nov.",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix primitiva",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassiothrix longissima",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix longissima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Thalassiothrix frauenfeldii",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix frauenfeldii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Synedra jouseana",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Thalassionema hirosakiensis",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema hirosakiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig14.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig15.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl1_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Nitzschia efferans sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia efferans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig1a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Nitzschia claviceps sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia claviceps",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig2a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Nitzschia sp. 14",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig8a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "36",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig36a.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Nitzschia maleinterpretaria sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia maleinterpretaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig11a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig18.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig19.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig21.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Nitzschia sp. 17",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig13.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig15.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Nitzschia pusilla sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pusilla",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Nitzschia evenescens sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia evenescens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig22.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Nitzschia januaria sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia januaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig25a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig26a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig27.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig28.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig29.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Nitzschia donahuensis sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia donahuensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig30a.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Nitzschia sicula var. rostrata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia sicula",
+   "rank": "infraspecies",
+   "infra": "var. rostrata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig31a.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Nitzschia aff. porteri",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig32.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Nitzschia porteri",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia porteri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "33",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig33.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "34",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig34.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "35",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig35.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Nitzschia sp. 16",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "37",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl2_fig37.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Nitzschia grossepunctata sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia grossepunctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Nitzschia interfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Nitzschia denticuloides sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia denticuloides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig18a.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig19.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig20.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig21.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig22.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig23.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig24.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Denticula antarctica",
+   "genus": "Denticula",
+   "binomial": "Denticula antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig09.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig3a.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig22.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig23.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig25a.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Denticula aff. antarctica",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl3_fig16.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig2a.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig8a.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Denticula hustedtii var. ovata var. nov.",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "infraspecies",
+   "infra": "var. ovata var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig12.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Denticula lauta var. ovata var. nov.",
+   "genus": "Denticula",
+   "binomial": "Denticula lauta",
+   "rank": "infraspecies",
+   "infra": "var. ovata var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Denticula lauta",
+   "genus": "Denticula",
+   "binomial": "Denticula lauta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig13.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Denticula punctata",
+   "genus": "Denticula",
+   "binomial": "Denticula punctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Denticula hyalina",
+   "genus": "Denticula",
+   "binomial": "Denticula hyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig24a.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Denticula aff. kamtschatica",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Denticula nicobarica",
+   "genus": "Denticula",
+   "binomial": "Denticula nicobarica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig19.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig20.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Denticula sp. 1",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Denticula dimorpha",
+   "genus": "Denticula",
+   "binomial": "Denticula dimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig27.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig29.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig30.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig31.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl4_fig32.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Rouxia antarctica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Rouxia isopolica sp. nov.",
+   "genus": "Rouxia",
+   "binomial": "Rouxia isopolica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig14.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Navicula sp. 1",
+   "genus": "Navicula",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Rouxia sp. 2",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig11.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Rouxia naviculoides",
+   "genus": "Rouxia",
+   "binomial": "Rouxia naviculoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Genus et species indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig16a.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Cestodiscus sp. 1",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig17.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Raphidodiscus marylandicus",
+   "genus": "Raphidodiscus",
+   "binomial": "Raphidodiscus marylandicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig19.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Rouxia californica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Bogorovia veniamini",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia veniamini",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig22.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl5_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Thalassiosira spumellaroides sp. nov.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira spumellaroides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Thalassiosira spinosa var. aspinosa var. nov.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira spinosa",
+   "rank": "infraspecies",
+   "infra": "var. aspinosa var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Coscinodiscus ruboides sp. nov.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus ruboides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig4a.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig8a.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Thalassiosira spinosa sp. nov.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira spinosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig5a.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig7a.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Coscinodiscus sp. 4",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl6_fig9a.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 1",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl7_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 2",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 3",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl7_fig3a.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Asteromphalus sp. 2",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Asterolampra sp. 2",
+   "genus": "Asterolampra",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Asteromphalus parvulus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus parvulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Asteromphalus sp. 3",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Asteromphalus aff. hyalinus",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Asteromphalus hyalinus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus hyalinus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata f. hiemalis-spinosa",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "infraspecies",
+   "infra": "f. hiemalis-spinosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata f. hiemalis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "infraspecies",
+   "infra": "f. hiemalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Rhizosolenia styliformis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia styliformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Rhizosolenia sp. 1",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Rhizosolenia sp. 2",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Rhizosolenia oligocaenica sp. nov.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia oligocaenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Chaetoceros sp. bristle",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Rhizosolenia alata",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia alata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Rhizosolenia barboi",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia barboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Rhizosolenia praebarboi",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia praebarboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl9_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 4",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Cestodiscus robustus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl10_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Coscinodiscus aff. marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl10_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 5",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus group 6",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl10_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Coscinodiscus deformans sp. nov.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus deformans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Coscinodiscus tabularis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tabularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Actinocyclus aff. ingens",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Coscinodiscus vetustissimus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vetustissimus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl11_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Cestodiscus sp. 4",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Cestodiscus sp. 5",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Cestodiscus sp. 6",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Coscinodiscus vigilans",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vigilans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Cestodiscus sp. 2",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Thalassiosira nativa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nativa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Thalassiosira sp. 8",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig12a.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Cosmiodiscus intersectus",
+   "genus": "Cosmiodiscus",
+   "binomial": "Cosmiodiscus intersectus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Cestodiscus sp. 3",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl12_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Coscinodiscus aff. lineatus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Cestodiscus sp. 7",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Thalassiosira sp. 9",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4a",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig4a.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4b",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig4b.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig11.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus pulchellus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Cestodiscus sp. 8",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Stephanopyxis \"turris\"",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl13_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Bruniopsis mirabilis",
+   "genus": "Bruniopsis",
+   "binomial": "Bruniopsis mirabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Hemidiscus karstenii",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus karstenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig17.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Xanthiopyxis oblonga",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis oblonga",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Goniothecium odontella",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium odontella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig05.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Eucampia balaustium",
+   "genus": "Eucampia",
+   "binomial": "Eucampia balaustium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig7a.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Hemiaulus sp. 5",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig8a.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Pterotheca sp. 1",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Macrora stella",
+   "genus": "Macrora",
+   "binomial": "Macrora stella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig11.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Rhaphoneis sp. 1",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl14_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Rhizosolenia minima sp. nov.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia minima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Rouxia elongata sp. nov.",
+   "genus": "Rouxia",
+   "binomial": "Rouxia elongata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Thalassiosira sp. 10",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig06.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Thalassiosira convexa var. aspinosa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "infraspecies",
+   "infra": "var. aspinosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig09.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Nitzschia pseudokerguelensis sp. nov.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pseudokerguelensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig13.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig14.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Nitzschia sp. 18",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Nitzschia sp. 19",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Nitzschia curta",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia curta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig21a.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig23.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1976-schrader-southpacific/crops/pl15_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  }
+ ]
+}

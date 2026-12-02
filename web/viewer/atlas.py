@@ -88,6 +88,7 @@ AREA_OF = {
     "1991-baldauf-kerguelen": "antarctic",  # ODP Leg 119 케르겔렌·프리즈만 (P38)
     "1990-gersonde-taxonomy": "antarctic",  # ODP Leg 113 웨델해 분류편 (P38)
     "1991-fenner-atlantic": "antarctic",    # ODP Leg 114 남극해 대서양 쪽 (P38)
+    "1976-schrader-southpacific": "antarctic",  # DSDP Leg 35 남태평양 벨링스하우젠해 (P38)
     "2017-yun-ulleung": "korea",
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다

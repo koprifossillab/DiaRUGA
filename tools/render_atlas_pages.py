@@ -112,6 +112,7 @@ LEFT_PARITY = {
     "1991-baldauf-kerguelen": "odd",        # P38 · 스캔 낱장
     "1990-gersonde-taxonomy": "odd",        # P38 · 스캔 낱장
     "1991-fenner-atlantic": "odd",          # P38 · 스캔 낱장
+    "1976-schrader-southpacific": "odd",    # P38 · 스캔 낱장
 }
 
 SOURCES = [
@@ -179,6 +180,8 @@ SOURCES = [
      PAPERS_NAS, "1990_gersonde_odp113_taxonomy.pdf"),
     ("1991-fenner-atlantic", "1991 Fenner 남대서양", "main", "본문",
      PAPERS_NAS, "1991_fenner_odp114_pliocene_quaternary.pdf"),
+    ("1976-schrader-southpacific", "1976 Schrader 남태평양", "main", "본문",
+     PAPERS_NAS, "1976_schrader_dsdp35_southern_pacific.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
