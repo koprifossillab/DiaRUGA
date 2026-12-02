@@ -6590,3 +6590,28 @@ MANUAL_BOXES.update({
 })
 # 타일이 맞붙어 기본 여백(40)이면 이웃 타일이 들어온다
 PARAMS.update({(_SF03, pg): dict(pad=2) for pg in (23, 24)})
+
+
+# ─── 1996 Stabell & Koç (P38 · ODP 151 ch.29 · 아이슬란드 고원 Site 907) ───
+# 스캔 권. 도판 넷이 전부 *Chaetoceros* 휴면포자를 저자들의 비공식 무리(A1·A2·B~F)로
+# 가른 것이다(Plate 1 은 광학 · 2~4 는 SEM). 종을 정하지 않았으니 `Chaetoceros sp.` 에
+# 무리를 괄호로 달아 무리마다 항목이 하나씩 생기게 한다. 캡션은 도판 아래 같은 쪽.
+# Plate 3 의 "Group A2 or E"·"Group F or E" 는 저자의 망설임이라 그대로 적었다
+_SK96 = "1996_stabell_koc_odp151_iceland_plateau"
+_RS = "Chaetoceros sp. (resting spore Group {})"
+SOURCE[_SK96] = {1: (7, 7), 2: (8, 8), 3: (9, 9), 4: (10, 10)}
+CAPTIONS[_SK96] = {
+    1: {1: _RS.format("A1"), 2: _RS.format("A2"), 3: _RS.format("A2"), 4: _RS.format("B"),
+        5: _RS.format("C · Chaetoceros/Pterotheca type"), 6: _RS.format("D · C. cinctus type"),
+        7: _RS.format("E"), 8: _RS.format("E"), 9: _RS.format("F")},
+    2: {k: _RS.format("A1") for k in range(1, 6)},
+    3: {1: _RS.format("A2"), 2: _RS.format("A2 or E"), 3: _RS.format("A2 or E"),
+        4: _RS.format("F or E")},
+    4: {1: _RS.format("B"), 2: _RS.format("B"), 3: _RS.format("F"), 4: _RS.format("F")},
+}
+ASSIGN.update({
+    (_SK96, 7): [None, None, 1, None, 7, 8, 2, 3, 6, 5, 4, 9] + [None] * 11,
+    (_SK96, 8): [1, 2, 3, 5, 4, None],
+    (_SK96, 9): [None, 1, 2, 3, 4, None],
+    (_SK96, 10): [1, 2, 3, 4, None, None],
+})
