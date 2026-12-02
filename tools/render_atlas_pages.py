@@ -132,6 +132,7 @@ LEFT_PARITY = {
     "2002-olschesky-nwpacific": "odd",      # P38 · 디지털 낱장
     "2003-maruyama-sanriku": "odd",         # P38 · 디지털 낱장
     "1995-gladenkov-detroit": "odd",        # P38 · 스캔 낱장
+    "1973-bukry-panama": "odd",             # P38 · 스캔 낱장
     "1976-fenner-plankton": "odd",          # P38 · 스캔 낱장
     "1976-hajos-tasman": "odd",             # P38 · 스캔 낱장
     "1975-hajos-cretaceous": "odd",         # P38 · 스캔 낱장
@@ -251,6 +252,8 @@ SOURCES = [
      PAPERS_NAS, "2003_maruyama_shiono_odp186_sanriku.pdf"),
     ("1995-gladenkov-detroit", "1995 Gladenkov 디트로이트", "main", "본문",
      PAPERS_NAS, "1995_gladenkov_barron_odp145_detroit.pdf"),
+    ("1973-bukry-panama", "1973 Bukry 파나마 분지", "main", "본문",
+     PAPERS_NAS, "1973_bukry_foster_dsdp16_panama_basin.pdf"),
     ("1976-fenner-plankton", "1976 Fenner 남태평양 플랑크톤", "main", "본문",
      PAPERS_NAS, "1976_fenner_dsdp35_plankton_southpacific.pdf"),
     ("1976-hajos-tasman", "1976 Hajós 태즈먼", "main", "본문",
