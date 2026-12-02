@@ -413,6 +413,13 @@ PAPER_META = {
         short="1981 Barron 동북태평양",
         crop_prefix="1981bar",
     ),
+    # 북서태평양 중위도 DSDP Leg 86(Site 577~581) 신제3기 규조(P38 B 묶음). 새 이름 없이 마이오세~제4기 지표종을 모은 도판이다
+    "1985_koizumi_tanimura_dsdp86_western_north_pacific": dict(
+        atlas_key="1985-koizumi-westpacific",
+        title="Koizumi, I. & Tanimura, Y. (1985) 북서태평양 중위도 DSDP Leg 86 신제3기 규조 생층서 (Init. Rep. DSDP 86, ch.9 · doi:10.2973/dsdp.proc.86.109.1985)",
+        short="1985 Koizumi 북서태평양",
+        crop_prefix="1985koi",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
