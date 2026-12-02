@@ -6849,3 +6849,63 @@ MANUAL_BOXES.update({
     (_F91, 18): {1: (106, 36, 784, 527), 4: (106, 530, 338, 1429),
                  5: (380, 1095, 705, 1400)},
 })
+
+# P38 C 묶음. ODP 115 ch.24 (Fenner & Mikkelsen 1990 · 서인도양 에오세·올리고세) —
+# 스캔 권. 캡션이 도판 아래 같은 쪽(Plate 1~5 = pdf p.27~31).
+# OCR 이 괄호 친 의문부 `(?)` 를 `(1)`·`(>)`·`(l)`·`(p.)`·`tf)`·`l` 로 깼다 — 렌더해 보니
+# 모두 `(?)` 다. 원문 자리 그대로 이름에 붙였다(`Coscinodiscus? sp.` · `Synedra clavata?`).
+# `Liostephania` 는 휴면 단계 이름이라 309 처럼 적었다 — 종을 적은 것(Pl.2 fig2)은 그 종에,
+# 아닌 것은 `Genus and species indet. (Liostephania stage)` 로.
+# 뺀 것: Pl.4 fig2·3(식물 규산체 phytolith) · Pl.5 fig6·7(균류 포자로 보는 것) — 규조가 아니다.
+# Pl.4 fig4 는 원문이 `Genus et species indet. (Diatom?, Mallomonas scale?)` 라 규조인지
+# 스스로 의심한다 — 원문이 규조 도판에 실었으므로 넣었다. 꼴 설명 `lateral view`·
+# `Chain of` 는 뗐다
+_FM90 = "1990_fenner_mikkelsen_odp115_western_indian"
+SOURCE[_FM90] = {n: (26 + n, 26 + n) for n in range(1, 6)}
+CAPTIONS[_FM90] = {
+    1: {1: "Coscinodiscus? sp.", 2: "Cestodiscus sp.", 3: "Cestodiscus gemmifer",
+        4: "Thalassiosira bukryi", 5: "Skeletonema barbadense",
+        6: "Thalassiosira sp.", 7: "Thalassiosira? sp.",
+        8: "Melosira architecturalis", 9: "Synedra clavata?",
+        10: "Paralia sulcata var.", 11: "Porodiscus elegans"},
+    2: {1: "Cocconeis sp.",
+        2: "Asterolampra vulgaris? (Liostephania stage)",
+        3: "Genus and species indet. (Liostephania stage)",
+        4: "Genus and species indet. (Liostephania stage)",
+        5: "Genus et species indet.", 6: "Dextradonator eximius",
+        7: "Genus et species indet.", 8: "Hemiaulus taurus",
+        9: "Hemiaulus sp.", 10: "Hemiaulus subacutus var.",
+        11: "Hemiaulus robustus", 12: "Dextradonator eximius"},
+    3: {1: "Genus et species indet.", 2: "Triceratium aff. americanum",
+        3: "Entogonia sp.", 4: "Thalassiosira sp.",
+        5: "Triceratium westianum", 6: "Triceratium westianum",
+        7: "Triceratium aff. brachiatum", 8: "Craspedodiscus umbonatus",
+        9: "Isthmia sp."},
+    4: {1: "Macrora stella",
+        4: "Genus et species indet. (Diatom?, Mallomonas scale?)",
+        5: "Hemiaulus altar", 6: "Hemiaulus claviger",
+        7: "Rutilariopsis? sp.", 8: "Hemiaulus altar var.",
+        9: "Hemiaulus sp.", 10: "Hemiaulus sp.", 11: "Navicula? sp.",
+        12: "Hemiaulus longicornis", 13: "Hemiaulus longicornis"},
+    5: {1: "Kozloviella meniscosa sp. nov.", 2: "Kozloviella meniscosa sp. nov.",
+        3: "Chaetoceros asymmetricus sp. nov.", 4: "Chaetoceros asymmetricus sp. nov.",
+        5: "Chaetoceros sp. 2",
+        8: "Hemiaulus gracilis sp. nov.", 9: "Hemiaulus gracilis sp. nov.",
+        10: "Dicladiopsis? sp."},
+}
+PARAMS.update({(_FM90, pg): dict(thr=200, grow=3, min_area=3000, min_side=40,
+                                 margin="0.03,0.08,0.03,0.25", drop_nested=False)
+               for pg in range(27, 32)})
+# 판이 빽빽하게 맞붙어 있다 — 상자끼리 겹치는 자리는 이웃이 같이 들어온다(못 피한다).
+# 짚을 때는 번호 라벨 자리로 갈랐다(바닥 줄 번호는 아래 여백에 있다)
+ASSIGN.update({
+    # 3 · 7 은 두 장(서로 다른 초점)이 맞붙어 한 상자다
+    (_FM90, 27): [1, 2, 3, 4, 5, 8, 9, 6, 7, 10, 11],
+    # 8 은 9 의 U 자 안에 있다 — 9 의 크롭에 8 이 같이 든다
+    (_FM90, 28): [1, 2, 3, 4, 12, 6, 7, 5, 9, 11, 8, 10],
+    (_FM90, 29): [1, 2, 3, 9, 4, 5, 7, 8, 6],
+    # 2·3 은 식물 규산체라 뺐다. 12 번 상자는 9 의 한쪽 뿔 조각이다
+    (_FM90, 30): [1, 5, None, 6, 4, 13, None, 12, 7, 10, 8, None, 9, 11],
+    # 6·7 은 균류 포자로 본 것이라 뺐다
+    (_FM90, 31): [1, 2, 3, 4, 5, None, None, 9, 8, 10],
+})
