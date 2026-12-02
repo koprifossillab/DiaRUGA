@@ -98,6 +98,7 @@ AREA_OF = {
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
+    "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)
     "2017-yun-ulleung": "korea",
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다

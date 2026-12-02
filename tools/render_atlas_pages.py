@@ -122,6 +122,7 @@ LEFT_PARITY = {
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
     "1976-fenner-plankton": "odd",          # P38 · 스캔 낱장
     "1976-hajos-tasman": "odd",             # P38 · 스캔 낱장
+    "1975-hajos-cretaceous": "odd",         # P38 · 스캔 낱장
 }
 
 SOURCES = [
@@ -209,6 +210,8 @@ SOURCES = [
      PAPERS_NAS, "1976_fenner_dsdp35_plankton_southpacific.pdf"),
     ("1976-hajos-tasman", "1976 Hajós 태즈먼", "main", "본문",
      PAPERS_NAS, "1976_hajos_dsdp35_tasman_eocene.pdf"),
+    ("1975-hajos-cretaceous", "1975 Hajós 백악기", "main", "본문",
+     PAPERS_NAS, "1975_hajos_dsdp29_cretaceous.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
