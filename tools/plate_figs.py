@@ -161,6 +161,11 @@ SOURCE = {
     "1983_ciesielski_dsdp71_subantarctic": {
         n: (n + 24, n + 24) for n in range(1, 8)
     },
+    # P38 아홉째 편. DSDP 28 ch.12 — 274 처럼 캡션은 짝수 쪽(Plate 1 이 pdf p.26),
+    # 도판은 다음 홀수 쪽이다
+    "1975_mccollum_dsdp28_southern_ocean": {
+        n: (24 + 2 * n, 25 + 2 * n) for n in range(1, 17)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1640,6 +1645,29 @@ CAPTIONS = {
  },
  # 1991 Fenner (P38 다섯째 편) — 원문 그대로. Plate 1 의 `kolbei` 두 꼴(볼록·납작)은
  # 원문이 유형으로 적은 것이라 이름에 넣지 않는다. Plate 2·3 은 SEM
+ # 1975 McCollum (P38 아홉째 편 · DSDP 28 ch.12) — 캡션 쪽을 렌더해 읽었다(텍스트 레이어가
+ # Plate 11·12·14·15·16 의 첫 그림 번호를 놓친다). 이름은 원문 철자 그대로다 —
+ # `Asteromlampra`·`Actinopthycus`·`vetutissimus`·`polymorphorus`·`Pyrogodiscus`·
+ # `Sticodiscus`·`antarctia`·`inermes` 는 인쇄가 그렇다. 변종 약자 `v.` 만 `var.` 로
+ # 폈다(파서의 INFRA 가 `v.` 를 모른다 — Plate 6 의 1~3 · Plate 11 의 1~3)
+ "1975_mccollum_dsdp28_southern_ocean": {
+  1: {1: 'Actinocyclus diviscus', 2: 'Actinocyclus diviscus', 3: 'Actinopthycus undulatus', 4: 'Actinopthycus undulatus', 5: 'Actinopthycus undulatus', 6: 'Actinopthycus undulatus'},
+  2: {1: 'Asteromlampra affinis', 2: 'Asteromlampra affinis', 3: 'Asteromlampra vulgaris', 4: 'Asteromlampra vulgaris', 5: 'Aulacodiscus brownii', 6: 'Aulacodiscus brownii'},
+  3: {1: 'Cestodiscus sp.', 2: 'Cestodiscus sp.', 3: 'Biddulphia angulata?', 4: 'Biddulphia angulata?', 5: 'Biddulphia angulata?'},
+  4: {1: 'Coscinodiscus apiculatus', 2: 'Coscinodiscus apiculatus', 3: 'Coscinodiscus flexosus', 4: 'Coscinodiscus flexosus', 5: 'Coscinodiscus endoi', 6: 'Coscinodiscus endoi', 7: 'Coscinodiscus kolbei', 8: 'Coscinodiscus kolbei', 9: 'Coscinodiscus kolbei'},
+  5: {1: 'Coscinodiscus lentiginosus', 2: 'Coscinodiscus lewisianus', 3: 'Coscinodiscus lewisianus', 4: 'Coscinodiscus lewisianus', 5: 'Coscinodiscus praelineatus', 6: 'Coscinodiscus obovatus', 7: 'Coscinodiscus nodulifer', 8: 'Coscinodiscus nodulifer'},
+  6: {1: 'Coscinodiscus stellaris var. symbolophorus', 2: 'Coscinodiscus stellaris var. symbolophorus', 3: 'Coscinodiscus stellaris var. symbolophorus', 4: 'Coscinodiscus vetutissimus', 5: 'Coscinodiscus vetutissimus', 6: 'Coscinodiscus vetutissimus', 7: 'Coscinodiscus vetutissimus'},
+  7: {1: 'Coscinodiscus sp. 3', 2: 'Coscinodiscus sp. 3', 3: 'Coscinodiscus sp. 3', 4: 'Coscinodiscus sp. 3'},
+  8: {1: 'Coscinodiscus sp. 2', 2: 'Coscinodiscus sp. 2', 3: 'Coscinodiscus sp. 1', 4: 'Cosmiodiscus intersectus', 5: 'Cosmiodiscus insignis', 6: 'Denticula antarctica', 7: 'Denticula antarctica', 8: 'Denticula antarctica', 9: 'Denticula antarctica', 10: 'Denticula antarctica'},
+  9: {1: 'Hemiaulus polymorphorus', 2: 'Hemiaulus sp.', 3: 'Hemidiscus karstenii', 4: 'Hemidiscus karstenii', 5: 'Liradiscus sp.', 6: 'Liradiscus sp.', 7: 'Nitzschia interfrigidaria', 8: 'Nitzschia interfrigidaria', 9: 'Nitzschia interfrigidaria'},
+  10: {1: 'Nitzschia praeinterfrigidaria', 2: 'Pseudopyxilla americana', 3: 'Pseudopyxilla americana', 4: 'Pterotheca carinifera', 5: 'Pyrogodiscus sp.', 6: 'Pyrogodiscus sp.', 7: 'Pyrogodiscus sp.', 8: 'Pterotheca sp. 1', 9: 'Pterotheca sp. 1', 10: 'Pterotheca sp. 2', 11: 'Pseudopyxilla americana'},
+  11: {1: 'Pyxilla johnsoniana var. corniculum', 2: 'Pyxilla johnsoniana var. corniculum', 3: 'Pyxilla johnsoniana var. corniculum', 4: 'Pyxilla prolungata', 5: 'Pyxilla prolungata', 6: 'Pyxilla prolungata', 7: 'Pyxilla reticulata', 8: 'Rhaphidodiscus marylandicus', 9: 'Rhaphoneis sp.', 10: 'Rhaphoneis sp.', 11: 'Rouxia diploneides', 12: 'Rouxia diploneides', 13: 'Rhizosolenia barboi', 14: 'Rouxia naviculoides', 15: 'Rouxia naviculoides'},
+  12: {1: 'Rouxia peragalli', 2: 'Rouxia peragalli', 3: 'Rouxia antarctia', 4: 'Stephanopyxis turris', 5: 'Stephanopyxis inermes', 6: 'Stephanogonia hanzawae', 7: 'Stephanopyxis appendiculata', 8: 'Stephanopyxis antiqua', 9: 'Stephanopyxis grunowii', 10: 'Stephanopyxis grunowii', 11: 'Stephanopyxis barbadiensis', 12: 'Stephanopyxis barbadiensis', 13: 'Stephanopyxis barbadiensis', 14: 'Stephanopyxis barbadiensis'},
+  13: {1: 'Sticodiscus hardmanianus', 2: 'Sticodiscus hardmanianus', 3: 'Sticodiscus hardmanianus', 4: 'Sticodiscus hardmanianus', 5: 'Synedra jouseana', 6: 'Thalassionema elegans'},
+  14: {1: 'Thalassiosira antarctica?', 2: 'Thalassiosira antarctica?', 3: 'Thalassiosira gracilis', 4: 'Triceratium sp.', 5: 'Triceratium sp.', 6: 'Triceratium coscinoides', 7: 'Triceratium coscinoides', 8: 'Triceratium inelegans?', 9: 'Triceratium inelegans?', 10: 'Triceratium pulvinar'},
+  15: {1: 'Trinacria excavata', 2: 'Trinacria excavata', 3: 'Trinacria pileolus', 4: 'Xanthiopyxis acrolophra', 5: 'Xanthiopyxis acrolophra', 6: 'Xanthiopyxis globosa', 7: 'Xanthiopyxis globosa', 8: 'Xanthiopyxis globosa', 9: 'Xanthiopyxis globosa'},
+  16: {1: 'Coscinodiscus bullatus', 2: 'Coscinodiscus marginatus', 3: 'Coscinodiscus marginatus', 4: 'Nitzschia reinholdii', 5: 'Nitzschia reinholdii', 6: 'Pterotheca carinifera', 7: 'Pterotheca carinifera', 8: 'Eucampia balaustium', 9: 'Eucampia balaustium', 10: 'Coscinodiscus elliptipora'},
+ },
  # 2003 Bohaty 외 (P38 여덟째 편 · 183 ch.9) — 텍스트 레이어(디지털)를 저자명 빼고 옮겼다.
  # Plate P1 의 6 은 원문이 "Thalassiosira sp. cf. T. eccentrica" 다 — 약자를 펴서
  # `cf.` 만 남겼다. Plate P2 의 13 은 원문이 "“early” form" 을 덧붙였다(이름에 안 넣었다)
@@ -2444,6 +2472,24 @@ ASSIGN = {
  ("1976_schrader_dsdp35_southern_pacific", 63): [None, None, 1, 2, 3, '4a', '4b', 5, 8, 7, 6, None],
  ("1976_schrader_dsdp35_southern_pacific", 65): [None, None, 1, 2, 3, None, None, 5, '7a', '7b', '8b', 9, 13, None, 12, 14, 11],
  ("1976_schrader_dsdp35_southern_pacific", 67): [None, 1, 2, 3, 6, 7, 8, 11, 9, 10, 13, None, 12, None, None, 14, 15, 19, 20, None, 24, 22, 23, '21a', '21b', 16, 17, 18],
+ # 1975 McCollum (P38) — DSDP 스캔. 쪽마다 첫 상자는 머리말 `STRATIGRAPHY` 글자라 버린다
+ # (`PLATE N` 은 안 잡힌다). 번호는 그림 오른쪽 아래·옆에 있다
+ ("1975_mccollum_dsdp28_southern_ocean", 27): [None, 2, 1, 3, 4, 5, 6],
+ ("1975_mccollum_dsdp28_southern_ocean", 29): [None, 1, 2, 4, 3, 5, 6],
+ ("1975_mccollum_dsdp28_southern_ocean", 31): [None, 3, 1, 4, 2, 5],
+ ("1975_mccollum_dsdp28_southern_ocean", 33): [None, 1, 2, 7, 3, 4, 8, 5, 6, 9],
+ ("1975_mccollum_dsdp28_southern_ocean", 35): [None, 1, 2, 3, 4, 7, 5, 8, 6],
+ ("1975_mccollum_dsdp28_southern_ocean", 37): [None, 1, 2, 5, 3, 6, 4, 7],
+ ("1975_mccollum_dsdp28_southern_ocean", 39): [None, 1, 2, 3, 4],
+ ("1975_mccollum_dsdp28_southern_ocean", 41): [None, 2, 3, 1, 5, 4, 6, None, 8, None, 9, 10],
+ ("1975_mccollum_dsdp28_southern_ocean", 43): [None, 1, 2, 9, 3, 4, 8, 6, 5, 7],
+ ("1975_mccollum_dsdp28_southern_ocean", 45): [None, 1, 3, None, 4, 5, 9, 10, 8, 6, 11, 7],
+ ("1975_mccollum_dsdp28_southern_ocean", 47): [None, 1, 2, 4, 5, 6, 3, 8, 7, 9, 13, 10, 11, 12, 14, 15],
+ ("1975_mccollum_dsdp28_southern_ocean", 49): [None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, None, None, None, None, None, None],
+ ("1975_mccollum_dsdp28_southern_ocean", 51): [None, 1, 3, 4, 2, 5, 6],
+ ("1975_mccollum_dsdp28_southern_ocean", 53): [None, 1, 2, 3, 4, 6, 8, 7, 9, 10, 5],
+ ("1975_mccollum_dsdp28_southern_ocean", 55): [None, 1, 2, 3, 4, 6, 7, 9, 5, 8],
+ ("1975_mccollum_dsdp28_southern_ocean", 57): [None, 1, 2, 3, 5, 4, 6, 7, 10, 8, 9],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2550,6 +2596,15 @@ MANUAL_BOXES.update({
     ("1976_schrader_dsdp35_southern_pacific", 61): {9: (574, 1368, 684, 1484), 10: (706, 1368, 819, 1484), 11: (841, 1368, 954, 1484), 14: (466, 1506, 899, 1942), 15: (899, 1418, 1423, 1942)},
     ("1976_schrader_dsdp35_southern_pacific", 65): {4: (153, 640, 410, 1212), '8a': (153, 1195, 304, 1710), 6: (761, 684, 1046, 1262), 10: (811, 1286, 1168, 1514), 15: (813, 1289, 1428, 1970)},
     ("1976_schrader_dsdp35_southern_pacific", 67): {4: (154, 599, 220, 1572), 5: (234, 594, 343, 1574)},
+})
+
+# 1975 McCollum — Plate 8 의 7 은 몸통과 오른쪽 띠가 둘로 잡혀 합쳤다. Plate 10 의 2 는
+# 위 끝이 옅어 잘렸다. Plate 12 의 11~14 는 옅은 껍데기(띠 둘레)까지가 한 개체라
+# 진한 몸통만 잡힌 상자를 버리고 다시 그렸다
+MANUAL_BOXES.update({
+    ("1975_mccollum_dsdp28_southern_ocean", 41): {7: (454, 1179, 590, 1875)},
+    ("1975_mccollum_dsdp28_southern_ocean", 45): {2: (580, 215, 738, 903)},
+    ("1975_mccollum_dsdp28_southern_ocean", 49): {11: (165, 1222, 385, 1872), 12: (468, 1222, 694, 1883), 13: (816, 1340, 1055, 1876), 14: (1144, 1358, 1390, 1872)},
 })
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.

@@ -231,6 +231,15 @@ PAPER_META = {
         short="1976 Schrader 남태평양",
         crop_prefix="1976sch",
     ),
+    # 남극해 DSDP Leg 28 규조 층서(P38 아홉째 편). 274 처럼 캡션은 짝수 쪽, 도판은
+    # 홀수 쪽이다. 이름은 원문 철자 그대로(`Asteromlampra` 등 인쇄 오식이 있다)
+    "1975_mccollum_dsdp28_southern_ocean": dict(
+        atlas_key="1975-mccollum-southernocean",
+        title="McCollum, D. W. (1975) 남극해 DSDP Leg 28 규조 층서 "
+              "(Init. Rep. DSDP 28, ch.12 · doi:10.2973/dsdp.proc.28.112.1975)",
+        short="1975 McCollum 남극해",
+        crop_prefix="1975mcc",
+    ),
     # 아남극 DSDP Leg 71 신제3기·제4기 규조 생층서(P38 일곱째 편). *Nitzschia weaveri*
     # 의 원기재 도판이다
     "1983_ciesielski_dsdp71_subantarctic": dict(
