@@ -739,6 +739,14 @@ PAPER_META = {
         short="1982 Jousé 중미 해구",
         crop_prefix="1982jou",
     ),
+    # 북서대서양 DSDP Hole 417A 에오세 규조·해면 골편(P38 C 묶음). 도판 하나에서 규조 1~10 만
+    "1980_bukry_dsdp51_northwest_atlantic": dict(
+        atlas_key="1980-bukry-northwestatlantic",
+        title="Bukry, D. (1980) 북서대서양 DSDP Site 417·418 에오세 규조와 규질 해면 골편 "
+              "(Init. Rep. DSDP 51–53, ch.18 · doi:10.2973/dsdp.proc.515253.118.1980)",
+        short="1980 Bukry 북서대서양",
+        crop_prefix="1980buk",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

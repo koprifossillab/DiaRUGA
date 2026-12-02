@@ -7319,3 +7319,22 @@ ASSIGN.update({
     (_H73, 26): [1, 2, 3, 4, 5, 6, None, 9, 10, None, 11, None, None, None, None, 12,
                  None, None],
 })
+# 1980 Bukry (DSDP 51–53 ch.18, 북서대서양 Hole 417A) — 스캔. 캡션 한 쪽(p.4) · 도판 한 쪽(p.5).
+# 도판 하나에 규조(1~10) · 해면 골편(11~17·21) · 기원 모를 미화석(18~20)이 섞여 있다 —
+# **규조 1~10 만 자른다.** 저자명·시료는 뺐다. `Liostephania spp.` 는 `sp.` 로(한 그림이 한 개체),
+# `Melosira sp. cf. M. sulcata coronata` 는 `Melosira cf. sulcata` 로 — 계급 없는 셋째 이름은
+# 파서가 못 읽는다. `Melosira sp. or Pseudopodosira sp.` 는 두 속 사이에서 못 정한 것이라
+# `?Melosira sp.` 로 적었다(316 Winsborough 선례)
+_BU80 = "1980_bukry_dsdp51_northwest_atlantic"
+SOURCE[_BU80] = {1: (4, 5)}
+CAPTIONS[_BU80] = {
+    1: {1: "Arachnoidiscus sp.", **{k: "Liostephania sp." for k in (2, 3, 4)},
+        5: "Melosira cf. sulcata", 6: "Melosira concentrica", 7: "?Melosira sp.",
+        8: "Pyrgupyxis sp.", 9: "Trinacria sp.", 10: "Xanthiopyxis oblonga"},
+}
+PARAMS[(_BU80, 5)] = dict(margin="0.03,0.05,0.03,0.06")
+# 상자 1·2 는 그림 1·4. 그림 2(옅은 타일)는 상자가 조각으로 갈려 손 상자로.
+# 11~17·21(해면 골편)·18~20(기원 모를 미화석)은 자르지 않는다
+ASSIGN[(_BU80, 5)] = [1, 4, None, None, None, None, 3, 5, 8, 9, 10, 6, None, None, None,
+                      None, None, 7, None, None, None, None, None, None, None]
+MANUAL_BOXES[(_BU80, 5)] = {2: (612, 135, 962, 483)}
