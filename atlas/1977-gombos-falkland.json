@@ -1,0 +1,5052 @@
+{
+ "atlas": {
+  "key": "1977-gombos-falkland",
+  "title": "Gombos, A.M., Jr. (1977) 포클랜드 고원·말비나스 외분지 DSDP Leg 36 고제3기·신제3기 규조 (Init. Rep. DSDP 36, ch.11 · doi:10.2973/dsdp.proc.36.111.1977)",
+  "short": "1977 Gombos 포클랜드 고원",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "a389891f82166e193b7f8c73314aa500bf3367b594f0ecfe7e4ac00d6dbd9e52",
+  "note": "도판 41장 · 그림 285개 · 종 항목 127개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Eucampia balaustium",
+   "genus": "Eucampia",
+   "binomial": "Eucampia balaustium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl11_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Bogorovia veniamini",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia veniamini",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig03.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Charcotia actinochilus",
+   "genus": "Charcotia",
+   "binomial": "Charcotia actinochilus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Actinocyclus ingens?",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Genus et species indet. D",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig01.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Stephanopyxis turris",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Coscinodiscus elliptopora",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus elliptopora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Coscinodiscus lentiginosus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lentiginosus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Coscinodiscus vulnificus n. sp.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vulnificus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 42,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl42_fig01.png"
+    },
+    {
+     "plate": 42,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl42_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Cosmiodiscus insignis",
+   "genus": "Cosmiodiscus",
+   "binomial": "Cosmiodiscus insignis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Thalassiosira nordenskioldii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nordenskioldii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Hemidiscus karstenii",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus karstenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 36,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Thalassiosira cf. oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Thalassiosira cf. burckliana",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Cocconeis sp.",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Cestodiscus ? sp.",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Arachnoidiscus cf. ehrenbergii",
+   "genus": "Arachnoidiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Chaetoceros sp. B",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Coscinodiscus kolbei",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus kolbei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Bruniopsis mirabilis",
+   "genus": "Bruniopsis",
+   "binomial": "Bruniopsis mirabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Nitzschia praeinterfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praeinterfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Nitzschia interfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Nitzschia cylindrica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cylindrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Nitzschia cf. efferans",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Nitzschia sp. A",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Nitzschia sp. B",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Rouxia naviculoides",
+   "genus": "Rouxia",
+   "binomial": "Rouxia naviculoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Rouxia antarctica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Rouxia californica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Rouxia heteropolara",
+   "genus": "Rouxia",
+   "binomial": "Rouxia heteropolara",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig14.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig15.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Denticula hustedtii?",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Denticula lauta",
+   "genus": "Denticula",
+   "binomial": "Denticula lauta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Denticula nicobarica",
+   "genus": "Denticula",
+   "binomial": "Denticula nicobarica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Denticula cf. dimorpha",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Denticula dimorpha",
+   "genus": "Denticula",
+   "binomial": "Denticula dimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Nitzschia kerguelensis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia kerguelensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig14.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Nitzschia pliocena",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pliocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Nitzschia separanda",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia separanda",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Nitzschia fossilis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Nitzschia clementei n. sp.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia clementei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig18.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig19.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Synedra jouseana",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig05.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Synedra jouseana v. A",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "infraspecies",
+   "infra": "v. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Genus et species indet. C",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Denticula cf. antarctica",
+   "genus": "Denticula",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Sceptroneis caduceus",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis caduceus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Sceptroneis grunowii",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig03.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Sceptroneis sp.",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Sceptroneis sp. A",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Sceptroneis sp. B",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Nitzschia denticuloides",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia denticuloides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig09.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig10.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl13_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Rhaphoneis aff. belgica",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Rhaphoneis cf. amphiceros v. elongata",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": "v. elongata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Rhaphoneis sp. B",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Rhaphoneis sp. A",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Grammatophora sp.",
+   "genus": "Grammatophora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Hemiaulus polymorphus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polymorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Hemiaulus incisus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Hemiaulus \"artifacts\"",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig05.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Hemiaulus clavinger",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus clavinger",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Hemiaulus incurvus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incurvus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig03.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig04.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig02.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Hemiaulus cf. ambiguus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Hemiaulus subacutus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus subacutus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig06.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Hemiaulus sp. A",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig01.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Hemiaulus sp. B",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Hemiaulus disimilis",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus disimilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Hemiaulus ? sp. C",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Hemiaulus elegans",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig06.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Hemiaulus sp. D",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Hemiaulus altus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus altus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig03.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Hemiaulus inaequilaterus n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus inaequilaterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig05.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Pyrgupyxis prolongata",
+   "genus": "Pyrgupyxis",
+   "binomial": "Pyrgupyxis prolongata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig03.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig05.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig06.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig07.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Pyrgupyxis johnsoniana v. corniculum",
+   "genus": "Pyrgupyxis",
+   "binomial": "Pyrgupyxis johnsoniana",
+   "rank": "infraspecies",
+   "infra": "v. corniculum",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig08.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig09.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Pyrgupyxis sp. B",
+   "genus": "Pyrgupyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig11.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig09.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Pyrgupyxis sp. A",
+   "genus": "Pyrgupyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig01.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Pyrgupyxis cf. johnsoniana",
+   "genus": "Pyrgupyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Pyrgupyxis johnsoniana",
+   "genus": "Pyrgupyxis",
+   "binomial": "Pyrgupyxis johnsoniana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig04.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig05.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Pyrgupyxis eocena",
+   "genus": "Pyrgupyxis",
+   "binomial": "Pyrgupyxis eocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig06.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Pterotheca aculeifera",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca aculeifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig01.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Pterotheca sp. A",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig03.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Pterotheca danica",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca danica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Rhizosolenia sp. A",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Rhizosolenia sp. B",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Chaetoceros sp. A",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig01.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig02.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig03.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig04.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig05.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Asterolampra vulgaris",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig01.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig03.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Asterolampra insignis",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra insignis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig02.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Stictodiscus californicus v. nitida",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus californicus",
+   "rank": "infraspecies",
+   "infra": "v. nitida",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig06.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Actinoptychus undulatus s.l.",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus undulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig01.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig02.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 26
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Melosira architecturalis",
+   "genus": "Melosira",
+   "binomial": "Melosira architecturalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig05.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig06.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 26
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Stephanopyxis ? sp.",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Coscinodiscus cf. vetutissimus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Brightwellia pulchra",
+   "genus": "Brightwellia",
+   "binomial": "Brightwellia pulchra",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig03.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Stephanopyxis cf. simonseni",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Craspedodiscus molleri",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus molleri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Stephanopyxis sp. A",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig01.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Stephanopyxis grunowii",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig03.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig04.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig05.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig01.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig02.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig07.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig01.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig02.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Stephanopyxis cf. schenckii",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Stephanopyxis superba",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig01.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig02.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig03.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Stephanopyxis cf. grunowii",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Stephanopyxis superba v. bispinosa n.v.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "infraspecies",
+   "infra": "v. bispinosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig01.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig02.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Stephanopyxis superba v. trispinosa n.v.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "infraspecies",
+   "infra": "v. trispinosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig03.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig04.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig05.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig06.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Stephanopyxis cf. hyalomarginata",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Stephanopyxis eocenica",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis eocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig03.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 31
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Stephanopyxis cf. eocenica",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 31
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Stephanopyxis hyalomarginata",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis hyalomarginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 31
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Triceratium unguiculatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium unguiculatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig01.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig03.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig01.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig02.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig03.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig04.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig05.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Triceratium cf. pulvinar",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Trinacria simulacrum",
+   "genus": "Trinacria",
+   "binomial": "Trinacria simulacrum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig01.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig02.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig03.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig04.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig01.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig02.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig03.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 35
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Triceratium cf. tessellatum",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig01.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 37
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Trinacria pileolus",
+   "genus": "Trinacria",
+   "binomial": "Trinacria pileolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig03.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 37
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Triceratium abyssorum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium abyssorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 37
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 37
+  },
+  {
+   "seq": 116,
+   "item_no": null,
+   "name": "Trinacria cf. pileolus",
+   "genus": "Trinacria",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 38
+  },
+  {
+   "seq": 117,
+   "item_no": null,
+   "name": "Triceratium crenulatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium crenulatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 38
+  },
+  {
+   "seq": 118,
+   "item_no": null,
+   "name": "Trinacria aries",
+   "genus": "Trinacria",
+   "binomial": "Trinacria aries",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig03.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig04.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 38
+  },
+  {
+   "seq": 119,
+   "item_no": null,
+   "name": "Triceratium gracillium",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gracillium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 38
+  },
+  {
+   "seq": 120,
+   "item_no": null,
+   "name": "Odontotropis klavsenii",
+   "genus": "Odontotropis",
+   "binomial": "Odontotropis klavsenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 39,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 106,
+     "pdf_page": 107,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig01.png"
+    },
+    {
+     "plate": 39,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 106,
+     "pdf_page": 107,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig02.png"
+    },
+    {
+     "plate": 39,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 106,
+     "pdf_page": 107,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig03.png"
+    },
+    {
+     "plate": 39,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 106,
+     "pdf_page": 107,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 39
+  },
+  {
+   "seq": 121,
+   "item_no": null,
+   "name": "Goniothecium odontella",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium odontella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 122,
+   "item_no": null,
+   "name": "Genus et species indet. B",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig02.png"
+    },
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 123,
+   "item_no": null,
+   "name": "Genus et species indet. A",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig04.png"
+    },
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 124,
+   "item_no": null,
+   "name": "Coscinodiscus vigilans",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vigilans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig05.png"
+    },
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 125,
+   "item_no": null,
+   "name": "Pseudorutilaria monile",
+   "genus": "Pseudorutilaria",
+   "binomial": "Pseudorutilaria monile",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 126,
+   "item_no": null,
+   "name": "Eunotia cf. monodon",
+   "genus": "Eunotia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  },
+  {
+   "seq": 127,
+   "item_no": null,
+   "name": "Pterotheca ?",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 40,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 108,
+     "pdf_page": 109,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 40
+  }
+ ]
+}
