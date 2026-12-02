@@ -6176,3 +6176,98 @@ MANUAL_BOXES.update({
     # Plate 12 — 4 는 두 장(상자 3·4)
     (_B84, 39): {4: (695, 550, 962, 873)},
 })
+
+# 1985 Barron (DSDP 85 ch.8, 적도 태평양) — 텍스트 레이어가 있는 스캔. 캡션이 도판 아래에
+# 같이 있다(pdf p.36~44). 저자명과 꼴 표시("low and high focus"·"plicate form"·"Miocene form"·
+# "elongated form")는 이름에 안 넣는다(281). `sensu Jousé (1977)` 은 `sensu Jousé` 로 줄였고,
+# `Aulacodiscus sp. (figured by Jousé [1977] as Actinodiscus barbadensis)` 는 `Aulacodiscus sp.` 만 둔다.
+# OCR 깨짐은 렌더해 읽었다 — `van`→`var.` · `s. stn`→`s. str.` · `schradeh`→`schraderi` ·
+# `Rossiβlla`→`Rossiella` · `Barren`→`Barron` · 붙여 쓴 `Cestodiscuspeplum`·`Rossiellapaleacea`·
+# `Nitzschiapraereinholdii`·`Denticulopsispraedimorpha` 를 갈랐다. `cyclindrica`·`temperi` 는 인쇄 그대로다.
+# Plate 9 의 1 은 원문이 `n. sp.` 로 적었는데 같은 분류군을 Plate 4 의 9 가 `n. var.` 로 적었다 —
+# 같은 논문의 표기로 맞춰 한 항목이 되게 했다
+_B85 = "1985_barron_dsdp85_equatorial_pacific"
+SOURCE[_B85] = {n: (n + 35, n + 35) for n in range(1, 10)}
+CAPTIONS[_B85] = {
+    1: {1: "Cestodiscus robustus", 2: "Actinocyclus radionovae", 3: "Cestodiscus mukhinae",
+        4: "Cestodiscus pulchellus var. maculatus", 5: "Cestodiscus pulchellus sensu Jousé",
+        6: "Aulacodiscus sp.", 7: "Cestodiscus pulchellus", 8: "Coscinodiscus excavatus"},
+    2: {1: "Coscinodiscus blysmos", 2: "Craspedodiscus elegans",
+        3: "Craspedodiscus coscinodiscus s. ampl.", 4: "Craspedodiscus rydei",
+        5: "Annellus californicus", 6: "Rocella vigilans",
+        7: "Craspedodiscus coscinodiscus s. str.", 8: "Rocella gelida", 9: "Rocella gelida",
+        10: "Rocella gelida var. schraderi"},
+    3: {1: "Coscinodiscus nodulifer", 2: "Coscinodiscus nodulifer var. cyclopus",
+        3: "Coscinodiscus nodulifer var. cyclopus s. str.", 4: "Coscinodiscus tabularis",
+        5: "Coscinodiscus oligocenicus", 6: "Coscinodiscus vetustissimus var. javanica",
+        7: "Coscinodiscus radiatus", 8: "Coscinodiscus tuberculatus",
+        9: "Coscinodiscus salisburyanus"},
+    4: {**{k: "Coscinodiscus loeblichii n. sp." for k in (1, 2, 3)},
+        4: "Thalassiosira bukryi", 5: "Thalassiosira oestrupii", 6: "Thalassiosira burckliana",
+        7: "Coscinodiscus yabei", 8: "Coscinodiscus temperi var. delicata",
+        9: "Coscinodiscus yabei var. ellipticus n. var.", 10: "Coscinodiscus plicatus"},
+    5: {1: "Thalassiosira eccentrica", 2: "Thalassiosira fraga", 3: "Thalassiosira praeconvexa",
+        4: "Thalassiosira spumellaroides", 5: "Thalassiosira leptopus",
+        6: "Thalassiosira miocenica", 7: "Raphidodiscus marylandicus",
+        8: "Thalassiosira convexa var. aspinosa", 9: "Thalassiosira convexa var. convexa"},
+    6: {**{k: "Thalassiosira tappanae n. sp." for k in (1, 2, 3, 4, 5, 7)},
+        6: "Asterolampra acutiloba", 8: "Lisitzinia ornata", 9: "Actinocyclus ingens",
+        10: "Triceratium pileus", 11: "Melosira architecturalis"},
+    7: {1: "Coscinodiscus rhombicus",
+        2: "Coscinodiscus lewisianus var. rhomboides n. var.",
+        3: "Coscinodiscus lewisianus var. rhomboides n. var.",
+        4: "Actinocyclus ellipticus f. lanceolata", 5: "Actinocyclus moronensis",
+        6: "Coscinodiscus lewisianus var. similis",
+        7: "Cestodiscus peplum", 8: "Cestodiscus peplum",
+        9: "Coscinodiscus lewisianus var. spiralis n. var.",
+        10: "Coscinodiscus lewisianus var. spiralis n. var.",
+        11: "Coscinodiscus lewisianus var. robustus",
+        12: "Actinocyclus ellipticus var. javanica",
+        13: "Actinocyclus sp. cf. A. ellipticus"},
+    8: {1: "Rossiella praepaleacea", 2: "Rossiella paleacea",
+        3: "Rossiella paleacea var. elongata n. comb.", 4: "Nitzschia porteri sensu Burckle",
+        5: "Nitzschia cyclindrica s. ampl.", 6: "Nitzschia cyclindrica s. ampl.",
+        7: "Nitzschia cyclindrica s. str.", 8: "Nitzschia fossilis", 9: "Nitzschia fossilis",
+        10: "Thalassionema nitzschioides var. parva",
+        11: "Nitzschia jouseae", 18: "Nitzschia jouseae", 12: "Bogorovia veniamini",
+        13: "Thalassionema nitzschioides", 15: "Thalassionema nitzschioides",
+        14: "Thalassionema robusta", 16: "Thalassiothrix longissima", 17: "Synedra jouseana",
+        19: "Nitzschia miocenica", 20: "Nitzschia praereinholdii",
+        21: "Nitzschia miocenica var. elongata", 22: "Nitzschia reinholdii"},
+    9: {1: "Coscinodiscus yabei var. ellipticus n. var.",
+        2: "Denticulopsis hustedtii", 3: "Denticulopsis hustedtii",
+        4: "Denticulopsis sp. cf. D. kanayae",
+        5: "Coscinodiscus lewisianus var. spiralis n. var.",
+        6: "Coscinodiscus gigas var. diorama", 7: "Denticulopsis nicobarica",
+        8: "Nitzschia maleinterpretaria",
+        9: "Denticulopsis praedimorpha", 10: "Denticulopsis praedimorpha",
+        11: "Denticulopsis punctata f. hustedtii", 12: "Hemidiscus cuneiformis"},
+}
+PARAMS.update({(_B85, pg): dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+               for pg, b in ((36, 0.23), (37, 0.24), (38, 0.243), (39, 0.247), (40, 0.236),
+                             (41, 0.241), (42, 0.256), (43, 0.276), (44, 0.247))})
+ASSIGN.update({
+    (_B85, 36): [1, 2, None, 4, 3, 5, 6, 7, None, None],
+    (_B85, 37): [1, 2, 3, 4, 7, 5, None, None, None, None, None, 8, 9, None, None],
+    (_B85, 38): [1, 2, 3, None, 4, 5, None, None, None, 9, 7, None, None, None, None],
+    (_B85, 39): [1, 2, 3, 6, 4, 5, 9, None, None, None, None, None, None, None, None, None, None],
+    (_B85, 40): [1, 2, 4, 3, 5, 6, 9, 7, None, None, None, None, None, None, None],
+    (_B85, 41): [1, 2, 3, 4, None, 6, 7, 8, 10, 11, 9],
+    (_B85, 42): [1, 2, 3, 4, 5, 7, 8, 9, 6, 10, 12, 13, 11],
+    (_B85, 43): [1, 2, 5, 6, 7, 8, 9, None, None, 18, None, None, None, 10, None, None, None,
+                 20, 22, 14, 17, 12, 13, 19, None, None, None],
+    (_B85, 44): [5, 1, 2, 3, 4, 9, 10, 11, 6, None, 8, 12],
+})
+# 옅은 그림은 상자가 안쪽 무늬만 잡아 조각났다(원반의 가운데만 짙다) — 잰 사각형으로 덧붙인다
+MANUAL_BOXES.update({
+    (_B85, 36): {8: (1045, 1180, 1425, 1545)},
+    (_B85, 37): {6: (770, 860, 1045, 1130), 10: (985, 1135, 1395, 1530)},
+    (_B85, 38): {6: (1075, 612, 1470, 1010), 8: (585, 1185, 905, 1515)},
+    (_B85, 39): {7: (70, 1120, 425, 1500), 8: (495, 1130, 750, 1520), 10: (1160, 1240, 1410, 1500)},
+    (_B85, 40): {8: (470, 1205, 1030, 1540)},
+    (_B85, 41): {5: (600, 605, 870, 890)},
+    # Plate 8 — 옅은 3·4·11·15·16·21 이 상자 여럿으로 갈리거나 반만 잡혔다
+    (_B85, 43): {3: (400, 90, 485, 665), 4: (540, 95, 620, 370), 11: (810, 525, 915, 770),
+                 15: (550, 515, 630, 1435), 16: (680, 660, 765, 1450), 21: (1222, 1040, 1302, 1450)},
+    (_B85, 44): {7: (670, 695, 750, 1210)},
+})
