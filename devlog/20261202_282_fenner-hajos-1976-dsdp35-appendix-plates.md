@@ -1,6 +1,6 @@
-# NNN Fenner 외 1976 · Hajós 1976 — DSDP 35 부록 III·IV 도판 (P38 아홉째·열째 편)
+# 282 Fenner 외 1976 · Hajós 1976 — DSDP 35 부록 III·IV 도판 (P38)
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp35-appendix`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp35-appendix` 에서 옮겼다)
 
 274(Schrader 1976 본문)와 같은 권 *Init. Rep. DSDP* 35 의 부록 둘이다.
 
