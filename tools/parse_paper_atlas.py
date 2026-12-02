@@ -318,6 +318,16 @@ PAPER_META = {
         short="1973 Schrader 북동태평양",
         crop_prefix="1973sch",
     ),
+    # 적도·남대서양 DSDP Leg 39 신생대 규조 생층서(P38 C). 274 처럼 캡션은 짝수 쪽,
+    # 도판은 홀수 쪽이다. Init. Rep. DSDP 38·39·40·41 보유권(Supplement)의 ch.1 이라
+    # 권 번호가 하나가 아니다 — doi 는 확인하지 못해 적지 않았다
+    "1977_fenner_dsdp39_atlantic": dict(
+        atlas_key="1977-fenner-atlantic",
+        title="Fenner, J. (1977) 적도·남대서양 DSDP Leg 39 신생대 규조 생층서 "
+              "(Init. Rep. DSDP Suppl. 38–41, ch.1)",
+        short="1977 Fenner 대서양",
+        crop_prefix="1977fen",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
@@ -529,9 +539,10 @@ def build(paper: str) -> dict:
     # 의 *Asteromphalus* 둘이 이것 때문에 학명 없이 `genus_only` 로 떨어졌다.
     # `var. nov.`·`stat. nov.`·`comb. nov.` 는 `GENUS_ONLY` 에 안 걸려 그대로 둔다.
     # 1983 Gombos(P38)의 `n.v.`(새 변종)·`n.f.`(새 품종)도 떼어야 종 아래 이름 칸에
-    # 꼬리가 안 붙는다 — 275 의 `n. subsp.` 와 같은 고장이다
+    # 꼬리가 안 붙는다 — 275 의 `n. subsp.` 와 같은 고장이다. 1977 Fenner(P38 C)는
+    # 같은 꼬리를 `n. var.` 로 풀어 쓴다 — `v` 만 보면 `ar.` 이 남아 못 뗐다
     ACT_TAIL = re.compile(
-        r"\s*,?\s*(?:n\.\s*(?:sp|subsp|comb|gen|v|f)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
+        r"\s*,?\s*(?:n\.\s*(?:sp|subsp|comb|gen|var|v|f)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
 
     def merge_comma(name: str) -> str:
         return COMMA_BEFORE_ACT.sub(r"\1", name).strip()
