@@ -1,6 +1,6 @@
-# NNN Fenner 1984 고제3기 부유 규조 도판 — P38 DSDP 75 ch.49
+# 331 Fenner 1984 고제3기 부유 규조 도판 — P38 DSDP 75 ch.49
 
-2026-12-02 · sclee · 브랜치 `p38/c-small6`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small6` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 75 ch.49**(Fenner 1984, 남대서양·적도 태평양·인도양 DSDP 시추공의 에오세
 중기~올리고세 부유 규조 층서). 도판 둘에 *Cestodiscus* 와 *Actinocyclus ehrenbergii* var.

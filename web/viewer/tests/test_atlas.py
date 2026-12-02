@@ -179,7 +179,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # P38 · 2003-sanfilippo-australianbight 18 · 1996-stabell-iceland 9 · 1991-fourtanier-eastindian 38 · 1983-gombos-riogrande 15 · 2004-barron-eqpacific 16 — 73
         # P38 · 1995-hemphill-santabarbara 35 · 1991-fourtanier-indian 48 · 1990-fenner-westindian 39 · 1982-jouse-guatemala 53 — 77
         # P38 · 1996-scherer-greenland 103 · 1984-gombos-cape 27 · 1974-jouse-timor 47 · 1973-hajos-mediterranean 83 — 81
-        self.assertEqual(Atlas.objects.count(), 81)
+        # P38 · 1980-bukry-northwestatlantic 8 · 1984-fenner-paleogene 11 · 1990-kaczmarska-bengalfan 4 · 1996-burckle-newjersey 18 — 85
+        self.assertEqual(Atlas.objects.count(), 85)
         # 2,751 이었다가 **논문 캡션의 속명 약자를 펴면서 셋이 합쳐졌다**(211 ·
         # 2001 브랜스필드의 `C. fasciolata`·`T. antarctica`·`F. ritscheri` 가
         # 같은 논문의 온전한 이름과 한 항목이 됐다). P38 의 179 를 더해 2,927,
@@ -204,7 +205,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # 항목 96 더해 6,575
         # 항목 175 더해 6,750
         # 항목 260 더해 7,010
-        self.assertEqual(total_e, 7010)
+        # 항목 41 더해 7,051
+        self.assertEqual(total_e, 7051)
         # **속 자리에 약자가 남아 있으면 안 된다** (211). `C.` 가 속 필터에
         # 속처럼 뜨고 `binomial` 이 `C. centralis` 라 학명·산출·기준면을 하나도
         # 못 짚는다 — 14건이 그랬다. 파서가 못 편 것은 여기서 잡힌다

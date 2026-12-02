@@ -1,6 +1,6 @@
-# NNN Kaczmarska & Ehrman 1990 벵골 선상지 도판 — P38 ODP 116 ch.20
+# 332 Kaczmarska & Ehrman 1990 벵골 선상지 도판 — P38 ODP 116 ch.20
 
-2026-12-02 · sclee · 브랜치 `p38/c-small6`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small6` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 116 ch.20**(Kaczmarska & Ehrman 1990, 벵골 선상지 끝 ODP Site 717 상부
 플라이오세 퇴적물의 황철석화 규조). 황철석으로 바뀐 규조 각의 SEM·광학 사진과 원소 스펙트럼을

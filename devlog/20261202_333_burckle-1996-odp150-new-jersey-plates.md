@@ -1,6 +1,6 @@
-# NNN Burckle 1996 뉴저지 대륙 주변부 도판 — P38 ODP 150 ch.2
+# 333 Burckle 1996 뉴저지 대륙 주변부 도판 — P38 ODP 150 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/c-small6`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small6` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 150 ch.2**(Burckle 1996, 뉴저지 대륙 주변부 ODP Leg 150 Site 902~904 중신세
 규조 생층서). 권역은 `global` 이다(북서대서양 — 그 밖의 바다).
