@@ -6061,3 +6061,118 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_B78, 55): {"2a": (440, 248, 792, 500), "2b": (440, 480, 792, 799)},
 })
+
+# 1984 Baldauf (DSDP 81 ch.7, Rockall) — 텍스트 레이어가 있는 스캔. 캡션이 도판 아래에
+# 같이 있다(pdf p.28~40). 저자명은 빼고 옮겼다. `forma` 는 `f.` 로 줄였다.
+# 원문 오식은 찍힌 그대로 두되, **같은 논문이 다른 자리에서 바로 쓴 속명**은 맞췄다(283 선례) —
+# `Rhixosolenia`→`Rhizosolenia`(Plate 2) · `Coscinidiscus yabei`→`Coscinodiscus yabei`(Plate 2 ·
+# Plate 8 과 한 항목) · `Tricetatium`→`Triceratium`(Plate 11 · 렌더에서 r 이 뭉개졌다).
+# `hebatata`·`odontells`·`tatragona`·`renticulata`·`nitzschoides`·`tesselata` 는 인쇄 그대로다.
+# OCR 깨짐은 렌더해 읽었다 — `Actinóptychus`→`Actinoptychus` · `grunowü`→`grunowii` ·
+# 붙여 쓴 `Rhizosoleniapraebarboi`·`Denticulopsispunctata`·`Coscinodiscuspraenitidus` 를 갈랐다
+# Plate 4 의 1~4 `Nitzschia marina-Nitzschia reinholdii`(이행형)는 종 하나로 읽히지 않게 속 수준으로 적었다
+_B84 = "1984_baldauf_dsdp81_rockall"
+SOURCE[_B84] = {n: (n + 27, n + 27) for n in range(1, 14)}
+CAPTIONS[_B84] = {
+    1: {1: "Asteromphalus hookeri", 2: "Asterolampra marylandica", 3: "Asteromphalus elegans",
+        4: "Asteromphalus hookeri", 5: "Bacteriastrum hyalinum",
+        6: "Hemidiscus cuneiformis", 7: "Hemidiscus cuneiformis",
+        8: "Thalassiosira leptopus", 9: "Actinocyclus curvatulus",
+        10: "Rhizosolenia curvirostris", 11: "Rhizosolenia praebarboi", 12: "Rhizosolenia barboi"},
+    2: {**{k: "Rhizosolenia hebatata f. hiemalis" for k in (1, 2, 4)},
+        3: "Rhizosolenia praebergonii", 5: "Rhizosolenia bergonii", 6: "Rhizosolenia curvirostris",
+        7: "Actinocyclus divisus", 8: "Actinocyclus curvatulus", 9: "Coscinodiscus yabei",
+        10: "Thalassiosira sp. 1", 11: "Thalassiosira oestrupii", 12: "Thalassiosira oestrupii",
+        13: "Thalassiosira sp. 2"},
+    3: {**{k: "Denticulopsis punctata var. hustedtii" for k in (1, 15)},
+        **{k: "Denticulopsis hyalina" for k in (2, 6, 7, 8)},
+        **{k: "Denticulopsis hustedtii" for k in (3, 4, 5)},
+        9: "Denticulopsis nicobarica", 10: "Actinoptychus undulatus", 11: "Coscinodiscus tabularis",
+        **{k: "Denticulopsis seminae" for k in (12, 13, 14)},
+        16: "Coscinodiscus nodulifer",
+        17: "Coscinodiscus nodulifer var. cyclopus", 18: "Coscinodiscus nodulifer var. cyclopus"},
+    4: {**{k: "Nitzschia sp. (marina-reinholdii)" for k in (1, 2, 3, 4)},
+        **{k: "Nitzschia reinholdii" for k in (5, 6, 7)},
+        **{k: "Nitzschia fossilis" for k in (8, 10, 11, 14, 15)},
+        16: "Nitzschia cf. fossilis", 17: "Nitzschia cf. fossilis",
+        9: "Opephora sp. 1", 12: "Nitzschia sp. 1",
+        13: "Nitzschia cf. cylindrica", 18: "Nitzschia cf. cylindrica"},
+    5: {1: "Nitzschia marina", 2: "Nitzschia marina", 3: "Nitzschia cf. marina",
+        4: "Nitzschia reinholdi",
+        **{k: "Pseudoeunotia doliolus" for k in (5, 6, 7)},
+        8: "Nitzschia panduriformis", 9: "Macrora stella", 10: "Thalassiosira convexa",
+        11: "Thalassiosira cf. jacksonii", 12: "Triceratium cinnamomeum"},
+    6: {1: "Synedra jouseana", 2: "Thalassionema nitzschoides", 3: "Thalassionema nitzschoides",
+        4: "Actinocyclus ellipticus", 7: "Actinocyclus ellipticus",
+        5: "Roperia tesselata", 8: "Roperia tesselata", 6: "Melosira sulcata",
+        9: "Navicula sp. 1", 10: "Stephanopyxis turris", 11: "Thalassionema sp. 1",
+        12: "Nitzschia sp. 2", 13: "Nitzschia jouseae", 14: "Nitzschia jouseae",
+        15: "Nitzschia miocenica", 16: "Nitzschia aff. miocenica"},
+    7: {**{k: "Actinocyclus ingens" for k in (1, 2, 5, 7)},
+        3: "Actinocyclus ehrenbergii",
+        4: "Thalassiosira convexa", 8: "Thalassiosira convexa",
+        6: "Thalassiosira convexa var. aspinosa", 9: "Thalassiosira convexa var. aspinosa"},
+    8: {**{k: "Coscinodiscus marginatus" for k in (1, 2, 3)},
+        4: "Coscinodiscus sp. 1", 5: "Coscinodiscus yabei", 6: "Coscinodiscus nodulifer",
+        7: "Coscinodiscus lewisianus", 8: "Coscinodiscus cf. lewisianus?"},
+    9: {1: "Thalassiosira eccentrica", 4: "Thalassiosira eccentrica", 2: "Thalassiosira sp. 3",
+        3: "Actinocyclus divisus", 5: "Thalassiosira leptopus",
+        6: "Craspedodiscus coscinodiscus", 7: "Rocella gelida", 8: "Rocella gelida"},
+    10: {1: "Stephanopyxis sp. 1", 2: "Stephanopyxis grunowii",
+         3: "Stephanopyxis turris var. cylindrus", 13: "Stephanopyxis turris var. cylindrus",
+         4: "Coscinodiscus praenitidus", 5: "Melosira cf. architecturalis", 6: "Podosira bella",
+         7: "Trinacria sp. 1", 8: "Stictodiscus angulatus", 9: "Pyxilla renticulata",
+         10: "Sceptroneis gemmata", 11: "Pterotheca aculeifera", 12: "Pterotheca aculeifera"},
+    11: {1: "Genus and sp. indet.", 2: "Triceratium sp. 1", 3: "Goniothecium odontells",
+         4: "Trinacria excavata var. tatragona", 5: "Stephanopyxis sp. 2",
+         6: "Genus and species indet.", 7: "Triceratium sp. 2",
+         8: "Genus and species indet.", 9: "Genus and species indet.",
+         10: "Trinacria simulacrum"},
+    12: {1: "Genus and species indet.", 2: "Stephanopyxis cf. raeana", 3: "Stephanopyxis sp. 3",
+         4: "Genus and species indet.", 5: "Hemiaulus polycystinorum", 11: "Hemiaulus polycystinorum",
+         6: "Genus and species indet.", 7: "Trinacria sp. 1",
+         8: "Pterotheca danica", 9: "Pterotheca danica", 10: "Hemiaulus sp. 2"},
+    13: {1: "Triceratium cf. imperator", 2: "Triceratium sp. 3", 3: "Triceratium cf. pulchrum",
+         4: "Hemiaulus sp. 1", 5: "Genus and species indet.", 6: "Brightwellia cf. coronata",
+         7: "Genus and species indet.", 8: "Genus and species indet.",
+         9: "Triceratium polycystinorum", 10: "Triceratium sp. 3", 11: "Trinacria simulacrum"},
+}
+PARAMS.update({(_B84, pg): dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+               for pg, b in ((28, 0.225), (29, 0.237), (30, 0.24), (31, 0.23), (32, 0.238),
+                             (33, 0.238), (34, 0.226), (35, 0.221), (36, 0.149), (37, 0.233),
+                             (38, 0.204), (39, 0.226), (40, 0.207))})
+ASSIGN.update({
+    (_B84, 28): [1, 2, 3, 4, 6, 7, 10, 12, 5, 11, 8, 9],
+    (_B84, 29): [1, 2, 3, 4, None, None, None, None, 7, 8, None, 9, 10, 11, 12, 13],
+    (_B84, 30): [1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 15, 12, 13, 11, 10, 17, 16, 18],
+    (_B84, 31): [1, 2, 3, 4, 5, 6, 7, 8, 9, 16, 17, 15, 18, 14, 10, 11, 12, 13],
+    (_B84, 32): [1, 5, 2, 3, 4, None, 8, None, None, None, None, None, None, 12, None, 11,
+                 None, None, None, None, None],
+    (_B84, 33): [1, 4, 5, 2, 3, 7, 8, 6, 11, 12, 16, 13, 14, 15, 10, 9],
+    (_B84, 34): [1, 2, 3, 5, 4, None, 7, None, 8, 9],
+    (_B84, 35): [1, 2, 3, 4, 5, 6, 8, 7],
+    (_B84, 36): [1, 2, 3, 5, None, 6, 8, 7],
+    (_B84, 37): [1, 2, 4, 3, 5, 6, 9, None, 8, 10, None, None, None, 11, 12, 13],
+    (_B84, 38): [1, None, None, 6, 4, 5, 3, 10, 7, 8, None, 9],
+    (_B84, 39): [1, 2, None, None, 5, 3, 8, 9, 6, 7, 10, 11],
+    (_B84, 40): [1, 2, 3, None, 6, 4, 8, 5, 7, 11, 9, 10],
+})
+# 상자가 그림을 자르거나 쪼갠 자리 — 잰 사각형으로 덧붙인다.
+# Plate 11 의 2 와 Plate 12 의 4 는 **번호 하나 아래 사진 둘**(초점을 달리한 두 장)이라 한 상자로 묶었다
+MANUAL_BOXES.update({
+    # Plate 2 — 5 는 아래가 옅어 잘렸고, 6(휜 가시)은 상자 둘로 갈렸다
+    (_B84, 29): {5: (935, 170, 1170, 885), 6: (1205, 175, 1435, 945)},
+    # Plate 5 — 6·7 은 옅어 조각 상자가 났고, 9 는 셋으로, 10 은 겹친 두 장이 일곱으로 갈렸다
+    (_B84, 32): {6: (995, 320, 1090, 900), 7: (1140, 350, 1270, 870), 9: (1270, 930, 1420, 1060),
+                 10: (145, 1215, 550, 1490)},
+    # Plate 7 — 6 은 위쪽이 옅어 반만 잡혔다
+    (_B84, 34): {6: (1155, 705, 1425, 1140)},
+    # Plate 9 — 4 는 옅은 테두리가 안 잡혀 가운데만 잡혔다
+    (_B84, 36): {4: (170, 560, 595, 985)},
+    # Plate 10 — 7(삼각형)이 귀퉁이 넷으로 갈렸다
+    (_B84, 37): {7: (535, 790, 855, 1065)},
+    # Plate 11 — 2 는 두 장(상자 2·3)
+    (_B84, 38): {2: (845, 185, 1460, 592)},
+    # Plate 12 — 4 는 두 장(상자 3·4)
+    (_B84, 39): {4: (695, 550, 962, 873)},
+})
