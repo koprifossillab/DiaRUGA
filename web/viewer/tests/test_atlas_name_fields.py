@@ -22,6 +22,19 @@ class LeadingQueryTests(SimpleTestCase):
         self.assertEqual(f["genus"], "Microorbis")
         self.assertEqual(f["name"], "?Microorbis convexus")   # 표제어는 안 고친다
 
+    def test_속명_뒤의_물음표도_unreadable(self):
+        # 1991 Fenner 팔레오세(P38) — `Hemiaulus? conicus sp. nov.` 꼴. 꼬리는 뗀 꼴로
+        f = parse_atlas.name_fields("Hemiaulus? conicus")
+        self.assertEqual(f["rank"], "unreadable")
+        self.assertIsNone(f["binomial"])
+        self.assertEqual(f["genus"], "Hemiaulus")
+        self.assertEqual(f["name"], "Hemiaulus? conicus")
+
+    def test_속명_뒤의_물음표_sp_는_genus_only(self):
+        f = parse_atlas.name_fields("Hemiaulus? sp.")
+        self.assertEqual(f["rank"], "genus_only")
+        self.assertEqual(f["genus"], "Hemiaulus")
+
     def test_물음표_없는_이름은_그대로(self):
         # `sp. nov.` 꼬리는 `parse_paper_atlas.ACT_TAIL` 이 먼저 뗀다 — 여기서는 뗀 꼴로
         f = parse_atlas.name_fields("Microorbis convexus")

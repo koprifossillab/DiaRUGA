@@ -170,6 +170,11 @@ SOURCE = {
     "1983_ciesielski_dsdp71_subantarctic": {
         n: (n + 24, n + 24) for n in range(1, 8)
     },
+    # P38 · 114 ch.6 (Fenner 1991 팔레오세) — 273 과 같은 권, 캡션이 도판 아래 같은 쪽.
+    # Plate 1 이 pdf p.22
+    "1991_fenner_odp114_paleocene": {
+        n: (n + 21, n + 21) for n in range(1, 12)
+    },
     # P38 아홉째 편. DSDP 28 ch.12 — 274 처럼 캡션은 짝수 쪽(Plate 1 이 pdf p.26),
     # 도판은 다음 홀수 쪽이다
     "1975_mccollum_dsdp28_southern_ocean": {
@@ -1764,6 +1769,23 @@ CAPTIONS = {
   6: {1: 'Asteromphalus sp. 1', 2: 'Asteromphalus sp. 1', 3: 'Lithodesmium cf. minusculum', 4: 'Lithodesmium cf. minusculum', 5: 'Asteromphalus sp. 2', 6: 'Asteromphalus sp. 1', 7: 'Coscinodiscus vulnificus', 8: 'Coscinodiscus vulnificus', 9: 'Asteromphalus sp. 1'},
   7: {1: 'Brunia mirabilis', 2: 'Brunia mirabilis', 3: 'Thalassiosira torokina', 4: 'Thalassiosira torokina', 5: 'Thalassiosira torokina', 6: 'Thalassiosira torokina'},
  },
+ # 1991 Fenner 팔레오세 (P38 · 114 ch.6) — 텍스트 레이어(OCR)를 렌더로 대조해 옮겼다.
+ # `Hemiaulusl` 은 `Hemiaulus?`(원문의 속 의심 표시)다. 저자명·`sensu Gombos (1976)`·
+ # `Fenner (1977)`·`Harwood (1988)` 같은 인용은 뺐다. Plate 11 의 27 은 Grunowiella
+ # 껍데기가 뭉친 분립(pellet)이라 낱개 그림이 아니어서 뺐다
+ "1991_fenner_odp114_paleocene": {
+  1: {1: 'Rhizosolenia hebetata var.', 2: 'Hemiaulus? fragilis', 3: 'Pseudopodosira bella', 4: 'Rhizosolenia cretacea', 5: 'Hemiaulus? ciesielskii sp. nov.', 6: 'Hemiaulus? ciesielskii sp. nov.', 7: 'Triceratium gombosii sp. nov.', 8: 'Rhizosolenia hebetata var.', 9: 'Rhizosolenia cretacea', 10: 'Hemiaulus affinis', 11: 'Hemiaulus? oonkii sp. nov.', 12: 'Hemiaulus? oonkii sp. nov.', 13: 'Hemiaulus? oonkii sp. nov.', 14: 'Hemiaulus? oonkii sp. nov.'},
+  2: {1: 'Hemiaulus? beatus sp. nov.', 2: 'Hemiaulus? beatus sp. nov.', 3: 'Hemiaulus? beatus sp. nov.', 4: 'Hemiaulus? velatus sp. nov.', 5: 'Hemiaulus? velatus sp. nov.', 6: 'Hemiaulus? velatus sp. nov.', 7: 'Hemiaulus? velatus sp. nov.', 8: 'Hemiaulus? velatus sp. nov.', 9: 'Hemiaulus? sp.', 10: 'Pterotheca sp. 1', 11: 'Hemiaulus? velatus sp. nov.', 12: 'Hemiaulus sp. 3', 13: 'Pterotheca evermanni', 14: 'Hemiaulus sp.'},
+  3: {1: 'Hemiaulus sp.', 2: 'Genus et species indet. 1', 3: 'Hemiaulus aff. grassus', 4: 'Hemiaulus aff. grassus', 5: 'Hemiaulus aff. grassus', 6: 'Hemiaulus aff. grassus', 7: 'Hemiaulus sp.'},
+  4: {1: 'Hemiaulus sp. 5', 2: 'Sphynctolethus hemiauloides', 3: 'Hemiaulus altus', 4: 'Sphynctolethus hemiauloides', 5: 'Hemiaulus elegans var. intermedia', 6: 'Hemiaulus sp.', 7: 'Hemiaulus elegans var. intermedia', 8: 'Hemiaulus sp. 5', 9: 'Hemiaulus sp. 5', 10: 'Hemiaulus sp. F'},
+  5: {1: 'Xanthiopyxis aff. structuralis', 2: 'Xanthiopyxis sp.', 3: 'Triceratium sp.', 4: 'Hemiaulus sp.', 5: 'Hemiaulus inaequilaterus', 6: 'Hemiaulus inaequilaterus', 7: 'Hemiaulus inaequilaterus', 8: 'Hemiaulus inaequilaterus', 9: 'Hemiaulus inaequilaterus'},
+  6: {1: 'Genus et species indet.', 2: 'Genus et species indet.', 3: 'Hemiaulus? conicus sp. nov.', 4: 'Hemiaulus? conicus sp. nov.', 5: 'Hemiaulus? conicus sp. nov.', 6: 'Hemiaulus? conicus sp. nov.', 7: 'Hemiaulus kristoffersenii sp. nov.', 8: 'Hemiaulus sp. 2', 9: 'Hemiaulus sp. 2', 10: 'Genus et species indet.', 11: 'Hemiaulus? conicus sp. nov.', 12: 'Hemiaulus sp.', 13: 'Hemiaulus kristoffersenii sp. nov.'},
+  7: {1: 'Pterotheca sp.', 2: 'Pterotheca sp.', 3: 'Hemiaulus inaequilaterus var.', 4: 'Hemiaulus inaequilaterus var.?', 5: 'Hemiaulus sp. 1', 6: 'Hemiaulus sp.', 7: 'Pseudostictodiscus picus', 8: 'Trinacria senta', 9: 'Hemiaulus peripterus', 10: 'Hemiaulus inaequilaterus var.', 11: 'Hemiaulus sp. 1', 12: 'Hemiaulus sp. 1'},
+  8: {1: 'Hemiaulus aff. speciosus', 2: 'Hemiaulus aff. speciosus', 3: 'Hemiaulus aff. speciosus', 4: 'Xanthiopyxis sp. 2', 5: 'Hemiaulus subacutus', 6: 'Hemiaulus subacutus', 7: 'Pterotheca kittoniana', 8: 'Hemiaulus polymorphus var. charkovianus', 9: 'Hemiaulus polymorphus var. charkovianus', 10: 'Hemiaulus polymorphus var. charkovianus', 11: 'Hemiaulus rossicus', 12: 'Hemiaulus rossicus', 13: 'Hemiaulus rossicus', 14: 'Hemiaulus rossicus'},
+  9: {1: 'Triceratium gombosii', 2: 'Triceratium gombosii', 3: 'Pseudopyxilla tempereana', 4: 'Pseudopyxilla sp.', 5: 'Eunotogramma sp.', 6: 'Coscinodiscus bulliens', 7: 'Triceratium mirabile', 8: 'Triceratium mirabile', 9: 'Triceratium mirabile', 10: 'Triceratium mirabile', 11: 'Trinacria deciusii', 12: 'Trinacria deciusii', 13: 'Trinacria deciusii', 14: 'Trinacria deciusii', 15: 'Trinacria deciusii', 16: 'Trinacria deciusii', 17: 'Triceratium schulzii', 18: 'Triceratium schulzii', 19: 'Triceratium schulzii', 20: 'Triceratium schulzii', 21: 'Triceratium schulzii'},
+  10: {1: 'Stephanopyxis discrepans', 2: 'Stephanopyxis sp. 2', 3: 'Stephanopyxis sp. 1', 4: 'Genus et species indet.', 5: 'Stephanopyxis marginata', 6: 'Stephanopyxis schulzii', 7: 'Stephanopyxis turris var.', 8: 'Hemiaulus sp.', 9: 'Hemiaulus incisus', 10: 'Hemiaulus nocchiae sp. nov.', 11: 'Hemiaulus nocchiae sp. nov.'},
+  11: {1: 'Grunowiella palaeocaenica var. palaeocaenica', 2: 'Grunowiella palaeocaenica var. palaeocaenica', 3: 'Grunowiella palaeocaenica var. palaeocaenica', 4: 'Grunowiella palaeocaenica var. palaeocaenica', 5: 'Grunowiella sp.', 6: 'Grunowiella sp.', 7: 'Grunowiella sp.', 8: 'Sceptroneis sp.', 9: 'Sceptroneis sp. 1', 10: 'Sceptroneis sp. 1', 11: 'Grunowiella palaeocaenica var. alternans var. nov.', 12: 'Grunowiella gemmata var.', 13: 'Grunowiella gemmata', 14: 'Trochosira radiata', 15: 'Trochosira trochlea', 16: 'Trochosira radiata', 17: 'Trochosira radiata', 18: 'Trochosira marginata', 19: 'Trochosira aff. mirabilis', 20: 'Trochosira aff. mirabilis', 21: 'Trochosira sp.', 22: 'Trochosira aff. gracillima', 23: 'Hyalodiscus sp.', 24: 'Grunowiella sp.', 25: 'Trochosira aff. gracillima', 26: 'Coscinodiscus cruxii sp. nov.'},
+ },
  "1991_fenner_odp114_pliocene_quaternary": {
   1: {1: "Thalassiosira kolbei", 2: "Hemidiscus karstenii", 3: "Thalassiosira elliptipora",
    4: "Thalassiosira kolbei"},
@@ -1932,6 +1954,15 @@ CAPTIONS = {
 # 자동 상자를 걷고(ASSIGN 에서 None) 사람이 잰 사각형을 따로 쓴다.
 # 좌표는 `boxes()` 와 같은 자리(트림된 150dpi 이미지)다.
 MANUAL_BOXES = {
+    # 1991 Fenner 팔레오세 (P38 · 114 ch.6) — 감싸이거나 갈린 개체. 사각형이라 이웃이 들어온다
+    ('1991_fenner_odp114_paleocene', 22): {1: (85, 150, 180, 580), 2: (180, 245, 285, 1105), 3: (255, 150, 410, 258), 4: (300, 150, 745, 975), 5: (475, 150, 1000, 1300), 6: (1135, 285, 1480, 1540), 7: (1225, 140, 1490, 420), 8: (85, 680, 165, 1060), 9: (695, 320, 1210, 775), 10: (95, 1135, 350, 1540), 11: (395, 765, 795, 1545), 12: (850, 725, 1145, 1540), 13: (1030, 520, 1205, 1340), 14: (1250, 570, 1380, 1240)},
+    ('1991_fenner_odp114_paleocene', 23): {9: (1378, 120, 1450, 1550), 10: (870, 535, 980, 790)},
+    ('1991_fenner_odp114_paleocene', 25): {1: (40, 180, 440, 935), 6: (245, 960, 380, 1225), 7: (1100, 880, 1290, 1240), 8: (40, 710, 580, 1590)},
+    ('1991_fenner_odp114_paleocene', 26): {9: (985, 775, 1345, 1385)},
+    ('1991_fenner_odp114_paleocene', 27): {4: (170, 110, 240, 1175), 11: (620, 690, 775, 1245)},
+    ('1991_fenner_odp114_paleocene', 28): {1: (365, 160, 470, 650), 2: (495, 312, 585, 400), 3: (245, 160, 675, 850), 4: (700, 160, 1050, 655), 7: (770, 708, 965, 922), 8: (385, 900, 740, 1222), 9: (300, 845, 868, 1355)},
+    ('1991_fenner_odp114_paleocene', 31): {5: (140, 740, 375, 968), 7: (488, 940, 782, 1255)},
+    ('1991_fenner_odp114_paleocene', 32): {22: (1415, 872, 1485, 1000)},
     ("1992_lee_galmal_quaternary_flora", 9): {
         # PLATE 1 의 fig 12(사방으로 뻗은 것)와 fig 19(길쭉한 것)가 닿아서
         # grow=7 에서 한 상자가 됐다. grow=5 로 갈랐을 때의 상자를 그대로 썼다
@@ -2670,6 +2701,21 @@ ASSIGN = {
  ("2003_bohaty_odp183_kerguelen_neogene", 50): [None, None, None, 1, 2, 3, 4, 5, 7, 8, 6, 9, 12, 10, 11],
  ("2003_bohaty_odp183_kerguelen_neogene", 51): [None, None, '1a', '1b', 2, 3, 4, 5, 6, 10, 8, 9, 7, '11a', '11b', 12, 18, 19, 13, 17, 14, 16, 15],
  ("2003_bohaty_odp183_kerguelen_neogene", 52): [1, 2, 3, 4, 9, 5, 8, 7, 10, 6, 11, 12, 13],
+ # 1991 Fenner 팔레오세 (P38 · 114 ch.6) — 긴 Hemiaulus·Rhizosolenia 가 엇갈리고 U 자 안에
+ # 작은 개체가 들어앉아 상자가 서로를 감싼다. 감싸인 개체는 손 상자(아래 `MANUAL_BOXES`).
+ # Plate 1(p22)은 13 상자를 다 버리고 14 를 손으로 그렸다. Plate 11(p32)의 23 번째 상자는
+ # 분립(그림 27)이라 버린다
+ ('1991_fenner_odp114_paleocene', 22): [None, None, None, None, None, None, None, None, None, None, None, None, None],
+ ('1991_fenner_odp114_paleocene', 23): [1, 2, 3, 4, 5, 6, 7, 8, None, 13, 11, 14, None, 12],
+ ('1991_fenner_odp114_paleocene', 24): [1, 2, 3, 4, 5, 6, 7],
+ ('1991_fenner_odp114_paleocene', 25): [None, 2, 3, 4, 5, 10, 9],
+ ('1991_fenner_odp114_paleocene', 26): [1, 5, 3, 4, 2, 6, 8, 7],
+ ('1991_fenner_odp114_paleocene', 27): [1, None, 2, 7, 8, 9, 10, 5, 6, 3, 13, None, 12],
+ ('1991_fenner_odp114_paleocene', 28): [10, 5, 6, 11, 12],
+ ('1991_fenner_odp114_paleocene', 29): [3, 6, 1, 2, 4, 5, 8, 11, 9, 12, 13, 7, 14, 10],
+ ('1991_fenner_odp114_paleocene', 30): [6, 1, 3, 4, 5, 2, 7, 8, 9, 12, 13, 14, 10, 15, 16, 11, 18, 19, 17, 20, 21],
+ ('1991_fenner_odp114_paleocene', 31): [1, 2, 3, 4, 9, 6, 8, 11, 10],
+ ('1991_fenner_odp114_paleocene', 32): [1, 3, 7, 8, 10, 11, 12, 13, 14, 4, 5, 15, 2, 9, 16, 6, 17, 18, 23, 21, 19, 20, None, 24, 26, 25],
  # 1983 Ciesielski (P38) — 상자 검출이 거의 그대로 맞았다. 번호는 그림 왼쪽 아래에 있다.
  # Plate 3 의 4·5 는 SEM 두 장이 겹쳐 붙은 것이라 4 만 손으로 넓혔다
  ("1983_ciesielski_dsdp71_subantarctic", 25): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 17, 18, 16, 11, 13, 14, 15, 12],
@@ -2933,6 +2979,8 @@ MANUAL_BOXES.update({
 # **같은 해 같은 첫 저자의 논문이 둘일 때만** 적는다 — 기본값이 겹치면
 # `crop_prefix` 로 크롭을 찾는 쪽이 두 논문의 것을 함께 집는다
 CROP_TAG = {
+    # 1991 Fenner 가 같은 권에 둘(273 ch.5 가 `1991fen`) — 팔레오세 ch.6 을 비킨다
+    "1991_fenner_odp114_paleocene": "1991fpc",
     # 1990 Gersonde & Burckle(209 · `1990ger`)와 같은 권의 Gersonde 단독 분류편
     "1990_gersonde_odp113_taxonomy": "1990gtx",
     # Gombos 1983 이 같은 권에 둘(ch.23 단독 · ch.24 Ciesielski 와) — 둘 다 `1983gom`
@@ -3047,6 +3095,11 @@ PARAMS = {
        for pg, b in ((23, 0.202), (24, 0.211), (25, 0.285))},
     # 2003 Bohaty — 디지털 권(269 와 같다). 위의 캡션 글자 상자는 `ASSIGN` 에서 걷는다
     **{("2003_bohaty_odp183_kerguelen_neogene", pg): dict(grow=3, min_area=3000, min_side=40) for pg in range(50, 53)},
+    # 1991 Fenner 팔레오세 — 273 과 같은 방식. 캡션 첫 `Plate` 높이로 쪽마다 아래 여백
+    **{("1991_fenner_odp114_paleocene", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((22, 0.228), (23, 0.224), (24, 0.216), (25, 0.208), (26, 0.208), (27, 0.241),
+                     (28, 0.225), (29, 0.211), (30, 0.252), (31, 0.231), (32, 0.275))},
     # 1983 Ciesielski — 캡션 첫 줄(`Plate N.`)의 높이로 쪽마다 아래 여백을 쟀다
     **{("1983_ciesielski_dsdp71_subantarctic", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")

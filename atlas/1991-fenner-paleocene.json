@@ -1,0 +1,2783 @@
+{
+ "atlas": {
+  "key": "1991-fenner-paleocene",
+  "title": "Fenner, J.M. (1991) 팔레오세 규조의 분류·층서와 고해양학적 의미 (Proc. ODP Sci. Results 114, ch.6 · doi:10.2973/odp.proc.sr.114.137.1991)",
+  "short": "1991 Fenner 팔레오세",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "227dbb1e4b4bee4e95c8b5990bb314ae1876c0cbaf73d0dfa7bbdabcc37cf46b",
+  "note": "도판 11장 · 그림 151개 · 종 항목 74개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata var.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Hemiaulus? fragilis",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Pseudopodosira bella",
+   "genus": "Pseudopodosira",
+   "binomial": "Pseudopodosira bella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Rhizosolenia cretacea",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia cretacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Hemiaulus? ciesielskii sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Triceratium gombosii sp. nov.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gombosii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Hemiaulus affinis",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus affinis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Hemiaulus? oonkii sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 22,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl1_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Hemiaulus? beatus sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Hemiaulus? velatus sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Hemiaulus? sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Pterotheca sp. 1",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Hemiaulus sp. 3",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Pterotheca evermanni",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca evermanni",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Hemiaulus sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 23,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Genus et species indet. 1",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Hemiaulus aff. grassus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 24,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Hemiaulus sp. 5",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Sphynctolethus hemiauloides",
+   "genus": "Sphynctolethus",
+   "binomial": "Sphynctolethus hemiauloides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Hemiaulus altus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus altus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Hemiaulus elegans var. intermedia",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus elegans",
+   "rank": "infraspecies",
+   "infra": "var. intermedia",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Hemiaulus sp. F",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Xanthiopyxis aff. structuralis",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Xanthiopyxis sp.",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Triceratium sp.",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Hemiaulus inaequilaterus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus inaequilaterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Genus et species indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Hemiaulus? conicus sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Hemiaulus kristoffersenii sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus kristoffersenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Hemiaulus sp. 2",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl6_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Pterotheca sp.",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Hemiaulus inaequilaterus var.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus inaequilaterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Hemiaulus inaequilaterus var.?",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus inaequilaterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Hemiaulus sp. 1",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig11.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Pseudostictodiscus picus",
+   "genus": "Pseudostictodiscus",
+   "binomial": "Pseudostictodiscus picus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Trinacria senta",
+   "genus": "Trinacria",
+   "binomial": "Trinacria senta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Hemiaulus peripterus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus peripterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Hemiaulus aff. speciosus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Xanthiopyxis sp. 2",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Hemiaulus subacutus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus subacutus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Pterotheca kittoniana",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca kittoniana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Hemiaulus polymorphus var. charkovianus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polymorphus",
+   "rank": "infraspecies",
+   "infra": "var. charkovianus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Hemiaulus rossicus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus rossicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig12.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl8_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Triceratium gombosii",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gombosii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Pseudopyxilla tempereana",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla tempereana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Pseudopyxilla sp.",
+   "genus": "Pseudopyxilla",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Eunotogramma sp.",
+   "genus": "Eunotogramma",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Coscinodiscus bulliens",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus bulliens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Triceratium mirabile",
+   "genus": "Triceratium",
+   "binomial": "Triceratium mirabile",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Trinacria deciusii",
+   "genus": "Trinacria",
+   "binomial": "Trinacria deciusii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig14.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig15.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Triceratium schulzii",
+   "genus": "Triceratium",
+   "binomial": "Triceratium schulzii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig18.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig19.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig20.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl9_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Stephanopyxis discrepans",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis discrepans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Stephanopyxis sp. 2",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Stephanopyxis sp. 1",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Stephanopyxis marginata",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis marginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Stephanopyxis schulzii",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis schulzii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Stephanopyxis turris var.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Hemiaulus incisus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Hemiaulus nocchiae sp. nov.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus nocchiae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl10_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Grunowiella palaeocaenica var. palaeocaenica",
+   "genus": "Grunowiella",
+   "binomial": "Grunowiella palaeocaenica",
+   "rank": "infraspecies",
+   "infra": "var. palaeocaenica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Grunowiella sp.",
+   "genus": "Grunowiella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Sceptroneis sp.",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Sceptroneis sp. 1",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Grunowiella palaeocaenica var. alternans var. nov.",
+   "genus": "Grunowiella",
+   "binomial": "Grunowiella palaeocaenica",
+   "rank": "infraspecies",
+   "infra": "var. alternans var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Grunowiella gemmata var.",
+   "genus": "Grunowiella",
+   "binomial": "Grunowiella gemmata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Grunowiella gemmata",
+   "genus": "Grunowiella",
+   "binomial": "Grunowiella gemmata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Trochosira radiata",
+   "genus": "Trochosira",
+   "binomial": "Trochosira radiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig14.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig16.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Trochosira trochlea",
+   "genus": "Trochosira",
+   "binomial": "Trochosira trochlea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Trochosira marginata",
+   "genus": "Trochosira",
+   "binomial": "Trochosira marginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Trochosira aff. mirabilis",
+   "genus": "Trochosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig19.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Trochosira sp.",
+   "genus": "Trochosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Trochosira aff. gracillima",
+   "genus": "Trochosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig22.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig25.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Hyalodiscus sp.",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Coscinodiscus cruxii sp. nov.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus cruxii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fenner-paleocene/crops/pl11_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  }
+ ]
+}
