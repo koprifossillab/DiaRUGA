@@ -172,6 +172,9 @@ SOURCE = {
     "1983_gombos_dsdp71_middle_eocene": {
         n: (n + 9, n + 9) for n in range(1, 9)
     },
+    "1983_gombos_ciesielski_dsdp71_eocene_miocene": {
+        n: (n + 26, n + 26) for n in range(1, 26)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1695,6 +1698,39 @@ CAPTIONS = {
   7: {1: 'Genus and species uncertain #1', 2: 'Genus and species uncertain #1', 3: 'Genus and species uncertain #1', 4: 'Genus and species uncertain #1', 5: 'Genus and species uncertain #1', 6: 'Genus and species uncertain #1'},
   8: {1: 'Genus and species uncertain #2', 2: 'Genus and species uncertain #2', 3: 'Genus and species uncertain #2', 4: 'Genus and species uncertain #2', 5: 'Genus and species uncertain #2'},
  },
+ # 1983 Gombos & Ciesielski (DSDP 71 ch.24 · 남서대서양 후기 에오세~전기 마이오세).
+ # p27(Plate 1)·p51(Plate 25)은 텍스트 레이어가 없어 렌더해 읽었다. Plate 14 의
+ # 캡션 "9-11. Triceratium unguiculatum" 은 그림이 12까지이고 시료 목록도 (12)까지라
+ # 9~12 로 읽었다. Plate 13 의 9 는 원문 "Pterotheca danica (elongate variety)" —
+ # 꼴 이름이라 종 이름만 남겼다(273 의 kolbei 꼴과 같은 처리). Plate 24 의 9 는
+ # "(fragment)" 를 뺐다. Plate 15 의 4~6 은 원문이 "f. quadrata n.f." 만 적었다
+ "1983_gombos_ciesielski_dsdp71_eocene_miocene": {
+  1: {1: 'Asterolampra vulgaris', 2: 'Asterolampra vulgaris', 3: 'Asterolampra vulgaris v. hyalina n.v.', 4: 'Asterolampra gradiata n. sp.', 5: 'Asterolampra gradiata n. sp.', 6: 'Asterolampra gradiata n. sp.', 7: 'Asterolampra marylandica', 8: 'Asterolampra acutiloba', 9: 'Asterolampra vulgaris v. hyalina n.v.'},
+  2: {1: 'Asterolampra schmidtii', 2: 'Asterolampra schmidtii', 3: 'Asterolampra schmidtii', 4: 'Asterolampra punctifera', 5: 'Asterolampra punctifera', 6: 'Asterolampra punctifera', 7: 'Asterolampra punctifera', 8: 'Asterolampra punctifera'},
+  3: {1: 'Asterolampra tela n. sp.', 2: 'Asterolampra tela n. sp.', 3: 'Asterolampra tela n. sp.', 4: 'Asterolampra tela n. sp.'},
+  4: {1: 'Coscinodiscus superbus s.l.', 2: 'Coscinodiscus superbus s.l.', 3: 'Coscinodiscus superbus s.l.', 4: 'Coscinodiscus superbus s.l.', 5: 'Coscinodiscus superbus s.l.', 6: 'Coscinodiscus superbus s.l.', 7: 'Coscinodiscus superbus s.l.', 8: 'Coscinodiscus superbus s.l.', 9: 'Asterolampra schmidtii', 10: 'Asterolampra schmidtii', 11: 'Podosira polita'},
+  5: {1: 'Skeletonema barbadensis', 2: 'Skeletonema barbadensis', 3: 'Skeletonema barbadensis', 4: 'Skeletonema barbadensis', 5: 'Asteromphalus oligocenicus', 6: 'Asteromphalus oligocenicus', 7: 'Asteromphalus oligocenicus', 8: 'Asterolampra punctifera', 9: 'Asterolampra punctifera', 10: 'Asterolampra punctifera', 11: 'Asteromphalus symmetricus'},
+  6: {1: 'Rocella gelida', 2: 'Rocella gelida', 3: 'Rocella gelida', 4: 'Rocella gelida', 5: 'Rocella gelida', 6: 'Rocella gelida', 7: 'Rocella vigilans', 8: 'Rocella vigilans', 9: 'Rocella vigilans', 10: 'Rocella vigilans'},
+  7: {1: 'Thalassiosira hydra n. sp.', 2: 'Thalassiosira hydra n. sp.', 3: 'Thalassiosira hydra n. sp.', 4: 'Thalassiosira hydra n. sp.', 5: 'Thalassiosira hydra n. sp.', 6: 'Thalassiosira hydra n. sp.', 7: 'Rylandsia inaequiradiata', 8: 'Rylandsia inaequiradiata', 9: 'Rylandsia inaequiradiata'},
+  8: {1: 'Hemiaulus pacificus n. comb.', 2: 'Hemiaulus pacificus n. comb.', 3: 'Hemiaulus pacificus n. comb.', 4: 'Cestodiscus sp.', 5: 'Cestodiscus sp.', 6: 'Cestodiscus sp.'},
+  9: {1: 'Thalassiosira primalabiata n. sp.', 2: 'Thalassiosira primalabiata n. sp.', 3: 'Thalassiosira primalabiata n. sp.', 4: 'Thalassiosira primalabiata n. sp.', 5: 'Thalassiosira primalabiata n. sp.', 6: 'Thalassiosira primalabiata n. sp.', 7: 'Thalassiosira primalabiata n. sp.', 8: 'Thalassiosira primalabiata n. sp.'},
+  10: {1: 'Stephanopyxis hyalomarginata', 2: 'Stephanopyxis hyalomarginata', 3: 'Stephanopyxis hyalomarginata', 4: 'Stephanopyxis hyalomarginata', 5: 'Stephanopyxis hyalomarginata', 6: 'Stephanopyxis hyalomarginata', 7: 'Stephanopyxis superba', 8: 'Stephanopyxis eocaenica', 9: 'Stephanopyxis eocaenica', 10: 'Stephanopyxis eocaenica', 11: 'Stephanopyxis eocaenica'},
+  11: {1: 'Rhizosolenia gravida n. sp.', 2: 'Rhizosolenia gravida n. sp.', 3: 'Rhizosolenia gravida n. sp.', 4: 'Rhizosolenia gravida n. sp.', 5: 'Rhizosolenia gravida n. sp.', 6: 'Rhizosolenia gravida n. sp.', 7: 'Rhizosolenia gravida n. sp.'},
+  12: {1: 'Pyxilla prolongata s.l.', 2: 'Pyxilla prolongata s.l.', 3: 'Pyxilla prolongata s.l.', 4: 'Pyxilla prolongata s.l.', 5: 'Pyxilla prolongata s.l.', 6: 'Pyrgupyxis eocena', 7: 'Pyrgupyxis eocena'},
+  13: {1: 'Pterotheca danica', 2: 'Pterotheca danica', 3: 'Pterotheca danica', 4: 'Pterotheca spada', 5: 'Pterotheca spada', 6: 'Pterotheca major', 7: 'Pterotheca major', 8: 'Pterotheca major', 9: 'Pterotheca danica'},
+  14: {1: 'Coscinodiscus rhombicus', 2: 'Coscinodiscus rhombicus', 3: 'Coscinodiscus rhombicus', 4: 'Coscinodiscus rhombicus', 5: 'Coscinodiscus rhombicus', 6: 'Goniothecium odontella', 7: 'Goniothecium odontella', 8: 'Goniothecium odontella', 9: 'Triceratium unguiculatum s.l.', 10: 'Triceratium unguiculatum s.l.', 11: 'Triceratium unguiculatum s.l.', 12: 'Triceratium unguiculatum s.l.'},
+  15: {1: 'Triceratium groningensis', 2: 'Triceratium groningensis', 3: 'Triceratium groningensis', 4: 'Triceratium groningensis f. quadrata n.f.', 5: 'Triceratium groningensis f. quadrata n.f.', 6: 'Triceratium groningensis f. quadrata n.f.'},
+  16: {1: 'Triceratium unguiculatum s.l.', 2: 'Triceratium unguiculatum s.l.', 3: 'Triceratium unguiculatum s.l.', 4: 'Triceratium unguiculatum s.l.'},
+  17: {1: 'Pseudotriceratium radiosoreticulatum', 2: 'Pseudotriceratium radiosoreticulatum', 3: 'Pseudotriceratium radiosoreticulatum', 4: 'Pseudotriceratium chenevieri', 5: 'Triceratium macroporum', 6: 'Triceratium macroporum', 7: 'Trinacria simulacrum', 8: 'Trinacria excavata'},
+  18: {1: 'Lisitzinia ornata', 2: 'Lisitzinia ornata', 3: 'Lisitzinia ornata', 4: 'Lisitzinia ornata'},
+  19: {1: 'Hemiaulus taurus n. sp.', 2: 'Hemiaulus taurus n. sp.', 3: 'Hemiaulus taurus n. sp.', 4: 'Hemiaulus taurus n. sp.', 5: 'Hemiaulus taurus n. sp.', 6: 'Hemiaulus taurus n. sp.', 7: 'Hemiaulus taurus n. sp.', 8: 'Hemiaulus taurus n. sp.'},
+  20: {1: 'Hemiaulus caracteristicus', 2: 'Hemiaulus caracteristicus', 3: 'Hemiaulus caracteristicus', 4: 'Hemiaulus caracteristicus', 5: 'Hemiaulus caracteristicus', 6: 'Hemiaulus incisus', 7: 'Hemiaulus sp.', 8: 'Hemiaulus sp.', 9: 'Hemiaulus sp.'},
+  21: {1: 'Hemiaulus reflexispinosus', 2: 'Hemiaulus reflexispinosus', 3: 'Hemiaulus reflexispinosus', 4: 'Skeletonema barbadensis', 5: 'Baxtena brunii', 6: 'Baxtena brunii', 7: 'Baxtena brunii', 8: 'Navicula udintsevii', 9: 'Grammatophora sp.', 10: 'Sceptroneis pesplanus', 11: 'Rouxia granda', 12: 'Rouxia obesa', 13: 'Rouxia hannae'},
+  22: {1: 'Kozloviella minor', 2: 'Hyalodiscus sp.', 3: 'Stictodiscus novaezealandica', 4: 'Coscinodiscus praenitidus', 5: 'Coscinodiscus praenitidus', 6: 'Rocella schraderi', 7: 'Stictodiscus sp.', 8: 'Stictodiscus sp.', 9: 'Goniothecium odontella'},
+  23: {1: 'Brightwellia spiralis', 2: 'Brightwellia spiralis', 3: 'Brightwellia spiralis', 4: 'Coscinodiscus bulliens', 5: 'Coscinodiscus bulliens v. 1', 6: 'Coscinodiscus excavatus v. tuberosa'},
+  24: {1: 'Rossiella sp.', 2: 'Rossiella sp.', 3: 'Synedra jouseana', 4: 'Synedra jouseana', 5: 'Synedra jouseana', 6: 'Synedra jouseana', 7: 'Synedra jouseana', 8: 'Sceptroneis ligulatus', 9: 'Pleurosigma sp.', 10: 'Rhizosolenia praebarboi'},
+  25: {1: 'Genus and species uncertain #1', 2: 'Genus and species uncertain #1', 3: 'Genus and species uncertain #1', 4: 'Genus and species uncertain #1', 5: 'Genus and species uncertain #2', 6: 'Genus and species uncertain #2', 7: 'Genus and species uncertain #2', 8: 'Genus and species uncertain #3', 9: 'Genus and species uncertain #3'},
+ },
  # 1983 Ciesielski (P38 일곱째 편 · DSDP 71 ch.25) — 텍스트 레이어(ABBYY)를 저자명 빼고
  # 옮겼다. 깨진 셋(`trianguia` · `/m>mscM/wm` · Plate 4 의 줄 순서)은 렌더해 읽었다.
  # Plate 2 의 13~16 은 원문이 "(transitional to N. interfrigidaria)" 를 덧붙였다 —
@@ -2476,6 +2512,31 @@ ASSIGN = {
     # 1983 Gombos 두 편 — 행·열 순서로 매긴 것을 대조 시트로 확인했다. 손으로 짚은 쪽은
     # 사진 타일이 맞붙어 상자가 조각난 자리(23 p13 의 1~4, 24 p46 전부)와 상자가 그림을
     # 덜 잡은 자리다
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 27): [2, 1, 3, 6, 4, 5, None, 7, 9, 8],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 28): [3, 1, 2, 4, 5, 6, 8, 7],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 29): [2, 1, 3, 4],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 30): [1, 3, 2, 4, 6, 7, 8, 5, 10, 9, 11],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 31): [1, 2, 3, 4, 5, 6, 7, 10, 8, 9, 11],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 32): [1, 2, 3, 4, 6, 5, 10, 7, 9, 8],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 33): [1, 2, 3, 5, 6, 4, 7, 8, 9],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 34): [1, 4, 2, 5, 6, 3],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 35): [1, 2, 3, 5, 4, 7, 6, 8, None],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 36): [1, 2, 3, None, None, 4, 5, 7, 6, None, 8, 11, 9, 10],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 37): [1, 2, 3, 4, 7, 6, 5],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 38): [1, 2, 4, 3, 5, 7, 6],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 39): [1, 2, 4, 5, 3, 9, 6, 7, 8],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 40): [2, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 41): [3, 1, 2, 4, 5, 6],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 42): [1, 2, 4, 3],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 43): [1, 2, 3, 5, 4, 6, 8, 7],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 44): [2, 1, 3, 4],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 45): [1, 3, 2, 4, 5, 6, 7, 8],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 46): [None, None, None, None, None, None, None, None, None, None, None, None, None, None],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 47): [2, 1, 4, 13, 3, 5, 7, 8, 11, 6, 9, 10, 12],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 48): [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 49): [1, None, 3, 4, None, 5, 6],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 50): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 51): [None, 2, None, 4, None, 5, None, None, 9, 8],
     ("1983_gombos_dsdp71_middle_eocene", 10): [1, 2, 4, 3, 5, 6, 7, 8, 11, 9, 10, 12],
     ("1983_gombos_dsdp71_middle_eocene", 11): [1, 3, 2, 4, 6, 8, 5, 7, 9, 10, 11, 12],
     ("1983_gombos_dsdp71_middle_eocene", 12): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
@@ -2613,6 +2674,11 @@ MANUAL_BOXES.update({
     ("1983_ciesielski_dsdp71_subantarctic", 27): {4: (95, 765, 795, 1345)},
     ("1983_gombos_dsdp71_middle_eocene", 13): {1: (75, 185, 405, 540), 2: (425, 185, 752, 540), 3: (770, 185, 1100, 540), 4: (1122, 185, 1452, 540)},
     ("1983_gombos_dsdp71_middle_eocene", 16): {4: (836, 690, 1425, 1085)},
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 46): {1: (145, 210, 535, 800), 2: (620, 215, 1003, 595), 3: (1085, 220, 1468, 598),
+        4: (615, 665, 997, 1045), 5: (1083, 668, 1462, 1050), 6: (608, 1110, 992, 1492),
+        7: (1077, 1113, 1457, 1492), 8: (172, 875, 510, 1195), 9: (205, 1250, 460, 1520)},
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 49): {2: (140, 445, 442, 945)},
+    ("1983_gombos_ciesielski_dsdp71_eocene_miocene", 51): {1: (200, 250, 475, 745), 3: (795, 250, 1130, 700), 6: (590, 840, 915, 1165), 7: (1050, 845, 1372, 1145)},
 })
 
 # 1976 Schrader — 이웃 그림끼리 붙어 한 상자가 된 자리와, 끝이 옅어 상자가
@@ -2645,6 +2711,8 @@ MANUAL_BOXES.update({
 CROP_TAG = {
     # 1990 Gersonde & Burckle(209 · `1990ger`)와 같은 권의 Gersonde 단독 분류편
     "1990_gersonde_odp113_taxonomy": "1990gtx",
+    # Gombos 1983 이 같은 권에 둘(ch.23 단독 · ch.24 Ciesielski 와) — 둘 다 `1983gom`
+    "1983_gombos_ciesielski_dsdp71_eocene_miocene": "1983gci",
 }
 
 # **검출 설정이 쪽마다 다르다.** 도판마다 그림이 붙은 정도가 달라서 한 값으로
@@ -2755,6 +2823,9 @@ PARAMS = {
     **{("1983_gombos_dsdp71_middle_eocene", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((10, 0.243), (11, 0.236), (12, 0.238), (13, 0.237), (14, 0.197), (15, 0.22), (16, 0.199), (17, 0.227))},
+    **{("1983_gombos_ciesielski_dsdp71_eocene_miocene", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((27, 0.272), (28, 0.238), (29, 0.214), (30, 0.241), (31, 0.239), (32, 0.229), (33, 0.24), (34, 0.222), (35, 0.228), (36, 0.23), (37, 0.231), (38, 0.213), (39, 0.247), (40, 0.238), (41, 0.252), (42, 0.267), (43, 0.261), (44, 0.274), (45, 0.239), (46, 0.229), (47, 0.247), (48, 0.259), (49, 0.236), (50, 0.227), (51, 0.252))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

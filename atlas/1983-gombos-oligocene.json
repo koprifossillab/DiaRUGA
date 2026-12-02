@@ -1,0 +1,3350 @@
+{
+ "atlas": {
+  "key": "1983-gombos-oligocene",
+  "title": "Gombos, A.M., Jr. & Ciesielski, P.F. (1983) 남서대서양 DSDP Leg 71 후기 에오세~전기 마이오세 규조 (Init. Rep. DSDP 71, ch.24 · doi:10.2973/dsdp.proc.71.124.1983)",
+  "short": "1983 Gombos 에오세~마이오세",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "aef936aa8d448c1531d02866a7f0f8a5b84d690f5ab3b43fef6fae25231bbb25",
+  "note": "도판 25장 · 그림 208개 · 종 항목 70개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Asterolampra vulgaris",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Asterolampra vulgaris v. hyalina n.v.",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "infraspecies",
+   "infra": "v. hyalina",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Asterolampra gradiata n. sp.",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra gradiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Asterolampra marylandica",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra marylandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Asterolampra acutiloba",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra acutiloba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Asterolampra schmidtii",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra schmidtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Asterolampra punctifera",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra punctifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Asterolampra tela n. sp.",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra tela",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Coscinodiscus superbus s.l.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus superbus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Podosira polita",
+   "genus": "Podosira",
+   "binomial": "Podosira polita",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl4_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Skeletonema barbadensis",
+   "genus": "Skeletonema",
+   "binomial": "Skeletonema barbadensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Asteromphalus oligocenicus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus oligocenicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Asteromphalus symmetricus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus symmetricus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Rocella gelida",
+   "genus": "Rocella",
+   "binomial": "Rocella gelida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Rocella vigilans",
+   "genus": "Rocella",
+   "binomial": "Rocella vigilans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Thalassiosira hydra n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira hydra",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Rylandsia inaequiradiata",
+   "genus": "Rylandsia",
+   "binomial": "Rylandsia inaequiradiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Hemiaulus pacificus n. comb.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus pacificus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Cestodiscus sp.",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig04.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Thalassiosira primalabiata n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira primalabiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig05.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl9_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Stephanopyxis hyalomarginata",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis hyalomarginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig01.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig04.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Stephanopyxis superba",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Stephanopyxis eocaenica",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis eocaenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig08.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig09.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl10_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Rhizosolenia gravida n. sp.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia gravida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl11_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Pyxilla prolongata s.l.",
+   "genus": "Pyxilla",
+   "binomial": "Pyxilla prolongata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig03.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig04.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Pyrgupyxis eocena",
+   "genus": "Pyrgupyxis",
+   "binomial": "Pyrgupyxis eocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig06.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Pterotheca danica",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca danica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig03.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Pterotheca spada",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca spada",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Pterotheca major",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca major",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig06.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl13_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Coscinodiscus rhombicus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus rhombicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Goniothecium odontella",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium odontella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig06.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig07.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig08.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Triceratium unguiculatum s.l.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium unguiculatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig10.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig11.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl14_fig12.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl16_fig03.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl16_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Triceratium groningensis",
+   "genus": "Triceratium",
+   "binomial": "Triceratium groningensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Triceratium groningensis f. quadrata n.f.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium groningensis",
+   "rank": "infraspecies",
+   "infra": "f. quadrata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig05.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl15_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Pseudotriceratium radiosoreticulatum",
+   "genus": "Pseudotriceratium",
+   "binomial": "Pseudotriceratium radiosoreticulatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig02.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Pseudotriceratium chenevieri",
+   "genus": "Pseudotriceratium",
+   "binomial": "Pseudotriceratium chenevieri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Triceratium macroporum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium macroporum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Trinacria simulacrum",
+   "genus": "Trinacria",
+   "binomial": "Trinacria simulacrum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl17_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Lisitzinia ornata",
+   "genus": "Lisitzinia",
+   "binomial": "Lisitzinia ornata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl18_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Hemiaulus taurus n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus taurus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig01.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig02.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig03.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig04.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig06.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig07.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl19_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Hemiaulus caracteristicus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus caracteristicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig02.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig03.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig04.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Hemiaulus incisus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Hemiaulus sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig07.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig08.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl20_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Hemiaulus reflexispinosus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus reflexispinosus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Baxtena brunii",
+   "genus": "Baxtena",
+   "binomial": "Baxtena brunii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig05.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig06.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Navicula udintsevii",
+   "genus": "Navicula",
+   "binomial": "Navicula udintsevii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Grammatophora sp.",
+   "genus": "Grammatophora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Sceptroneis pesplanus",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis pesplanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Rouxia granda",
+   "genus": "Rouxia",
+   "binomial": "Rouxia granda",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Rouxia obesa",
+   "genus": "Rouxia",
+   "binomial": "Rouxia obesa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Rouxia hannae",
+   "genus": "Rouxia",
+   "binomial": "Rouxia hannae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl21_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Kozloviella minor",
+   "genus": "Kozloviella",
+   "binomial": "Kozloviella minor",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Hyalodiscus sp.",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Stictodiscus novaezealandica",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus novaezealandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Coscinodiscus praenitidus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus praenitidus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig04.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Rocella schraderi",
+   "genus": "Rocella",
+   "binomial": "Rocella schraderi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Stictodiscus sp.",
+   "genus": "Stictodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig07.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl22_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Brightwellia spiralis",
+   "genus": "Brightwellia",
+   "binomial": "Brightwellia spiralis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig01.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig02.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Coscinodiscus bulliens",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus bulliens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Coscinodiscus bulliens v. 1",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus bulliens",
+   "rank": "infraspecies",
+   "infra": "v. 1",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Coscinodiscus excavatus v. tuberosa",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus excavatus",
+   "rank": "infraspecies",
+   "infra": "v. tuberosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl23_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Rossiella sp.",
+   "genus": "Rossiella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig01.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Synedra jouseana",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig03.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig04.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig05.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig06.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Sceptroneis ligulatus",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis ligulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Pleurosigma sp.",
+   "genus": "Pleurosigma",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Rhizosolenia praebarboi",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia praebarboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl24_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Genus and species uncertain #1",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig01.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig02.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig03.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Genus and species uncertain #2",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig05.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig06.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Genus and species uncertain #3",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig08.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-gombos-oligocene/crops/pl25_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  }
+ ]
+}

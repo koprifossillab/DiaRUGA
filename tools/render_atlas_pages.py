@@ -116,6 +116,7 @@ LEFT_PARITY = {
     "1975-mccollum-southernocean": "odd",   # P38 · 스캔 낱장
     "1983-ciesielski-subantarctic": "odd",  # P38 · 스캔 낱장
     "1983-gombos-eocene": "odd",            # P38 · 스캔 낱장
+    "1983-gombos-oligocene": "odd",         # P38 · 스캔 낱장
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
 }
 
@@ -192,6 +193,8 @@ SOURCES = [
      PAPERS_NAS, "1983_ciesielski_dsdp71_subantarctic.pdf"),
     ("1983-gombos-eocene", "1983 Gombos 중기 에오세", "main", "본문",
      PAPERS_NAS, "1983_gombos_dsdp71_middle_eocene.pdf"),
+    ("1983-gombos-oligocene", "1983 Gombos 에오세~마이오세", "main", "본문",
+     PAPERS_NAS, "1983_gombos_ciesielski_dsdp71_eocene_miocene.pdf"),
     ("2003-bohaty-kerguelen", "2003 Bohaty 케르겔렌", "main", "본문",
      PAPERS_NAS, "2003_bohaty_odp183_kerguelen_neogene.pdf"),
 ]
