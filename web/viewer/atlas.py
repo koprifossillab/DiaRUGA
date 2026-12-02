@@ -97,6 +97,7 @@ AREA_OF = {
     "1983-gombos-oligocene": "antarctic",   # DSDP Leg 71 남서대서양 포클랜드 고원 (P38)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
+    "2003-arney-kerguelen": "antarctic",    # ODP Leg 183 케르겔렌 고원 Site 1140 (P38)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
     "2017-yun-ulleung": "korea",
