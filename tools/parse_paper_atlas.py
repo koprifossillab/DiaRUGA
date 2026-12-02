@@ -608,6 +608,13 @@ PAPER_META = {
         short="1983 Gombos 리우그란데 융기",
         crop_prefix="1983grg",
     ),
+    # 적도 태평양 ODP Leg 199 Site 1220 의 올리고세 규조 생층서(P38 C 묶음)
+    "2004_barron_fourtanier_bohaty_odp199_equatorial_pacific": dict(
+        atlas_key="2004-barron-eqpacific",
+        title="Barron, J.A., Fourtanier, E. & Bohaty, S.M. (2004) 적도 태평양 ODP Leg 199 Site 1220 의 올리고세 규조 생층서 (Proc. ODP Sci. Results 199, ch.6)",
+        short="2004 Barron 외 적도 태평양",
+        crop_prefix="2004bar",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

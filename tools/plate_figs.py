@@ -6199,3 +6199,42 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_G83, 11): {5: (790, 911, 1397, 1485)},
 })
+
+
+# ─── 2004 Barron, Fourtanier & Bohaty (P38 · ODP 199 ch.6 · 적도 태평양 Site 1220) ───
+# 디지털 판. 캡션이 도판 위 같은 쪽(Plate P1~P3 = p.23~25). 그림이 틈 없이 맞붙은 몽타주라
+# 자동 상자가 도판 전체 하나로 잡힌다 — 그림마다 손 상자로 자른다(이웃 경계에서 3 px 안쪽).
+# `sp. cf. K. pacifica` 같은 꼴은 Fourtanier 1991(`sp. aff.`)과 같게 원문대로 둔다
+_B04 = "2004_barron_fourtanier_bohaty_odp199_equatorial_pacific"
+_CS2 = "Cestodiscus sp. 2 sensu Fenner 1981"
+_RV = "Rocella vigilans"
+_CT = "Cestodiscus trochus"
+SOURCE[_B04] = {1: (23, 23), 2: (24, 24), 3: (25, 25)}
+CAPTIONS[_B04] = {
+    1: {1: _CS2, 2: _CS2, 3: "Rossiella fennerae", 4: "Cestodiscus convexus",
+        5: "Cestodiscus convexus", 6: "Bogorovia veniamini", 7: "Cestodiscus kugleri",
+        8: "Cestodiscus kugleri", 9: "Kozloviella sp. cf. K. pacifica"},
+    2: {1: "Coscinodiscus excavatus var. semilunaris", 2: _CT, 3: _CS2, 4: _RV,
+        5: "Rossiella symmetrica", 6: _RV, 7: "Thalassiothrix sp. cf. T. primitiva",
+        8: "Cestodiscus ovalis?", 9: "Thalassiosira? bukryi", 10: _RV},
+    3: {1: _CT, 2: _CT, 3: "Cestodiscus robustus", 4: "Cestodiscus robustus",
+        5: "Azpeitia oligocenica", 6: "Cestodiscus reticulatus", 7: _CT},
+}
+ASSIGN.update({
+    (_B04, 23): [None] * 24,
+    (_B04, 24): [None] * 34,
+    (_B04, 25): [None] * 18,
+})
+MANUAL_BOXES.update({
+    (_B04, 23): {1: (236, 427, 725, 974), 2: (731, 427, 1246, 974), 3: (1252, 427, 1447, 890),
+                 4: (236, 980, 723, 1471), 5: (729, 980, 1246, 1471), 6: (1252, 896, 1447, 1471),
+                 7: (236, 1477, 668, 1989), 8: (674, 1477, 1059, 1989), 9: (1065, 1477, 1447, 1989)},
+    (_B04, 24): {1: (237, 529, 817, 1136), 2: (823, 529, 1337, 1070), 3: (237, 1142, 813, 1730),
+                 4: (819, 1076, 1213, 1455), 5: (823, 1461, 949, 1730), 6: (955, 1461, 1213, 1730),
+                 7: (1219, 1076, 1337, 1730), 8: (237, 1736, 668, 2052), 9: (674, 1736, 960, 2052),
+                 10: (966, 1736, 1337, 2052)},
+    (_B04, 25): {1: (236, 363, 875, 1304), 2: (881, 363, 1521, 1315), 3: (236, 1310, 591, 1686),
+                 5: (597, 1310, 897, 1683), 4: (236, 1692, 580, 2041), 6: (586, 1689, 897, 2041),
+                 7: (903, 1321, 1521, 2041)},
+})
+PARAMS.update({(_B04, pg): dict(pad=0) for pg in (23, 24, 25)})
