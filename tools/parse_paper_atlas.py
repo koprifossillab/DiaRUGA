@@ -580,9 +580,8 @@ ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
 # 1992 Harwood & Maruyama 는 `Genus et species indet. #2` 처럼 풀어 쓴다
 # 1983 Gombos(P38)는 `Genus and species uncertain #1` 로 쓴다
 # 1978 Dzinoridze 외(P38)는 종 없이 `Genus indet.` 로만 쓴다
-INDET = re.compile(r"^Gen(?:\.|us) (?:(?:et\.?|and) (?:sp\.|species) )?(?:indet\.|uncertain)")
 # 2001 Winter(P38)는 `et` 없이 `Gen. sp. indet.` 로 쓴다
-INDET = re.compile(r"^Gen(?:\.|us) (?:(?:et\.?|and) )?(?:sp\.|species) (?:indet\.|uncertain)")
+INDET = re.compile(r"^Gen(?:\.|us) (?:(?:(?:et\.?|and) )?(?:sp\.|species) )?(?:indet\.|uncertain)")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
