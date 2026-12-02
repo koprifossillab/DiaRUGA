@@ -4198,3 +4198,108 @@ ASSIGN.update({
     # Plate 6 의 15·16 은 휜 Rhizosolenia 둘이 엇갈려 놓여 상자가 서로 겹친다 — 그대로 둔다
     (_K85, 32): [1, 2, 3, 4, 5, 6, 7, 8, 16, 15, 12, 13, 14, 9, 10, 11],
 })
+
+# 1980 Barron (DSDP 57 ch.17) — 캡션이 짝수 쪽(p.34~44), 도판이 홀수 쪽(p.35~45). 저자명은
+# 빼고 옮겼고 원문 철자(`Dephineis`·`Kieselviella`·`Rhizosolenia miocenia`)는 그대로 둔다.
+# 규질편모조류(Plate 4 의 7 Distephanus · Plate 5 의 15·16 Mesocena)는 뺐다. 이명 괄호
+# (`Nitzschia rolandii of Harper` · `T. praeconvexa of Schrader`)와 꼴 표시(`flat form`)는
+# 이름에 안 넣었다. `Mukhina?` 의 `?` 는 저자에 붙은 것이라 저자와 함께 빠진다
+_B80 = "1980_barron_dsdp57_off_northeast_japan"
+SOURCE[_B80] = {n: (32 + 2 * n, 33 + 2 * n) for n in range(1, 7)}
+CAPTIONS[_B80] = {
+    1: {1: "Denticula seminae",
+        **{k: "Denticula seminae var. fossilis" for k in (2, 3, 4)},
+        **{k: "Denticula kamtschatica" for k in (5, 6, 7, 8)},
+        **{k: "Denticula hustedtii" for k in (9, 10, 11)},
+        12: "Denticula hyalina",
+        13: "Denticula sp. cf. D. lauta", 14: "Denticula sp. cf. D. lauta",
+        **{k: "Denticula sp. cf. D. kamtschatica" for k in (15, 16, 17)},
+        **{k: "Denticula praedimorpha" for k in (18, 19, 20)},
+        21: "Denticula dimorpha",
+        22: "Denticula nicobarica", 23: "Denticula nicobarica",
+        24: "Denticula lauta",
+        25: "Dephineis penelliptica",
+        **{k: "Denticula kanayae" for k in (26, 27, 28)},
+        29: "Denticula punctata var. hustedtii",
+        30: "Denticula ikebei",
+        31: "Cussia tatsunokuchiensis",
+        32: "Kieselviella carina",
+        33: "Synedra jouseana var. 1"},
+    2: {1: "Nitzschia pliocena", 2: "Nitzschia pliocena",
+        3: "Nitzschia fossilis", 4: "Nitzschia fossilis",
+        5: "Pseudoeunotia doliolus",
+        6: "Thalassionema hirosakiensis",
+        7: "Nitzschia heteropolica",
+        8: "Nitzschia miocenica",
+        9: "Nitzschia porteri sensu Burckle",
+        10: "Nitzschia challengeri",
+        11: "Nitzschia reinholdii",
+        12: "Rhizosolenia curvirostris",
+        13: "Synedra jouseana", 14: "Synedra jouseana",
+        15: "Rhizosolenia hebetata f. hiemalis",
+        16: "Rhizosolenia praebergonii",
+        17: "Rhizosolenia barboi",
+        18: "Rhizosolenia praebarboi"},
+    3: {1: "Nitzschia reinholdii",
+        2: "Nitzschia jouseae",
+        3: "Nitzschia miocenica",
+        4: "Nitzschia sp. aff. N. miocenica",
+        5: "Nitzschia porteri sensu Burckle",
+        6: "Thalassiosira miocenica",
+        7: "Thalassiosira burckliana",
+        8: "Thalassiosira convexa var. aspinosa",
+        9: "Asterolampra acutiloba",
+        10: "Coscinodiscus lewisianus",
+        11: "Coscinodiscus yabei",
+        12: "Coscinodiscus plicatus s. ampl.",
+        13: "Hemidiscus cuneiformis"},
+    4: {1: "Cosmiodiscus insignis",
+        2: "Goniothecium tenue",
+        3: "Cussia tatsunokuchiensis",
+        4: "Rouxia californica s. ampl.",
+        5: "Coscinodiscus temperei",
+        6: "Coscinodiscus endoi",
+        8: "Rhizosolenia miocenia",
+        9: "Nitzschia heteropolica",
+        10: "Lithodesmium reynoldsii"},
+    5: {1: "Actinocyclus oculatus", 3: "Actinocyclus oculatus",
+        2: "Actinocyclus ingens",
+        4: "Thalassiosira oestrupii",
+        5: "Thalassiosira antiqua",
+        6: "Thalassiosira sp. 1", 7: "Thalassiosira sp. 1",
+        8: "Actinocyclus ingens var. 1", 12: "Actinocyclus ingens var. 1",
+        9: "Thalassiosira sp. 2",
+        10: "Coscinodiscus pustulatus",
+        11: "Thalassiosira gravida",
+        13: "Stephanopyxis horridus",
+        14: "Thalassiosira convexa var. 1"},
+    6: {1: "Thalassiosira nidulus var. delicata n. var.", 4: "Thalassiosira nidulus var. delicata n. var.",
+        2: "Thalassiosira jacksonii", 6: "Thalassiosira jacksonii",
+        3: "Thalassiosira punctata",
+        5: "Thalassiosira nidulus var. nidulus",
+        7: "Thalassiosira zabelinae",
+        **{k: "Thalassiosira nativa" for k in (8, 9, 12)},
+        10: "Thalassiosira sp. aff. T. jacksonii",
+        11: "Thalassiosira gravida", 14: "Thalassiosira gravida",
+        13: "Porosira glacialis",
+        15: "Thalassiosira gravida",
+        16: "Thalassiosira convexa var. 1"},
+}
+PARAMS.update({(_B80, pg): dict(grow=15, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in (35, 37, 39, 41, 43, 45)})
+# 맨 위 상자는 `PLATE n` 머리글, 가로 막대는 축척 막대다. Plate 4 의 7 · Plate 5 의 15·16 은
+# 규질편모조류라 None
+ASSIGN.update({
+    (_B80, 35): [None, 1, 2, 3, 6, 8, 5, 7, 4, None, 9, 10, 12, 11, 13, 14, 15, 16, None,
+                 23, 24, 21, 22, 18, 19, 20, 30, 26, 27, 28, 29, 31, 32],
+    (_B80, 37): [None, 1, 2, 3, 4, 5, 6, None, 9, 7, 8, 11, 12, 10, 16, 13, 18, 14, 17, 15],
+    (_B80, 39): [None, 1, 2, 3, 4, 5, 7, 6, None, 8, 9, 10, 11, 12, 13],
+    (_B80, 41): [1, None, 2, 3, 4, None, 5, 6, None, 8, 9, 10],
+    (_B80, 43): [None, 1, 2, 3, 4, 5, 6, 8, 7, None, 9, 10, 11, 12, 13, 14, None, None],
+    (_B80, 45): [None, 1, 3, 2, 4, 5, 6, 7, 8, 9, 10, None, 13, 11, 12, 14, 15, 16],
+})
+# Plate 1 오른쪽 세로줄(17·25·33)은 팽창이 한 덩이로 붙였다
+MANUAL_BOXES.update({
+    (_B80, 35): {17: (1370, 558, 1434, 790), 25: (1320, 805, 1475, 1328),
+                 33: (1316, 1350, 1452, 1778)},
+})

@@ -420,6 +420,13 @@ PAPER_META = {
         short="1985 Koizumi 북서태평양",
         crop_prefix="1985koi",
     ),
+    # 일본 해구 서쪽 사면(일본 동북 앞바다) DSDP Leg 57 Site 438·439 의 하부 마이오세~제4기 규조(P38 B 묶음). Thalassiosira nidulus var. delicata 의 원기재 도판이다
+    "1980_barron_dsdp57_off_northeast_japan": dict(
+        atlas_key="1980-barron-japantrench",
+        title="Barron, J.A. (1980) 일본 동북 앞바다 DSDP Leg 57 하부 마이오세~제4기 규조 생층서 (Init. Rep. DSDP 56/57 pt.2, ch.17 · doi:10.2973/dsdp.proc.5657.117.1980)",
+        short="1980 Barron 일본 동북 앞바다",
+        crop_prefix="1980bar",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
