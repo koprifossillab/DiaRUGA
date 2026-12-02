@@ -170,6 +170,7 @@ LEFT_PARITY = {
     "1990-fenner-westindian": "odd",  # P38 · 낱장
     "1982-jouse-guatemala": "odd",  # P38 · 낱장
     "1980-bukry-northwestatlantic": "odd",  # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
+    "1984-fenner-paleogene": "odd",         # P38 · 낱장(캡션이 도판 아래)
 }
 
 SOURCES = [
@@ -353,6 +354,8 @@ SOURCES = [
      PAPERS_NAS, "1982_jouse_dsdp67_middle_america_trench.pdf"),
     ("1980-bukry-northwestatlantic", "1980 Bukry 북서대서양", "main", "본문",
      PAPERS_NAS, "1980_bukry_dsdp51_northwest_atlantic.pdf"),
+    ("1984-fenner-paleogene", "1984 Fenner 고제3기 부유 규조", "main", "본문",
+     PAPERS_NAS, "1984_fenner_dsdp75_paleogene_planktonic.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
