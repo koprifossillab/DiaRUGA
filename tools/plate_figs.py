@@ -3517,3 +3517,40 @@ ASSIGN.update({
     ("2002_olschesky_laws_odp185_nwpacific", 30): [1, 2, 3, 4, 5, 6, 9, 8, 7, 10, 12, 11],
     ("2002_olschesky_laws_odp185_nwpacific", 31): [4, 5, 1, 2, 3, 6, 7, 8, 9, 10],
 })
+
+
+# ─── 2003 Maruyama & Shiono (P38 · ODP 186 ch.2 · 산리쿠 앞바다 Site 1150·1151) ───
+# 디지털 권. 플라이오세 *Thalassiosira trifulta* 무리를 LM·SEM 으로 보인 도판 넷
+# (P1~P3 은 캡션이 도판 위, P4 는 캡션 p.37 · 도판 p.38). 판끼리 1~2 px 골로만 붙어
+# 있어 p.34~36 은 상자가 합쳐진다 — 그 쪽들은 흰 골의 밝기 단면으로 잰 손 상자로
+# 자른다. 캡션의 화살표 약자(R·CF·OC·MF·OP·T)는 이름이 아니라 뺐다
+SOURCE["2003_maruyama_shiono_odp186_sanriku"] = {1: (34, 34), 2: (35, 35), 3: (36, 36), 4: (37, 38)}
+CAPTIONS["2003_maruyama_shiono_odp186_sanriku"] = {
+    1: {k: "Thalassiosira bipora" for k in range(1, 8)},
+    2: {k: "Thalassiosira bipora f. prima" for k in range(1, 8)},
+    3: {k: "Thalassiosira praeoestrupii" for k in range(1, 8)},
+    4: {**{k: "Thalassiosira cf. praeoestrupii" for k in (1, 2, 3)},
+        **{k: "Thalassiosira frenguelliopsis" for k in (4, 5, 6, 7, 10, 11)},
+        8: "Thalassiosira tetraoestrupii", 9: "Thalassiosira exceptiuncula",
+        12: "Thalassiosira tetraoestrupii"},
+}
+PARAMS.update({("2003_maruyama_shiono_odp186_sanriku", pg):
+               dict(thr=250, grow=0, min_area=20000, min_side=80, pad=2) for pg in (34, 35, 36)})
+PARAMS[("2003_maruyama_shiono_odp186_sanriku", 38)] = dict(thr=245, grow=1, min_area=20000, min_side=80, pad=2)
+ASSIGN.update({
+    ("2003_maruyama_shiono_odp186_sanriku", 34): [None, None],
+    ("2003_maruyama_shiono_odp186_sanriku", 35): [1, 2, 3, 4, None, 7],
+    ("2003_maruyama_shiono_odp186_sanriku", 36): [1, 2, None],
+    ("2003_maruyama_shiono_odp186_sanriku", 38): list(range(1, 13)),
+})
+MANUAL_BOXES.update({
+    ("2003_maruyama_shiono_odp186_sanriku", 34): {
+        1: (236, 453, 902, 956), 2: (904, 453, 1571, 956),
+        3: (236, 960, 903, 1511), 4: (904, 960, 1572, 1511),
+        5: (235, 1513, 678, 1878), 6: (680, 1513, 1124, 1878), 7: (1128, 1513, 1571, 1878)},
+    ("2003_maruyama_shiono_odp186_sanriku", 35): {
+        5: (233, 1508, 673, 1872), 6: (674, 1508, 1119, 1872)},
+    ("2003_maruyama_shiono_odp186_sanriku", 36): {
+        3: (238, 991, 900, 1542), 4: (903, 991, 1569, 1542),
+        5: (238, 1544, 681, 1911), 6: (683, 1544, 1126, 1911), 7: (1128, 1544, 1570, 1911)},
+})

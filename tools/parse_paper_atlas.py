@@ -339,6 +339,16 @@ PAPER_META = {
         short="2002 Olschesky 북서태평양",
         crop_prefix="2002ols",
     ),
+    # 산리쿠 앞바다(일본 해구 육지 쪽) ODP Site 1150·1151 — 플라이오세 Thalassiosira
+    # trifulta 무리 LM·SEM 도판 넷(P38 · B 묶음)
+    "2003_maruyama_shiono_odp186_sanriku": dict(
+        atlas_key="2003-maruyama-sanriku",
+        title="Maruyama, T. & Shiono, M. (2003) 북서태평양 ODP Site 1150·1151 "
+              "중기 마이오세~플라이스토세 규조 생층서 "
+              "(Proc. ODP Sci. Results 186, ch.2 · doi:10.2973/odp.proc.sr.186.106.2003)",
+        short="2003 Maruyama 산리쿠",
+        crop_prefix="2003mar",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
