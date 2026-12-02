@@ -657,6 +657,13 @@ PAPER_META = {
         short="1991 Fourtanier 동인도양",
         crop_prefix="1991fpe",
     ),
+    # 남대서양 브라질 분지·리우그란데 융기 DSDP Leg 72 의 상부 올리고세~하부 마이오세 규조(P38 C 묶음). 같은 해 Gombos 의 DSDP 71 두 장과 크롭 표시가 겹쳐 1983grg 로 비켰다
+    "1983_gombos_dsdp72_rio_grande": dict(
+        atlas_key="1983-gombos-riogrande",
+        title="Gombos, A.M., Jr. (1983) 남대서양 브라질 분지·리우그란데 융기 DSDP Leg 72 Hole 515B·516F 상부 올리고세~하부 마이오세 규조 (Init. Rep. DSDP 72, ch.36 · doi:10.2973/dsdp.proc.72.136.1983)",
+        short="1983 Gombos 리우그란데 융기",
+        crop_prefix="1983grg",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

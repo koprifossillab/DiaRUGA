@@ -140,6 +140,7 @@ AREA_OF = {
     "2003-sanfilippo-australianbight": "global",  # ODP Leg 182 그레이트 오스트레일리안 바이트 Site 1128 (P38)
     "1996-stabell-iceland": "global",       # ODP Leg 151 아이슬란드 고원 Site 907 (P38)
     "1991-fourtanier-eastindian": "global",  # ODP Leg 121 동인도양 브로큰 리지 Site 752 (P38)
+    "1983-gombos-riogrande": "global",      # DSDP Leg 72 남대서양 브라질 분지·리우그란데 융기 (P38)
 }
 
 
