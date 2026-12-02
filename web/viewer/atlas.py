@@ -96,6 +96,7 @@ AREA_OF = {
     "1983-gombos-eocene": "antarctic",      # DSDP Leg 71 남대서양 포클랜드 고원 (P38)
     "1983-gombos-oligocene": "antarctic",   # DSDP Leg 71 남서대서양 포클랜드 고원 (P38)
     "1977-gombos-falkland": "antarctic",    # DSDP Leg 36 포클랜드 고원·말비나스 외분지 (P38)
+    "1973-koizumi-northpacific": "global",  # DSDP Leg 19 북태평양·베링해 (P38 B · Akiba & Yanagisawa 처럼 global)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
