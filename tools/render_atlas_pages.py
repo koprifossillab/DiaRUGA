@@ -123,6 +123,7 @@ LEFT_PARITY = {
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
     "1991-fryxell-eucampia": "odd",         # P38 · 스캔 낱장
     "1991-fenner-paleocene": "odd",         # P38 · 스캔 낱장
+    "2003-arney-kerguelen": "odd",          # P38 · 디지털 낱장
     "1976-fenner-plankton": "odd",          # P38 · 스캔 낱장
     "1976-hajos-tasman": "odd",             # P38 · 스캔 낱장
     "1975-hajos-cretaceous": "odd",         # P38 · 스캔 낱장
@@ -215,6 +216,8 @@ SOURCES = [
      PAPERS_NAS, "1991_fryxell_odp119_eucampia.pdf"),
     ("1991-fenner-paleocene", "1991 Fenner 팔레오세", "main", "본문",
      PAPERS_NAS, "1991_fenner_odp114_paleocene.pdf"),
+    ("2003-arney-kerguelen", "2003 Arney 케르겔렌", "main", "본문",
+     PAPERS_NAS, "2003_arney_odp183_kerguelen_oligocene_miocene.pdf"),
     ("1976-fenner-plankton", "1976 Fenner 남태평양 플랑크톤", "main", "본문",
      PAPERS_NAS, "1976_fenner_dsdp35_plankton_southpacific.pdf"),
     ("1976-hajos-tasman", "1976 Hajós 태즈먼", "main", "본문",

@@ -328,6 +328,16 @@ PAPER_META = {
         short="1991 Fenner 팔레오세",
         crop_prefix="1991fpc",
     ),
+    # 183 ch.6 — 276(Bohaty, ch.9)과 같은 권. 케르겔렌 고원 Site 1140 하부 올리고세~
+    # 중기 마이오세 규조 생층서. 디지털 권, 캡션이 도판 위
+    "2003_arney_odp183_kerguelen_oligocene_miocene": dict(
+        atlas_key="2003-arney-kerguelen",
+        title="Arney, J.E., McGonigal, K.L., Ladner, B.C. & Wise, S.W. (2003) "
+              "케르겔렌 고원 ODP Site 1140 하부 올리고세~중기 마이오세 규조 생층서 "
+              "(Proc. ODP Sci. Results 183, ch.6 · doi:10.2973/odp.proc.sr.183.009.2003)",
+        short="2003 Arney 케르겔렌",
+        crop_prefix="2003arn",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다

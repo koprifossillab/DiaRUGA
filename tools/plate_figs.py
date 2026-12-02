@@ -175,6 +175,10 @@ SOURCE = {
     "1991_fenner_odp114_paleocene": {
         n: (n + 21, n + 21) for n in range(1, 12)
     },
+    # P38 · 183 ch.6 (Arney 외 2003 · Site 1140) — 디지털 권, 캡션이 도판 위. Plate P1 이 pdf p.18
+    "2003_arney_odp183_kerguelen_oligocene_miocene": {
+        n: (n + 17, n + 17) for n in range(1, 5)
+    },
     # P38 아홉째 편. DSDP 28 ch.12 — 274 처럼 캡션은 짝수 쪽(Plate 1 이 pdf p.26),
     # 도판은 다음 홀수 쪽이다
     "1975_mccollum_dsdp28_southern_ocean": {
@@ -1883,6 +1887,15 @@ CAPTIONS = {
   10: {1: 'Stephanopyxis discrepans', 2: 'Stephanopyxis sp. 2', 3: 'Stephanopyxis sp. 1', 4: 'Genus et species indet.', 5: 'Stephanopyxis marginata', 6: 'Stephanopyxis schulzii', 7: 'Stephanopyxis turris var.', 8: 'Hemiaulus sp.', 9: 'Hemiaulus incisus', 10: 'Hemiaulus nocchiae sp. nov.', 11: 'Hemiaulus nocchiae sp. nov.'},
   11: {1: 'Grunowiella palaeocaenica var. palaeocaenica', 2: 'Grunowiella palaeocaenica var. palaeocaenica', 3: 'Grunowiella palaeocaenica var. palaeocaenica', 4: 'Grunowiella palaeocaenica var. palaeocaenica', 5: 'Grunowiella sp.', 6: 'Grunowiella sp.', 7: 'Grunowiella sp.', 8: 'Sceptroneis sp.', 9: 'Sceptroneis sp. 1', 10: 'Sceptroneis sp. 1', 11: 'Grunowiella palaeocaenica var. alternans var. nov.', 12: 'Grunowiella gemmata var.', 13: 'Grunowiella gemmata', 14: 'Trochosira radiata', 15: 'Trochosira trochlea', 16: 'Trochosira radiata', 17: 'Trochosira radiata', 18: 'Trochosira marginata', 19: 'Trochosira aff. mirabilis', 20: 'Trochosira aff. mirabilis', 21: 'Trochosira sp.', 22: 'Trochosira aff. gracillima', 23: 'Hyalodiscus sp.', 24: 'Grunowiella sp.', 25: 'Trochosira aff. gracillima', 26: 'Coscinodiscus cruxii sp. nov.'},
  },
+ # 2003 Arney 외 (P38 · 183 ch.6) — 디지털 텍스트 레이어. 철자는 인쇄 그대로
+ # (`Dactyliozolen`). Plate P2 의 2·3 은 원문이 "Stephanopyxis turris group" —
+ # `group` 은 이름에 안 넣었다. 12 는 "Hemiaulus sp. aff. H. giganteus" 를 줄였다
+ "2003_arney_odp183_kerguelen_oligocene_miocene": {
+  1: {1: 'Coscinodiscus marginatus', 2: 'Dactyliozolen antarcticus', 3: 'Triceratium macroporum', 4: 'Actinoptychus bipunctatus', 5: 'Paralia sulcata', 6: 'Actinocyclus ingens', 7: 'Stephanopyxis turris', 8: 'Stephanopyxis turris', 9: 'Denticulopsis maccollumii', 10: 'Denticulopsis hustedtii', 11: 'Denticulopsis hustedtii', 12: 'Stephanogonia hanzawae', 13: 'Crucidenticula nicobarica', 14: 'Nitzschia kerguelensis', 15: 'Araniscus lewisianus'},
+  2: {1: 'Cavitatus jouseanus', 2: 'Stephanopyxis turris', 3: 'Stephanopyxis turris', 4: 'Hemiaulus polycystinorum', 5: 'Hemiaulus pungens', 6: 'Hemiaulus pungens', 7: 'Hemiaulus inaequilaterus', 8: 'Sceptroneis mayenica', 9: 'Stephanopyxis turris var. trispinosus', 10: 'Stephanopyxis turris var. trispinosus', 11: 'Coscinodiscus rhombicus', 12: 'Hemiaulus aff. giganteus'},
+  3: {1: 'Coscinodiscus decrescens', 2: 'Actinocyclus octonarius', 3: 'Coscinodiscus asteromphalus', 4: 'Thalassiosira sp.', 5: 'Azpeitia endoi'},
+  4: {1: 'Asteromphalus oligocenicus', 2: 'Stephanopyxis turris', 3: 'Stephanopyxis turris', 4: 'Stephanopyxis barbadensis', 5: 'Rocella praenitida', 6: 'Rocella vigilans var. a', 7: 'Pseudorocella barbadensis', 8: 'Pseudotriceratium chenevieri'},
+ },
  "1991_fenner_odp114_pliocene_quaternary": {
   1: {1: "Thalassiosira kolbei", 2: "Hemidiscus karstenii", 3: "Thalassiosira elliptipora",
    4: "Thalassiosira kolbei"},
@@ -2112,6 +2125,9 @@ MANUAL_BOXES = {
     ('1991_fenner_odp114_paleocene', 28): {1: (365, 160, 470, 650), 2: (495, 312, 585, 400), 3: (245, 160, 675, 850), 4: (700, 160, 1050, 655), 7: (770, 708, 965, 922), 8: (385, 900, 740, 1222), 9: (300, 845, 868, 1355)},
     ('1991_fenner_odp114_paleocene', 31): {5: (140, 740, 375, 968), 7: (488, 940, 782, 1255)},
     ('1991_fenner_odp114_paleocene', 32): {22: (1415, 872, 1485, 1000)},
+    # 2003 Arney 외 — Plate P2 의 4~7 은 테두리 안에 모여 한 상자, P4 의 2 는 가시가 조각났다
+    ('2003_arney_odp183_kerguelen_oligocene_miocene', 19): {4: (945, 465, 1155, 740), 5: (1155, 465, 1570, 648), 6: (980, 770, 1330, 1020), 7: (1415, 655, 1570, 1170)},
+    ('2003_arney_odp183_kerguelen_oligocene_miocene', 21): {2: (834, 320, 1134, 804)},
     ("1992_lee_galmal_quaternary_flora", 9): {
         # PLATE 1 의 fig 12(사방으로 뻗은 것)와 fig 19(길쭉한 것)가 닿아서
         # grow=7 에서 한 상자가 됐다. grow=5 로 갈랐을 때의 상자를 그대로 썼다
@@ -2879,6 +2895,11 @@ ASSIGN = {
  ('1991_fenner_odp114_paleocene', 30): [6, 1, 3, 4, 5, 2, 7, 8, 9, 12, 13, 14, 10, 15, 16, 11, 18, 19, 17, 20, 21],
  ('1991_fenner_odp114_paleocene', 31): [1, 2, 3, 4, 9, 6, 8, 11, 10],
  ('1991_fenner_odp114_paleocene', 32): [1, 3, 7, 8, 10, 11, 12, 13, 14, 4, 5, 15, 2, 9, 16, 6, 17, 18, 23, 21, 19, 20, None, 24, 26, 25],
+ # 2003 Arney 외 (P38 · 183 ch.6) — 디지털 권. 쪽마다 앞의 상자 몇은 캡션 글자다
+ ('2003_arney_odp183_kerguelen_oligocene_miocene', 18): [None, None, None, None, 1, 2, 3, 7, 4, 5, 6, 8, 12, 9, 10, 11, 15, 14, 13],
+ ('2003_arney_odp183_kerguelen_oligocene_miocene', 19): [None, None, None, 1, 2, 3, None, 8, 10, 9, 12, 11],
+ ('2003_arney_odp183_kerguelen_oligocene_miocene', 20): [None, 1, 2, 4, 3, 5],
+ ('2003_arney_odp183_kerguelen_oligocene_miocene', 21): [1, None, None, 3, None, 6, 5, 4, 8, 7],
  # 1983 Ciesielski (P38) — 상자 검출이 거의 그대로 맞았다. 번호는 그림 왼쪽 아래에 있다.
  # Plate 3 의 4·5 는 SEM 두 장이 겹쳐 붙은 것이라 4 만 손으로 넓혔다
  ("1983_ciesielski_dsdp71_subantarctic", 25): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 17, 18, 16, 11, 13, 14, 15, 12],
@@ -3375,6 +3396,8 @@ PARAMS = {
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((22, 0.228), (23, 0.224), (24, 0.216), (25, 0.208), (26, 0.208), (27, 0.241),
                      (28, 0.225), (29, 0.211), (30, 0.252), (31, 0.231), (32, 0.275))},
+    # 2003 Arney — 디지털 권(276 과 같다). 위의 캡션 글자 상자는 `ASSIGN` 에서 걷는다
+    **{("2003_arney_odp183_kerguelen_oligocene_miocene", pg): dict(grow=3, min_area=3000, min_side=40) for pg in range(18, 22)},
     # 1983 Ciesielski — 캡션 첫 줄(`Plate N.`)의 높이로 쪽마다 아래 여백을 쟀다
     **{("1983_ciesielski_dsdp71_subantarctic", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
