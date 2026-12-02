@@ -1,6 +1,6 @@
-# NNN Gersonde & Harwood 1990 웨델해 백악기 규조 영양세포 도판 — P38 3단계
+# 280 Gersonde & Harwood 1990 웨델해 백악기 규조 영양세포 도판 — P38 3단계
 
-2026-12-02 · sclee · 브랜치 `p38/odp113` (하위 작업 — 하루치 브랜치로 옮길 때 번호를 단다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp113` 에서 옮겼다)
 
 P38 A 묶음의 **113 ch.25**(Gersonde & Harwood 1990, 웨델해 ODP Leg 113 Site 693
 백악기 전기 — 앱트절 후기~알브절 전기 — 규조 1부: 영양세포). **새 속 12 · 새 종 22
@@ -14,7 +14,7 @@ P38 A 묶음의 **113 ch.25**(Gersonde & Harwood 1990, 웨델해 ODP Leg 113 Sit
 | 손 상자 | 33 (8쪽 — Plate 2 는 12 전부, Plate 10 은 8) |
 | AlgaeBase 판정 없음 | 26종 → `Diadiction/names/algaebase/gersonde1990cret_todo_20261202.md` |
 
-`test_atlas` 의 수는 하위 작업에서 안 고쳤다(모을 때 짝 편 NNN 과 함께 +2 · +52).
+`test_atlas` 의 수는 하위 작업에서 안 고쳤다(모을 때 짝 편 281 과 함께 +2 · +52).
 브라우저 밖 시험 1,325 중 그 수 하나만 실패한다.
 
 ## 같은 권 셋 중 하나만 이미 있었다
