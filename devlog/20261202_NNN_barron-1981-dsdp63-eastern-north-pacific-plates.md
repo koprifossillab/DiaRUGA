@@ -14,7 +14,7 @@ P38 B 묶음(북태평양·동해)의 **DSDP 63 ch.13**(Barron 1981, 캘리포�
 | 도감 항목 | **46** · 자리 72 (`atlas/1981-barron-eastpacific.json`) |
 | 크롭 표시 | `1981bar` (겹침 없음) |
 | 손 상자 | 2 |
-| AlgaeBase 판정 없음 | 19종 → `Diadiction/names/algaebase/barron1981_todo_20261202.md` |
+| AlgaeBase 판정 없음 | 16종 (Winter 2005 목록과 겹치는 셋은 뺐다) → `Diadiction/names/algaebase/barron1981_todo_20261202.md` |
 
 ## 짜임
 
