@@ -434,6 +434,13 @@ PAPER_META = {
         short="1975 Koizumi 서태평양 연변",
         crop_prefix="1975koi",
     ),
+    # 북서태평양 DSDP Leg 32 Site 303·310 의 상부 마이오세~플라이스토세 규조(P38 B 묶음). 크롭 표시는 Leg 31 편과 겹쳐 1975kon
+    "1975_koizumi_dsdp32_northwestern_pacific": dict(
+        atlas_key="1975-koizumi-nwpacific",
+        title="Koizumi, I. (1975) 북서태평양 DSDP Leg 32 신제3기 규조 (Init. Rep. DSDP 32, ch.36 · doi:10.2973/dsdp.proc.32.136.1975)",
+        short="1975 Koizumi 북서태평양",
+        crop_prefix="1975kon",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
