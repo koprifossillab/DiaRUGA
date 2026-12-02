@@ -240,6 +240,16 @@ PAPER_META = {
         short="1983 Ciesielski 아남극",
         crop_prefix="1983cie",
     ),
+    # 케르겔렌 고원 ODP Hole 1138A 신제3기 규조·테프라 층서(P38 여덟째 편).
+    # *Azpeitia harwoodii* · *Fragilariopsis heardensis* 의 원기재 도판이다
+    "2003_bohaty_odp183_kerguelen_neogene": dict(
+        atlas_key="2003-bohaty-kerguelen",
+        title="Bohaty, S.M., Wise, S.W., Duncan, R.A., Moore, C.L. & Wallace, P.J. (2003) "
+              "케르겔렌 고원 ODP Hole 1138A 신제3기 규조 생층서·테프라 층서 "
+              "(Proc. ODP Sci. Results 183, ch.9 · doi:10.2973/odp.proc.sr.183.016.2003)",
+        short="2003 Bohaty 케르겔렌",
+        crop_prefix="2003boh",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "

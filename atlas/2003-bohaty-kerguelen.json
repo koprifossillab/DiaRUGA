@@ -1,0 +1,751 @@
+{
+ "atlas": {
+  "key": "2003-bohaty-kerguelen",
+  "title": "Bohaty, S.M., Wise, S.W., Duncan, R.A., Moore, C.L. & Wallace, P.J. (2003) 케르겔렌 고원 ODP Hole 1138A 신제3기 규조 생층서·테프라 층서 (Proc. ODP Sci. Results 183, ch.9 · doi:10.2973/odp.proc.sr.183.016.2003)",
+  "short": "2003 Bohaty 케르겔렌",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "d6418b1f98eab0a9b9e999ad8accdc0a2eb759b81ebdcd69921e45b0bb650756",
+  "note": "도판 3장 · 그림 44개 · 종 항목 17개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Thalassiosira bipora",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira bipora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. ovalis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. ovalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassiosira insigna",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira insigna",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Thalassiosira sp. 1",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Thalassiosira cf. eccentrica",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. 1",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. 1",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. 2",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. 2",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Azpeitia harwoodii n. sp.",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia harwoodii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig11.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Actinocyclus dimorphus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus dimorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl1_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Fragilariopsis heardensis n. sp.",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis heardensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig1a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Fragilariopsis clementia",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis clementia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Fragilariopsis lacrima",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis lacrima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig11a.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Synedropsis sp. B",
+   "genus": "Synedropsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Fragilariopsis kerguelensis",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis kerguelensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Rouxia sp. 1",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Fragilariopsis interfrigidaria",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Entopyla sp.",
+   "genus": "Entopyla",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2003-bohaty-kerguelen/crops/pl2_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  }
+ ]
+}

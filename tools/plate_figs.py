@@ -152,6 +152,11 @@ SOURCE = {
     "1976_schrader_dsdp35_southern_pacific": {
         n: (36 + 2 * n, 37 + 2 * n) for n in range(1, 16)
     },
+    # P38 여덟째 편. 183 ch.9 — 디지털 권, 캡션이 도판 위에 같이 있다. Plate P4 는
+    # 화산유리 SEM 이라 뺐다
+    "2003_bohaty_odp183_kerguelen_neogene": {
+        n: (n + 49, n + 49) for n in range(1, 4)
+    },
     # P38 일곱째 편. DSDP 71 ch.25 — 캡션이 도판 아래에 같이 있다
     "1983_ciesielski_dsdp71_subantarctic": {
         n: (n + 24, n + 24) for n in range(1, 8)
@@ -1635,6 +1640,14 @@ CAPTIONS = {
  },
  # 1991 Fenner (P38 다섯째 편) — 원문 그대로. Plate 1 의 `kolbei` 두 꼴(볼록·납작)은
  # 원문이 유형으로 적은 것이라 이름에 넣지 않는다. Plate 2·3 은 SEM
+ # 2003 Bohaty 외 (P38 여덟째 편 · 183 ch.9) — 텍스트 레이어(디지털)를 저자명 빼고 옮겼다.
+ # Plate P1 의 6 은 원문이 "Thalassiosira sp. cf. T. eccentrica" 다 — 약자를 펴서
+ # `cf.` 만 남겼다. Plate P2 의 13 은 원문이 "“early” form" 을 덧붙였다(이름에 안 넣었다)
+ "2003_bohaty_odp183_kerguelen_neogene": {
+  1: {1: 'Thalassiosira bipora', 2: 'Actinocyclus ingens var. ovalis', 3: 'Actinocyclus ingens var. ovalis', 4: 'Thalassiosira insigna', 5: 'Thalassiosira sp. 1', 6: 'Thalassiosira cf. eccentrica', 7: 'Actinocyclus ingens var. 1', 8: 'Actinocyclus ingens var. 2', 9: 'Actinocyclus ingens var. 2', 10: 'Azpeitia harwoodii n. sp.', 11: 'Actinocyclus dimorphus', 12: 'Actinocyclus ingens var. 1'},
+  2: {1: 'Fragilariopsis heardensis n. sp.', 2: 'Fragilariopsis heardensis n. sp.', 3: 'Fragilariopsis heardensis n. sp.', 4: 'Fragilariopsis heardensis n. sp.', 5: 'Fragilariopsis heardensis n. sp.', 6: 'Fragilariopsis heardensis n. sp.', 7: 'Fragilariopsis heardensis n. sp.', 8: 'Fragilariopsis clementia', 9: 'Fragilariopsis clementia', 10: 'Fragilariopsis lacrima', 11: 'Fragilariopsis lacrima', 12: 'Synedropsis sp. B', 13: 'Fragilariopsis kerguelensis', 14: 'Rouxia sp. 1', 15: 'Fragilariopsis interfrigidaria', 16: 'Fragilariopsis interfrigidaria', 17: 'Fragilariopsis interfrigidaria', 18: 'Fragilariopsis interfrigidaria', 19: 'Entopyla sp.'},
+  3: {1: 'Azpeitia harwoodii n. sp.', 2: 'Azpeitia harwoodii n. sp.', 3: 'Azpeitia harwoodii n. sp.', 4: 'Azpeitia harwoodii n. sp.', 5: 'Azpeitia harwoodii n. sp.', 6: 'Azpeitia harwoodii n. sp.', 7: 'Rouxia sp. 1', 8: 'Rouxia sp. 1', 9: 'Fragilariopsis heardensis n. sp.', 10: 'Azpeitia harwoodii n. sp.', 11: 'Azpeitia harwoodii n. sp.', 12: 'Azpeitia harwoodii n. sp.', 13: 'Azpeitia harwoodii n. sp.'},
+ },
  # 1983 Ciesielski (P38 일곱째 편 · DSDP 71 ch.25) — 텍스트 레이어(ABBYY)를 저자명 빼고
  # 옮겼다. 깨진 셋(`trianguia` · `/m>mscM/wm` · Plate 4 의 줄 순서)은 렌더해 읽었다.
  # Plate 2 의 13~16 은 원문이 "(transitional to N. interfrigidaria)" 를 덧붙였다 —
@@ -2399,6 +2412,11 @@ ASSIGN = {
  ("1991_fenner_odp114_pliocene_quaternary", 23): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 24): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 25): [None],
+ # 2003 Bohaty (P38) — 디지털 권이라 상자가 그대로 맞았다. 앞의 상자 둘(셋)은 캡션 글자.
+ # 짝(초점 둘)은 한 상자로, 원문이 `1a`·`1b`·`11a`·`11b` 로 가른 것은 그대로 단다
+ ("2003_bohaty_odp183_kerguelen_neogene", 50): [None, None, None, 1, 2, 3, 4, 5, 7, 8, 6, 9, 12, 10, 11],
+ ("2003_bohaty_odp183_kerguelen_neogene", 51): [None, None, '1a', '1b', 2, 3, 4, 5, 6, 10, 8, 9, 7, '11a', '11b', 12, 18, 19, 13, 17, 14, 16, 15],
+ ("2003_bohaty_odp183_kerguelen_neogene", 52): [1, 2, 3, 4, 9, 5, 8, 7, 10, 6, 11, 12, 13],
  # 1983 Ciesielski (P38) — 상자 검출이 거의 그대로 맞았다. 번호는 그림 왼쪽 아래에 있다.
  # Plate 3 의 4·5 는 SEM 두 장이 겹쳐 붙은 것이라 4 만 손으로 넓혔다
  ("1983_ciesielski_dsdp71_subantarctic", 25): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 17, 18, 16, 11, 13, 14, 15, 12],
@@ -2639,6 +2657,8 @@ PARAMS = {
     **{("1991_fenner_odp114_pliocene_quaternary", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((23, 0.202), (24, 0.211), (25, 0.285))},
+    # 2003 Bohaty — 디지털 권(269 와 같다). 위의 캡션 글자 상자는 `ASSIGN` 에서 걷는다
+    **{("2003_bohaty_odp183_kerguelen_neogene", pg): dict(grow=3, min_area=3000, min_side=40) for pg in range(50, 53)},
     # 1983 Ciesielski — 캡션 첫 줄(`Plate N.`)의 높이로 쪽마다 아래 여백을 쟀다
     **{("1983_ciesielski_dsdp71_subantarctic", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
