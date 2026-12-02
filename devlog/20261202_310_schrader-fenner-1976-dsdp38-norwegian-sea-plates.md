@@ -1,6 +1,6 @@
-# NNN Schrader & Fenner 1976 노르웨이해 DSDP 38 도판 — P38 C 묶음
+# 310 Schrader & Fenner 1976 노르웨이해 DSDP 38 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp38-30`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp38-30` 에서 옮겼다)
 
 P38 C 묶음(그 밖의 바다)의 **DSDP 38 ch.30**(Schrader & Fenner 1976, *Norwegian Sea
 Cenozoic diatom biostratigraphy and taxonomy*). Site 336~348 의 신생대 규조이고 이 묶음에서
