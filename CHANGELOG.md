@@ -23,7 +23,14 @@
 
 ## 뷰어
 
-### `v0.44.2` — 11-30 (마이그레이션 없음 · 파이프라인은 안 굽는다 · 뒤처리 없음)
+### `v0.44.2` — 12-02 (마이그레이션 없음 · 파이프라인은 안 굽는다 · **배포 뒤 `dbrun.sh import_atlas.py`**)
+
+**ODP·DSDP 남극해 논문 도판 여덟을 도감에** ([P38](devlog/20261130_P38_odp-dsdp-diatom-plates.md) 3단계 · [269](devlog/20261202_269_iwai-winter-2002-peninsula-plates.md)·[270](devlog/20261202_270_harwood-maruyama-1992-kerguelen-plates.md)·[271](devlog/20261202_271_baldauf-barron-1991-kerguelen-prydz-plates.md)·[272](devlog/20261202_272_gersonde-1990-odp113-taxonomy-plates.md)·[273](devlog/20261202_273_fenner-1991-odp114-atlantic-plates.md)·[274](devlog/20261202_274_schrader-1976-dsdp35-southpacific-plates.md)·[275](devlog/20261202_275_ciesielski-1983-dsdp71-subantarctic-plates.md)·[276](devlog/20261202_276_bohaty-2003-odp183-kerguelen-plates.md) · 사용자 12-02)
+
+- Iwai & Winter 2002(남극반도 ODP 178 · 항목 179 · 크롭 445) · Harwood & Maruyama 1992(케르겔렌 ODP 120 · 132 · 334) · Baldauf & Barron 1991(케르겔렌·프리즈만 ODP 119 · 35 · 58) · Gersonde 1990 분류편(웨델해 ODP 113 · 10 · 41) · Fenner 1991(남극해 대서양 ODP 114 · 7 · 13) · Schrader 1976(남태평양 DSDP 35 · 115 · 274) · Ciesielski 1983(아남극 DSDP 71 · 16 · 79) · Bohaty 외 2003(케르겔렌 ODP 183 · 17 · 46) — 도감 19 → **27**, 항목 2,748 → **3,259**. 여덟 다 권역 「남극」
+- `sp. nov.`·`n. subsp.` 를 `n. sp.` 처럼 읽어 학명을 채운다 — 1936 Skvortzov 넷(*Achnanthes koreana* 등)이 「속만」 에서 종으로
+- 크롭·쪽 이미지는 `/data3/DiaRUGA/atlas/<도감>/` 에 미리 놓았다 — 반입하면 바로 열린다
+- `Gen. et sp. indet.`·`Genus et species indet.` 는 속·학명 칸을 비운다(속 거르개에 `Gen.`·`Genus` 가 안 뜬다)
 
 **비커 안지름 80 mm 확정** ([P37](devlog/20261129_P37_microscope-count.md) 14절 · 사용자 11-30) — 현미경 계수의 처리 조건 줄(정보 편집 · 산출표 · CSV · 그래프 · 산출 비교)에서 「임시값」 이 걷힌다. 숫자는 안 바뀐다
 
