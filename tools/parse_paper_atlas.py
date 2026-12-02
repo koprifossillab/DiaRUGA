@@ -636,6 +636,15 @@ PAPER_META = {
         short="1985 Winsborough 중미 해구",
         crop_prefix="1985win",
     ),
+    # 아이슬란드해 ODP Leg 151 Site 907 신제3기 규조 생층서(P38 · C 묶음). 디지털 낱장 SEM
+    "1996_koc_scherer_odp151_iceland_sea": dict(
+        atlas_key="1996-koc-iceland",
+        title="Koç, N. & Scherer, R.P. (1996) 아이슬란드해 ODP Site 907 "
+              "신제3기 규조 생층서 "
+              "(Proc. ODP Sci. Results 151, ch.4 · doi:10.2973/odp.proc.sr.151.108.1996)",
+        short="1996 Koç 아이슬란드해",
+        crop_prefix="1996koc",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
