@@ -159,6 +159,7 @@ LEFT_PARITY = {
     "1996-koc-iceland": "odd",              # P38 · 디지털 낱장(캡션이 도판 아래)
     "1993-lange-ontongjava": "odd",         # P38 · 디지털 낱장(캡션이 도판 아래)
     "1989-baldauf-labrador": "odd",         # P38 · 디지털 낱장(캡션이 도판 아래)
+    "1989-monjanel-baffin": "odd",          # P38 · 디지털 낱장(캡션이 도판 아래)
 }
 
 SOURCES = [
@@ -320,6 +321,8 @@ SOURCES = [
      PAPERS_NAS, "1993_lange_berger_odp130_ontong_java.pdf"),
     ("1989-baldauf-labrador", "1989 Baldauf 래브라도해", "main", "본문",
      PAPERS_NAS, "1989_baldauf_monjanel_odp105_labrador_oligocene.pdf"),
+    ("1989-monjanel-baffin", "1989 Monjanel 배핀만", "main", "본문",
+     PAPERS_NAS, "1989_monjanel_baldauf_odp105_baffin_labrador.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

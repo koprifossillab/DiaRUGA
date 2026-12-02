@@ -663,6 +663,15 @@ PAPER_META = {
         short="1989 Baldauf 래브라도해",
         crop_prefix="1989bal",
     ),
+    # 배핀만·래브라도해 ODP Site 645·646 마이오세~홀로세 규조 생층서(P38 · C 묶음)
+    "1989_monjanel_baldauf_odp105_baffin_labrador": dict(
+        atlas_key="1989-monjanel-baffin",
+        title="Monjanel, A.-L. & Baldauf, J.G. (1989) 배핀만·래브라도해 ODP Site 645·646 "
+              "마이오세~홀로세 규조 생층서 "
+              "(Proc. ODP Sci. Results 105, ch.19 · doi:10.2973/odp.proc.sr.105.127.1989)",
+        short="1989 Monjanel 배핀만",
+        crop_prefix="1989mon",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
