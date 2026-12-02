@@ -3779,3 +3779,49 @@ MANUAL_BOXES.update({
     (_K32, 24): {12: (1333, 88, 1422, 652), 23: (1338, 678, 1422, 928),
                  13: (56, 436, 166, 938), 38: (30, 1466, 100, 1842)},
 })
+
+# 1980 Koizumi (DSDP 55 ch.13) — 캡션 짝수 쪽(p.16·18·20), 도판 홀수 쪽(p.17·19·21).
+# 저자명·`(emend.) Koizumi` 는 빼고 옮겼다. `n. sp.` 는 원문대로 둔다(파서가 꼬리를
+# 분류용으로만 뗀다). 변종·품종 표기 `v.`·`f.` 도 원문대로. OCR 이 띄운 `bo realis`
+# 를 붙였다
+_K80 = "1980_koizumi_dsdp55_emperor_seamounts"
+SOURCE[_K80] = {n: (14 + 2 * n, 15 + 2 * n) for n in range(1, 4)}
+CAPTIONS[_K80] = {
+    1: {**{k: "Nitzschia suikoensis n. sp." for k in range(1, 7)},
+        **{k: "Thalassiosira borealis n. sp." for k in range(7, 11)},
+        **{k: "Thalassiosira jacksonii n. sp." for k in range(11, 15)},
+        **{k: "Thalassiosira opposita n. sp." for k in range(15, 18)},
+        18: "Asterolampra acutiloba",
+        19: "Actinocyclus ellipticus",
+        20: "Actinocyclus ellipticus f. lanceolata",
+        21: "Actinocyclus ellipticus v. elongatus"},
+    2: {**{k: "Denticula kamtschatica" for k in range(1, 11)},
+        11: "Denticula lauta", 12: "Denticula lauta",
+        13: "Denticula punctata", 14: "Denticula punctata",
+        **{k: "Nitzschia rolandii" for k in range(15, 21)},
+        21: "Coscinodiscus curvatulus", 22: "Coscinodiscus curvatulus",
+        23: "Asteromphalus hookeri",
+        24: "Asterolampra marylandica",
+        25: "Asteromphalus hungaricus",
+        26: "Asteromphalus darwinii"},
+    3: {**{k: "Nitzschia miocenica" for k in range(1, 9)},
+        9: "Nitzschia jouseae", 10: "Nitzschia jouseae",
+        **{k: "Nitzschia cf. oceanica" for k in range(11, 15)},
+        **{k: "Thalassiosira miocenica" for k in range(15, 19)},
+        **{k: "Thalassiosira praeconvexa" for k in range(19, 22)},
+        **{k: "Thalassiosira plicata" for k in range(22, 26)},
+        **{k: "Thalassiosira aff. borealis" for k in range(26, 30)}},
+}
+PARAMS.update({(_K80, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in (17, 19, 21)})
+ASSIGN.update({
+    (_K80, 17): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, 10, 13, 12, 16, 17, 14, None, None,
+                 20, 18, 19, None, None],
+    (_K80, 19): [1, 2, 10, 13, 14, 3, 4, 5, 6, 9, 11, 12, 15, 16, 17, 18, 19, 20, 24, 7, 8, 21,
+                 23, 22, 26, 25],
+    (_K80, 21): [*range(1, 15), 24, 22, 17, 15, 18, 23, 16, 25, 19, 20, 21, 28, 29, 26, 27],
+})
+# Plate 1 — 11·15 는 옅은 가장자리가 조각으로 갈렸고, 21 은 긴 껍질의 아래 끝이 떨어졌다
+MANUAL_BOXES.update({
+    (_K80, 17): {11: (80, 546, 258, 724), 15: (338, 1013, 584, 1257), 21: (1234, 588, 1450, 1808)},
+})

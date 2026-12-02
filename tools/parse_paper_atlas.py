@@ -392,6 +392,13 @@ PAPER_META = {
         short="1975 Koizumi 북서태평양",
         crop_prefix="1975kon",
     ),
+    # 북서태평양 엠퍼러 해산열(Suiko 해산) DSDP Leg 55 Site 433 의 상부 마이오세~플라이오세 규조(P38 B 묶음). Nitzschia suikoensis · Thalassiosira borealis · T. jacksonii · T. opposita 의 원기재 도판이다
+    "1980_koizumi_dsdp55_emperor_seamounts": dict(
+        atlas_key="1980-koizumi-emperor",
+        title="Koizumi, I. (1980) 엠퍼러 해산열 DSDP Leg 55 신제3기 규조 (Init. Rep. DSDP 55, ch.13 · doi:10.2973/dsdp.proc.55.113.1980)",
+        short="1980 Koizumi 엠퍼러 해산열",
+        crop_prefix="1980koi",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
