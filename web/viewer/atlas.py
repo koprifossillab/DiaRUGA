@@ -107,6 +107,7 @@ AREA_OF = {
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
     "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)
     "2017-yun-ulleung": "korea",
+    "1981-barron-eastpacific": "global",       # 1981 Barron 동북태평양 (P38 B 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }
