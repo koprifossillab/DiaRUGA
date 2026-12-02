@@ -257,6 +257,11 @@ SOURCE = {
     "1977_gombos_dsdp36_falkland": {
         n: (28 + 2 * n, 29 + 2 * n) for n in range(1, 43) if n != 41
     },
+    # P38 B 묶음. DSDP 19 ch.30 (Koizumi 1973 · 북태평양·베링해) — 274 처럼 캡션은 짝수
+    # 쪽(Plate 1 이 pdf p.36), 도판은 다음 홀수 쪽이다
+    "1973_koizumi_dsdp19_north_pacific": {
+        n: (34 + 2 * n, 35 + 2 * n) for n in range(1, 9)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -2147,6 +2152,63 @@ CAPTIONS = {
   29: {1: 'Actinoptychus vulgaris', 2: 'Actinoptychus senarius', 4: 'Paralia sulcata', 5: 'Paralia sulcata', 6: 'Aulacosira granulata', 7: 'Aulacosira granulata', 8: 'Aulacosira granulata', 9: 'Aulacosira granulata', 10: 'Grammatophora angulosa', 11: 'Grammatophora arcuata', 12: 'Grammatophora hamulifera', 13: 'Triceratium alternans', 14: 'Triceratium alternans', 15: 'Hyalodiscus obsoletus', 16: 'Grammatophora cf. oceanica', 17: 'Grammatophora cf. oceanica'},
   30: {1: 'Cocconeis costata', 2: 'Cocconeis cf. scutellum', 3: 'Cocconeis scutellum', 4: 'Cocconeis sp.', 5: 'Diploneis cf. bombus', 6: 'Cocconeis antiqua', 7: 'Amphora costata', 8: 'Diploneis smithii', 9: 'Achnanthes groenlandica', 10: 'Achnanthes groenlandica', 11: 'Cocconeis scutellum', 12: 'Plagiogramma staurophorum', 13: 'Diploneis bombus'},
  },
+ # 1973 Koizumi (P38 B 묶음 · DSDP 19 ch.30) — 텍스트 레이어를 저자명 빼고 옮겼다.
+ # `forma` 는 `f.` 로 줄였다(파서가 읽는 꼴). 인쇄 철자 `leasareolatus`·`nordenskiöldi`·
+ # `Jouseana`(→ 소문자)는 렌더해 확인하고 그대로 두었다
+ "1973_koizumi_dsdp19_north_pacific": {
+  1: {**{k: "Actinocyclus curvatulus" for k in range(1, 7)},
+      **{k: "Actinocyclus divisus" for k in range(7, 13)},
+      13: "Actinocyclus ingens", 14: "Actinocyclus ingens"},
+  2: {1: "Actinocyclus ingens", 2: "Actinocyclus ingens",
+      **{k: "Actinocyclus ochotensis" for k in range(3, 8)},
+      8: "Actinocyclus oculatus", 9: "Actinocyclus oculatus",
+      10: "Coscinodiscus endoi",
+      11: "Coscinodiscus excentricus", 12: "Coscinodiscus excentricus",
+      **{k: "Coscinodiscus excentricus var. fasciculata" for k in range(13, 17)}},
+  3: {**{k: "Coscinodiscus excentricus var. jousei" for k in range(1, 7)},
+      **{k: "Coscinodiscus excentricus var. leasareolatus" for k in range(7, 12)},
+      **{k: "Coscinodiscus marginatus f. fossilis" for k in range(12, 15)}},
+  4: {**{k: "Coscinodiscus pustulatus" for k in range(1, 5)},
+      5: "Coscinodiscus stellaris var. symbolophora", 6: "Coscinodiscus stellaris var. symbolophora",
+      **{k: "Cosmiodiscus insignis" for k in range(7, 12)},
+      12: "Cosmiodiscus intersectus", 13: "Cosmiodiscus intersectus",
+      14: "Pseudopodosira elegans",
+      **{k: "Porosira glacialis" for k in range(15, 19)}},
+  5: {**{k: "Denticula seminae" for k in range(1, 14)},
+      **{k: "Denticula kamtschatica" for k in range(14, 18)},
+      **{k: "Denticula hustedtii" for k in range(18, 24)},
+      **{k: "Denticula lauta" for k in range(24, 29)},
+      **{k: "Rhizosolenia curvirostris" for k in range(29, 32)},
+      **{k: "Rhizosolenia curvirostris var. inermis" for k in range(32, 35)},
+      35: "Rhizosolenia hebetata f. hiemalis",
+      36: "Rhizosolenia sp. a", 37: "Rhizosolenia sp. c", 38: "Rhizosolenia sp. c",
+      39: "Rhizosolenia sp. e", 40: "Rhizosolenia sp. 2", 41: "Rhizosolenia sp. 2"},
+  6: {**{k: "Stephanopyxis horridus" for k in range(1, 5)},
+      **{k: "Stephanopyxis inermis" for k in range(5, 11)},
+      11: "Stephanopyxis schenckii", 12: "Stephanopyxis schenckii",
+      **{k: "Stephanopyxis turris" for k in range(13, 17)},
+      17: "Synedra jouseana"},
+  7: {1: "Fragilariopsis cylindrus", 2: "Fragilariopsis cylindrus",
+      3: "Kisseleviella carina", 4: "Kisseleviella carina",
+      5: "Mediaria splendida", 6: "Mediaria splendida",
+      7: "Goniothecium tenue", 8: "Goniothecium tenue", 9: "Goniothecium tenue",
+      10: "Rouxia peragalli", 11: "Rouxia peragalli f. californica",
+      12: "Thalassiosira antiqua",
+      13: "Thalassiosira convexa", 14: "Thalassiosira convexa", 15: "Thalassiosira convexa",
+      **{k: "Thalassiosira decipiens" for k in range(16, 19)},
+      19: "Thalassiosira gravida", 20: "Thalassiosira gravida", 21: "Thalassiosira gravida",
+      **{k: "Thalassiosira gravida f. fossilis" for k in range(22, 25)},
+      25: "Thalassiosira nidulus", 26: "Thalassiosira nidulus",
+      27: "Thalassiosira oestrupi",
+      28: "Thalassiosira lineata", 29: "Thalassiosira lineata"},
+  8: {1: "Thalassiosira hyalina", 2: "Thalassiosira hyalina",
+      3: "Thalassiosira kryophila", 4: "Thalassiosira nordenskiöldi",
+      5: "Thalassiosira undulosa", 6: "Thalassiosira undulosa",
+      7: "Thalassiosira punctata", 8: "Thalassiosira punctata", 9: "Thalassiosira punctata",
+      **{k: "Thalassiosira zabelinae" for k in range(10, 13)},
+      **{k: "Thalassiosira usatschevii" for k in range(13, 16)},
+      16: "Thalassiothrix longissima"},
+ },
 }
 
 
@@ -3359,6 +3421,25 @@ MANUAL_BOXES.update({
     ("1986_akiba_dsdp87_north_pacific", 86): {18: (1282, 936, 1371, 1172)},
 })
 
+
+# 1973 Koizumi (DSDP 19 ch.30) — 스캔 권. 쪽마다 첫 상자는 머리글이라 버린다.
+# p39 의 2~5, p41 의 5·6 은 맞닿아 한 상자로 잡혀 손으로 쟀다. p45 의 40·41 은
+# 29 의 상자 안에 들어앉아 따로 잰다(29 크롭에는 둘이 비친다 — 사각형으로 못 가른다)
+ASSIGN.update({
+    ("1973_koizumi_dsdp19_north_pacific", 37): [None, 3, 4, 1, 2, 5, 7, 8, 6, 9, 10, 13, 11, 12, 14],
+    ("1973_koizumi_dsdp19_north_pacific", 39): [None, 1, None, 6, 7, 9, 8, 11, 12, 13, 10, 15, 16, 14],
+    ("1973_koizumi_dsdp19_north_pacific", 41): [None, 2, 3, 4, 1, 8, 7, None, 9, 10, 11, 14, 12, 13],
+    ("1973_koizumi_dsdp19_north_pacific", 43): [None, 1, 2, 5, 6, 3, 4, 7, 12, 10, 9, 8, 13, 11, 14, 15, 16, 17, 18],
+    ("1973_koizumi_dsdp19_north_pacific", 45): [None, None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 15, 16, 17, 10, 11, 19, 20, 21, 24, 25, 18, 22, 23, 26, 12, 13, 27, 28, 32, 29, 30, 31, 34, 35, 39, 36, 33, 37, 38],
+    ("1973_koizumi_dsdp19_north_pacific", 47): [None, 1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 15, 16, 14, 17],
+    ("1973_koizumi_dsdp19_north_pacific", 49): [None, 1, 2, 4, 5, 6, 7, 11, 10, 8, 3, 9, 14, 15, 12, 13, 20, 19, 18, 16, 17, 22, 21, 23, 24, 26, 27, 29, 25, 28],
+    ("1973_koizumi_dsdp19_north_pacific", 51): [None, None, 1, 3, 5, 6, 2, 4, 13, 7, 10, 16, 14, 11, 8, 15, 12, 9],
+})
+MANUAL_BOXES.update({
+    ("1973_koizumi_dsdp19_north_pacific", 39): {2: (518, 238, 890, 615), 3: (888, 235, 1152, 525), 4: (1150, 235, 1500, 612), 5: (910, 505, 1292, 858)},
+    ("1973_koizumi_dsdp19_north_pacific", 41): {5: (828, 648, 1156, 992), 6: (1154, 648, 1482, 992)},
+    ("1973_koizumi_dsdp19_north_pacific", 45): {40: (152, 1200, 246, 1692), 41: (244, 1200, 332, 1692)},
+})
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.
 # **같은 해 같은 첫 저자의 논문이 둘일 때만** 적는다 — 기본값이 겹치면

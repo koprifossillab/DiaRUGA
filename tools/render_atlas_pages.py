@@ -121,6 +121,7 @@ LEFT_PARITY = {
     "1983-gombos-oligocene": "odd",         # P38 · 스캔 낱장
     "1986-akiba-northpacific": "odd",       # P38 · 디지털 낱장(캡션이 도판 아래 같은 쪽)
     "1977-gombos-falkland": "odd",          # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
+    "1973-koizumi-northpacific": "odd",     # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
     "1991-fryxell-eucampia": "odd",         # P38 · 스캔 낱장
     "1991-fenner-paleocene": "odd",         # P38 · 스캔 낱장
@@ -213,6 +214,8 @@ SOURCES = [
      PAPERS_NAS, "1986_akiba_dsdp87_north_pacific.pdf"),
     ("1977-gombos-falkland", "1977 Gombos 포클랜드 고원", "main", "본문",
      PAPERS_NAS, "1977_gombos_dsdp36_falkland.pdf"),
+    ("1973-koizumi-northpacific", "1973 Koizumi 북태평양", "main", "본문",
+     PAPERS_NAS, "1973_koizumi_dsdp19_north_pacific.pdf"),
     ("2003-bohaty-kerguelen", "2003 Bohaty 케르겔렌", "main", "본문",
      PAPERS_NAS, "2003_bohaty_odp183_kerguelen_neogene.pdf"),
     ("1991-fryxell-eucampia", "1991 Fryxell Eucampia", "main", "본문",
