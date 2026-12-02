@@ -6497,3 +6497,63 @@ MANUAL_BOXES.update({
                   3: (81, 755, 485, 1255), 4: (410, 755, 870, 1260)},
     (_CI86, 22): {1: (102, 152, 416, 800), 5: (102, 800, 416, 1232)},
 })
+
+# 1985 Winsborough & Abbott (DSDP 84 ch.12, 중미 해구) — 스캔 낱장, 캡션이 도판 아래 같은 쪽
+# (p.13~18 = Plate 1~6). 저자명·시료·배율은 뺐다. `aff. N. x` 는 `Nitzschia aff. x` 로 폈다.
+# 철자는 인쇄대로(`pulcellus`·`fossils`·`Raphoneis`) — OCR 이 깨진 `tβsselata`·`Mβlosira`·
+# `AnneUus` 만 렌더해 읽은 대로 고쳤다. Plate 2 의 3 `Thalassiosira or Coscinodiscus sp.` 는
+# 두 속 사이에서 못 정한 것이라 `?Thalassiosira sp.` 로 적었다(파서가 `unreadable` 로 읽는다).
+# Plate 3 의 4 는 도판에 번호가 찍혀 있는데 캡션에 없다 — 자르지 않았다
+_WA85 = "1985_winsborough_abbott_dsdp84_middle_america_trench"
+SOURCE[_WA85] = {n: (12 + n, 12 + n) for n in range(1, 7)}
+CAPTIONS[_WA85] = {
+    1: {1: "Thalassiosira sp.", 2: "Asteromphalus imbricatus", 3: "Asteromphalus imbricatus",
+        4: "Cestodiscus pulcellus", 5: "Coscinodiscus nodulifer",
+        6: "Asteromphalus arachne", 7: "Actinocyclus octonarius",
+        8: "Asteromphalus elegans", 9: "Coscinodiscus tabularis var. egregius"},
+    2: {1: "Roperia tesselata", 2: "Coscinodiscus nodulifer", 3: "?Thalassiosira sp.",
+        4: "Thalassiosira oestrupii", 5: "Coscinodiscus tabularis var. egregius",
+        6: "Coscinodiscus crenulatus", 7: "Coscinodiscus nodulifer",
+        8: "Thalassiosira excentrica"},
+    3: {1: "Synedra jouseana", 2: "Rhizosolenia bergonii", 11: "Rhizosolenia bergonii",
+        3: "Denticulopsis kanayae", 5: "Rossiella tatsunokuchiensis",
+        6: "Rossiella praepaleacea", 7: "Nitzschia aff. apiculata", 8: "Caloneis westii",
+        9: "Plagiogramma staurophorum", 10: "Grammatophora marina", 12: "Raphoneis sp.",
+        13: "Denticulopsis sp.", 14: "Nitzschia miocenica", 15: "Pseudoeunotia doliolus",
+        16: "Nitzschia reinholdii", 17: "Nitzschia aff. fossils"},
+    4: {1: "Craspedodiscus aff. coscinodiscus", 2: "Melosira sp.",
+        3: "Craspedodiscus coscinodiscus", 4: "Annellus californicus",
+        5: "Actinoptychus splendens", 9: "Actinoptychus splendens",
+        6: "Cyclotella stylorum", 7: "Mastogloia splendida", 8: "Ethmodiscus rex"},
+    5: {1: "Thalassiosira leptopus var. elliptica", 2: "Actinocyclus ellipticus var. javanicus",
+        3: "Actinocyclus ellipticus", 4: "Actinocyclus ellipticus",
+        5: "Coscinodiscus plicatus", 6: "Cestodiscus peplum",
+        7: "Coscinodiscus temperei var. delicata", 9: "Coscinodiscus temperei var. delicata",
+        8: "Hemidiscus ovalis", 10: "Coscinodiscus lewisianus"},
+    6: {1: "Porpeia quadriceps", **{k: "Stictodiscus trigonus" for k in (2, 4, 5)},
+        3: "Roperia tesselata", 6: "Triceratium cinnamomeum var. minor",
+        7: "Cyclotella sp.", 8: "Triceratium cinnamomeum", 9: "Triceratium cinnamomeum",
+        10: "Hemidiscus cuneiformis"},
+}
+PARAMS.update({(_WA85, pg): dict(margin="0.03,0.06,0.03,0.2") for pg in range(13, 19)})
+# 사진이 옅어 한 그림이 조각으로 갈라지거나(Plate 2 의 4·5, Plate 3 의 3, Plate 4 의 7,
+# Plate 5 의 3·4) 아예 안 잡힌다(Plate 6 의 7) — 그 자리는 손 상자
+ASSIGN.update({
+    (_WA85, 13): [3, 1, 2, None, 4, 5, 6, 7, 8, 9, None, None, None],
+    (_WA85, 14): [1, 3, 2, None, None, None, None, None, 7, 8, 6,
+                  None, None, None, None, None],
+    # 상자 5 는 번호가 4 인데 캡션에 4 가 없다 — 자르지 않는다
+    (_WA85, 15): [1, 2, None, None, None, 6, 8, 5, 7, None, 12, None, None, 13, 17, 9, 15,
+                  11, 16, 10, 14, None, None, None, None, None],
+    (_WA85, 16): [3, 1, 2, 5, 6, 4, 9, 8, None, None, None, None,
+                  None, None, None, None, None, None, None, None],
+    (_WA85, 17): [1, 2, None, None, None, None, 6, 5, 7, 9, 8, 10, None, None, None, None],
+    (_WA85, 18): [3, 1, 2, 4, 5, 6, 10, 9, 8, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_WA85, 14): {4: (170, 830, 430, 1085), 5: (1160, 700, 1470, 1015)},
+    (_WA85, 15): {3: (378, 150, 548, 845)},
+    (_WA85, 16): {7: (110, 1125, 405, 1563)},
+    (_WA85, 17): {3: (955, 180, 1195, 775), 4: (1255, 188, 1435, 968)},
+    (_WA85, 18): {7: (90, 1015, 260, 1185)},
+})
