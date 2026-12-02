@@ -135,6 +135,10 @@ SOURCE = {
     "1992_harwood_maruyama_odp120_kerguelen": {
         n: (n + 32, n + 32) for n in range(1, 20)
     },
+    # P38 셋째 편. 119 ch.29 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.46
+    "1991_baldauf_barron_odp119_kerguelen_prydz": {
+        n: (n + 45, n + 45) for n in range(1, 8)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1590,6 +1594,50 @@ CAPTIONS = {
    **{k: "Chaetoceros sp. A" for k in (9, 10, 11)},
    **{k: "Corethron criophilum" for k in (12, 13, 14, 15)}},
  },
+ # 1991 Baldauf & Barron (P38 셋째 편) — 원문 그대로, 저자명은 앞선 편들처럼 뺀다.
+ # 텍스트 레이어가 OCR 이라(`fiyxellae`·`Barren`·Plate 1 의 `7.` 이 `1.` 로) 캡션을
+ # 렌더해 읽었다. Plate 3·4 는 SEM(겉모습·부분 확대)이다
+ "1991_baldauf_barron_odp119_kerguelen_prydz": {
+  1: {**{k: "Actinocyclus fryxellae n. sp." for k in (1, 2, 4)},
+   **{k: "Thalassiosira sp. 1 sensu Barron 1980" for k in (3, 5, 6)},
+   7: "Actinocyclus sp. cf. Actinocyclus tsugaruensis"},
+  2: {1: "Thalassiosira gersondei n. sp.", 2: "Thalassiosira gersondei n. sp.",
+   **{k: "Thalassiosira mahoodii n. sp." for k in (3, 4, 5)}},
+  3: {**{k: "Thalassiosira gersondei n. sp." for k in (1, 3, 5, 6)},
+   2: "Thalassiosira mahoodii n. sp.", 4: "Thalassiosira mahoodii n. sp."},
+  4: {k: "Thalassiosira mahoodii n. sp." for k in range(1, 7)},
+  5: {1: "Actinocyclus ingens var. ovalis",
+   2: "Actinocyclus ingens",
+   3: "Thalassiosira sp. cf. Thalassiosira mahoodii",
+   4: "Thalassiosira gersondei n. sp.",
+   5: "Actinocyclus sp. cf. A. ochotensis",
+   6: "Rouxia californica",
+   7: "Rouxia peragalli variety", 8: "Rouxia peragalli variety",
+   9: "Nitzschia praecylindrus",
+   10: "Nitzschia januaria"},
+  6: {1: "Thalassiosira torokina", 4: "Thalassiosira torokina",
+   2: "Thalassiosira miocenica",
+   3: "Cosmiodiscus intersectus", 6: "Cosmiodiscus intersectus",
+   5: "Thalassiosira nativa sensu Schrader, 1973",
+   7: "Thalassiosira jacksonii",
+   8: "Thalassiosira burckliana",
+   9: "Thalassiosira inura"},
+  7: {1: "Denticulopsis hustedtii",
+   2: "Nitzschia denticuloides",
+   3: "Denticulopsis lauta",
+   4: "Denticulopsis dimorpha",
+   5: "Nitzschia weaveri",
+   6: "Nitzschia donahuensis",
+   7: "Rhizosolenia hebetata f. hiemalis",
+   8: "Crucidenticula nicobarica",
+   9: "Denticulopsis praedimorpha",
+   10: "Nitzschia cylindrica",
+   11: "Nitzschia marina",
+   12: "Nitzschia praeinterfrigidaria",
+   13: "Nitzschia miocenica",
+   14: "Nitzschia barronii",
+   15: "Nitzschia praecurta"},
+ },
 }
 
 
@@ -2248,6 +2296,18 @@ ASSIGN = {
    28, 20, 23, 24, None, 27, 29, 22, 26, 21, None],
  ("1992_harwood_maruyama_odp120_kerguelen", 50): [1, 2, 3, 4, 5, 6, 7, 11, 8, 9, 10, 12, 17, 20, 18, 16, 13, 14, 15, 19],
  ("1992_harwood_maruyama_odp120_kerguelen", 51): [1, 2, 3, 4, 6, None, 7, 8, None, 9, 12, 15, 10, 13, 11, 14],
+ # 1991 Baldauf & Barron (P38) — 1992 와 같은 스캔 권. Plate 3·4 는 SEM 이라 바탕이
+ # 검어 상자가 사진 틀째로 잡힌다(그대로 쓴다)
+ # Plate 1 의 1·2 는 초점을 달리한 두 장이 겹친 한 그림, Plate 2 의 5 도 그렇다
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 46): [1, 2, 4, 3, 7, 5, 6],
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 47): [1, 2, 3, 5, 4],
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 48): [1, 2, 3, 4, 6, 5],
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 49): [1, 2, 3, 4, 5, 6],
+ # 7 은 밝아서 가운데 홈 둘만 잡혔고, 9 는 위아래로 갈렸다 — MANUAL_BOXES
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 50): [1, 2, 3, 4, 6, None, 8, None, 10, 5, None, None],
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 51): [1, 3, 2, 5, 6, 4, 8, 9, 7],
+ # 2 와 14 는 밝은 띠에서 상자가 위아래로 갈렸다 — MANUAL_BOXES
+ ("1991_baldauf_barron_odp119_kerguelen_prydz", 52): [1, None, 3, 4, 5, 6, 7, None, None, 8, 9, 11, 10, 13, None, 12, None, 15, None, None],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2312,6 +2372,12 @@ MANUAL_BOXES.update({
     ("1992_harwood_maruyama_odp120_kerguelen", 48): {13: (658, 952, 1088, 1374)},
     ("1992_harwood_maruyama_odp120_kerguelen", 49): {9: (1210, 44, 1306, 660), 25: (664, 1188, 722, 1402)},
     ("1992_harwood_maruyama_odp120_kerguelen", 51): {5: (76, 372, 312, 632)},
+})
+
+# 1991 Baldauf & Barron — 밝은 띠에서 위아래로 갈렸거나 가운데 홈만 잡힌 그림
+MANUAL_BOXES.update({
+    ("1991_baldauf_barron_odp119_kerguelen_prydz", 50): {7: (780, 656, 936, 1316), 9: (1190, 798, 1266, 1330)},
+    ("1991_baldauf_barron_odp119_kerguelen_prydz", 52): {2: (350, 56, 528, 586), 14: (1038, 854, 1224, 1432)},
 })
 
 # **검출 설정이 쪽마다 다르다.** 도판마다 그림이 붙은 정도가 달라서 한 값으로
@@ -2399,6 +2465,10 @@ PARAMS = {
     **{("1992_harwood_maruyama_odp120_kerguelen", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((33, 0.290), (34, 0.282), (35, 0.285), (36, 0.255), (37, 0.286), (38, 0.280), (39, 0.290), (40, 0.285), (41, 0.247), (42, 0.294), (43, 0.266), (44, 0.293), (45, 0.277), (46, 0.290), (47, 0.286), (48, 0.288), (49, 0.270), (50, 0.269), (51, 0.292))},
+    # 1991 Baldauf & Barron — 1992 와 같은 스캔 권, 같은 방식(아래 여백을 쪽마다)
+    **{("1991_baldauf_barron_odp119_kerguelen_prydz", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((46, 0.324), (47, 0.296), (48, 0.272), (49, 0.280), (50, 0.304), (51, 0.289), (52, 0.276))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

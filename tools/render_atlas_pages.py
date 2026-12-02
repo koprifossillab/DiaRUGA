@@ -109,6 +109,7 @@ LEFT_PARITY = {
     "1990-gersonde-weddell": "odd",
     "2002-iwai-peninsula": "odd",           # P38 · 디지털 원본 낱장
     "1992-harwood-kerguelen": "odd",        # P38 · 스캔 낱장
+    "1991-baldauf-kerguelen": "odd",        # P38 · 스캔 낱장
 }
 
 SOURCES = [
@@ -170,6 +171,8 @@ SOURCES = [
      PAPERS_NAS, "2002_iwai_winter_odp178_peninsula_taxonomy.pdf"),
     ("1992-harwood-kerguelen", "1992 Harwood 케르겔렌", "main", "본문",
      PAPERS_NAS, "1992_harwood_maruyama_odp120_kerguelen.pdf"),
+    ("1991-baldauf-kerguelen", "1991 Baldauf 케르겔렌", "main", "본문",
+     PAPERS_NAS, "1991_baldauf_barron_odp119_kerguelen_prydz.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

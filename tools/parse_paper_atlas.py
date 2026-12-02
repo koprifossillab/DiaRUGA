@@ -199,6 +199,17 @@ PAPER_META = {
         short="1992 Harwood 케르겔렌",
         crop_prefix="1992har",
     ),
+    # 케르겔렌 고원·프리즈만 ODP Leg 119 규조 생층서(P38 셋째 편). Barron 의 새 종
+    # 셋(*Actinocyclus fryxellae*·*Thalassiosira gersondei*·*T. mahoodii*)의 원기재
+    # 도판이다. Plate 3·4 는 SEM
+    "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
+        atlas_key="1991-baldauf-kerguelen",
+        title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "
+              "규조 생층서 (Proc. ODP Sci. Results 119, ch.29 · "
+              "doi:10.2973/odp.proc.sr.119.135.1991)",
+        short="1991 Baldauf 케르겔렌",
+        crop_prefix="1991bal",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
