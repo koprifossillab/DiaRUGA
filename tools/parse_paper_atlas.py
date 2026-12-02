@@ -189,6 +189,16 @@ PAPER_META = {
         short="2002 Iwai 남극반도",
         crop_prefix="2002iwa",
     ),
+    # 케르겔렌 고원 ODP Leg 120 중기 에오세~플라이스토세 규조 생층서(P38 둘째 편).
+    # 남극해 규조대의 기준 문헌이다. 도판 19장은 광학 사진이다
+    "1992_harwood_maruyama_odp120_kerguelen": dict(
+        atlas_key="1992-harwood-kerguelen",
+        title="Harwood, D.M. & Maruyama, T. (1992) 케르겔렌 고원 ODP Leg 120 중기 에오세~"
+              "플라이스토세 규조 생층서 (Proc. ODP Sci. Results 120, ch.38 · "
+              "doi:10.2973/odp.proc.sr.120.160.1992)",
+        short="1992 Harwood 케르겔렌",
+        crop_prefix="1992har",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
@@ -211,14 +221,17 @@ GENUS_ABBREV = {
     "2001_park_bransfield_paleoenv": {
         "C.": "Cocconeis", "T.": "Thalassiosira", "F.": "Fragilariopsis",
     },
+    # Pl.12 fig.15 "(15) A. actinochilus?" — 바로 앞 그림이 Actinocyclus sp. C 다
+    "1992_harwood_maruyama_odp120_kerguelen": {"A.": "Actinocyclus"},
 }
 
 # 속 자리의 약자 — 대문자로 시작해 점으로 끝나는 첫 낱말(`C.`·`Th.`)
 ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
 
 
-# 속·종을 다 모른다는 표기 — 원문에 `Gen. et. sp.` 처럼 점이 하나 더 찍힌 것도 있다
-INDET = re.compile(r"^Gen\. et\.? sp\. indet\.")
+# 속·종을 다 모른다는 표기 — 원문에 `Gen. et. sp.` 처럼 점이 하나 더 찍힌 것도 있고,
+# 1992 Harwood & Maruyama 는 `Genus et species indet. #2` 처럼 풀어 쓴다
+INDET = re.compile(r"^Gen(?:\.|us) et\.? (?:sp\.|species) indet\.")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
@@ -418,8 +431,10 @@ def build(paper: str) -> dict:
         # 를 `name_fields` 가 속 `Gen.` 으로 읽는다 — 그대로 두면 속 필터에
         # `Gen.` 이라는 속이 뜬다. 항목은 남긴다: `… B of Harwood et al., 2000`
         # 처럼 다른 논문이 같은 꼬리표로 부르는 것이 있어 찾을 거리가 된다
+        # 풀어 쓴 `Genus et species indet.` 는 `name_fields` 가 종 `Genus et` 로까지
+        # 읽는다 — 학명 칸도 비우고 속 수준으로 둔다(맞출 이름이 없다)
         if INDET.match(name):
-            e["genus"] = ""
+            e.update(genus="", binomial=None, rank="genus_only")
         if e["genus"] and e["genus"].endswith("."):
             raise SystemExit(f"속이 약자로 남았다: {name!r}")
         abbr = [(pl, fig) for pl, fig in occurrences[name] if (pl, fig) in printed]

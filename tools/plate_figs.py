@@ -131,6 +131,10 @@ SOURCE = {
     "2002_iwai_winter_odp178_peninsula_taxonomy": {
         n: (n + 24, n + 24) for n in range(1, 34)
     },
+    # P38 둘째 편. 120 ch.38 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.33
+    "1992_harwood_maruyama_odp120_kerguelen": {
+        n: (n + 32, n + 32) for n in range(1, 20)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1419,6 +1423,173 @@ CAPTIONS = {
    9: "Thalassiosira sp. cf. Thalassiosira oliverana var. sparsa",
   },
  },
+ # 1992 Harwood & Maruyama (P38 둘째 편) — 원문 그대로. 텍스트 레이어가 OCR 이라
+ # `?` 가 `l`·`'}` 로, `/` 가 `l` 로 깨져 있어 캡션을 렌더해 읽었다(Plate 3·4·12·
+ # 14·16·17·18). 원문 오식은 그대로 둔다
+ "1992_harwood_maruyama_odp120_kerguelen": {
+  # Plate 1 의 10·11 은 "처트 조각에 든 Paralia sulcata var. crenulata 군집" —
+  # 개체가 아니라 퇴적물 사진이라 적지 않는다(상자는 ASSIGN 에서 None)
+  1: {**{k: "Triceratium polymorphus n. sp." for k in (1, 2, 3)},
+   4: "Cestodiscus pulchellus var. novazealandica",
+   5: "Cestodiscus sp.",
+   6: "Triceratium castelliferum",
+   7: "Asterolampra vulgaris var. cellulosa",
+   8: "Brightwellia coronata",
+   9: "Paralia sulcata var. crenulata"},
+  2: {1: "Genus et species indet. #2", 2: "Genus et species indet. #2",
+   **{k: "Genus et species indet. #3" for k in (3, 4, 5)},
+   6: "Stephanopyxis ornata",
+   7: "Pterotheca sp.",
+   8: "Rhizosolenia sp. A",
+   9: "Pseudopyxilla baltica", 10: "Pseudopyxilla baltica",
+   11: "Baxteriopsis brunii",
+   12: "Navicula udintsevii",
+   **{k: "Thalassiosira bukryi ?" for k in (13, 14, 15, 16)},
+   17: "Asterolampra vulgaris var. hyalina"},
+  3: {1: "Azpeitia gombosi n. sp.", 2: "Azpeitia gombosi n. sp.",
+   3: "Azpeitia oligocenica",
+   4: "Cestodiscus reticulatus",
+   5: "Rhizosolenia oligocaenica",
+   6: "Cestodiscus pulchellus?", 7: "Cestodiscus pulchellus?",
+   8: "Coscinodiscus lewisianus var. robustus", 9: "Coscinodiscus lewisianus var. robustus",
+   10: "Kozloviella minor", 11: "Kozloviella minor",
+   **{k: "Coscinodiscus lewisianus var. levis n. comb." for k in (12, 13, 14, 15)},
+   16: "Coscinodiscus rhombicus", 17: "Coscinodiscus rhombicus"},
+  # 4 는 "1-5. Rocella praenitida" 안에서 "(4) Rocella praenitida?" 로 따로 짚었다
+  4: {1: "Rocella praenitida", 2: "Rocella praenitida", 3: "Rocella praenitida",
+   4: "Rocella praenitida?", 5: "Rocella praenitida",
+   6: "Rocella semigelida?", 7: "Rocella semigelida?",
+   **{k: "Rocella vigilans var. A" for k in (8, 9, 10, 11, 12)},
+   13: "Rocella vigilans var. B", 14: "Rocella vigilans var. B",
+   15: "Lisitzinia ornata",
+   16: "Asterolampra tela",
+   17: "Asteromphalus oligocenicus",
+   18: "Asteromphalus symmetricus",
+   19: "Nitzschia evenescens"},
+  5: {1: "Asteromphalus inaequabilis", 2: "Asteromphalus inaequabilis",
+   3: "Asteromphalus sp. A", 4: "Asteromphalus sp. A",
+   5: "Asteromphalus oligocenicus",
+   **{k: "Thalassiosira praelineata" for k in (6, 7, 8, 9)},
+   10: "Denticula norwegia",
+   11: "Hemiaulus sp. A",
+   12: "Actinocyclus sp. A",
+   13: "Genus et sp. indet. #1",
+   14: "Thalassiosira inura",
+   15: "Corethron criophilum",
+   16: "Nitzschia sp. A, Harwood et al. (1989)"},
+  6: {**{k: "Denticulopsis meridionalis n. sp." for k in (1, 2, 3, 4)},
+   **{k: "Denticulopsis dimorpha" for k in (5, 6, 7)},
+   **{k: "Denticulopsis praedimorpha" for k in (8, 9, 10, 12, 14, 15, 16, 17)},
+   **{k: "Denticulopsis cf. praedimorpha" for k in (11, 18, 19, 20)},
+   13: "Coscinodiscus lewisianus",
+   21: "Nitzschia maleinterpretaria",
+   22: "Denticulopsis maccollumii"},
+  7: {**{k: "Denticulopsis meridionalis n. sp." for k in (1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13)},
+   5: "Denticulopsis hustedtii var. ovata",
+   10: "Denticulopsis dimorpha",
+   14: "Denticulopsis hustedtii",
+   15: "Crucidenticula kanayae",
+   16: "Nitzschia sp. 17",
+   17: "Denticulopsis maccollumii"},
+  8: {**{k: "Denticulopsis hustedtii" for k in (1, 2, 3, 16)},
+   **{k: "Denticulopsis hustedtii var. ovata" for k in (4, 9, 11, 14, 15)},
+   **{k: "Nitzschia denticuloides" for k in (5, 6, 7, 8, 17)},
+   10: "Actinocyclus ingens",
+   12: "Coscinodiscus rhombicus", 13: "Coscinodiscus rhombicus"},
+  9: {**{k: "Denticulopsis meridionalis n. sp." for k in (1, 2, 3, 4, 10, 11, 12, 13, 14)},
+   **{k: "Denticulopsis dimorpha" for k in (5, 6, 7, 8, 9, 15, 16, 17, 18, 22, 23)},
+   **{k: "Denticulopsis hustedtii" for k in (19, 20, 21)},
+   **{k: "Nitzschia denticuloides" for k in (24, 25, 26)},
+   27: "Denticulopsis maccollumii"},
+  10: {1: "Nitzschia denticuloides",
+   2: "Nitzschia grossepunctata",
+   3: "Denticulopsis hustedtii", 13: "Denticulopsis hustedtii",
+   4: "Denticulopsis hyalina",
+   5: "Denticulopsis dimorpha", 6: "Denticulopsis dimorpha", 12: "Denticulopsis dimorpha",
+   7: "Denticulopsis meridionalis n. sp.",
+   **{k: "Denticulopsis hustedtii var. aspera var. nov." for k in (8, 9, 10, 11, 15, 16)},
+   14: "Denticulopsis dimorpha",
+   17: "Denticulopsis cf. hustedtii"},
+  11: {1: "Coscinodiscus rhombicus",
+   2: "Hemidiscus ovalis n. comb.",
+   3: "Asteromphalus kennettii",
+   4: "Actinocyclus ingens", 6: "Actinocyclus ingens",
+   5: "Azpeitia endoi",
+   7: "Rhizosolenia hebetata f. hiemalis",
+   8: "Synedra jouseana", 9: "Synedra jouseana",
+   10: "Thalassiosira fraga",
+   11: "Hemidiscus cuneiformis",
+   12: "Thalassiothrix longissima",
+   13: "Simonseniella barboi"},
+  # 15 는 "13-15. Actinocyclus sp. C" 안에서 "(15) A. actinochilus?" 로 따로 짚었다
+  12: {1: "Hemidiscus ovalis", 2: "Hemidiscus ovalis", 3: "Hemidiscus ovalis",
+   4: "Actinocyclus ingens var. A", 5: "Actinocyclus ingens var. A",
+   6: "Hemidiscus sp. 1 Gersonde",
+   7: "Hemidiscus sp. 2 Gersonde",
+   8: "Actinocyclus ingens",
+   **{k: "Actinocyclus sp. cf. A. actinochilus" for k in (9, 10, 11)},
+   12: "Actinocyclus curvatulus",
+   13: "Actinocyclus sp. C", 14: "Actinocyclus sp. C",
+   15: "A. actinochilus?",
+   16: "Actinocyclus dimorphus? n. comb."},
+  13: {**{k: "Actinocyclus karstenii" for k in (1, 2, 6, 7, 8, 10, 11, 13)},
+   **{k: "Actinocyclus dimorphus n. comb." for k in (3, 4, 5)},
+   9: "Actinocyclus sp. B", 12: "Actinocyclus sp. B",
+   14: "Actinocyclus fasciculatus n. sp.", 15: "Actinocyclus fasciculatus n. sp."},
+  # 원문이 16 을 두 번 적었다 — "8-10, 16. T. insigna/inura transitional forms?"
+  # 와 "12-14, 16. T. inura". 시료 목록은 앞쪽에만 (10, 16) 으로 16 을 둔다 —
+  # 그쪽을 따른다. 17 은 "(17) Thalassiosira oliverana (?)" 로 따로 짚었다
+  14: {**{k: "Thalassiosira oliverana" for k in (1, 2, 6, 7, 11)},
+   17: "Thalassiosira oliverana (?)",
+   **{k: "Thalassiosira insigna n. comb." for k in (3, 4, 5)},
+   **{k: "Thalassiosira insigna/inura transitional forms?" for k in (8, 9, 10, 16)},
+   **{k: "Thalassiosira inura" for k in (12, 13, 14)},
+   15: "Thalassiosira complicata",
+   **{k: "Thalassiosira complicata" for k in (18, 19, 20)},
+   21: "Thalassiosira complicata?"},
+  15: {1: "Thalassiosira vulnifica",
+   2: "Thalassiosira webbi", 3: "Thalassiosira webbi",
+   **{k: "Thalassiosira fasciculata" for k in (4, 5, 6)},
+   **{k: "Thalassiosira striata" for k in (7, 8, 9)}},
+  16: {**{k: "Thalassiosira ritscherii" for k in (1, 2, 3)},
+   4: "Thalassiosira sp. A",
+   **{k: "Thalassiosira oestrupii" for k in (5, 6, 7)},
+   **{k: "Thalassiosira sp. C" for k in (8, 9, 10)},
+   11: "Porosira sp.",
+   12: "Thalassiosira elliptipora",
+   13: "Thalassiosira oliverana var. sparsa var. nov.",
+   14: "Thalassiosira striata var."},
+  17: {**{k: "Nitzschia curta" for k in (1, 2, 3, 4)},
+   **{k: "Synedra sp. 1 and 2 of Brady (1979)" for k in (5, 6, 7, 8)},
+   9: "Navicula wisei n. sp.", 10: "Navicula wisei n. sp.",
+   11: "Rouxia sp. A.",
+   12: "Rouxia diploneides",
+   13: "Rouxia isopolica",
+   **{k: "Rouxia heteropolara var. A" for k in (14, 15, 16, 17)},
+   18: "Nitzschia clementia",
+   19: "Actinocyclus dimorphus?", 20: "Actinocyclus dimorphus?",
+   **{k: "Nitzschia aurica" for k in (21, 22, 23)},
+   24: "Rouxia antarctica",
+   25: "Nitzschia praecurta", 26: "Nitzschia praecurta",
+   27: "Nitzschia barronii", 28: "Nitzschia barronii",
+   29: "Actinocyclus maccollumi n. sp."},
+  18: {1: "Rhizosolenia costata", 2: "Rhizosolenia costata",
+   3: "Rhizosolenia costata var. A", 4: "Rhizosolenia costata var. A",
+   5: "Rhizosolenia sp. C", 6: "Rhizosolenia sp. C",
+   **{k: "Rhizosolenia sp. D" for k in (7, 8, 9, 10)},
+   **{k: "Chaetoceros (Dicladia) lorenzianus" for k in (11, 18, 19)},
+   12: "Dactyliosolen antarcticus",
+   13: "Rhizosolenia sp. B", 14: "Rhizosolenia sp. B",
+   15: "Rhizosolenia alata group", 17: "Rhizosolenia alata group",
+   16: "Rhizosolenia sp. A, Harwood et al. (1989b)",
+   20: "Rhizosolenia styliformis"},
+  19: {1: "Asteromphalus parvulus", 2: "Asteromphalus parvulus",
+   3: "Asteromphalus concavus n. sp.", 4: "Asteromphalus concavus n. sp.",
+   **{k: "Thalassiosira sp. B" for k in (5, 6, 7)},
+   8: "Thalassiosira lentiginosa",
+   **{k: "Chaetoceros sp. A" for k in (9, 10, 11)},
+   **{k: "Corethron criophilum" for k in (12, 13, 14, 15)}},
+ },
 }
 
 
@@ -2041,6 +2212,42 @@ ASSIGN = {
  ("2002_iwai_winter_odp178_peninsula_taxonomy", 56): [3, 1, 2, 6, 4, 5, 7],
  # 4 와 5 는 다른 개체인데 타일이 붙어 한 상자가 됐다(8) — MANUAL_BOXES 로 가른다
  ("2002_iwai_winter_odp178_peninsula_taxonomy", 57): [None, None, None, None, 2, 3, 1, None, 6, 7, 8, None, 9, None, None],
+ # 1992 Harwood & Maruyama (P38) — 150 dpi 스캔. 바탕이 회색이고 밝은 개체(원반·
+ # Denticulopsis 의 밝은 쪽)가 조각조각 잡혀 손 상자가 많다. **한 개체의 겉·속
+ # 두 장이 나란히 붙은 짝**(번호는 하나)은 둘로 잡히면 꼬리 a·b, 아니면 한 장으로
+ ("1992_harwood_maruyama_odp120_kerguelen", 33): [1, 3, 2, 6, 5, None, 8, 7, None, None],
+ ("1992_harwood_maruyama_odp120_kerguelen", 34): [3, 1, None, None, 4, 5, 6, 12, 11, 10, 8, 9, None, None, 13, 17, 14, 15, 16],
+ ("1992_harwood_maruyama_odp120_kerguelen", 35): [1, 3, 5, 2, 4, 7, 8, None, 9, 10, 11, 12, 17, 16, 14, 15, 13],
+ # 4·5·12 는 밝은 원반이라 상자가 조각조각 났다 — MANUAL_BOXES
+ ("1992_harwood_maruyama_odp120_kerguelen", 36): [3, None, None, 1, None, None, None, 6, 7, None, 2, 9, 10, 11,
+   *[None] * 6, 8, *[None] * 4, 13, 14, 15, 19, 16, 18, 17],
+ ("1992_harwood_maruyama_odp120_kerguelen", 37): [1, 2, 3, 4, 7, 5, 6, None, 9, 8, 11, 12, 14, 16, 15, 13],
+ # 1·13·21·22 는 밝아서 조각이 났고, 12 는 위아래 두 장(같은 그림 번호)이다
+ ("1992_harwood_maruyama_odp120_kerguelen", 38): [None, 2, 5, 6, None, None, 3, 7, 4, None, None, 8, 9, 10, 11, None, None,
+   None, 14, 18, 15, 19, 20, None, None, 16, 17, None, None, None],
+ # 그림 대부분이 한 개체의 두 장(겉·속)이 나란히 붙은 짝이고, 밝은 것은 조각이
+ # 났다 — 상자 39개를 다 버리고 17개 전부 MANUAL_BOXES
+ ("1992_harwood_maruyama_odp120_kerguelen", 39): [None] * 39,
+ # 11·15 는 두 장 짝(번호는 왼쪽 장 아래에만), 나머지 여럿은 밝아서 조각이 났다
+ ("1992_harwood_maruyama_odp120_kerguelen", 40): [1, 2, *[None] * 11, 9, 10, None, 12, None, None, 17, *[None] * 14],
+ ("1992_harwood_maruyama_odp120_kerguelen", 41): [1, 2, 3, 5, 6, 7, 9, 4, 8, 11, 16, 10, 12, 13, 14, 15, 17, 18,
+   25, 24, 27, 21, 22, 26, 20, 23, 19],
+ # 3·8·9·17 은 한 개체의 두 장이 붙은 짝 — 둘로 잡힌 것은 꼬리 a·b 로 자른다
+ ("1992_harwood_maruyama_odp120_kerguelen", 42): [1, 2, "3a", "3b", 4, 5, 6, 7, "8a", "8b", 13, 10, 12, "9a", "9b", 11, 14, 16, 15,
+   "17a", "17b"],
+ # 10 은 두 장 짝. 13 은 비스듬한 긴 가시라 상자가 11 과 겹친다 — 그대로 둔다
+ ("1992_harwood_maruyama_odp120_kerguelen", 43): [1, 8, 2, 3, 9, 7, 6, 5, 4, 12, 11, 10, 13],
+ ("1992_harwood_maruyama_odp120_kerguelen", 44): [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 10, 11, None, 15, None, None, 14, 16, None, None],
+ ("1992_harwood_maruyama_odp120_kerguelen", 45): [1, 2, None, 4, None, 5, None, None, 7, 8, 9, 6, 10, 11, 12, 13, 14, 15],
+ # 16 은 여러 개체가 든 사진 한 장이다(캡션이 그것 하나를 그림으로 셌다)
+ ("1992_harwood_maruyama_odp120_kerguelen", 46): [1, 3, 4, 5, 2, 6, 9, 10, 8, 7, 13, None, 16, 11, 12, 15, 17, 18, None, None, 19, 20, 21],
+ ("1992_harwood_maruyama_odp120_kerguelen", 47): [2, 3, 1, 4, 5, 6, 7, 8, 9],
+ # 13 은 밝아서 아예 안 잡혔다 — MANUAL_BOXES
+ ("1992_harwood_maruyama_odp120_kerguelen", 48): [1, 2, 4, 6, 3, 7, 5, 8, 9, 10, 11, None, 12, 14],
+ ("1992_harwood_maruyama_odp120_kerguelen", 49): [11, 1, 2, 3, 4, 5, 7, 8, None, 10, 6, 12, 13, 14, 15, None, 16, 17, 18, 19,
+   28, 20, 23, 24, None, 27, 29, 22, 26, 21, None],
+ ("1992_harwood_maruyama_odp120_kerguelen", 50): [1, 2, 3, 4, 5, 6, 7, 11, 8, 9, 10, 12, 17, 20, 18, 16, 13, 14, 15, 19],
+ ("1992_harwood_maruyama_odp120_kerguelen", 51): [1, 2, 3, 4, 6, None, 7, 8, None, 9, 12, 15, 10, 13, 11, 14],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2077,6 +2284,34 @@ MANUAL_BOXES.update({
         4: (254, 898, 598, 1267),
         5: (598, 898, 956, 1267),
     },
+})
+
+# 1992 Harwood & Maruyama — 밝아서 조각이 났거나, 두 장 짝이 둘로 갈리지 않고
+# 이웃까지 묶였거나, 아예 안 잡힌 그림. 좌표는 200dpi 렌더에서 `margin` 을 걷은 뒤다
+MANUAL_BOXES.update({
+    ("1992_harwood_maruyama_odp120_kerguelen", 33): {4: (60, 448, 656, 856), 9: (1232, 762, 1418, 938)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 34): {2: (340, 34, 426, 670), 7: (116, 756, 422, 1042)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 35): {6: (98, 412, 350, 662)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 36): {4: (590, 26, 774, 217), 5: (818, 33, 1072, 282), 12: (1206, 322, 1514, 630)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 37): {10: (1346, 360, 1454, 930)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 38): {1: (90, 16, 294, 614), 12: (680, 648, 1058, 880), 13: (1076, 633, 1510, 824),
+              21: (1111, 946, 1194, 1390), 22: (1236, 870, 1499, 1416)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 39): {1: (70, 26, 302, 382), 2: (400, 16, 620, 350), 3: (720, 34, 948, 360),
+              4: (1040, 34, 1292, 342), 5: (1353, 23, 1477, 337), 6: (70, 524, 288, 806),
+              7: (374, 541, 604, 806), 8: (712, 503, 936, 832), 9: (1016, 506, 1242, 774),
+              10: (1346, 474, 1430, 784), 11: (66, 922, 324, 1376), 12: (394, 926, 514, 1354),
+              13: (586, 955, 692, 1352), 14: (748, 960, 960, 1354), 15: (1022, 838, 1204, 1384),
+              16: (1276, 803, 1354, 1390), 17: (1403, 870, 1477, 1390)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 40): {3: (486, 36, 642, 657), 4: (670, 48, 850, 526), 5: (866, 43, 987, 714),
+              6: (1050, 34, 1194, 604), 7: (1246, 40, 1357, 518), 8: (1378, 53, 1504, 460),
+              11: (1222, 572, 1507, 864), 13: (394, 793, 634, 1412), 14: (672, 988, 844, 1376),
+              15: (896, 1046, 1194, 1426), 16: (1236, 938, 1337, 1422)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 44): {13: (80, 1072, 410, 1394)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 45): {3: (800, 40, 1042, 280)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 46): {14: (926, 652, 1066, 792)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 48): {13: (658, 952, 1088, 1374)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 49): {9: (1210, 44, 1306, 660), 25: (664, 1188, 722, 1402)},
+    ("1992_harwood_maruyama_odp120_kerguelen", 51): {5: (76, 372, 312, 632)},
 })
 
 # **검출 설정이 쪽마다 다르다.** 도판마다 그림이 붙은 정도가 달라서 한 값으로
@@ -2152,11 +2387,18 @@ PARAMS = {
     # 그림 번호 활자는 `min_area` 가 거른다
     **{("1990_gersonde_burckle_odp113_weddell", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.05,0.03,{b}")
-       for pg, b in ((25, 0.235), (26, 0.235), (27, 0.235), (28, 0.235), (29, 0.235))},    # 2002 Iwai & Winter — 디지털 원본 사진 격자(1990 과 같은 값). 캡션이 도판
+       for pg, b in ((25, 0.235), (26, 0.235), (27, 0.235), (28, 0.235), (29, 0.235))},
+    # 2002 Iwai & Winter — 디지털 원본 사진 격자(1990 과 같은 값). 캡션이 도판
     # **위**에 있어 그 글자가 상자 한두 개로 잡히는데 `margin` 대신 `ASSIGN`
     # 에서 `None` 으로 걷는다(쪽마다 캡션 길이가 달라 여백을 재는 것보다 싸다)
     **{("2002_iwai_winter_odp178_peninsula_taxonomy", pg):
        dict(grow=3, min_area=3000, min_side=40) for pg in range(25, 58)},
+    # 1992 Harwood & Maruyama — 150 dpi 스캔(쪽 전체가 그림 한 장). 캡션이 도판
+    # **아래** 같은 쪽에 있어 `margin` 으로 걷는다. 아래 비율은 텍스트 레이어의
+    # 첫 `Plate` 낱말 위치(pt)로 쪽마다 쟀다 — 쪽마다 0.24~0.29 로 다르다
+    **{("1992_harwood_maruyama_odp120_kerguelen", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((33, 0.290), (34, 0.282), (35, 0.285), (36, 0.255), (37, 0.286), (38, 0.280), (39, 0.290), (40, 0.285), (41, 0.247), (42, 0.294), (43, 0.266), (44, 0.293), (45, 0.277), (46, 0.290), (47, 0.286), (48, 0.288), (49, 0.270), (50, 0.269), (51, 0.292))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

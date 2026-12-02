@@ -1,0 +1,5624 @@
+{
+ "atlas": {
+  "key": "1992-harwood-kerguelen",
+  "title": "Harwood, D.M. & Maruyama, T. (1992) 케르겔렌 고원 ODP Leg 120 중기 에오세~플라이스토세 규조 생층서 (Proc. ODP Sci. Results 120, ch.38 · doi:10.2973/odp.proc.sr.120.160.1992)",
+  "short": "1992 Harwood 케르겔렌",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "a38af7e2bbd2eb957e25117933f5d897e161e05d8024fe824d81b0af1f690753",
+  "note": "도판 19장 · 그림 330개 · 종 항목 132개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Triceratium polymorphus n. sp.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium polymorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus var. novazealandica",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus pulchellus",
+   "rank": "infraspecies",
+   "infra": "var. novazealandica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Cestodiscus sp.",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Triceratium castelliferum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium castelliferum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Asterolampra vulgaris var. cellulosa",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "infraspecies",
+   "infra": "var. cellulosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Brightwellia coronata",
+   "genus": "Brightwellia",
+   "binomial": "Brightwellia coronata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Paralia sulcata var. crenulata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "infraspecies",
+   "infra": "var. crenulata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Genus et species indet. #2",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Genus et species indet. #3",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Stephanopyxis ornata",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis ornata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Pterotheca sp.",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Rhizosolenia sp. A",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Pseudopyxilla baltica",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla baltica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Baxteriopsis brunii",
+   "genus": "Baxteriopsis",
+   "binomial": "Baxteriopsis brunii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Navicula udintsevii",
+   "genus": "Navicula",
+   "binomial": "Navicula udintsevii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Thalassiosira bukryi ?",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira bukryi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Asterolampra vulgaris var. hyalina",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "infraspecies",
+   "infra": "var. hyalina",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Azpeitia gombosi n. sp.",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia gombosi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Azpeitia oligocenica",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia oligocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Cestodiscus reticulatus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus reticulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Rhizosolenia oligocaenica",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia oligocaenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus?",
+   "genus": "Cestodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. robustus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. robustus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Kozloviella minor",
+   "genus": "Kozloviella",
+   "binomial": "Kozloviella minor",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. levis n. comb.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. levis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig13.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Coscinodiscus rhombicus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus rhombicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig16.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig17.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig12.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Rocella praenitida",
+   "genus": "Rocella",
+   "binomial": "Rocella praenitida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Rocella praenitida?",
+   "genus": "Rocella",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Rocella semigelida?",
+   "genus": "Rocella",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Rocella vigilans var. A",
+   "genus": "Rocella",
+   "binomial": "Rocella vigilans",
+   "rank": "infraspecies",
+   "infra": "var. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Rocella vigilans var. B",
+   "genus": "Rocella",
+   "binomial": "Rocella vigilans",
+   "rank": "infraspecies",
+   "infra": "var. B",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig13.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Lisitzinia ornata",
+   "genus": "Lisitzinia",
+   "binomial": "Lisitzinia ornata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Asterolampra tela",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra tela",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Asteromphalus oligocenicus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus oligocenicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Asteromphalus symmetricus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus symmetricus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Nitzschia evenescens",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia evenescens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Asteromphalus inaequabilis",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus inaequabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Asteromphalus sp. A",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Thalassiosira praelineata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira praelineata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Denticula norwegia",
+   "genus": "Denticula",
+   "binomial": "Denticula norwegia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Hemiaulus sp. A",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Actinocyclus sp. A",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Genus et sp. indet. #1",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Thalassiosira inura",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira inura",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig14.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig12.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig13.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Corethron criophilum",
+   "genus": "Corethron",
+   "binomial": "Corethron criophilum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig12.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig13.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig14.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Nitzschia sp. A, Harwood et al. (1989)",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Denticulopsis meridionalis n. sp.",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis meridionalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig09.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig11.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig14.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Denticulopsis dimorpha",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis dimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig05.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig15.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig16.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig18.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig22.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig23.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig06.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig12.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Denticulopsis praedimorpha",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis praedimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig14.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig15.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig16.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Denticulopsis cf. praedimorpha",
+   "genus": "Denticulopsis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig11.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig18.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig19.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Nitzschia maleinterpretaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia maleinterpretaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Denticulopsis maccollumii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis maccollumii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig22.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig27.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii var. ovata",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "infraspecies",
+   "infra": "var. ovata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig04.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig14.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig14.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig16.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig19.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig20.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig21.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig3a.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Crucidenticula kanayae",
+   "genus": "Crucidenticula",
+   "binomial": "Crucidenticula kanayae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Nitzschia sp. 17",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Nitzschia denticuloides",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia denticuloides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig24.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig25.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig26.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Nitzschia grossepunctata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia grossepunctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Denticulopsis hyalina",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii var. aspera var. nov.",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "infraspecies",
+   "infra": "var. aspera var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig8a.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig9a.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig11.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig15.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Denticulopsis cf. hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig17a.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Hemidiscus ovalis n. comb.",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus ovalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Asteromphalus kennettii",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus kennettii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Azpeitia endoi",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata f. hiemalis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "infraspecies",
+   "infra": "f. hiemalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Synedra jouseana",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Thalassiosira fraga",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira fraga",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Hemidiscus cuneiformis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus cuneiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Thalassiothrix longissima",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix longissima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Simonseniella barboi",
+   "genus": "Simonseniella",
+   "binomial": "Simonseniella barboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Hemidiscus ovalis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus ovalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. A",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig04.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Hemidiscus sp. 1 Gersonde",
+   "genus": "Hemidiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Hemidiscus sp. 2 Gersonde",
+   "genus": "Hemidiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Actinocyclus sp. cf. A. actinochilus",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Actinocyclus curvatulus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Actinocyclus sp. C",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig13.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Actinocyclus actinochilus?",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig15.png"
+    }
+   ],
+   "extra": {
+    "original_note": "`A. actinochilus?` 로 적혀 있다 (pl.12 fig.15)"
+   },
+   "line": 12
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Actinocyclus dimorphus? n. comb.",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Actinocyclus karstenii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus karstenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig06.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig08.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig10.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig11.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Actinocyclus dimorphus n. comb.",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus dimorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig03.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Actinocyclus sp. B",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig09.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Actinocyclus fasciculatus n. sp.",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus fasciculatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig14.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Thalassiosira oliverana",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig06.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig07.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Thalassiosira insigna n. comb.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira insigna",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Thalassiosira insigna/inura transitional forms?",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig08.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig10.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Thalassiosira complicata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira complicata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig15.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig18.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig19.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Thalassiosira oliverana (?)",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Thalassiosira complicata?",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Thalassiosira vulnifica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira vulnifica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Thalassiosira webbi",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira webbi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Thalassiosira fasciculata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira fasciculata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig05.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Thalassiosira striata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira striata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig08.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Thalassiosira ritscherii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira ritscherii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Thalassiosira sp. A",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Thalassiosira sp. C",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig09.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Porosira sp.",
+   "genus": "Porosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Thalassiosira elliptipora",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira elliptipora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Thalassiosira oliverana var. sparsa var. nov.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "infraspecies",
+   "infra": "var. sparsa var. nov.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Thalassiosira striata var.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira striata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Nitzschia curta",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia curta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig02.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig03.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Synedra sp. 1 and 2 of Brady (1979)",
+   "genus": "Synedra",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig06.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Navicula wisei n. sp.",
+   "genus": "Navicula",
+   "binomial": "Navicula wisei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig09.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Rouxia sp. A.",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Rouxia diploneides",
+   "genus": "Rouxia",
+   "binomial": "Rouxia diploneides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Rouxia isopolica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia isopolica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Rouxia heteropolara var. A",
+   "genus": "Rouxia",
+   "binomial": "Rouxia heteropolara",
+   "rank": "infraspecies",
+   "infra": "var. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig14.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig15.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig16.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Nitzschia clementia",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia clementia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Actinocyclus dimorphus?",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig19.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Nitzschia aurica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia aurica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig21.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig22.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Rouxia antarctica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Nitzschia praecurta",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praecurta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig25.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 116,
+   "item_no": null,
+   "name": "Nitzschia barronii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia barronii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig27.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 117,
+   "item_no": null,
+   "name": "Actinocyclus maccollumi n. sp.",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus maccollumi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig29.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 118,
+   "item_no": null,
+   "name": "Rhizosolenia costata",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia costata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 119,
+   "item_no": null,
+   "name": "Rhizosolenia costata var. A",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia costata",
+   "rank": "infraspecies",
+   "infra": "var. A",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 120,
+   "item_no": null,
+   "name": "Rhizosolenia sp. C",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 121,
+   "item_no": null,
+   "name": "Rhizosolenia sp. D",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig07.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig08.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig09.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 122,
+   "item_no": null,
+   "name": "Chaetoceros (Dicladia) lorenzianus",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig11.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig18.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 123,
+   "item_no": null,
+   "name": "Dactyliosolen antarcticus",
+   "genus": "Dactyliosolen",
+   "binomial": "Dactyliosolen antarcticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 124,
+   "item_no": null,
+   "name": "Rhizosolenia sp. B",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig13.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 125,
+   "item_no": null,
+   "name": "Rhizosolenia alata group",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig15.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 126,
+   "item_no": null,
+   "name": "Rhizosolenia sp. A, Harwood et al. (1989b)",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 127,
+   "item_no": null,
+   "name": "Rhizosolenia styliformis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia styliformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 128,
+   "item_no": null,
+   "name": "Asteromphalus parvulus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus parvulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig01.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 129,
+   "item_no": null,
+   "name": "Asteromphalus concavus n. sp.",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus concavus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig03.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 130,
+   "item_no": null,
+   "name": "Thalassiosira sp. B",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig06.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 131,
+   "item_no": null,
+   "name": "Thalassiosira lentiginosa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira lentiginosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 132,
+   "item_no": null,
+   "name": "Chaetoceros sp. A",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig09.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig10.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  }
+ ]
+}
