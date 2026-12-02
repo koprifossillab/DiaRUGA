@@ -75,7 +75,8 @@ OUT = Path(__file__).resolve().parent.parent / "atlas"
 # (인용의 근거다 · P15 4.2) 잰 것을 표로 따로 두었다. 머리말이 근거를 든다
 KR_PAGES = OUT / "korean_pages.toml"
 
-INFRA = re.compile(r"\b(var\.|subsp\.|f\.)\s")
+# `v.` 는 1983 Gombos(P38)가 `var.` 대신 쓴다 — 그 전에는 어느 도감 이름에도 없었다
+INFRA = re.compile(r"\b(var\.|v\.|subsp\.|f\.)\s")
 
 
 def strip_mark(line: str) -> tuple[bool, str]:

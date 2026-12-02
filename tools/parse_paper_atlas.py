@@ -249,6 +249,17 @@ PAPER_META = {
         short="1983 Gombos 중기 에오세",
         crop_prefix="1983gom",
     ),
+    # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
+    # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
+    # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
+    "1983_gombos_ciesielski_dsdp71_eocene_miocene": dict(
+        atlas_key="1983-gombos-oligocene",
+        title="Gombos, A.M., Jr. & Ciesielski, P.F. (1983) 남서대서양 DSDP Leg 71 "
+              "후기 에오세~전기 마이오세 규조 "
+              "(Init. Rep. DSDP 71, ch.24 · doi:10.2973/dsdp.proc.71.124.1983)",
+        short="1983 Gombos 에오세~마이오세",
+        crop_prefix="1983gci",
+    ),
     # 케르겔렌 고원 ODP Hole 1138A 신제3기 규조·테프라 층서(P38 여덟째 편).
     # *Azpeitia harwoodii* · *Fragilariopsis heardensis* 의 원기재 도판이다
     "2003_bohaty_odp183_kerguelen_neogene": dict(
