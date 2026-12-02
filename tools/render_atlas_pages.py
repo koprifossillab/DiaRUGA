@@ -127,6 +127,7 @@ LEFT_PARITY = {
     "1975-hajos-cretaceous": "odd",         # P38 · 스캔 낱장
     "1981-barron-eastpacific": "odd",       # P38 · 낱장
     "1985-koizumi-westpacific": "odd",      # P38 · 낱장
+    "1980-barron-japantrench": "odd",       # P38 · 낱장
 }
 
 SOURCES = [
@@ -224,6 +225,8 @@ SOURCES = [
      PAPERS_NAS, "1981_barron_dsdp63_eastern_north_pacific.pdf"),
     ("1985-koizumi-westpacific", "1985 Koizumi 북서태평양", "main", "본문",
      PAPERS_NAS, "1985_koizumi_tanimura_dsdp86_western_north_pacific.pdf"),
+    ("1980-barron-japantrench", "1980 Barron 일본 동북 앞바다", "main", "본문",
+     PAPERS_NAS, "1980_barron_dsdp57_off_northeast_japan.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
