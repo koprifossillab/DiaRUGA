@@ -595,6 +595,13 @@ PAPER_META = {
         short="1991 Fourtanier 적도 인도양",
         crop_prefix="1991fou",
     ),
+    # 서인도양 ODP Leg 115 · DSDP Site 219·236 의 에오세·올리고세 규조(P38 C 묶음)
+    "1990_fenner_mikkelsen_odp115_western_indian": dict(
+        atlas_key="1990-fenner-westindian",
+        title="Fenner, J. & Mikkelsen, N. (1990) 서인도양 에오세·올리고세 규조 — 분류·층서·고생태 (Proc. ODP Sci. Results 115, ch.24 · doi:10.2973/odp.proc.sr.115.207.1990)",
+        short="1990 Fenner 서인도양",
+        crop_prefix="1990fen",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

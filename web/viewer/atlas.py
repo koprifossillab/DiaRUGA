@@ -129,6 +129,7 @@ AREA_OF = {
     "1978-bukry-blakenose": "global",          # DSDP Leg 44 북대서양 블레이크 노즈 (P38 C 묶음)
     "1995-hemphill-santabarbara": "global",  # ODP Leg 146 산타바버라 분지 Site 893 (P38 C 묶음)
     "1991-fourtanier-indian": "global",  # ODP Leg 121 적도 인도양 Site 758 (P38 C 묶음)
+    "1990-fenner-westindian": "global",  # ODP Leg 115 서인도양 마스카렌 고원·차고스 해령 (P38 C 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }
