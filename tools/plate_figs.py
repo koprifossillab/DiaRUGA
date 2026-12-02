@@ -5469,3 +5469,94 @@ MANUAL_BOXES.update({
     (_BF73, 49): {"5a": (809, 760, 1120, 1055), "5b": (1110, 760, 1448, 1055)},
 })
 
+
+
+# ─── 2001 Winter (P38 · ODP 172 ch.8 · 북대서양 버뮤다 라이즈 Hole 1063D) ───
+# 디지털 권 data report. 캡션이 도판 위에 같이 있다(Plate P1~P14 = p.36~49).
+# 2005 Winter 와 같은 회색 판이라 같은 문턱으로 판째 잡는다. 한 그림에 사진이 여럿
+# 나란히 있는 것이 많아 꼬리(`a`·`b`)로 가른다 — 한 상자에 같이 잡힌 것은 그대로 뒀다.
+# 철자는 인쇄대로 뒀다(`lasinosus` · `Delphinius suriella` · `Surriella` · `nitzschiodes`
+# · `dolious` · `marinia` · `aguste-lineata` · `nitidis` · `cuniformis`). 약자만 폈다
+# (P1 의 4 `A.` · P6 의 2·3 `B.` · P9 의 5 `R.`). `calcar avis` 는 붙임표를 넣었다 —
+# 띄어 두면 종소명이 `calcar` 로 읽힌다
+_W01 = "2001_winter_odp172_bermuda_rise"
+SOURCE[_W01] = {n: (35 + n, 35 + n) for n in range(1, 15)}
+CAPTIONS[_W01] = {
+    1: {1: "Actinocyclus curvatulus",
+        2: "Actinocyclus octonarius", 3: "Actinocyclus octonarius",
+        4: "Actinocyclus octonarius var. tenella",
+        5: "Actinoptychus splendens", 6: "Actinoptychus senarius"},
+    2: {1: "Asteromphalus sp. A?",
+        2: "Asterolampra grevillei", 3: "Asterolampra grevillei"},
+    3: {1: "Asteromphalus sp. A", 2: "Asteromphalus sp. A",
+        3: "Asteromphalus arachne",
+        4: "Asteromphalus elegans", 5: "Asteromphalus elegans"},
+    4: {1: "Asterolampra marylandica", 2: "Asterolampra marylandica",
+        3: "Asteromphalus elegans", 4: "Asteromphalus heptactis",
+        5: "Azpeitia africana", 6: "Azpeitia neocrenulata"},
+    5: {1: "Azpeitia neocrenulata", 2: "Azpeitia nodulifer",
+        3: "Coscinodiscus nitidis", 4: "Coscinodiscus radiatus",
+        5: "Podosira stelliger", 6: "Podosira stelliger",
+        7: "Hemidiscus cuniformis"},
+    # 1 은 두 종이 한 사진에 있다(B. hyalinum and C. lasinosus) — 앞의 이름으로 둔다
+    6: {1: "Bacteriastrum hyalinum",
+        2: "Bacteriastrum hyalinum", 3: "Bacteriastrum hyalinum",
+        4: "Chaetoceros diadema",
+        5: "Chaetoceros lasinosus", 6: "Chaetoceros lasinosus",
+        7: "Chaetoceros mitra"},
+    7: {1: "Odontella aurita",
+        **{k: "Ditylum brightwellii" for k in (2, 3, 4, 5)},
+        6: "Ditylum sp.?",
+        **{k: "Hemiaulus hauckii" for k in (7, 8, 9)},
+        10: "Pseudosolenia calcar-avis", 11: "Pseudosolenia calcar-avis",
+        12: "Rhizosolenia sp.", 13: "Rhizosolenia curvirostris"},
+    8: {1: "Delphinius suriella", 2: "Rhaphoneis amphiceros",
+        3: "Cocconeis disculoides", 4: "Cymatosira lorenziana",
+        5: "Diploneis sp.", 6: "Surriella sp.",
+        7: "Nitzschia panduriformis", 8: "Navicula lyroides",
+        9: "Thalassionema nitzschiodes", 10: "Nitzschia sicula var.",
+        11: "Fragilariopsis dolious", 12: "Nitzschia reinholdii",
+        13: "Nitzschia marinia", 14: "Gen. sp. indet."},
+    9: {1: "Odontella sp.", 2: "Paralia sulcata", 3: "Porosira denticulata",
+        4: "Roperia tesselata (var 1)", 5: "Roperia tesselata (var 2)",
+        6: "Actinocyclus ellipticus var. elongatus",
+        7: "Actinocyclus ellipticus var. elongatus"},
+    10: {**{k: "Thalassiosira aguste-lineata" for k in (1, 2, 3)},
+         4: "Thalassiosira convexa", 5: "Thalassiosira convexa"},
+    11: {**{k: "Thalassiosira eccentrica" for k in (1, 2, 3)},
+         4: "Thalassiosira lineata", 5: "Thalassiosira lineata"},
+    12: {1: "Thalassiosira leptopus", 2: "Thalassiosira leptopus",
+         **{k: "Thalassiosira nordenskioeldii" for k in (3, 4, 5)},
+         6: "Thalassiosira oestrupii"},
+    13: {1: "Thalassiosira plicata", 2: "Thalassiosira plicata",
+         3: "Thalassiosira pacifica", 4: "Thalassiosira sp."},
+    14: {1: "Gen. sp. indet.", 2: "Gen. sp. indet.", 3: "Auliscus sculptus",
+         4: "Gen. sp. indet.", 5: "Coscinodiscus reniformis", 6: "Triceratium sp."},
+}
+PARAMS.update({(_W01, pg): dict(thr=240, grow=3, min_area=20000, min_side=80)
+               for pg in range(36, 50)})
+ASSIGN.update({
+    (_W01, 36): ["1a", "1b", 2, 4, 3, 6, 5],
+    (_W01, 37): [1, 2, 3],
+    (_W01, 38): [1, 5, 4, 2, 3],
+    (_W01, 39): [1, 3, 2, "4a", "5a", "5b", "4b", 6],
+    (_W01, 40): [1, "2a", "2b", 3, 4, 6, "7a", "7b", 5],
+    (_W01, 41): [1, 3, 2, 5, "4a", "4b", 6, 7],
+    # 3 은 가시 하나에 옆의 작은 띠면 셋까지가 한 그림이라 사람이 잰 상자로 바꿨다.
+    # 11 의 상자에는 10 의 윗부분이 같이 들어온다 — 비스듬히 오린 사진이 겹쳐 못 피한다
+    (_W01, 42): ["1a", "2a", None, 5, "1b", "2b", 4, 6, 9, "7a", "7b", 8,
+                 "13a", 11, "13b", 10, "12a", "12b"],
+    # 14 는 번호가 하나인데 사진이 둘이다 — 왼쪽 긴 것(14a)과 그 옆의 물결 꼴(14b)
+    (_W01, 43): [1, 2, 4, "3a", "5a", 7, "14b", "5b", "6a", "14a", 13, 12, "6b", 11, 8, 10, 9],
+    (_W01, 44): ["2a", "2b", "4a", "4b", "5a", "5b", 3, 6, 7, "1a", "1b"],
+    (_W01, 45): ["1a", "1b", "3a", "2a", "2b", "3b", "4a", "4b", "5a", "5b", "5c"],
+    (_W01, 46): [1, "2a", "2b", 3, "5a", "5b", 4],
+    (_W01, 47): [1, 2, 3, "5a", "4a", 6, "4b", "5b"],
+    (_W01, 48): [2, 1, "3a", "3b", "4a", "4b"],
+    (_W01, 49): ["1a", "1b", "3a", 2, "4a", "3b", "4b", 6, 5],
+})
+# Plate P8 의 3 아래 판은 위 판과 붙어 따로 안 잡혔다
+MANUAL_BOXES.update({
+    (_W01, 42): {3: (747, 461, 1052, 758)},
+    (_W01, 43): {"3b": (888, 712, 1077, 815)},
+})

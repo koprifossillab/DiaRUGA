@@ -431,6 +431,16 @@ PAPER_META = {
         short="1973 Bukry 파나마 분지",
         crop_prefix="1973buk",
     ),
+    # 북대서양 버뮤다 라이즈 ODP Hole 1063D 플라이스토세 규조(P38 · C 묶음).
+    # data report — 도판 P1~P14, 캡션이 도판 위에 같이 있다
+    "2001_winter_odp172_bermuda_rise": dict(
+        atlas_key="2001-winter-bermuda",
+        title="Winter, D. (2001) 북대서양 버뮤다 라이즈 ODP Leg 172 Hole 1063D "
+              "규조 생층서 자료와 도판 "
+              "(Proc. ODP Sci. Results 172, ch.8)",
+        short="2001 Winter 버뮤다 라이즈",
+        crop_prefix="2001win",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
@@ -571,6 +581,8 @@ ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
 # 1983 Gombos(P38)는 `Genus and species uncertain #1` 로 쓴다
 # 1978 Dzinoridze 외(P38)는 종 없이 `Genus indet.` 로만 쓴다
 INDET = re.compile(r"^Gen(?:\.|us) (?:(?:et\.?|and) (?:sp\.|species) )?(?:indet\.|uncertain)")
+# 2001 Winter(P38)는 `et` 없이 `Gen. sp. indet.` 로 쓴다
+INDET = re.compile(r"^Gen(?:\.|us) (?:(?:et\.?|and) )?(?:sp\.|species) (?:indet\.|uncertain)")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
