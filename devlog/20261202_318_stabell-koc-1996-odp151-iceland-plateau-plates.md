@@ -1,6 +1,6 @@
-# NNN Stabell & Koç 1996 아이슬란드 고원 도판 — P38 ODP 151 ch.29
+# 318 Stabell & Koç 1996 아이슬란드 고원 도판 — P38 ODP 151 ch.29
 
-2026-12-02 · sclee · 브랜치 `p38/c-small4`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small4` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 151 ch.29**(Stabell & Koç 1996, 아이슬란드 고원 ODP Site 907 의 최근~중기
 마이오세 규조 생산성). 도판 넷이 **전부 *Chaetoceros* 휴면포자**를 저자들이 표면 꼴로 가른

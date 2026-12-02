@@ -1,6 +1,6 @@
-# NNN Barron · Fourtanier · Bohaty 2004 적도 태평양 도판 — P38 ODP 199 ch.6
+# 321 Barron · Fourtanier · Bohaty 2004 적도 태평양 도판 — P38 ODP 199 ch.6
 
-2026-12-02 · sclee · 브랜치 `p38/c-small4`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small4` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 199 ch.6**(Barron, Fourtanier & Bohaty 2004, 적도 태평양 Site 1220 의 올리고세
 규조 생층서). *Cestodiscus* 무리가 중심이다. 적도라 권역 `global`.

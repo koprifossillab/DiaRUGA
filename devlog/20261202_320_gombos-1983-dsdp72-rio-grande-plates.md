@@ -1,6 +1,6 @@
-# NNN Gombos 1983 리우그란데 융기 도판 — P38 DSDP 72 ch.36
+# 320 Gombos 1983 리우그란데 융기 도판 — P38 DSDP 72 ch.36
 
-2026-12-02 · sclee · 브랜치 `p38/c-small4`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small4` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 72 ch.36**(Gombos 1983, 남대서양 브라질 분지 Hole 515B · 리우그란데 융기
 Hole 516F 의 상부 올리고세~하부 마이오세 규조 개관). *Rocella* 다섯 종(새 종 *R. semigelida*

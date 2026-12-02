@@ -1,6 +1,6 @@
-# NNN Fourtanier 1991 동인도양 도판 — P38 ODP 121 ch.6
+# 319 Fourtanier 1991 동인도양 도판 — P38 ODP 121 ch.6
 
-2026-12-02 · sclee · 브랜치 `p38/c-small4`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small4` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 121 ch.6**(Fourtanier 1991, 동인도양 브로큰 리지 ODP Site 752 의 팔레오세·
 에오세 규조 생층서와 분류). 새 종 둘(*Stictodiscus bipolaris* · *Anaulus fennerae*)과 새 변종

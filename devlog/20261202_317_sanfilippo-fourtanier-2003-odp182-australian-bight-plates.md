@@ -1,6 +1,6 @@
-# NNN Sanfilippo & Fourtanier 2003 그레이트 오스트레일리안 바이트 도판 — P38 ODP 182 ch.2
+# 317 Sanfilippo & Fourtanier 2003 그레이트 오스트레일리안 바이트 도판 — P38 ODP 182 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/c-small4`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small4` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 182 ch.2**(Sanfilippo & Fourtanier 2003, 남오스트레일리아 앞바다
 ODP Site 1128 의 올리고세 방산충·규조·에브리디안). 도판 넷 중 **P1·P2 는 방산충이라 뺐고
