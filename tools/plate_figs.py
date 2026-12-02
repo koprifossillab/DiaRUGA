@@ -6164,3 +6164,38 @@ ASSIGN.update({
 })
 # Plate 5 SEM 판은 틈이 좁아 기본 여백(40)이면 이웃 판 가장자리와 캡션 줄이 든다
 PARAMS[(_F91, 17)] = dict(pad=6)
+
+
+# ─── 1983 Gombos (P38 · DSDP 72 ch.36 · 브라질 분지 515B · 리우그란데 융기 516F) ───
+# 스캔 권. 캡션이 도판 아래 같은 쪽(Plate 1~5 = p.8~12). 같은 해 Gombos 의 DSDP 71 두 장이
+# 이미 `1983gom`·`1983gci` 를 써서 이 장은 `CROP_TAG` 로 `1983grg`. Plate 4 의 5
+# (*Asterolampra praemarylandica*)는 엷은 큰 판이라 자동 상자가 조각으로 갈라져 손 상자로 자른다.
+# 저자명과 `s.s.`(Plate 3 의 6)는 뗐다 — 305(Bukry 1973)와 같게
+_G83 = "1983_gombos_dsdp72_rio_grande"
+CROP_TAG[_G83] = "1983grg"
+_CLS = "Coscinodiscus lewisianus var. similis"
+SOURCE[_G83] = {n: (7 + n, 7 + n) for n in range(1, 6)}
+CAPTIONS[_G83] = {
+    1: {**{k: "Rocella gelida" for k in range(1, 7)},
+        **{k: "Rocella vigilans" for k in range(7, 13)},
+        **{k: "Rocella schraderi" for k in range(13, 17)}},
+    2: {**{k: "Rocella semigelida n. sp." for k in range(1, 13)},
+        **{k: "Rocella princeps" for k in range(13, 17)}},
+    3: {1: "Coscinodiscus rhombicus", 2: _CLS, 3: _CLS, 4: _CLS, 5: _CLS, 6: _CLS,
+        7: "Coscinodiscus cf. rhombicus", 8: "Coscinodiscus lewisianus f. concavus n.f.",
+        9: "Triceratium groningensis"},
+    4: {1: "Craspedodiscus coscinodiscus", 2: "Craspedodiscus coscinodiscus",
+        3: "Craspedodiscus coscinodiscus", 4: "Asterolampra marylandica",
+        5: "Asterolampra praemarylandica", 6: "Actinocyclus ehrenbergii var. tenella"},
+    5: {k: "Biddulphia sp." for k in range(1, 8)},
+}
+ASSIGN.update({
+    (_G83, 8): [1, 2, 3, 4, 5, 7, 8, 6, 9, 10, 11, 12, 15, 13, 14, 16, None, None],
+    (_G83, 9): [None, 1, 2, 3, 4, 6, 7, 8, 5, 10, 11, 12, 9, 14, 15, 16, 13] + [None] * 5,
+    (_G83, 10): [1, 2, 3, 4, 5, 7, 8, 6, 9, None, None],
+    (_G83, 11): [None, 1, 2, 3, 4, None, None, None, None, None, None, 6, None, None],
+    (_G83, 12): [1, 3, 2, 4, 5, 6, 7, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_G83, 11): {5: (790, 911, 1397, 1485)},
+})

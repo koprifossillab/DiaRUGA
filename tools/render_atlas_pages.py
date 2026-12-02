@@ -153,6 +153,7 @@ LEFT_PARITY = {
     "2003-sanfilippo-australianbight": "odd",  # P38 · 디지털 낱장
     "1996-stabell-iceland": "odd",          # P38 · 스캔 낱장
     "1991-fourtanier-eastindian": "odd",    # P38 · 스캔 낱장
+    "1983-gombos-riogrande": "odd",         # P38 · 스캔 낱장
 }
 
 SOURCES = [
@@ -302,6 +303,8 @@ SOURCES = [
      PAPERS_NAS, "1996_stabell_koc_odp151_iceland_plateau.pdf"),
     ("1991-fourtanier-eastindian", "1991 Fourtanier 동인도양", "main", "본문",
      PAPERS_NAS, "1991_fourtanier_odp121_eastern_indian.pdf"),
+    ("1983-gombos-riogrande", "1983 Gombos 리우그란데 융기", "main", "본문",
+     PAPERS_NAS, "1983_gombos_dsdp72_rio_grande.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
