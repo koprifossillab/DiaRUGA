@@ -231,6 +231,15 @@ PAPER_META = {
         short="1976 Schrader 남태평양",
         crop_prefix="1976sch",
     ),
+    # 아남극 DSDP Leg 71 신제3기·제4기 규조 생층서(P38 일곱째 편). *Nitzschia weaveri*
+    # 의 원기재 도판이다
+    "1983_ciesielski_dsdp71_subantarctic": dict(
+        atlas_key="1983-ciesielski-subantarctic",
+        title="Ciesielski, P.F. (1983) 아남극 DSDP Leg 71 신제3기·제4기 규조 생층서 "
+              "(Init. Rep. DSDP 71, ch.25 · doi:10.2973/dsdp.proc.71.125.1983)",
+        short="1983 Ciesielski 아남극",
+        crop_prefix="1983cie",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "
@@ -361,7 +370,7 @@ def build(paper: str) -> dict:
     # 의 *Asteromphalus* 둘이 이것 때문에 학명 없이 `genus_only` 로 떨어졌다.
     # `var. nov.`·`stat. nov.`·`comb. nov.` 는 `GENUS_ONLY` 에 안 걸려 그대로 둔다
     ACT_TAIL = re.compile(
-        r"\s*,?\s*(?:n\.\s*(?:sp|comb|gen)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
+        r"\s*,?\s*(?:n\.\s*(?:sp|subsp|comb|gen)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
 
     def merge_comma(name: str) -> str:
         return COMMA_BEFORE_ACT.sub(r"\1", name).strip()

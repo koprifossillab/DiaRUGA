@@ -1,0 +1,1121 @@
+{
+ "atlas": {
+  "key": "1983-ciesielski-subantarctic",
+  "title": "Ciesielski, P.F. (1983) 아남극 DSDP Leg 71 신제3기·제4기 규조 생층서 (Init. Rep. DSDP 71, ch.25 · doi:10.2973/dsdp.proc.71.125.1983)",
+  "short": "1983 Ciesielski 아남극",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "76ca02c3d932e7c01e5f3f34b28ad072ffb44361e4daf5deedd297c9ff2716b0",
+  "note": "도판 7장 · 그림 79개 · 종 항목 16개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Nitzschia weaveri n. sp.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia weaveri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Nitzschia interfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig14.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig15.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig16.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig17.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl1_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Nitzschia praeinterfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praeinterfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Nitzschia miocenica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Rouxia sp. 1",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig18.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig19.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Rouxia sp. 2",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig21.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl2_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Nitzschia cf. praeinterfrigidaria",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Hemidiscus karstenii f. 1",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus karstenii",
+   "rank": "infraspecies",
+   "infra": "f. 1",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Coscinodiscus lentiginosus f. obovatus n. subsp.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lentiginosus",
+   "rank": "infraspecies",
+   "infra": "f. obovatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Cosmiodiscus insignis f. triangula",
+   "genus": "Cosmiodiscus",
+   "binomial": "Cosmiodiscus insignis",
+   "rank": "infraspecies",
+   "infra": "f. triangula",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Asteromphalus sp. 1",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Lithodesmium cf. minusculum",
+   "genus": "Lithodesmium",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Asteromphalus sp. 2",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus vulnificus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vulnificus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Brunia mirabilis",
+   "genus": "Brunia",
+   "binomial": "Brunia mirabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Thalassiosira torokina",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira torokina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1983-ciesielski-subantarctic/crops/pl7_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  }
+ ]
+}

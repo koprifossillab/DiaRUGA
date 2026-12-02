@@ -113,6 +113,7 @@ LEFT_PARITY = {
     "1990-gersonde-taxonomy": "odd",        # P38 · 스캔 낱장
     "1991-fenner-atlantic": "odd",          # P38 · 스캔 낱장
     "1976-schrader-southpacific": "odd",    # P38 · 스캔 낱장
+    "1983-ciesielski-subantarctic": "odd",  # P38 · 스캔 낱장
 }
 
 SOURCES = [
@@ -182,6 +183,8 @@ SOURCES = [
      PAPERS_NAS, "1991_fenner_odp114_pliocene_quaternary.pdf"),
     ("1976-schrader-southpacific", "1976 Schrader 남태평양", "main", "본문",
      PAPERS_NAS, "1976_schrader_dsdp35_southern_pacific.pdf"),
+    ("1983-ciesielski-subantarctic", "1983 Ciesielski 아남극", "main", "본문",
+     PAPERS_NAS, "1983_ciesielski_dsdp71_subantarctic.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

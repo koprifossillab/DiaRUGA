@@ -152,6 +152,10 @@ SOURCE = {
     "1976_schrader_dsdp35_southern_pacific": {
         n: (36 + 2 * n, 37 + 2 * n) for n in range(1, 16)
     },
+    # P38 일곱째 편. DSDP 71 ch.25 — 캡션이 도판 아래에 같이 있다
+    "1983_ciesielski_dsdp71_subantarctic": {
+        n: (n + 24, n + 24) for n in range(1, 8)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1631,6 +1635,19 @@ CAPTIONS = {
  },
  # 1991 Fenner (P38 다섯째 편) — 원문 그대로. Plate 1 의 `kolbei` 두 꼴(볼록·납작)은
  # 원문이 유형으로 적은 것이라 이름에 넣지 않는다. Plate 2·3 은 SEM
+ # 1983 Ciesielski (P38 일곱째 편 · DSDP 71 ch.25) — 텍스트 레이어(ABBYY)를 저자명 빼고
+ # 옮겼다. 깨진 셋(`trianguia` · `/m>mscM/wm` · Plate 4 의 줄 순서)은 렌더해 읽었다.
+ # Plate 2 의 13~16 은 원문이 "(transitional to N. interfrigidaria)" 를 덧붙였다 —
+ # 약자가 든 괄호라 이름에 안 넣었다. Plate 7 의 1 은 큰 조각·작은 조각이 든 시야다
+ "1983_ciesielski_dsdp71_subantarctic": {
+  1: {1: 'Nitzschia weaveri n. sp.', 2: 'Nitzschia weaveri n. sp.', 3: 'Nitzschia weaveri n. sp.', 4: 'Nitzschia weaveri n. sp.', 5: 'Nitzschia weaveri n. sp.', 6: 'Nitzschia weaveri n. sp.', 7: 'Nitzschia weaveri n. sp.', 8: 'Nitzschia weaveri n. sp.', 9: 'Nitzschia weaveri n. sp.', 10: 'Nitzschia weaveri n. sp.', 11: 'Nitzschia interfrigidaria', 12: 'Nitzschia interfrigidaria', 13: 'Nitzschia interfrigidaria', 14: 'Nitzschia interfrigidaria', 15: 'Nitzschia interfrigidaria', 16: 'Nitzschia interfrigidaria', 17: 'Nitzschia interfrigidaria', 18: 'Nitzschia interfrigidaria'},
+  2: {1: 'Nitzschia praeinterfrigidaria', 2: 'Nitzschia praeinterfrigidaria', 3: 'Nitzschia praeinterfrigidaria', 4: 'Nitzschia praeinterfrigidaria', 5: 'Nitzschia praeinterfrigidaria', 6: 'Nitzschia praeinterfrigidaria', 7: 'Nitzschia praeinterfrigidaria', 8: 'Nitzschia praeinterfrigidaria', 9: 'Nitzschia miocenica', 10: 'Nitzschia miocenica', 11: 'Nitzschia miocenica', 12: 'Nitzschia miocenica', 13: 'Nitzschia praeinterfrigidaria', 14: 'Nitzschia praeinterfrigidaria', 15: 'Nitzschia praeinterfrigidaria', 16: 'Nitzschia praeinterfrigidaria', 17: 'Rouxia sp. 1', 18: 'Rouxia sp. 1', 19: 'Rouxia sp. 1', 20: 'Rouxia sp. 1', 21: 'Rouxia sp. 2', 22: 'Rouxia sp. 2'},
+  3: {1: 'Nitzschia cf. praeinterfrigidaria', 2: 'Nitzschia cf. praeinterfrigidaria', 3: 'Nitzschia cf. praeinterfrigidaria', 4: 'Nitzschia cf. praeinterfrigidaria', 5: 'Nitzschia praeinterfrigidaria', 6: 'Hemidiscus karstenii f. 1'},
+  4: {1: 'Hemidiscus karstenii f. 1', 2: 'Hemidiscus karstenii f. 1', 3: 'Hemidiscus karstenii f. 1', 4: 'Hemidiscus karstenii f. 1', 5: 'Hemidiscus karstenii f. 1', 6: 'Coscinodiscus lentiginosus f. obovatus n. subsp.', 7: 'Coscinodiscus lentiginosus f. obovatus n. subsp.', 8: 'Coscinodiscus lentiginosus f. obovatus n. subsp.'},
+  5: {1: 'Cosmiodiscus insignis f. triangula', 2: 'Cosmiodiscus insignis f. triangula', 3: 'Cosmiodiscus insignis f. triangula', 4: 'Cosmiodiscus insignis f. triangula', 5: 'Cosmiodiscus insignis f. triangula', 6: 'Cosmiodiscus insignis f. triangula', 7: 'Cosmiodiscus insignis f. triangula', 8: 'Cosmiodiscus insignis f. triangula', 9: 'Cosmiodiscus insignis f. triangula', 10: 'Cosmiodiscus insignis f. triangula'},
+  6: {1: 'Asteromphalus sp. 1', 2: 'Asteromphalus sp. 1', 3: 'Lithodesmium cf. minusculum', 4: 'Lithodesmium cf. minusculum', 5: 'Asteromphalus sp. 2', 6: 'Asteromphalus sp. 1', 7: 'Coscinodiscus vulnificus', 8: 'Coscinodiscus vulnificus', 9: 'Asteromphalus sp. 1'},
+  7: {1: 'Brunia mirabilis', 2: 'Brunia mirabilis', 3: 'Thalassiosira torokina', 4: 'Thalassiosira torokina', 5: 'Thalassiosira torokina', 6: 'Thalassiosira torokina'},
+ },
  "1991_fenner_odp114_pliocene_quaternary": {
   1: {1: "Thalassiosira kolbei", 2: "Hemidiscus karstenii", 3: "Thalassiosira elliptipora",
    4: "Thalassiosira kolbei"},
@@ -2382,6 +2399,15 @@ ASSIGN = {
  ("1991_fenner_odp114_pliocene_quaternary", 23): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 24): [None],
  ("1991_fenner_odp114_pliocene_quaternary", 25): [None],
+ # 1983 Ciesielski (P38) — 상자 검출이 거의 그대로 맞았다. 번호는 그림 왼쪽 아래에 있다.
+ # Plate 3 의 4·5 는 SEM 두 장이 겹쳐 붙은 것이라 4 만 손으로 넓혔다
+ ("1983_ciesielski_dsdp71_subantarctic", 25): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 17, 18, 16, 11, 13, 14, 15, 12],
+ ("1983_ciesielski_dsdp71_subantarctic", 26): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 21, 22, 14, 15, 16, 17, 18, 19, 20],
+ ("1983_ciesielski_dsdp71_subantarctic", 27): [1, 2, 3, None, 5, None, 6],
+ ("1983_ciesielski_dsdp71_subantarctic", 28): [1, 3, 2, 4, 5, 6, 7, 8],
+ ("1983_ciesielski_dsdp71_subantarctic", 29): [6, 1, 5, 3, 7, 2, 4, 9, 8, 10],
+ ("1983_ciesielski_dsdp71_subantarctic", 30): [1, 2, 3, 4, 5, 6, 9, 8, 7],
+ ("1983_ciesielski_dsdp71_subantarctic", 31): [1, 2, 3, 4, 5, 6],
  # 1976 Schrader (P38) — DSDP 스캔. 쪽마다 앞의 상자 둘(셋)은 머리말 글자라 버린다.
  # **한 번호가 두 장(초점·면을 달리한 짝)을 가리키는 자리가 많다** — 번호가 두 장
  # 사이에 찍혀 있다. 따로 잡히면 `a`·`b` 를 단다(Plate 13 의 `4a`·`4b` 는 원문 표기)
@@ -2486,6 +2512,11 @@ MANUAL_BOXES.update({
     ("1991_fenner_odp114_pliocene_quaternary", 25): {1: (70, 20, 715, 560), 2: (775, 20, 1430, 570),
                 3: (70, 600, 525, 1410), 4: (630, 565, 820, 1410),
                 5: (830, 680, 1430, 1350)},
+})
+
+# 1983 Ciesielski — Plate 3 의 4 는 5 와 겹쳐 붙은 SEM 이라 상자가 왼쪽을 잘랐다
+MANUAL_BOXES.update({
+    ("1983_ciesielski_dsdp71_subantarctic", 27): {4: (95, 765, 795, 1345)},
 })
 
 # 1976 Schrader — 이웃 그림끼리 붙어 한 상자가 된 자리와, 끝이 옅어 상자가
@@ -2608,6 +2639,11 @@ PARAMS = {
     **{("1991_fenner_odp114_pliocene_quaternary", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((23, 0.202), (24, 0.211), (25, 0.285))},
+    # 1983 Ciesielski — 캡션 첫 줄(`Plate N.`)의 높이로 쪽마다 아래 여백을 쟀다
+    **{("1983_ciesielski_dsdp71_subantarctic", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((25, 0.244), (26, 0.227), (27, 0.213), (28, 0.211), (29, 0.206),
+                     (30, 0.211), (31, 0.214))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면
