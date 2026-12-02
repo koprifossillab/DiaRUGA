@@ -3554,3 +3554,123 @@ MANUAL_BOXES.update({
         3: (238, 991, 900, 1542), 4: (903, 991, 1569, 1542),
         5: (238, 1544, 681, 1911), 6: (683, 1544, 1126, 1911), 7: (1128, 1544, 1570, 1911)},
 })
+
+
+# ─── 1995 Gladenkov & Barron (P38 · ODP 145 ch.2 · 디트로이트 해산 Hole 884B) ───
+# 스캔 권(150 dpi JPEG). 오려 붙인 그림 아래에 캡션이 있다(Plate 1~9 = p.13~21). 텍스트
+# 레이어 OCR 이 깨져(`‰c<?‰ vigilans`) 캡션은 전부 200 dpi 로 렌더해 읽었다. 위 머리말과
+# 아래 캡션은 `margin` 으로 걷는다(아래 비율은 캡션 첫 줄의 y 를 텍스트 레이어에서 재서
+# 넣었다). 같은 표본의 초점 다른 사진은 `14a`·`14b` 꼬리로 따로 자른다.
+# 원문 "Chaetoceros spore" 는 `Chaetoceros spp. (spore)` 로 적었다 — 그대로 두면
+# `spore` 가 종소명으로 읽힌다
+SOURCE["1995_gladenkov_barron_odp145_detroit"] = {n: (12 + n, 12 + n) for n in range(1, 10)}
+CAPTIONS["1995_gladenkov_barron_odp145_detroit"] = {
+    1: {1: "Rocella vigilans", 2: "Rocella vigilans",
+        3: "Rocella gelida", 7: "Rocella gelida",
+        4: "Rocella gelida var. schraderi", 8: "Rocella gelida var. schraderi",
+        **{k: "Rocella semigelida" for k in (5, 6, 9, 10, 12)},
+        11: "Raphidodiscus marylandicus",
+        13: "Kozloviella minor", 20: "Kozloviella minor",
+        14: "Coscinodiscus lewisianus var. levis",
+        **{k: "Lisitzinia ornata" for k in (15, 16, 17, 18)},
+        19: "Lisitzinia ornata f. pentagona"},
+    # 3~6·9 는 이 논문이 세운 종이다(9 가 완모식)
+    2: {1: "Paralia sulcata", 2: "Melosira architecturalis",
+        **{k: "Thalassiosira praefraga sp. nov." for k in (3, 4, 5, 6, 9)},
+        7: "Thalassiosira dubiosa", 8: "Thalassiosira mediaconvexa",
+        10: "Thalassiosira lusca", 11: "Thalassiosira lusca",
+        12: "Thalassiosira irregulata", 13: "Thalassiosira irregulata",
+        **{k: "Thalassiosira fraga" for k in (14, 15, 18)},
+        16: "Thalassiosira aff. mediaconvexa", 17: "Chaetoceros spp. (spore)",
+        19: "Goniothecium odontella", 20: "Azpeitia salisburyana",
+        21: "Azpeitia praenodulifera"},
+    3: {1: "Azpeitia sp. aff. Azpeitia praenodulifera",
+        **{k: "Cestodiscus kugleri" for k in range(2, 7)},
+        7: "Cestodiscus kugleri?",
+        8: "Cestodiscus trochus", 10: "Cestodiscus trochus",
+        9: "Azpeitia tabularis", 11: "Azpeitia tabularis",
+        12: "Coscinodiscus rhombicus", 13: "Coscinodiscus lewisianus"},
+    4: {1: "Simonseniella praebarboi", 2: "Simonseniella praebarboi",
+        3: "Rhizosolenia norwegica", 4: "Rhizosolenia norwegica",
+        5: "Rhizosolenia hotaense", 16: "Rhizosolenia hotaense",
+        **{k: "Pyxilla spp." for k in (6, 15, 17)},
+        **{k: "Hemiaulus sp. (pyxiloides)" for k in (7, 13, 14)},
+        8: "Sceptroneis tenue-pesplanus group", 9: "Sceptroneis tenue-pesplanus group",
+        10: "Goniothecium odontella",
+        11: "Pseudotriceratium radiosoreticulatum", 12: "Pseudotriceratium radiosoreticulatum"},
+    5: {**{k: "Cavitatus miocenicus" for k in (1, 2, 27)},
+        **{k: "Cavitatus jouseanus" for k in (3, 15, 18, 19, 22, 23)},
+        4: "Cavitatus exiguus", 5: "Cavitatus lanceolatus", 6: "Cavitatus lanceolatus",
+        **{k: "Cavitatus rectus" for k in range(7, 11)},
+        11: "Thalassionema nitzschioides", 12: "Thalassionema nitzschioides",
+        13: "Thalassionema nitzschioides var. parva",
+        **{k: "Cymatosira sp. aff. Cymatosira lorenziana" for k in (14, 20, 21)},
+        **{k: "Cavitatus linearis" for k in (16, 17, 25)},
+        24: "Azpeitia oligocenica", 26: "Azpeitia oligocenica",
+        28: "Thalassiothrix longissima"},
+    6: {1: "Rouxia isopolica", 2: "Rouxia isopolica",
+        3: "Rouxia sp. cf. Rouxia granda", 4: "Rouxia sp. cf. Rouxia granda",
+        5: "Rouxia naviculoides", 6: "Rouxia obesa", 7: "Rouxia obesa",
+        8: "Pseudodimerogramma elegans",
+        **{k: "Ikebea tenuis" for k in (9, 19, 20)},
+        **{k: "Kisseleviella ezoensis" for k in (10, 11, 12)},
+        13: "Mediaria splendida", 14: "Mediaria splendida",
+        15: "Actinocyclus octonarius",
+        16: "Kisseleviella carina", 17: "Kisseleviella carina",
+        18: "Kisseleviella magnaareolata", 21: "Kisseleviella magnaareolata",
+        22: "Goniothecium decoratum", 23: "Azpeitia biradiata"},
+    7: {1: "Actinocyclus ingens", 2: "Actinocyclus ingens",
+        3: "Actinocyclus tsugaruensis", 6: "Actinocyclus tsugaruensis",
+        4: "Actinocyclus sp. (ohotensis-ingens form)", 5: "Actinocyclus sp. (ohotensis-ingens form)",
+        7: "Actinocyclus ingens var. nodus"},
+    8: {1: "Nitzschia challengeri", 2: "Nitzschia challengeri",
+        **{k: "Nitzschia sp. aff. Nitzschia challengeri" for k in range(3, 9)},
+        **{k: "Denticulopsis praelauta" for k in range(9, 20)},
+        **{k: "Denticulopsis lauta" for k in range(20, 27)},
+        27: "Yoshidaia divergens",
+        **{k: "Nitzschia maleinterpretaria" for k in (28, 29, 30)},
+        **{k: "Crucidenticula sawamurae" for k in (31, 32, 33, 36, 41, 42)},
+        34: "Crucidenticula ikebei", 35: "Crucidenticula ikebei",
+        **{k: "Crucidenticula kanayae" for k in (37, 38, 39, 40, 44, 45, 46, 47)},
+        43: "Denticulopsis hyalina"},
+    9: {1: "Asteromphalus sp. aff. Asteromphalus oligocenicus",
+        6: "Asteromphalus sp. aff. Asteromphalus oligocenicus",
+        2: "Asteromphalus sp. cf. Asteromphalus darwinii",
+        3: "Asteromphalus sp. aff. Asteromphalus robustus-symmetricus",
+        7: "Asteromphalus sp. aff. Asteromphalus robustus-symmetricus",
+        4: "Coscinodiscus marginatus", 5: "Coscinodiscus marginatus",
+        8: "Chaetoceros spp. (spore)", 9: "Stellarima group", 10: "Stellarima group"},
+}
+_GLA_BOTTOM = {13: 0.30, 14: 0.32, 15: 0.305, 16: 0.305, 17: 0.285,
+               18: 0.315, 19: 0.33, 20: 0.315, 21: 0.305}
+PARAMS.update({("1995_gladenkov_barron_odp145_detroit", pg):
+               dict(grow=5, min_area=3000, min_side=40, margin=f"0.02,0.04,0.02,{b}")
+               for pg, b in _GLA_BOTTOM.items()})
+# 머리말(`DIATOM BIOSTRATIGRAPHY`)이 잡히는 쪽은 첫 상자가 `None` 이다
+ASSIGN.update({
+    ("1995_gladenkov_barron_odp145_detroit", 13):
+        [None, 2, 3, 4, 1, 8, 7, 6, 5, 9, 11, 10, 12, "14a", 13, "15a", "15b", 16, "14b",
+         20, 17, 18, 19],
+    ("1995_gladenkov_barron_odp145_detroit", 14):
+        [1, 2, 3, 4, 5, 6, "7a", 8, "7b", "9a", "10a", "9b", "9c", "10b", "11a", "11b",
+         14, 12, "13a", "13b", "15a", "15b", 16, 18, 17, 21, 20, 19],
+    ("1995_gladenkov_barron_odp145_detroit", 15):
+        [None, 1, "3a", "3b", 2, "4a", "4b", 5, 6, 8, 9, 7, 12, 13, 10, 11],
+    ("1995_gladenkov_barron_odp145_detroit", 16):
+        [1, 2, 8, 9, 3, 4, 5, 6, 7, 17, 16, 15, 10, 13, 14, 11, 12],
+    ("1995_gladenkov_barron_odp145_detroit", 17):
+        [*range(1, 16), 20, 27, 16, 17, 18, 19, 28, 22, 23, 21, 25, 24, 26],
+    ("1995_gladenkov_barron_odp145_detroit", 18):
+        [*range(1, 15), 19, 20, 15, 18, 16, 17, 21, "23a", "23b", 22],
+    ("1995_gladenkov_barron_odp145_detroit", 19): [2, 1, 3, 4, 5, "7a", 6, "7b"],
+    ("1995_gladenkov_barron_odp145_detroit", 20):
+        [*range(1, 20), 25, 26, 20, 21, 22, 23, 24, 27, 28, 29, None,
+         31, 32, 33, 34, 35, 38, 39, 40, 36, 37, 47, 46, 41, 42, 45, 43, 44],
+    ("1995_gladenkov_barron_odp145_detroit", 21):
+        [None, 1, 3, 2, 4, 5, 7, 8, 6, "9a", "9b", 10],
+})
+# Plate 8 의 30a·30b 는 붙어 있어 한 상자로 잡혔다 — 둘 사이의 흰 틈에서 가른다
+MANUAL_BOXES.update({
+    ("1995_gladenkov_barron_odp145_detroit", 20): {
+        "30a": (1280, 545, 1402, 760), "30b": (1398, 545, 1509, 760)},
+})
