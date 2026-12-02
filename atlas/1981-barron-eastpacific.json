@@ -1,0 +1,1494 @@
+{
+ "atlas": {
+  "key": "1981-barron-eastpacific",
+  "title": "Barron, J.A. (1981) 동북태평양 중위도 DSDP Leg 63 후기 신생대 규조 생층서 (Init. Rep. DSDP 63, ch.13 · doi:10.2973/dsdp.proc.63.113.1981)",
+  "short": "1981 Barron 동북태평양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "9eb0980327401a56acb43d8be909f557875f9999090103b36f550757d7b56949",
+  "note": "도판 7장 · 그림 72개 · 종 항목 46개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. nodus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. nodus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. 1",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. 1",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. javanicus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. javanicus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus cf. var. javanicus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. javanicus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus f. lanceolatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "f. lanceolatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. elongatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. elongatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus s. ampl.",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. moronensis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. moronensis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer var. 1",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "infraspecies",
+   "infra": "var. 1",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Coscinodiscus sp. 1",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Coscinodiscus salisburyanus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus salisburyanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus temperei var. delicata n. var.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus temperei",
+   "rank": "infraspecies",
+   "infra": "var. delicata n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus s. ampl.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus plicatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus temperei var. temperei",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus temperei",
+   "rank": "infraspecies",
+   "infra": "var. temperei",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Coscinodiscus yabei",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus yabei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Denticulopsis punctata var. hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis punctata",
+   "rank": "infraspecies",
+   "infra": "var. hustedtii",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Denticulopsis sp.",
+   "genus": "Denticulopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Denticulopsis hyalina",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Denticulopsis lauta",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis lauta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Denticulopsis nicobarica",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis nicobarica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Denticulopsis dimorpha",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis dimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Denticulopsis praedimorpha n. comb.",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis praedimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Bogorovia paleacea var. elongata n. var.",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia paleacea",
+   "rank": "infraspecies",
+   "infra": "var. elongata n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Bogorovia paleacea var. paleacea",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia paleacea",
+   "rank": "infraspecies",
+   "infra": "var. paleacea",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Bogorovia praepaleacea",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia praepaleacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Nitzschia praereinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praereinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Bogorovia tatsunokuchiensis",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia tatsunokuchiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Nitzschia rolandii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia rolandii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Nitzschia challengeri",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia challengeri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Nitzschia porteri sensu Burckle",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia porteri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl4_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Thalassiosira sp. 2",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Thalassiosira burckliana",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira burckliana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Thalassiosira miocenica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Thalassionema hirosakiensis",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema hirosakiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Thalassiosira sp. 1",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Lithodesmium reynoldsii",
+   "genus": "Lithodesmium",
+   "binomial": "Lithodesmium reynoldsii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Hemidiscus ovalis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus ovalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Rouxia fusiformis",
+   "genus": "Rouxia",
+   "binomial": "Rouxia fusiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Thalassiothrix sp. 1",
+   "genus": "Thalassiothrix",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl5_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Annellus californicus var. californicus",
+   "genus": "Annellus",
+   "binomial": "Annellus californicus",
+   "rank": "infraspecies",
+   "infra": "var. californicus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Annellus californicus var. hannai n. var.",
+   "genus": "Annellus",
+   "binomial": "Annellus californicus",
+   "rank": "infraspecies",
+   "infra": "var. hannai n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig11.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1981-barron-eastpacific/crops/pl7_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  }
+ ]
+}

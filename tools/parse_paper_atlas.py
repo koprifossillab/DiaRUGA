@@ -357,6 +357,13 @@ PAPER_META = {
         short="1975 Hajós 백악기",
         crop_prefix="1975haj",
     ),
+    # 동북태평양 중위도(캘리포니아 앞바다) DSDP Leg 63 마이오세 규조(P38 B 묶음). Annellus californicus var. hannai 등의 원기재 도판이다
+    "1981_barron_dsdp63_eastern_north_pacific": dict(
+        atlas_key="1981-barron-eastpacific",
+        title="Barron, J.A. (1981) 동북태평양 중위도 DSDP Leg 63 후기 신생대 규조 생층서 (Init. Rep. DSDP 63, ch.13 · doi:10.2973/dsdp.proc.63.113.1981)",
+        short="1981 Barron 동북태평양",
+        crop_prefix="1981bar",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

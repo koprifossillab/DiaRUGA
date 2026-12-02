@@ -3355,3 +3355,85 @@ UNCROPPED = {
         "fig 16 과 17 사이의 가느다란 조각 — 원문에 번호가 없다. "
         "fig 16 의 둘째 그림(옆면)일 수 있으나 확정 못 해 건너뛴다",
 }
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# P38 B 묶음(북태평양·동해) 작은 편들 — 편마다 한 덩어리로 끝에 붙인다.
+# 앞의 큰 표들 가운데에 끼우면 다른 하위 작업과 같은 자리에서 부딪힌다.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# 1981 Barron (DSDP 63 ch.13) — 텍스트 레이어가 있는 스캔. 캡션이 도판 아래에
+# 같이 있다(pdf p.26~32). 저자명은 빼고 옮겼다. 꼴 표시("flat form"·"(spore)")는
+# 이름에 안 넣는다. Plate 5 의 9·10(Mesocena — 규질편모조류)은 뺐다. OCR 오식
+# `challenged`→`challengeri`, `Bogoroviapaleacea`, `californkus` 를 바로잡았다
+_B81 = "1981_barron_dsdp63_eastern_north_pacific"
+SOURCE[_B81] = {n: (n + 25, n + 25) for n in range(1, 8)}
+CAPTIONS[_B81] = {
+    1: {1: "Actinocyclus ingens", 2: "Actinocyclus ingens",
+        3: "Actinocyclus ingens var. nodus",
+        4: "Actinocyclus ellipticus var. 1",
+        5: "Actinocyclus ellipticus var. javanicus",
+        6: "Actinocyclus ellipticus cf. var. javanicus",
+        7: "Actinocyclus ellipticus f. lanceolatus",
+        8: "Actinocyclus ellipticus var. elongatus",
+        9: "Actinocyclus ellipticus s. ampl.",
+        10: "Actinocyclus ellipticus var. moronensis"},
+    2: {1: "Coscinodiscus nodulifer var. 1",
+        2: "Coscinodiscus nodulifer", 3: "Coscinodiscus nodulifer",
+        4: "Coscinodiscus sp. 1",
+        5: "Coscinodiscus salisburyanus"},
+    3: {**{k: "Coscinodiscus temperei var. delicata n. var." for k in range(1, 6)},
+        6: "Coscinodiscus plicatus s. ampl.",
+        7: "Coscinodiscus temperei var. temperei", 8: "Coscinodiscus temperei var. temperei",
+        9: "Coscinodiscus yabei"},
+    4: {1: "Denticulopsis punctata var. hustedtii",
+        2: "Denticulopsis sp.",
+        3: "Denticulopsis hyalina", 4: "Denticulopsis hyalina",
+        5: "Denticulopsis lauta",
+        6: "Denticulopsis nicobarica",
+        7: "Denticulopsis dimorpha",
+        **{k: "Denticulopsis praedimorpha n. comb." for k in (8, 9, 10)},
+        11: "Bogorovia paleacea var. elongata n. var.",
+        12: "Bogorovia paleacea var. elongata n. var.",
+        13: "Bogorovia paleacea var. paleacea",
+        14: "Bogorovia praepaleacea",
+        15: "Nitzschia reinholdii",
+        16: "Nitzschia praereinholdii",
+        17: "Bogorovia tatsunokuchiensis",
+        18: "Nitzschia rolandii",
+        19: "Nitzschia challengeri",
+        20: "Nitzschia porteri sensu Burckle",
+        21: "Denticulopsis hustedtii"},
+    5: {1: "Thalassiosira sp. 2",
+        2: "Thalassiosira burckliana",
+        3: "Thalassiosira miocenica",
+        4: "Thalassionema hirosakiensis",
+        5: "Thalassiosira sp. 1",
+        6: "Thalassiosira oestrupii",
+        7: "Lithodesmium reynoldsii",
+        8: "Hemidiscus ovalis",
+        11: "Rouxia fusiformis",
+        12: "Thalassiothrix sp. 1"},
+    6: {**{k: "Annellus californicus var. californicus" for k in (1, 2, 5, 7, 8)},
+        **{k: "Annellus californicus var. hannai n. var." for k in (3, 4, 6, 9, 10, 11, 12)}},
+    7: {**{k: "Annellus californicus var. hannai n. var." for k in (1, 2, 3)},
+        4: "Annellus californicus var. californicus", 5: "Annellus californicus var. californicus"},
+}
+PARAMS.update({(_B81, pg): dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+               for pg, b in ((26, 0.25), (27, 0.219), (28, 0.227), (29, 0.263), (30, 0.244),
+                             (31, 0.251), (32, 0.277))})
+ASSIGN.update({
+    (_B81, 26): [1, 2, 3, 4, 5, 6, 8, 7, 9, 10],
+    (_B81, 27): [1, 2, 3, 4, 5],
+    (_B81, 28): [4, None, None, 3, 1, 5, 6, 7, 8, 9],
+    (_B81, 29): [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 12, 10, 21, 17, 18, 20],
+    (_B81, 30): [1, None, 2, 3, 4, 5, 6, 7, None, 8, None, 12, 11, None, None],
+    (_B81, 31): [3, 1, 2, 4, 5, 6, 7, 8, 9, 11, 10, 12],
+    (_B81, 32): [1, 2, 3, 4, 5],
+})
+# Plate 3 의 2 는 위쪽이 옅어 상자가 아래 2/3 만 잡고 조각 하나를 따로 냈다.
+# Plate 4 의 19 는 옅어 상자가 안 잡혔다
+MANUAL_BOXES.update({
+    (_B81, 28): {2: (470, 290, 697, 568)},
+    (_B81, 29): {19: (1060, 1085, 1165, 1475)},
+})
