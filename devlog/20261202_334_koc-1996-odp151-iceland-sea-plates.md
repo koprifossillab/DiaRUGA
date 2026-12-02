@@ -1,6 +1,6 @@
-# NNN Koç & Scherer 1996 아이슬란드해 도판 — P38 ODP 151 ch.4
+# 334 Koç & Scherer 1996 아이슬란드해 도판 — P38 ODP 151 ch.4
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 151 ch.4**(Koç & Scherer 1996, 아이슬란드 고원 ODP Site 907 중기 마이오세~
 상부 플라이오세 규조 생층서). 북쪽 고위도 원양 규조 — *Denticulopsis*·*Proboscia*·*Thalassiosira*.

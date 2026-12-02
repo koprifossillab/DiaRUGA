@@ -1,6 +1,6 @@
-# NNN Monjanel & Baldauf 1989 배핀만·래브라도해 도판 — P38 ODP 105 ch.19
+# 337 Monjanel & Baldauf 1989 배핀만·래브라도해 도판 — P38 ODP 105 ch.19
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 105 ch.19**(Monjanel & Baldauf 1989, 배핀만·래브라도해 ODP Site 645·646
 마이오세~홀로세 규조 생층서). 북쪽 고위도 *Thalassiosira*·*Actinocyclus*·*Denticulopsis*. 권역은 `global`.

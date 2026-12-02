@@ -1,6 +1,6 @@
-# NNN Baldauf & Monjanel 1989 래브라도해 올리고세 도판 — P38 ODP 105 ch.20
+# 336 Baldauf & Monjanel 1989 래브라도해 올리고세 도판 — P38 ODP 105 ch.20
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 105 ch.20**(Baldauf & Monjanel 1989, 래브라도해 DSDP Site 112·ODP Hole 647A
 올리고세 규조 생층서). 저위도·남쪽 고위도·노르웨이-그린란드해 요소가 섞인 고(古) 규조 —

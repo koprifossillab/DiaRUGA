@@ -1,6 +1,6 @@
-# NNN Martini 1982 필리핀해 도판 — P38 DSDP 60 ch.29
+# 340 Martini 1982 필리핀해 도판 — P38 DSDP 60 ch.29
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 60 ch.29**(Martini 1982, 필리핀해 DSDP Leg 59·60 플라이오세·제4기 규조·규질편모조·
 해면 골편·내골격 와편모조). 권역은 `global`.

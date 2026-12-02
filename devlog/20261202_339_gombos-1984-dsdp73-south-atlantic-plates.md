@@ -1,6 +1,6 @@
-# NNN Gombos 1984 남대서양 중앙 도판 — P38 DSDP 73 ch.15
+# 339 Gombos 1984 남대서양 중앙 도판 — P38 DSDP 73 ch.15
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 73 ch.15**(Gombos 1984, 남대서양 중앙 DSDP Hole 520 후기 신제3기 규조와
 *Ethmodiscus rex* 연니). 권역은 `global`.

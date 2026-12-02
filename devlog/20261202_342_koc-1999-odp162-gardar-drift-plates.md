@@ -1,6 +1,6 @@
-# NNN Koç 외 1999 가더 드리프트 도판 — P38 ODP 162 ch.4
+# 342 Koç 외 1999 가더 드리프트 도판 — P38 ODP 162 ch.4
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 162 ch.4**(Koç, Hodell, Kleiven & Labeyrie 1999, 북대서양 가더 드리프트
 ODP Site 983 고해상 플라이스토세 규조 생층서). 권역은 `global`.

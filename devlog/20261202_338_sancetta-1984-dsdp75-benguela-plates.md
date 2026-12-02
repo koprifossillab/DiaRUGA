@@ -1,6 +1,6 @@
-# NNN Sancetta 1984 벵겔라 도판 — P38 DSDP 75 ch.15
+# 338 Sancetta 1984 벵겔라 도판 — P38 DSDP 75 ch.15
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 75 ch.15**(Sancetta 1984, 벵겔라 해류 DSDP Site 530·532 규조). SEM 으로
 *Thalassiosira eccentrica*·*Rhizosolenia barboi*·*Stephanopyxis*·*Actinoptychus* 를 본 도판이다. 권역은 `global`.

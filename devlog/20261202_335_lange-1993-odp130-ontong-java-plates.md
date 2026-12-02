@@ -1,6 +1,6 @@
-# NNN Lange & Berger 1993 온통자바 도판 — P38 ODP 130 ch.30
+# 335 Lange & Berger 1993 온통자바 도판 — P38 ODP 130 ch.30
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 130 ch.30**(Lange & Berger 1993, 서적도 태평양 온통자바 고원 Hole 806B
 제4기 규조 생산·보존). 열대 원양 규조 — *Azpeitia*·*Roperia*·*Hemidiscus*. 권역은 `global`.

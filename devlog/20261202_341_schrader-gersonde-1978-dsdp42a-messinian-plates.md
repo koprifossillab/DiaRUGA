@@ -1,6 +1,6 @@
-# NNN Schrader & Gersonde 1978 메시니안 지중해 도판 — P38 DSDP 42A ch.34
+# 341 Schrader & Gersonde 1978 메시니안 지중해 도판 — P38 DSDP 42A ch.34
 
-2026-12-02 · sclee · 브랜치 `p38/c-small5`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small5` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 42A ch.34**(Schrader & Gersonde 1978, 메시니안 말 지중해 기수~담수 환경의
 규조 증거 · Site 124·374). *Cyclotella*·*Melosira*·*Mastogloia* 같은 기수·담수 규조. 권역은 `global`.
