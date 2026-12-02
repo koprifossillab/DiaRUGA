@@ -1,6 +1,6 @@
-# NNN Barron 1980 일본 동북 앞바다 DSDP 57 도판 — P38 B 묶음
+# 293 Barron 1980 일본 동북 앞바다 DSDP 57 도판 — P38 B 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/b-small`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/b-small` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 56/57 pt.2 ch.17**(Barron 1980, 일본 해구 서쪽 사면
 Leg 57 Site 438·439 의 하부 마이오세~제4기 규조 생층서). *Denticula*(지금의

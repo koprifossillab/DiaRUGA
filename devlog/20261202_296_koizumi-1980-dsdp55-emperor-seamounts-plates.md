@@ -1,6 +1,6 @@
-# NNN Koizumi 1980 엠퍼러 해산열 DSDP 55 도판 — P38 B 묶음
+# 296 Koizumi 1980 엠퍼러 해산열 DSDP 55 도판 — P38 B 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/b-small`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/b-small` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 55 ch.13**(Koizumi 1980, 엠퍼러 해산열 Suiko 해산
 Site 433 의 상부 마이오세~플라이오세 규조). *Nitzschia suikoensis* · *Thalassiosira

@@ -1,6 +1,6 @@
-# NNN Barron 1981 동북태평양 중위도 DSDP 63 도판 — P38 B 묶음
+# 291 Barron 1981 동북태평양 중위도 DSDP 63 도판 — P38 B 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/b-small`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/b-small` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 63 ch.13**(Barron 1981, 캘리포니아 앞바다 중위도
 동북태평양 Leg 63 후기 신생대 규조 생층서·고해양). *Annellus californicus* var.

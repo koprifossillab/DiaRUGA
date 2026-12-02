@@ -1,6 +1,6 @@
-# NNN Koizumi 1975 북서태평양 DSDP 32 도판 — P38 B 묶음
+# 295 Koizumi 1975 북서태평양 DSDP 32 도판 — P38 B 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/b-small`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/b-small` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 32 ch.36**(Koizumi 1975, 북서태평양 Leg 32
 Site 303·310 의 상부 마이오세~플라이스토세 규조). 같은 해 같은 저자의 Leg 31 편(동해)과

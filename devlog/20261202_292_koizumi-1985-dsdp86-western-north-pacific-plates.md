@@ -1,6 +1,6 @@
-# NNN Koizumi & Tanimura 1985 북서태평양 중위도 DSDP 86 도판 — P38 B 묶음
+# 292 Koizumi & Tanimura 1985 북서태평양 중위도 DSDP 86 도판 — P38 B 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/b-small`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/b-small` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 86 ch.9**(Koizumi & Tanimura 1985, 북서태평양
 중위도 38~44°N Leg 86 신제3기 규조 생층서). 새 이름은 없고, 마이오세~제4기 지표종
