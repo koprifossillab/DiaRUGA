@@ -451,6 +451,16 @@ PAPER_META = {
         short="1996 Scherer 그린란드해",
         crop_prefix="1996sch",
     ),
+    # 남대서양 케이프 분지 DSDP Hole 524 후기 팔레오세(NP9) 규조(P38 · C 묶음).
+    # 스캔 권 — 캡션이 도판 아래 같은 쪽에 있다. Plate 9(박편 사진)는 뺐다
+    "1984_gombos_dsdp73_cape_basin": dict(
+        atlas_key="1984-gombos-cape",
+        title="Gombos, A.M., Jr. (1984) 남대서양 케이프 분지 DSDP Leg 73 Hole 524 "
+              "후기 팔레오세 규조 "
+              "(Init. Rep. DSDP 73, ch.16 · doi:10.2973/dsdp.proc.73.116.1984)",
+        short="1984 Gombos 케이프 분지",
+        crop_prefix="1984gom",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다

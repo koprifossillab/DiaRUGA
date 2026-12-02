@@ -1,0 +1,1231 @@
+{
+ "atlas": {
+  "key": "1984-gombos-cape",
+  "title": "Gombos, A.M., Jr. (1984) 남대서양 케이프 분지 DSDP Leg 73 Hole 524 후기 팔레오세 규조 (Init. Rep. DSDP 73, ch.16 · doi:10.2973/dsdp.proc.73.116.1984)",
+  "short": "1984 Gombos 케이프 분지",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "ed9f4f148b5243d443d6b6a090d9710284da31b89a3f644f607706c400e879ec",
+  "note": "도판 8장 · 그림 74개 · 종 항목 27개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Triceratium heibergii",
+   "genus": "Triceratium",
+   "binomial": "Triceratium heibergii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 503,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl1_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Odontotropis sp.",
+   "genus": "Odontotropis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Trinacria pileolus",
+   "genus": "Trinacria",
+   "binomial": "Trinacria pileolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Trinacria cf. inelegans",
+   "genus": "Trinacria",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Coscinodiscus sp. B",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Pseudopyxilla dubia",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla dubia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 504,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Trinacria regina",
+   "genus": "Trinacria",
+   "binomial": "Trinacria regina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 505,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl3_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Triceratium imperator",
+   "genus": "Triceratium",
+   "binomial": "Triceratium imperator",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 505,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 505,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Triceratium glandarium",
+   "genus": "Triceratium",
+   "binomial": "Triceratium glandarium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 505,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Triceratium trisulcum sensu Schmidt",
+   "genus": "Triceratium",
+   "binomial": "Triceratium trisulcum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 505,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Triceratium crenulatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium crenulatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Trinacria simulacrum",
+   "genus": "Trinacria",
+   "binomial": "Trinacria simulacrum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 506,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus sp. A",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Hyalodiscus sp. A",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Trinacria excavata f. tetragona",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "infraspecies",
+   "infra": "f. tetragona",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 507,
+     "pdf_page": 13,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Fenestrella barbadensis",
+   "genus": "Fenestrella",
+   "binomial": "Fenestrella barbadensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Actinoptychus wittii",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus wittii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Auliscus sp. A",
+   "genus": "Auliscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Aulacodiscus cf. hirtus",
+   "genus": "Aulacodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 508,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Hemiaulus incurvus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus incurvus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Hemiaulus inaequilaterus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus inaequilaterus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Hemiaulus subacutus sensu Gombos, 1977",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus subacutus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 509,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Biddulphia? sp.",
+   "genus": "Biddulphia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Huttonia virgata",
+   "genus": "Huttonia",
+   "binomial": "Huttonia virgata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Trinacria sp. A",
+   "genus": "Trinacria",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Trinacria exsculpta",
+   "genus": "Trinacria",
+   "binomial": "Trinacria exsculpta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig10.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 510,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1984-gombos-cape/crops/pl8_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  }
+ ]
+}

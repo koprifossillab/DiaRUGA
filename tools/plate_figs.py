@@ -5695,3 +5695,51 @@ MANUAL_BOXES.update({
     (_SK96, 25): {13: (655, 1110, 1080, 1535), 14: (978, 990, 1295, 1295),
                   "15a": (1222, 780, 1455, 945), "15b": (1218, 915, 1450, 1110)},
 })
+
+
+# ─── 1984 Gombos (P38 · DSDP 73 ch.16 · 남대서양 케이프 분지 Hole 524 후기 팔레오세) ───
+# 스캔 권. 캡션이 도판 아래 같은 쪽에 있다(Plate n = 쪽 502+n · pdf p.8+n). Plate 9 는
+# 처트·석회암 박편 사진이라 뺐다. 쪽 머리말과 캡션은 여백으로 걷는다
+_G84 = "1984_gombos_dsdp73_cape_basin"
+SOURCE[_G84] = {n: (502 + n, 8 + n) for n in range(1, 9)}
+for _p, _cap in {9: 0.776, 10: 0.773, 11: 0.754, 12: 0.773, 13: 0.773, 14: 0.764,
+                 15: 0.768, 16: 0.768}.items():
+    PARAMS[(_G84, _p)] = dict(margin=f"0,0.052,0,{1 - _cap + 0.004:.3f}")
+# 저자명은 뗐고 개념 표시(`sensu Schmidt` · `sensu Gombos, 1977`)는 남겼다. 꼴 주석
+# (`(fragment)` · `(freak)`)은 뗐다. `Aulacodiscus cf. A. hirtus` 는 약자를 걷어
+# `Aulacodiscus cf. hirtus` 로 적었다. Plate 8 의 1~4 `Biddulphia? sp.` 는 OCR 이
+# `Biddulphial` 로 깨뜨린 것을 렌더해 읽었다
+CAPTIONS[_G84] = {
+    1: {k: "Triceratium heibergii" for k in range(1, 13)},
+    2: {1: "Trinacria excavata", 2: "Trinacria excavata", 3: "Odontotropis sp.",
+        **{k: "Trinacria pileolus" for k in (4, 5, 6, 8)},
+        7: "Trinacria cf. inelegans", 9: "Coscinodiscus sp. B",
+        **{k: "Pseudopyxilla dubia" for k in (10, 11, 12)}},
+    3: {1: "Trinacria regina", 2: "Triceratium imperator", 3: "Triceratium imperator",
+        4: "Triceratium glandarium", 5: "Triceratium trisulcum sensu Schmidt"},
+    4: {**{k: "Triceratium crenulatum" for k in range(1, 8)},
+        8: "Trinacria simulacrum"},
+    5: {1: "Coscinodiscus sp. A", 2: "Coscinodiscus sp. A", 3: "Coscinodiscus sp. A",
+        **{k: "Hyalodiscus sp. A" for k in (4, 5, 6)},
+        **{k: "Trinacria excavata f. tetragona" for k in (7, 8, 9)}},
+    6: {**{k: "Fenestrella barbadensis" for k in (1, 2, 3, 4)},
+        5: "Actinoptychus wittii", 6: "Actinoptychus wittii",
+        7: "Auliscus sp. A", 8: "Aulacodiscus cf. hirtus"},
+    7: {**{k: "Hemiaulus incurvus" for k in (1, 2, 3, 4, 5)},
+        6: "Hemiaulus inaequilaterus", 7: "Hemiaulus inaequilaterus",
+        8: "Hemiaulus subacutus sensu Gombos, 1977",
+        9: "Hemiaulus subacutus sensu Gombos, 1977"},
+    8: {**{k: "Biddulphia? sp." for k in (1, 2, 3, 4)}, 5: "Huttonia virgata",
+        **{k: "Trinacria sp. A" for k in (6, 7, 8)},
+        **{k: "Trinacria exsculpta" for k in (9, 10, 11)}},
+}
+ASSIGN.update({
+    (_G84, 9): list(range(1, 13)),
+    (_G84, 10): [1, 3, 2, 4, 5, 6, 7, 9, 8, 12, 10, 11],
+    (_G84, 11): [1, 2, 3, 5, 4],
+    (_G84, 12): [1, 2, 3, 4, 5, 8, 6, 7],
+    (_G84, 13): [2, 1, 3, 6, 4, 5, 8, 9, 7],
+    (_G84, 14): [1, 2, 4, 3, 5, 7, 6, 8],
+    (_G84, 15): [1, 2, 3, 5, 4, 7, 6, 8, 9],
+    (_G84, 16): [1, 2, 3, 4, 5, 6, 7, 8, 11, 9, 10],
+})
