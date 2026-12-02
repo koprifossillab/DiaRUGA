@@ -1,0 +1,2431 @@
+{
+ "atlas": {
+  "key": "1985-barron-equatorial",
+  "title": "Barron, J.A. (1985) 적도 태평양 DSDP Leg 85 후기 에오세~홀로세 규조 생층서 (Init. Rep. DSDP 85, ch.8 · doi:10.2973/dsdp.proc.85.108.1985)",
+  "short": "1985 Barron 적도 태평양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "5858a324af7177840a41fac9d52b7b99c4d3c8f5fcaa6e027bc0fa26eac4243a",
+  "note": "도판 9장 · 그림 104개 · 종 항목 85개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Cestodiscus robustus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Actinocyclus radionovae",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus radionovae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Cestodiscus mukhinae",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus mukhinae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus var. maculatus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus pulchellus",
+   "rank": "infraspecies",
+   "infra": "var. maculatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus sensu Jousé",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus pulchellus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Aulacodiscus sp.",
+   "genus": "Aulacodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Cestodiscus pulchellus",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus pulchellus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Coscinodiscus excavatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus excavatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Coscinodiscus blysmos",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus blysmos",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Craspedodiscus elegans",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Craspedodiscus coscinodiscus s. ampl.",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus coscinodiscus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Craspedodiscus rydei",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus rydei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Annellus californicus",
+   "genus": "Annellus",
+   "binomial": "Annellus californicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Rocella vigilans",
+   "genus": "Rocella",
+   "binomial": "Rocella vigilans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Craspedodiscus coscinodiscus s. str.",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus coscinodiscus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Rocella gelida",
+   "genus": "Rocella",
+   "binomial": "Rocella gelida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Rocella gelida var. schraderi",
+   "genus": "Rocella",
+   "binomial": "Rocella gelida",
+   "rank": "infraspecies",
+   "infra": "var. schraderi",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer var. cyclopus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "infraspecies",
+   "infra": "var. cyclopus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer var. cyclopus s. str.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "infraspecies",
+   "infra": "var. cyclopus s. str.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Coscinodiscus tabularis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tabularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Coscinodiscus oligocenicus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus oligocenicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Coscinodiscus vetustissimus var. javanica",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus vetustissimus",
+   "rank": "infraspecies",
+   "infra": "var. javanica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Coscinodiscus radiatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus radiatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Coscinodiscus tuberculatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tuberculatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Coscinodiscus salisburyanus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus salisburyanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Coscinodiscus loeblichii n. sp.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus loeblichii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Thalassiosira bukryi",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira bukryi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Thalassiosira burckliana",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira burckliana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Coscinodiscus yabei",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus yabei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Coscinodiscus temperi var. delicata",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus temperi",
+   "rank": "infraspecies",
+   "infra": "var. delicata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Coscinodiscus yabei var. ellipticus n. var.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus yabei",
+   "rank": "infraspecies",
+   "infra": "var. ellipticus n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus plicatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Thalassiosira eccentrica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira eccentrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Thalassiosira fraga",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira fraga",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Thalassiosira praeconvexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira praeconvexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Thalassiosira spumellaroides",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira spumellaroides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Thalassiosira leptopus",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira leptopus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Thalassiosira miocenica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Raphidodiscus marylandicus",
+   "genus": "Raphidodiscus",
+   "binomial": "Raphidodiscus marylandicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Thalassiosira convexa var. aspinosa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "infraspecies",
+   "infra": "var. aspinosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Thalassiosira convexa var. convexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "infraspecies",
+   "infra": "var. convexa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Thalassiosira tappanae n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira tappanae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Asterolampra acutiloba",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra acutiloba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Lisitzinia ornata",
+   "genus": "Lisitzinia",
+   "binomial": "Lisitzinia ornata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Triceratium pileus",
+   "genus": "Triceratium",
+   "binomial": "Triceratium pileus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Melosira architecturalis",
+   "genus": "Melosira",
+   "binomial": "Melosira architecturalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Coscinodiscus rhombicus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus rhombicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. rhomboides n. var.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. rhomboides n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus f. lanceolata",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "f. lanceolata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Actinocyclus moronensis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus moronensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. similis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. similis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Cestodiscus peplum",
+   "genus": "Cestodiscus",
+   "binomial": "Cestodiscus peplum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. spiralis n. var.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. spiralis n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig09.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Coscinodiscus lewisianus var. robustus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lewisianus",
+   "rank": "infraspecies",
+   "infra": "var. robustus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. javanica",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. javanica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Actinocyclus sp. cf. A. ellipticus",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl7_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Rossiella praepaleacea",
+   "genus": "Rossiella",
+   "binomial": "Rossiella praepaleacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Rossiella paleacea",
+   "genus": "Rossiella",
+   "binomial": "Rossiella paleacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Rossiella paleacea var. elongata n. comb.",
+   "genus": "Rossiella",
+   "binomial": "Rossiella paleacea",
+   "rank": "infraspecies",
+   "infra": "var. elongata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Nitzschia porteri sensu Burckle",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia porteri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Nitzschia cyclindrica s. ampl.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cyclindrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Nitzschia cyclindrica s. str.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cyclindrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Nitzschia fossilis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides var. parva",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "infraspecies",
+   "infra": "var. parva",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Nitzschia jouseae",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Bogorovia veniamini",
+   "genus": "Bogorovia",
+   "binomial": "Bogorovia veniamini",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Thalassionema robusta",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema robusta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Thalassiothrix longissima",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix longissima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Synedra jouseana",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Nitzschia miocenica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Nitzschia praereinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praereinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Nitzschia miocenica var. elongata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia miocenica",
+   "rank": "infraspecies",
+   "infra": "var. elongata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl8_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Denticulopsis sp. cf. D. kanayae",
+   "genus": "Denticulopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Coscinodiscus gigas var. diorama",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus gigas",
+   "rank": "infraspecies",
+   "infra": "var. diorama",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Denticulopsis nicobarica",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis nicobarica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Nitzschia maleinterpretaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia maleinterpretaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Denticulopsis praedimorpha",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis praedimorpha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Denticulopsis punctata f. hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis punctata",
+   "rank": "infraspecies",
+   "infra": "f. hustedtii",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Hemidiscus cuneiformis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus cuneiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1985-barron-equatorial/crops/pl9_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  }
+ ]
+}
