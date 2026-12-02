@@ -141,6 +141,7 @@ LEFT_PARITY = {
     "1975-koizumi-nwpacific": "odd",        # P38 · 낱장
     "1980-koizumi-emperor": "odd",          # P38 · 낱장
     "1995-fenner-guyots": "odd",            # P38 · 낱장
+    "1974-schrader-indian": "odd",          # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
 }
 
 SOURCES = [
@@ -266,6 +267,8 @@ SOURCES = [
      PAPERS_NAS, "1980_koizumi_dsdp55_emperor_seamounts.pdf"),
     ("1995-fenner-guyots", "1995 Fenner 서태평양 기요", "main", "본문",
      PAPERS_NAS, "1995_fenner_odp144_western_pacific_guyots.pdf"),
+    ("1974-schrader-indian", "1974 Schrader 열대 인도양", "main", "본문",
+     PAPERS_NAS, "1974_schrader_dsdp24_tropical_indian.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
