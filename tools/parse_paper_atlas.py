@@ -580,6 +580,14 @@ PAPER_META = {
         short="1978 Bukry 블레이크 노즈",
         crop_prefix="1978buk",
     ),
+    # 북동태평양 산타바버라 분지 ODP Site 893 의 지난 11만 4천 년 규조(P38 C 묶음).
+    # 디지털 권 — 캡션이 도판 아래 같은 쪽에 있다(Plate 1~5)
+    "1995_hemphill_haley_fourtanier_odp146_santa_barbara": dict(
+        atlas_key="1995-hemphill-santabarbara",
+        title="Hemphill-Haley, E. & Fourtanier, E. (1995) 산타바버라 분지 ODP Site 893 11만 4천 년 규조 기록 (Proc. ODP Sci. Results 146 Pt.2, ch.17 · doi:10.2973/odp.proc.sr.146-2.280.1995)",
+        short="1995 Hemphill-Haley 산타바버라",
+        crop_prefix="1995hem",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
