@@ -880,7 +880,7 @@
    "genus": "Coscinodiscus",
    "binomial": "Coscinodiscus yabei",
    "rank": "infraspecies",
-   "infra": "var. ellipticus n. var.",
+   "infra": "var. ellipticus",
    "authority": null,
    "genus_guess": false,
    "placements": [
@@ -1414,7 +1414,7 @@
    "genus": "Coscinodiscus",
    "binomial": "Coscinodiscus lewisianus",
    "rank": "infraspecies",
-   "infra": "var. rhomboides n. var.",
+   "infra": "var. rhomboides",
    "authority": null,
    "genus_guess": false,
    "placements": [
@@ -1566,7 +1566,7 @@
    "genus": "Coscinodiscus",
    "binomial": "Coscinodiscus lewisianus",
    "rank": "infraspecies",
-   "infra": "var. spiralis n. var.",
+   "infra": "var. spiralis",
    "authority": null,
    "genus_guess": false,
    "placements": [
