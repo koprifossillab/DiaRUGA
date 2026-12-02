@@ -7555,3 +7555,25 @@ MANUAL_BOXES.update({
     (_MB89, 17): {1: (81, 130, 521, 790), 2: (271, 290, 431, 900), 3: (511, 330, 587, 790), 4: (651, 100, 761, 770), 5: (791, 110, 881, 820), 6: (941, 100, 1011, 1070), 7: (1051, 250, 1151, 1110), 8: (1181, 120, 1391, 1090), 9: (481, 810, 831, 1170), 10: (91, 930, 191, 1500), 11: (241, 1090, 341, 1490), 12: (411, 1120, 501, 1490), 13: (741, 1120, 1391, 1500)},
     (_MB89, 18): {1: (161, 160, 821, 990), 2: (851, 160, 1455, 1070), 3: (131, 1050, 841, 1570), 4: (911, 1200, 1455, 1570)},
 })
+
+# 1984 Sancetta (DSDP 75 ch.15, 벵겔라 해류 Site 532) — 스캔 낱장, 캡션이 도판 아래 같은 쪽
+# (p.6~8 = Plate 1~3). 모두 SEM. Plate 2·3 은 *Stephanopyxis apiculata*·*Actinoptychus
+# senarius* 의 부분 확대 — 종을 원문이 적었으므로 그 종 이름으로 넣는다. 배율은 뺐다
+_SA84 = "1984_sancetta_dsdp75_benguela"
+SOURCE[_SA84] = {n: (5 + n, 5 + n) for n in range(1, 4)}
+CAPTIONS[_SA84] = {
+    1: {1: "Thalassiosira eccentrica", 2: "Rhizosolenia barboi",
+        **{k: "Stephanopyxis apiculata" for k in range(3, 8)}},
+    2: {k: "Stephanopyxis apiculata" for k in range(1, 5)},
+    3: {k: "Actinoptychus senarius" for k in range(1, 5)},
+}
+PARAMS.update({
+    (_SA84, 6): dict(margin="0.03,0.05,0.03,0.1"),
+    (_SA84, 7): dict(margin="0.03,0.05,0.03,0.2"),
+    (_SA84, 8): dict(margin="0.03,0.05,0.03,0.2"),
+})
+ASSIGN.update({
+    (_SA84, 6): [1, 2, None, 3, 4, 5, None, None, None, 6, 7, None, None, None, None, None, None, None, None, None],
+    (_SA84, 7): [1, 2, None, None, 3, 4, None, None, None, None],
+    (_SA84, 8): [1, 2, None, None, 3, 4, None, None, None, None],
+})
