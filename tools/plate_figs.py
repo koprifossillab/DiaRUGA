@@ -7514,3 +7514,44 @@ MANUAL_BOXES.update({
     (_BM89, 24): {1: (136, 181, 442, 491), 2: (462, 151, 862, 501), 3: (892, 151, 1322, 501), 4: (1332, 201, 1442, 651), 5: (122, 501, 452, 1061), 6: (522, 581, 912, 791), 7: (1022, 541, 1332, 821), 8: (1352, 691, 1452, 971), 9: (542, 851, 1052, 1131), 10: (1088, 891, 1332, 1101), 11: (142, 1131, 342, 1511), 12: (402, 1147, 612, 1511), 13: (682, 1191, 1112, 1511), 14: (1142, 1181, 1442, 1511)},
     (_BM89, 25): {1: (62, 171, 382, 491), 2: (412, 171, 682, 601), 3: (812, 171, 1062, 551), 4: (1108, 181, 1428, 521), 5: (82, 541, 342, 781), 6: (512, 471, 942, 841), 7: (1112, 571, 1402, 971), 8: (72, 847, 172, 1481), 9: (188, 851, 376, 1481), 10: (402, 831, 552, 1481), 11: (562, 851, 742, 1481), 12: (802, 851, 952, 1481), 13: (972, 951, 1262, 1481), 14: (1262, 1051, 1432, 1481)},
 })
+
+# 1989 Monjanel & Baldauf (ODP 105 ch.19, 배핀만·래브라도해 Site 645·646) — 디지털 낱장,
+# 검은 바탕 사진에 캡션이 도판 아래 같은 쪽(p.15~18 = Plate 1~4). 저자명·시료·크기는 뺐다
+_MB89 = "1989_monjanel_baldauf_odp105_baffin_labrador"
+SOURCE[_MB89] = {n: (14 + n, 14 + n) for n in range(1, 5)}
+CAPTIONS[_MB89] = {
+    1: {1: "Thalassiosira grunowii", 2: "Thalassiosira trifulta", 5: "Thalassiosira trifulta",
+        3: "Thalassiosira yabei", 4: "Thalassiosira oestrupii", 8: "Thalassiosira oestrupii",
+        6: "Thalassiosira nordenskioeldii", 7: "Thalassiosira sp."},
+    2: {1: "Actinocyclus oculatus", 2: "Actinocyclus oculatus", 3: "Actinocyclus ellipticus",
+        4: "Cosmiodiscus insignis", 8: "Cosmiodiscus insignis", 5: "Coscinodiscus marginatus",
+        6: "Actinocyclus tenellus", 7: "Actinoptychus senarius",
+        9: "Chaetoceros diadema", 10: "Chaetoceros diadema"},
+    3: {1: "Rhizosolenia curvirostris", 2: "Rhizosolenia barboi", 3: "Nitzschia grunowii",
+        4: "Nitzschia reinholdii", 5: "Pseudoeunotia doliolus", 6: "Nitzschia marina",
+        7: "Rhizosolenia hebetata", 8: "Rhizosolenia hebetata", 9: "Asteromphalus robustus",
+        10: "Denticulopsis hustedtii", 11: "Denticulopsis hustedtii",
+        12: "Denticulopsis seminae", 13: "Stephanopyxis horridus"},
+    4: {1: "Stellarima microtrias", 2: "Thalassiosira usatchevii",
+        3: "Thalassiosira zabelinae", 4: "Stephanogonia sp. 1"},
+}
+# 검은 바탕 한 판이라 그림마다 손 상자다(ASSIGN 은 전부 None). 두 장인데 번호가 하나인
+# 자리(Plate 1 의 2·3·7 · Plate 3 의 13 · Plate 4 의 1~4)는 한 상자로 묶었다
+PARAMS.update({
+    (_MB89, 15): dict(margin="0.03,0.05,0.03,0.2"),
+    (_MB89, 16): dict(margin="0.03,0.05,0.03,0.2"),
+    (_MB89, 17): dict(margin="0.03,0.05,0.03,0.2"),
+    (_MB89, 18): dict(margin="0.03,0.05,0.03,0.2"),
+})
+ASSIGN.update({
+    (_MB89, 15): [None, None, None, None, None, None],
+    (_MB89, 16): [None, None, None, None],
+    (_MB89, 17): [None, None],
+    (_MB89, 18): [None, None, None, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_MB89, 15): {1: (101, 160, 481, 540), 2: (541, 160, 1391, 620), 3: (91, 610, 711, 1000), 4: (411, 1080, 591, 1250), 5: (791, 640, 1401, 1230), 6: (91, 1210, 421, 1530), 7: (611, 1230, 1041, 1530), 8: (1171, 1300, 1391, 1500)},
+    (_MB89, 16): {1: (161, 91, 421, 321), 2: (611, 111, 801, 291), 3: (871, 91, 1081, 631), 4: (1131, 111, 1451, 391), 5: (241, 291, 761, 811), 6: (1161, 481, 1451, 791), 7: (151, 811, 551, 1191), 8: (751, 681, 1211, 1141), 9: (521, 1101, 901, 1451), 10: (1151, 1021, 1441, 1451)},
+    (_MB89, 17): {1: (81, 130, 521, 790), 2: (271, 290, 431, 900), 3: (511, 330, 587, 790), 4: (651, 100, 761, 770), 5: (791, 110, 881, 820), 6: (941, 100, 1011, 1070), 7: (1051, 250, 1151, 1110), 8: (1181, 120, 1391, 1090), 9: (481, 810, 831, 1170), 10: (91, 930, 191, 1500), 11: (241, 1090, 341, 1490), 12: (411, 1120, 501, 1490), 13: (741, 1120, 1391, 1500)},
+    (_MB89, 18): {1: (161, 160, 821, 990), 2: (851, 160, 1455, 1070), 3: (131, 1050, 841, 1570), 4: (911, 1200, 1455, 1570)},
+})
