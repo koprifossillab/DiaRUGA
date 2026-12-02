@@ -104,6 +104,7 @@ AREA_OF = {
     "1976-schrader-norwegiansea": "global",  # DSDP Leg 38 노르웨이해 (P38 C)
     "1984-baldauf-rockall": "global",       # DSDP Leg 81 북대서양 로콜 고원 (P38 C)
     "1985-barron-equatorial": "global",     # DSDP Leg 85 중앙 적도 태평양 (P38 C)
+    "1980-barron-eastpacific-tropical": "global",  # DSDP Leg 54 열대 동태평양 (P38 C)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
     "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
