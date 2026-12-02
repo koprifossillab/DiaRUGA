@@ -1,6 +1,6 @@
-# NNN Dzinoridze 외 1978 노르웨이 분지 DSDP 38 도판 — P38 C 묶음
+# 302 Dzinoridze 외 1978 노르웨이 분지 DSDP 38 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp38-19`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp38-19` 에서 옮겼다)
 
 P38 C 묶음(그 밖의 바다)의 **DSDP 38–41 Suppl. ch.19**(Dzinoridze, Jousé, Koroleva-Golikova,
 Kozlova, Nagaeva, Petrushevskaya & Strelnikova 1978, *Diatom and radiolarian Cenozoic
