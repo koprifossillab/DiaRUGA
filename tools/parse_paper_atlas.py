@@ -602,6 +602,13 @@ PAPER_META = {
         short="1990 Fenner 서인도양",
         crop_prefix="1990fen",
     ),
+    # 과테말라 앞바다 중미 해구 DSDP Leg 67 Site 494~499 의 플라이오세·플라이스토세 규조(P38 C 묶음)
+    "1982_jouse_dsdp67_middle_america_trench": dict(
+        atlas_key="1982-jouse-guatemala",
+        title="Jousé, A. P., Kazarina, G. Kh. & Mukhina, V. V. (1982) 과테말라 앞바다 중미 해구 플라이오세·플라이스토세 규조 분포 (Init. Rep. DSDP 67, ch.14 · doi:10.2973/dsdp.proc.67.114.1982)",
+        short="1982 Jousé 중미 해구",
+        crop_prefix="1982jou",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
