@@ -1,0 +1,2632 @@
+{
+ "atlas": {
+  "key": "1973-hajos-mediterranean",
+  "title": "Hajós, M. (1973) 지중해 DSDP Leg 13 규조 (Init. Rep. DSDP 13 pt.2, ch.34.5 · doi:10.2973/dsdp.proc.13.134-5.1973)",
+  "short": "1973 Hajós 지중해",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "0ea6845e9cb63c8538290e2246893d872fbebdc9ee4dfcc8aab731a1308dad4c",
+  "note": "도판 9장 · 그림 125개 · 종 항목 83개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Melosira granulata",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig14.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig15.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig17.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Melosira granulata var. angustissima",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "infraspecies",
+   "infra": "var. angustissima",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Melosira westii",
+   "genus": "Melosira",
+   "binomial": "Melosira westii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Paralia sulcata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig20.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Cyclotella comta",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella comta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Cyclotella sp.",
+   "genus": "Cyclotella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig23.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 953,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl1_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Paralia sulcata var. biseriata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "infraspecies",
+   "infra": "var. biseriata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Podosira sp.",
+   "genus": "Podosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Hyalodiscus scoticus",
+   "genus": "Hyalodiscus",
+   "binomial": "Hyalodiscus scoticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Hyalodiscus sp.",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Stephanopyxis turris",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Thalassiosira decipiens",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira decipiens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Stephanodiscus astrea",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astrea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Stephanodiscus astrea var. minutula",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astrea",
+   "rank": "infraspecies",
+   "infra": "var. minutula",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus excentricus var. micropora",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus excentricus",
+   "rank": "infraspecies",
+   "infra": "var. micropora",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Coscinodiscus curvatulus var. macropunctata",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus curvatulus",
+   "rank": "infraspecies",
+   "infra": "var. macropunctata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 955,
+     "pdf_page": 12,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl2_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Coscinodiscus oculus-iridis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus oculus-iridis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Coscinodiscus excentricus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus excentricus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Coscinodiscus nitidus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nitidus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Coscinodiscus hustedtii",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 957,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Coscinodiscus kutzingii",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus kutzingii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Coscinodiscus divisus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus divisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Coscinodiscus curvatulus var. arcuata",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus curvatulus",
+   "rank": "infraspecies",
+   "infra": "var. arcuata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Stictodiscus parallelus var. balearica",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus parallelus",
+   "rank": "infraspecies",
+   "infra": "var. balearica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Actinoptychus reinholdii",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 959,
+     "pdf_page": 16,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl4_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Asteromphalus robustus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Actinoptychus senarius",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus senarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Actinocyclus octonarius var. crassa",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "infraspecies",
+   "infra": "var. crassa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Actinocyclus octonarius var. minuta",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "infraspecies",
+   "infra": "var. minuta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Actinocyclus octonarius var. tenella",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "infraspecies",
+   "infra": "var. tenella",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Actinocyclus octonarius",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 961,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Rhizosolenia sp. IV",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Bacteriastrum comosum",
+   "genus": "Bacteriastrum",
+   "binomial": "Bacteriastrum comosum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Chaetoceros sp. VI",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Chaetoceros gastridium",
+   "genus": "Chaetoceros",
+   "binomial": "Chaetoceros gastridium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Triceratium balearicum var. biquadrata",
+   "genus": "Triceratium",
+   "binomial": "Triceratium balearicum",
+   "rank": "infraspecies",
+   "infra": "var. biquadrata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Grammatophora undulata",
+   "genus": "Grammatophora",
+   "binomial": "Grammatophora undulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Grammatophora oceanica var. macilenta",
+   "genus": "Grammatophora",
+   "binomial": "Grammatophora oceanica",
+   "rank": "infraspecies",
+   "infra": "var. macilenta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Grammatophora angulosa var. islandica",
+   "genus": "Grammatophora",
+   "binomial": "Grammatophora angulosa",
+   "rank": "infraspecies",
+   "infra": "var. islandica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Grammatophora sp. I",
+   "genus": "Grammatophora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Sceptroneis caducea",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis caducea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Fragilaria inflata var. istvanffyi",
+   "genus": "Fragilaria",
+   "binomial": "Fragilaria inflata",
+   "rank": "infraspecies",
+   "infra": "var. istvanffyi",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig14.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig15.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Asterionella sp.",
+   "genus": "Asterionella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Plagiogramma staurophorum",
+   "genus": "Plagiogramma",
+   "binomial": "Plagiogramma staurophorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 963,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl6_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Dimerogramma marinum",
+   "genus": "Dimerogramma",
+   "binomial": "Dimerogramma marinum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Fragilaria hirosakiensis",
+   "genus": "Fragilaria",
+   "binomial": "Fragilaria hirosakiensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Campylosira sp.",
+   "genus": "Campylosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Cocconeis scutellum",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis scutellum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Cocconeis sp. I",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Rhaphoneis surirella",
+   "genus": "Rhaphoneis",
+   "binomial": "Rhaphoneis surirella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Cocconeis britannica",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis britannica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Cocconeis ornata var. signata",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis ornata",
+   "rank": "infraspecies",
+   "infra": "var. signata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Cocconeis costata",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis costata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Cocconeis pediculus",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis pediculus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Achnanthes fimbriata",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes fimbriata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Achnanthes brevipes",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes brevipes",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Mastogloia sp. II",
+   "genus": "Mastogloia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig15.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig16.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig17.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 965,
+     "pdf_page": 22,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl7_fig18.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Mastogloia brauni",
+   "genus": "Mastogloia",
+   "binomial": "Mastogloia brauni",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Diploneis gorjanovichi",
+   "genus": "Diploneis",
+   "binomial": "Diploneis gorjanovichi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Diploneis ovalis",
+   "genus": "Diploneis",
+   "binomial": "Diploneis ovalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Diploneis bombus",
+   "genus": "Diploneis",
+   "binomial": "Diploneis bombus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Diploneis notabilis",
+   "genus": "Diploneis",
+   "binomial": "Diploneis notabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Navicula comoides",
+   "genus": "Navicula",
+   "binomial": "Navicula comoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Navicula pseudotuscula",
+   "genus": "Navicula",
+   "binomial": "Navicula pseudotuscula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Navicula impercepta",
+   "genus": "Navicula",
+   "binomial": "Navicula impercepta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Amphora minuta var. interrupta",
+   "genus": "Amphora",
+   "binomial": "Amphora minuta",
+   "rank": "infraspecies",
+   "infra": "var. interrupta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Pinnularia eburnea",
+   "genus": "Pinnularia",
+   "binomial": "Pinnularia eburnea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Amphora holsatica",
+   "genus": "Amphora",
+   "binomial": "Amphora holsatica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Navicula humerosa",
+   "genus": "Navicula",
+   "binomial": "Navicula humerosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 967,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl8_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Epithemia zebra var. saxonica",
+   "genus": "Epithemia",
+   "binomial": "Epithemia zebra",
+   "rank": "infraspecies",
+   "infra": "var. saxonica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Amphora sp.",
+   "genus": "Amphora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Rhopalodia gibba var. ventricosa",
+   "genus": "Rhopalodia",
+   "binomial": "Rhopalodia gibba",
+   "rank": "infraspecies",
+   "infra": "var. ventricosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Epithemia sorex",
+   "genus": "Epithemia",
+   "binomial": "Epithemia sorex",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Epithemia turgida",
+   "genus": "Epithemia",
+   "binomial": "Epithemia turgida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Rhopalodia gibba",
+   "genus": "Rhopalodia",
+   "binomial": "Rhopalodia gibba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Pseudoeunotia doliolus",
+   "genus": "Pseudoeunotia",
+   "binomial": "Pseudoeunotia doliolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Fragilariopsis pliocena",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis pliocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Nitzschia granulata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia granulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Campylodiscus clypeus var. bicostata",
+   "genus": "Campylodiscus",
+   "binomial": "Campylodiscus clypeus",
+   "rank": "infraspecies",
+   "infra": "var. bicostata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 969,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1973-hajos-mediterranean/crops/pl9_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  }
+ ]
+}
