@@ -1,6 +1,6 @@
-# NNN Fryxell 1991 *Eucampia antarctica* 겨울·여름 단계 SEM 도판 — P38
+# 284 Fryxell 1991 *Eucampia antarctica* 겨울·여름 단계 SEM 도판 — P38
 
-2026-12-02 · sclee · 브랜치 `p38/odp-small-b` (하위 작업 — 하루치 브랜치로 옮길 때 번호를 단다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-small-b` 에서 옮겼다)
 
 P38 A 묶음의 **119 ch.36**(Fryxell 1991, 케르겔렌 고원과 남극 수렴대 남쪽의
 *Eucampia antarctica* 겨울·여름 생장 단계 비교). 271(Baldauf & Barron 1991 = 같은 권
