@@ -1,0 +1,5553 @@
+{
+ "atlas": {
+  "key": "1975-hajos-cretaceous",
+  "title": "Hajós, M. (1975) 남태평양 DSDP Leg 29 Site 275 후기 백악기 규조 (Init. Rep. DSDP 29, ch.26 · doi:10.2973/dsdp.proc.29.126.1975)",
+  "short": "1975 Hajós 백악기",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "d71c208ffcdd0b4363dc9c0a92a43ccc83b1a2a1709acb71965e967c5aa1c917",
+  "note": "도판 34장 · 그림 336개 · 종 항목 123개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Melosira patera",
+   "genus": "Melosira",
+   "binomial": "Melosira patera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Pseudopodosira westii",
+   "genus": "Pseudopodosira",
+   "binomial": "Pseudopodosira westii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig01.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig02.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Skeletonema punctatum",
+   "genus": "Skeletonema",
+   "binomial": "Skeletonema punctatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Horodiscus rugosus n. sp.",
+   "genus": "Horodiscus",
+   "binomial": "Horodiscus rugosus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Melosira vetustissima n. sp.",
+   "genus": "Melosira",
+   "binomial": "Melosira vetustissima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Stephanopyxis turris var. intermedia",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "infraspecies",
+   "infra": "var. intermedia",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig14.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Pyxidicula minuta",
+   "genus": "Pyxidicula",
+   "binomial": "Pyxidicula minuta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig16.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig17.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 30,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl1_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Skeletonema subantarctica n. sp.",
+   "genus": "Skeletonema",
+   "binomial": "Skeletonema subantarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Stephanopyxis lavrenkoi",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis lavrenkoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Stephanopyxis discrepans",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis discrepans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Stephanopyxis simonseni n. sp.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis simonseni",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Stephanopyxis hannai n. sp.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis hannai",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Stephanopyxis superba",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 32,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl2_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus lineatus f. fossilis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lineatus",
+   "rank": "infraspecies",
+   "infra": "f. fossilis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Coscinodiscus ildicoi n. sp.",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus ildicoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus morenoensis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus morenoensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig01.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig02.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig03.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig01.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig02.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig03.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig04.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Coscinodiscus circumspectus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus circumspectus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Ethmodiscus sp.",
+   "genus": "Ethmodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Poretzkia circularis",
+   "genus": "Poretzkia",
+   "binomial": "Poretzkia circularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Cladogramma simplex n. sp.",
+   "genus": "Cladogramma",
+   "binomial": "Cladogramma simplex",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Cladogramma jordanii",
+   "genus": "Cladogramma",
+   "binomial": "Cladogramma jordanii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Xanthiopyxis sp. 2",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Xanthiopyxis sp. 1",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Rattrayella antiqua n. sp.",
+   "genus": "Rattrayella",
+   "binomial": "Rattrayella antiqua",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig15.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Xanthiopyxis granti",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis granti",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig16.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 35,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl26_fig04.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl26_fig05.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Chasea bicornis",
+   "genus": "Chasea",
+   "binomial": "Chasea bicornis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig03.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig05.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Chasea ornata n. sp.",
+   "genus": "Chasea",
+   "binomial": "Chasea ornata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Biddulphia cretacea n. sp.",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia cretacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig01.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Biddulphia sparsepunctata n. sp.",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia sparsepunctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Hemiaulus danicus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus danicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig10.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Pseudostictodiscus sp.",
+   "genus": "Pseudostictodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Huttonia antiqua n. sp.",
+   "genus": "Huttonia",
+   "binomial": "Huttonia antiqua",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig14.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig01.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig02.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Huttonia punctata n. sp.",
+   "genus": "Huttonia",
+   "binomial": "Huttonia punctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Hemiaulus altus n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus altus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig17.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig18.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Hemiaulus gleseri n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus gleseri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig20.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Hemiaulus echinulatus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus echinulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig21.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Actinoptychus packi",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus packi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig23.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl5_fig24.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig01.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig02.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig03.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig04.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig01.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig02.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig03.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum var. brevicornis",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "infraspecies",
+   "infra": "var. brevicornis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig03.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig02.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig03.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig04.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Hemiaulus curvatulus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Hemiaulus polymorphus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polymorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Hemiaulus kondai n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus kondai",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Hemiaulus prae-elegans",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus prae-elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig13.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 39,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl6_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Rhizosolenia cretacea n. sp.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia cretacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig04.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig05.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 81,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl31_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Hemiaulus schmidti n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus schmidti",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Hemiaulus andrewsi n. sp.",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus andrewsi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Triceratium kuepperi n. sp.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium kuepperi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig09.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Triceratium kennetti n. sp.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium kennetti",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig11.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig13.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig14.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 41,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl7_fig15.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig01.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig02.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig03.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig04.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig05.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl32_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Triceratium schulzii",
+   "genus": "Triceratium",
+   "binomial": "Triceratium schulzii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Triceratium sectum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium sectum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Triceratium praetenue",
+   "genus": "Triceratium",
+   "binomial": "Triceratium praetenue",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Triceratium dignum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium dignum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Triceratium arietinum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium arietinum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Triceratium cristatum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cristatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Triceratium edgari n. sp.",
+   "genus": "Triceratium",
+   "binomial": "Triceratium edgari",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Triceratium gratum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium gratum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig15.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl8_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Triceratium occultum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium occultum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Triceratium nobile",
+   "genus": "Triceratium",
+   "binomial": "Triceratium nobile",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Triceratium idoneum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium idoneum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Trinacria tristictia",
+   "genus": "Trinacria",
+   "binomial": "Trinacria tristictia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig05.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Trinacria pileolus",
+   "genus": "Trinacria",
+   "binomial": "Trinacria pileolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Trinacria aries",
+   "genus": "Trinacria",
+   "binomial": "Trinacria aries",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Trinacria anissimowii",
+   "genus": "Trinacria",
+   "binomial": "Trinacria anissimowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Cerataulina cretacea n. sp.",
+   "genus": "Cerataulina",
+   "binomial": "Cerataulina cretacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Trinacria insipiens",
+   "genus": "Trinacria",
+   "binomial": "Trinacria insipiens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Trinacria princeps",
+   "genus": "Trinacria",
+   "binomial": "Trinacria princeps",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig07.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Kentrodiscus armatus n. sp.",
+   "genus": "Kentrodiscus",
+   "binomial": "Kentrodiscus armatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig19.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Kentrodiscus aculeatus",
+   "genus": "Kentrodiscus",
+   "binomial": "Kentrodiscus aculeatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Goniothecium odontella",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium odontella",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig11.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl10_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Gladius pacificus n. sp.",
+   "genus": "Gladius",
+   "binomial": "Gladius pacificus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl26_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Gladius pacificus f. minor n. f.",
+   "genus": "Gladius",
+   "binomial": "Gladius pacificus",
+   "rank": "infraspecies",
+   "infra": "f. minor n. f.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Gladius speciosus",
+   "genus": "Gladius",
+   "binomial": "Gladius speciosus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl26_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Gladius jouseanus n. sp.",
+   "genus": "Gladius",
+   "binomial": "Gladius jouseanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig11.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Gladius maximus n. sp.",
+   "genus": "Gladius",
+   "binomial": "Gladius maximus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Sceptroneis grunowii",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig14.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig15.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl11_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Pseudopyxilla russica",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla russica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Pseudopyxilla americana",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla americana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Pseudopyxilla jouseae n. sp.",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig04.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Pterotheca cf. aculeifera",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig06.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Pterotheca capreolus n. comb.",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca capreolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Pterotheca crucifera",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca crucifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig22.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig07.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Pterotheca aculeata n. sp.",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca aculeata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Pterotheca (Micrampulla) parvula n. comb.",
+   "genus": "Pterotheca",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig12.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig13.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig15.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 90,
+     "pdf_page": 92,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl37_fig01.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 90,
+     "pdf_page": 92,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl37_fig02.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 90,
+     "pdf_page": 92,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl37_fig03.png"
+    },
+    {
+     "plate": 37,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 90,
+     "pdf_page": 92,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl37_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Pterotheca cretacea n. sp.",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca cretacea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig16.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig17.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig18.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl12_fig21.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl26_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Acanthodiscus antarcticus n. sp.",
+   "genus": "Acanthodiscus",
+   "binomial": "Acanthodiscus antarcticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig03.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig05.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Acanthodiscus ornatus n. sp.",
+   "genus": "Acanthodiscus",
+   "binomial": "Acanthodiscus ornatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig09.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig10.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Acanthodiscus convexus n. sp.",
+   "genus": "Acanthodiscus",
+   "binomial": "Acanthodiscus convexus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig08.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Pyrgodiscus sinuatus n. sp.",
+   "genus": "Pyrgodiscus",
+   "binomial": "Pyrgodiscus sinuatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig11.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Longinata acuta n. sp.",
+   "genus": "Longinata",
+   "binomial": "Longinata acuta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Sceptroneis praecaducea n. sp.",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis praecaducea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig13.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig14.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig01.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig02.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig03.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Incisoria punctata n. sp.",
+   "genus": "Incisoria",
+   "binomial": "Incisoria punctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig15.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig16.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Sceptroneis sp.",
+   "genus": "Sceptroneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig17.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Eunotogramma fueloepi n. sp.",
+   "genus": "Eunotogramma",
+   "binomial": "Eunotogramma fueloepi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Incisoria inordinata n. sp.",
+   "genus": "Incisoria",
+   "binomial": "Incisoria inordinata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig20.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Incisoria lanceolata n. sp.",
+   "genus": "Incisoria",
+   "binomial": "Incisoria lanceolata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig22.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig25.png"
+    },
+    {
+     "plate": 36,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl36_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Anaulus incisus n. sp.",
+   "genus": "Anaulus",
+   "binomial": "Anaulus incisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Helminthopsis wornardti n. sp.",
+   "genus": "Helminthopsis",
+   "binomial": "Helminthopsis wornardti",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Anaulus subantarcticus n. sp.",
+   "genus": "Anaulus",
+   "binomial": "Anaulus subantarcticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl13_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Pyrgodiscus triangulatus n. sp.",
+   "genus": "Pyrgodiscus",
+   "binomial": "Pyrgodiscus triangulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 59,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl18_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Pseudopodosira sp.",
+   "genus": "Pseudopodosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Genus et species indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig02.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig04.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Benetorus fantasmus",
+   "genus": "Benetorus",
+   "binomial": "Benetorus fantasmus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl19_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Skeletonema sp.",
+   "genus": "Skeletonema",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Skeletonema alternans n. sp.",
+   "genus": "Skeletonema",
+   "binomial": "Skeletonema alternans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Melosira sp.",
+   "genus": "Melosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Cladogramma jordani",
+   "genus": "Cladogramma",
+   "binomial": "Cladogramma jordani",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 62,
+     "pdf_page": 64,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl20_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Stephanopyxis sp.",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig03.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig05.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 65,
+     "pdf_page": 66,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl21_fig06.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig03.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Stephanopyxis weyprechtii n. comb.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis weyprechtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig01.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Stephanopyxis turris",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig04.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig01.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig02.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig03.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig04.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig05.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 69,
+     "pdf_page": 70,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl23_fig06.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 81,
+     "pdf_page": 82,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl30_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Stephanopyxis cf. weyprechtii",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Stephanopyxis megapora",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis megapora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 67,
+     "pdf_page": 68,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl22_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Coscinodiscus sp.",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig04.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Coscinodiscus sp. ?",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 69,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl24_fig05.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl25_fig06.png"
+    },
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Chasea bicornis ?",
+   "genus": "Chasea",
+   "binomial": "Chasea bicornis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl27_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 116,
+   "item_no": null,
+   "name": "Pterotheca aculeifera",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca aculeifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl28_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 117,
+   "item_no": null,
+   "name": "Hemiaulus sporalis",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus sporalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig05.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 78,
+     "pdf_page": 80,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl29_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 118,
+   "item_no": null,
+   "name": "Trinacria sp.",
+   "genus": "Trinacria",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig03.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 84,
+     "pdf_page": 86,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl33_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 119,
+   "item_no": null,
+   "name": "Hemiaulus cf. polymorphus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 34
+  },
+  {
+   "seq": 120,
+   "item_no": null,
+   "name": "Hemiaulus sp. ?",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig05.png"
+    },
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 34
+  },
+  {
+   "seq": 121,
+   "item_no": null,
+   "name": "Biddulphia vel Hemiaulus sp. ?",
+   "genus": "Biddulphia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 34,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 87,
+     "pdf_page": 88,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl34_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 34
+  },
+  {
+   "seq": 122,
+   "item_no": null,
+   "name": "Hemiaulus sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 35,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 87,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl35_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 35
+  },
+  {
+   "seq": 123,
+   "item_no": null,
+   "name": "Coscinodiscus lineatus f. fossilis ?",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lineatus",
+   "rank": "infraspecies",
+   "infra": "f. fossilis ?",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 38,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 93,
+     "pdf_page": 94,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1975-hajos-cretaceous/crops/pl38_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 38
+  }
+ ]
+}

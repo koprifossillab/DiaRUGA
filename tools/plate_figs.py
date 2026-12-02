@@ -161,6 +161,44 @@ SOURCE = {
     "1983_ciesielski_dsdp71_subantarctic": {
         n: (n + 24, n + 24) for n in range(1, 8)
     },
+    # P38 아홉째 편. DSDP 29 ch.26 Hajós 1975 — 캡션이 따로 한 쪽에 있고 도판이 다음
+    # 쪽(들)에 온다. 짝수·홀수가 섞여 표로 적는다. 14~17·39·40 은 규조가 아니라 뺐다
+    "1975_hajos_dsdp29_cretaceous": {
+        1: (30, 31),
+        2: (32, 33),
+        3: (32, 34),
+        4: (35, 36),
+        5: (37, 38),
+        6: (39, 40),
+        7: (41, 42),
+        8: (43, 44),
+        9: (43, 45),
+        10: (46, 47),
+        11: (48, 49),
+        12: (50, 51),
+        13: (52, 53),
+        18: (59, 61),
+        19: (62, 63),
+        20: (62, 64),
+        21: (65, 66),
+        22: (67, 68),
+        23: (69, 70),
+        24: (69, 71),
+        25: (72, 73),
+        26: (74, 75),
+        27: (76, 77),
+        28: (78, 79),
+        29: (78, 80),
+        30: (81, 82),
+        31: (81, 83),
+        32: (84, 85),
+        33: (84, 86),
+        34: (87, 88),
+        35: (87, 89),
+        36: (90, 91),
+        37: (90, 92),
+        38: (93, 94),
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1728,6 +1766,49 @@ CAPTIONS = {
    14: "Nitzschia barronii",
    15: "Nitzschia praecurta"},
  },
+# 1975 Hajós (P38 아홉째 편 · DSDP 29 ch.26) — 텍스트 레이어를 저자명 빼고 옮겼다.
+# OCR 깨짐은 렌더해 읽었다(`anissimowü`·`grand`·`womardti`·`Sceptroneispraecaducean`).
+# 원문 `Rhisosolenia`(Plate 7)는 Plate 31 의 `Rhizosolenia` 로 맞췄다. 의문부 `?` 는
+# 이름 앞에 두면 속 칸이 `?Coscinodiscus` 가 되어 뒤로 옮겼다(`… sp. ?`).
+# Plate 21·23·32 는 도판 머리의 학명 하나가 그림 전부에 걸린다. Plate 27 의 1·2
+# (Epithelion)는 규조가 아니라 뺐다. Plate 19 의 5("Unidentified lid of a permanent
+# diatom-spore")는 `Genus et species indet.` 로 적었다
+ "1975_hajos_dsdp29_cretaceous": {
+  1: {1: 'Melosira patera', 2: 'Melosira patera', 3: 'Pseudopodosira westii', 4: 'Pseudopodosira westii', 5: 'Skeletonema punctatum', 6: 'Skeletonema punctatum', 7: 'Horodiscus rugosus n. sp.', 8: 'Horodiscus rugosus n. sp.', 9: 'Melosira vetustissima n. sp.', 10: 'Melosira vetustissima n. sp.', 11: 'Melosira vetustissima n. sp.', 12: 'Melosira vetustissima n. sp.', 13: 'Stephanopyxis turris var. intermedia', 14: 'Stephanopyxis turris var. intermedia', 15: 'Stephanopyxis turris var. intermedia', 16: 'Pyxidicula minuta', 17: 'Pyxidicula minuta', 18: 'Pyxidicula minuta'},
+  2: {1: 'Skeletonema subantarctica n. sp.', 2: 'Stephanopyxis lavrenkoi', 3: 'Stephanopyxis lavrenkoi', 4: 'Stephanopyxis lavrenkoi', 5: 'Stephanopyxis discrepans', 6: 'Stephanopyxis discrepans', 7: 'Stephanopyxis simonseni n. sp.', 8: 'Stephanopyxis simonseni n. sp.', 9: 'Stephanopyxis hannai n. sp.', 10: 'Stephanopyxis hannai n. sp.', 11: 'Stephanopyxis superba', 12: 'Stephanopyxis superba'},
+  3: {1: 'Coscinodiscus lineatus f. fossilis', 2: 'Coscinodiscus lineatus f. fossilis', 3: 'Coscinodiscus lineatus f. fossilis', 4: 'Coscinodiscus ildicoi n. sp.', 5: 'Coscinodiscus ildicoi n. sp.', 6: 'Coscinodiscus morenoensis', 7: 'Coscinodiscus morenoensis'},
+  4: {1: 'Coscinodiscus circumspectus', 2: 'Coscinodiscus morenoensis', 3: 'Ethmodiscus sp.', 4: 'Ethmodiscus sp.', 5: 'Poretzkia circularis', 6: 'Poretzkia circularis', 7: 'Cladogramma simplex n. sp.', 8: 'Cladogramma simplex n. sp.', 9: 'Cladogramma jordanii', 10: 'Cladogramma jordanii', 11: 'Cladogramma jordanii', 12: 'Xanthiopyxis sp. 2', 13: 'Xanthiopyxis sp. 1', 14: 'Rattrayella antiqua n. sp.', 15: 'Rattrayella antiqua n. sp.', 16: 'Xanthiopyxis granti', 17: 'Xanthiopyxis granti'},
+  5: {1: 'Chasea bicornis', 2: 'Chasea bicornis', 3: 'Chasea bicornis', 4: 'Chasea ornata n. sp.', 5: 'Chasea ornata n. sp.', 6: 'Biddulphia cretacea n. sp.', 7: 'Biddulphia cretacea n. sp.', 8: 'Biddulphia sparsepunctata n. sp.', 9: 'Biddulphia sparsepunctata n. sp.', 10: 'Hemiaulus danicus', 11: 'Hemiaulus danicus', 12: 'Pseudostictodiscus sp.', 13: 'Huttonia antiqua n. sp.', 14: 'Huttonia antiqua n. sp.', 15: 'Huttonia punctata n. sp.', 16: 'Huttonia punctata n. sp.', 17: 'Hemiaulus altus n. sp.', 18: 'Hemiaulus altus n. sp.', 19: 'Hemiaulus altus n. sp.', 20: 'Hemiaulus gleseri n. sp.', 21: 'Hemiaulus echinulatus', 22: 'Hemiaulus echinulatus', 23: 'Actinoptychus packi', 24: 'Actinoptychus packi'},
+  6: {1: 'Hemiaulus polycystinorum var. brevicornis', 2: 'Hemiaulus polycystinorum var. brevicornis', 3: 'Hemiaulus polycystinorum var. brevicornis', 4: 'Hemiaulus polycystinorum', 5: 'Hemiaulus polycystinorum', 6: 'Hemiaulus polycystinorum', 7: 'Hemiaulus polycystinorum', 8: 'Hemiaulus curvatulus', 9: 'Hemiaulus polymorphus', 10: 'Hemiaulus kondai n. sp.', 11: 'Hemiaulus kondai n. sp.', 12: 'Hemiaulus prae-elegans', 13: 'Hemiaulus prae-elegans', 14: 'Hemiaulus prae-elegans'},
+  7: {1: 'Rhizosolenia cretacea n. sp.', 2: 'Hemiaulus schmidti n. sp.', 3: 'Hemiaulus schmidti n. sp.', 4: 'Hemiaulus schmidti n. sp.', 5: 'Hemiaulus schmidti n. sp.', 6: 'Hemiaulus gleseri n. sp.', 7: 'Hemiaulus gleseri n. sp.', 8: 'Hemiaulus andrewsi n. sp.', 9: 'Triceratium kuepperi n. sp.', 10: 'Triceratium kuepperi n. sp.', 11: 'Triceratium kennetti n. sp.', 12: 'Triceratium kennetti n. sp.', 13: 'Triceratium kennetti n. sp.', 14: 'Triceratium kennetti n. sp.', 15: 'Triceratium kennetti n. sp.'},
+  8: {1: 'Triceratium schulzii', 2: 'Triceratium schulzii', 3: 'Triceratium sectum', 4: 'Triceratium sectum', 5: 'Triceratium praetenue', 6: 'Triceratium praetenue', 7: 'Triceratium dignum', 8: 'Triceratium dignum', 9: 'Triceratium arietinum', 10: 'Triceratium arietinum', 11: 'Triceratium cristatum', 12: 'Triceratium cristatum', 13: 'Triceratium edgari n. sp.', 14: 'Triceratium edgari n. sp.', 15: 'Triceratium gratum', 16: 'Triceratium gratum'},
+  9: {1: 'Triceratium occultum', 2: 'Triceratium occultum', 3: 'Triceratium nobile', 4: 'Triceratium idoneum', 5: 'Trinacria tristictia', 6: 'Trinacria tristictia', 7: 'Trinacria pileolus', 8: 'Trinacria pileolus', 9: 'Trinacria aries', 10: 'Trinacria aries', 11: 'Trinacria aries'},
+  10: {1: 'Trinacria excavata', 2: 'Trinacria anissimowii', 3: 'Cerataulina cretacea n. sp.', 4: 'Cerataulina cretacea n. sp.', 5: 'Trinacria insipiens', 6: 'Trinacria insipiens', 7: 'Trinacria princeps', 8: 'Trinacria princeps', 9: 'Kentrodiscus armatus n. sp.', 10: 'Kentrodiscus aculeatus', 11: 'Goniothecium odontella', 12: 'Goniothecium odontella'},
+  11: {1: 'Gladius pacificus n. sp.', 2: 'Gladius pacificus n. sp.', 3: 'Gladius pacificus f. minor n. f.', 4: 'Gladius pacificus f. minor n. f.', 5: 'Gladius speciosus', 6: 'Gladius speciosus', 7: 'Gladius jouseanus n. sp.', 8: 'Gladius jouseanus n. sp.', 9: 'Gladius jouseanus n. sp.', 10: 'Gladius jouseanus n. sp.', 11: 'Gladius jouseanus n. sp.', 12: 'Gladius jouseanus n. sp.', 13: 'Gladius maximus n. sp.', 14: 'Sceptroneis grunowii', 15: 'Sceptroneis grunowii', 16: 'Sceptroneis grunowii'},
+  12: {1: 'Pseudopyxilla russica', 2: 'Pseudopyxilla russica', 3: 'Pseudopyxilla americana', 4: 'Pseudopyxilla jouseae n. sp.', 5: 'Pseudopyxilla jouseae n. sp.', 6: 'Pterotheca cf. aculeifera', 7: 'Pterotheca capreolus n. comb.', 8: 'Pterotheca crucifera', 9: 'Pterotheca crucifera', 10: 'Pterotheca aculeata n. sp.', 11: 'Pterotheca aculeata n. sp.', 12: 'Pterotheca (Micrampulla) parvula n. comb.', 13: 'Pterotheca (Micrampulla) parvula n. comb.', 14: 'Pterotheca (Micrampulla) parvula n. comb.', 15: 'Pterotheca (Micrampulla) parvula n. comb.', 16: 'Pterotheca cretacea n. sp.', 17: 'Pterotheca cretacea n. sp.', 18: 'Pterotheca cretacea n. sp.', 19: 'Kentrodiscus armatus n. sp.', 20: 'Kentrodiscus armatus n. sp.', 21: 'Pterotheca cretacea n. sp.', 22: 'Pterotheca crucifera'},
+  13: {1: 'Acanthodiscus antarcticus n. sp.', 2: 'Acanthodiscus antarcticus n. sp.', 3: 'Acanthodiscus antarcticus n. sp.', 4: 'Acanthodiscus antarcticus n. sp.', 5: 'Acanthodiscus antarcticus n. sp.', 6: 'Acanthodiscus antarcticus n. sp.', 7: 'Acanthodiscus ornatus n. sp.', 8: 'Acanthodiscus convexus n. sp.', 9: 'Acanthodiscus ornatus n. sp.', 10: 'Acanthodiscus ornatus n. sp.', 11: 'Pyrgodiscus sinuatus n. sp.', 12: 'Longinata acuta n. sp.', 13: 'Sceptroneis praecaducea n. sp.', 14: 'Sceptroneis praecaducea n. sp.', 15: 'Incisoria punctata n. sp.', 16: 'Incisoria punctata n. sp.', 17: 'Sceptroneis sp.', 18: 'Sceptroneis sp.', 19: 'Eunotogramma fueloepi n. sp.', 20: 'Incisoria inordinata n. sp.', 21: 'Incisoria inordinata n. sp.', 22: 'Incisoria lanceolata n. sp.', 23: 'Anaulus incisus n. sp.', 24: 'Helminthopsis wornardti n. sp.', 25: 'Incisoria lanceolata n. sp.', 26: 'Anaulus subantarcticus n. sp.'},
+  18: {1: 'Melosira vetustissima n. sp.', 2: 'Melosira vetustissima n. sp.', 3: 'Pyrgodiscus sinuatus n. sp.', 4: 'Pyrgodiscus sinuatus n. sp.', 5: 'Pyrgodiscus triangulatus n. sp.', 6: 'Pyrgodiscus triangulatus n. sp.'},
+  19: {1: 'Pseudopodosira westii', 2: 'Pseudopodosira westii', 3: 'Pseudopodosira sp.', 4: 'Pseudopodosira westii', 5: 'Genus et species indet.', 6: 'Benetorus fantasmus'},
+  20: {1: 'Skeletonema punctatum', 2: 'Skeletonema punctatum', 3: 'Skeletonema sp.', 4: 'Skeletonema alternans n. sp.', 5: 'Melosira sp.', 6: 'Cladogramma jordani'},
+  21: {1: 'Stephanopyxis sp.', 2: 'Stephanopyxis sp.', 3: 'Stephanopyxis sp.', 4: 'Stephanopyxis sp.', 5: 'Stephanopyxis sp.', 6: 'Stephanopyxis sp.'},
+  22: {1: 'Stephanopyxis weyprechtii n. comb.', 2: 'Stephanopyxis weyprechtii n. comb.', 3: 'Stephanopyxis sp.', 4: 'Stephanopyxis turris', 5: 'Stephanopyxis cf. weyprechtii', 6: 'Stephanopyxis megapora'},
+  23: {1: 'Stephanopyxis turris', 2: 'Stephanopyxis turris', 3: 'Stephanopyxis turris', 4: 'Stephanopyxis turris', 5: 'Stephanopyxis turris', 6: 'Stephanopyxis turris'},
+  24: {1: 'Coscinodiscus morenoensis', 2: 'Coscinodiscus morenoensis', 3: 'Coscinodiscus morenoensis', 4: 'Coscinodiscus sp.', 5: 'Coscinodiscus sp. ?', 6: 'Coscinodiscus sp.'},
+  25: {1: 'Coscinodiscus morenoensis', 2: 'Coscinodiscus morenoensis', 3: 'Coscinodiscus morenoensis', 4: 'Coscinodiscus morenoensis', 5: 'Coscinodiscus morenoensis', 6: 'Coscinodiscus sp. ?'},
+  26: {1: 'Pterotheca cretacea n. sp.', 2: 'Gladius pacificus n. sp.', 3: 'Gladius speciosus', 4: 'Xanthiopyxis granti', 5: 'Xanthiopyxis granti'},
+  27: {3: 'Chasea bicornis', 4: 'Chasea ornata n. sp.', 5: 'Chasea bicornis', 6: 'Chasea bicornis', 7: 'Pterotheca crucifera', 8: 'Chasea bicornis ?', 9: 'Pseudopyxilla russica'},
+  28: {1: 'Pterotheca cf. aculeifera', 2: 'Pterotheca aculeifera', 3: 'Pterotheca crucifera', 4: 'Acanthodiscus ornatus n. sp.', 5: 'Cladogramma simplex n. sp.', 6: 'Acanthodiscus convexus n. sp.'},
+  29: {1: 'Actinoptychus packi', 2: 'Actinoptychus packi', 3: 'Actinoptychus packi', 4: 'Actinoptychus packi', 5: 'Hemiaulus sporalis', 6: 'Hemiaulus sporalis'},
+  30: {1: 'Actinoptychus packi', 2: 'Actinoptychus packi', 3: 'Actinoptychus packi', 4: 'Actinoptychus packi', 5: 'Stephanopyxis turris', 6: 'Stephanopyxis sp.'},
+  31: {1: 'Huttonia antiqua n. sp.', 2: 'Huttonia antiqua n. sp.', 3: 'Huttonia antiqua n. sp.', 4: 'Rhizosolenia cretacea n. sp.', 5: 'Rhizosolenia cretacea n. sp.', 6: 'Rhizosolenia cretacea n. sp.'},
+  32: {1: 'Triceratium kennetti n. sp.', 2: 'Triceratium kennetti n. sp.', 3: 'Triceratium kennetti n. sp.', 4: 'Triceratium kennetti n. sp.', 5: 'Triceratium kennetti n. sp.', 6: 'Triceratium kennetti n. sp.'},
+  33: {1: 'Triceratium kuepperi n. sp.', 2: 'Triceratium schulzii', 3: 'Trinacria sp.', 4: 'Trinacria sp.', 5: 'Trinacria aries', 6: 'Triceratium idoneum'},
+  34: {1: 'Biddulphia cretacea n. sp.', 2: 'Biddulphia cretacea n. sp.', 3: 'Hemiaulus polycystinorum', 4: 'Hemiaulus cf. polymorphus', 5: 'Hemiaulus sp. ?', 6: 'Hemiaulus sp. ?', 7: 'Biddulphia vel Hemiaulus sp. ?'},
+  35: {1: 'Hemiaulus sp.', 2: 'Hemiaulus polycystinorum', 3: 'Hemiaulus polycystinorum', 4: 'Hemiaulus polycystinorum', 5: 'Hemiaulus polycystinorum', 6: 'Hemiaulus polymorphus', 7: 'Xanthiopyxis granti'},
+  36: {1: 'Sceptroneis praecaducea n. sp.', 2: 'Sceptroneis praecaducea n. sp.', 3: 'Sceptroneis praecaducea n. sp.', 4: 'Sceptroneis praecaducea n. sp.', 5: 'Incisoria lanceolata n. sp.', 6: 'Incisoria punctata n. sp.'},
+  37: {1: 'Pterotheca (Micrampulla) parvula n. comb.', 2: 'Pterotheca (Micrampulla) parvula n. comb.', 3: 'Pterotheca (Micrampulla) parvula n. comb.', 4: 'Pterotheca (Micrampulla) parvula n. comb.'},
+  38: {1: 'Coscinodiscus lineatus f. fossilis ?', 2: 'Genus et species indet.', 3: 'Coscinodiscus sp. ?', 4: 'Genus et species indet.', 5: 'Rattrayella antiqua n. sp.', 6: 'Genus et species indet.'},
+ },
 }
 
 
@@ -2550,6 +2631,59 @@ MANUAL_BOXES.update({
     ("1976_schrader_dsdp35_southern_pacific", 61): {9: (574, 1368, 684, 1484), 10: (706, 1368, 819, 1484), 11: (841, 1368, 954, 1484), 14: (466, 1506, 899, 1942), 15: (899, 1418, 1423, 1942)},
     ("1976_schrader_dsdp35_southern_pacific", 65): {4: (153, 640, 410, 1212), '8a': (153, 1195, 304, 1710), 6: (761, 684, 1046, 1262), 10: (811, 1286, 1168, 1514), 15: (813, 1289, 1428, 1970)},
     ("1976_schrader_dsdp35_southern_pacific", 67): {4: (154, 599, 220, 1572), 5: (234, 594, 343, 1574)},
+})
+
+# 1975 Hajós (DSDP 29 ch.26) — 스캔 권. TEM 조각 사진은 밝은 바탕에서 조각나
+# 손 상자로 잰다. Plate 22 의 인쇄 번호는 1·2·3·4·6·7(5 없음)이라 캡션 5·6 을
+# 인쇄 6·7 자리에 둔다(기재문으로 맞췄다). Plate 37 의 5·6(Acanthosphaeridium)은 뺐다
+ASSIGN.update({
+    ("1975_hajos_dsdp29_cretaceous", 31): [None, 1, 3, 7, 4, 8, 2, 5, 6, 13, 14, 9, 12, 10, 15, 17, 16, 11, 18],
+    ("1975_hajos_dsdp29_cretaceous", 33): [None, None, 3, 1, 2, 5, 6, 4, 11, 7, 8, 12, 10, 9],
+    ("1975_hajos_dsdp29_cretaceous", 34): [1, 2, None, None, None, 4, 5, None, None, None, None, None, None, None, None, 6, 7],
+    ("1975_hajos_dsdp29_cretaceous", 36): [1, 2, 3, 5, 4, 6, 7, 8, 11, 12, 13, 14, 9, 17, 10, 15, 16],
+    ("1975_hajos_dsdp29_cretaceous", 38): [3, 4, 1, 2, 5, 6, 7, 11, 13, 10, 8, 9, 14, None, 17, 18, 20, 15, 21, 23, 22, 19, 24],
+    ("1975_hajos_dsdp29_cretaceous", 40): [1, 4, 7, 2, 5, 6, 3, 8, 9, 12, 10, 11, 13, 14],
+    ("1975_hajos_dsdp29_cretaceous", 42): [1, 2, 5, 3, 4, 6, 8, 7, 9, 10, 11, 12, 13, 14, 15],
+    ("1975_hajos_dsdp29_cretaceous", 44): [1, 2, 3, 4, 7, 8, 5, 6, 9, 11, 15, 10, 12, 16, 13, 14],
+    ("1975_hajos_dsdp29_cretaceous", 45): [None, None, 1, 2, 3, 4, 5, 6, 7, 9, 11, 8, 10],
+    ("1975_hajos_dsdp29_cretaceous", 47): [None, None, 1, 2, 3, 5, 6, 4, 7, 8, 11, 12, 9, 10],
+    ("1975_hajos_dsdp29_cretaceous", 49): [None, None, 1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 10, 11, 12, 14, 16, 15],
+    ("1975_hajos_dsdp29_cretaceous", 51): [None, 3, 7, 1, 4, 5, 6, 2, 8, 9, 11, 13, 14, 10, 12, 15, 17, 18, 19, 20, 16, 21, 22],
+    ("1975_hajos_dsdp29_cretaceous", 53): [None, None, None, 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 8, 9, 10, 11, 15, 16, 17, 18, 19, 22, 20, 21, 23, 24, 25, 26],
+    ("1975_hajos_dsdp29_cretaceous", 61): [None, None, None, 2, 1, 3, 4, 5, None, None, None],
+    ("1975_hajos_dsdp29_cretaceous", 63): [None, None, None, 2, 1, 3, 4, None, 5, None, 6, None],
+    ("1975_hajos_dsdp29_cretaceous", 64): [1, 2, 3, 4, 5, None, 6],
+    ("1975_hajos_dsdp29_cretaceous", 66): [1, 2, 3, 4, None, None, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 68): [1, 2, None, 4, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 70): [1, 2, None, None, 4, None, None, None, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 71): [None, None, None, 3, 4, 5, 6, None],
+    ("1975_hajos_dsdp29_cretaceous", 73): [None, None, 1, None, 3, 6, 5],
+    ("1975_hajos_dsdp29_cretaceous", 75): [None, 1, 2, None, 4],
+    ("1975_hajos_dsdp29_cretaceous", 77): [None, None, None, 3, None, 4, 5, 6, 8, 7, None, 9],
+    ("1975_hajos_dsdp29_cretaceous", 79): [None, None, 1, 2, None, None, None, None, 4, None, 5, None, 6],
+    ("1975_hajos_dsdp29_cretaceous", 80): [None, 2, 1, 3, 4, 6, 5],
+    ("1975_hajos_dsdp29_cretaceous", 82): [1, 2, 4, 3, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 83): [None, None, 1, 2, 3, None, None, None, 4, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 85): [None, 1, None, None, 2, 3, 4, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 86): [None, 2, 1, 3, 4, 5, 6, None],
+    ("1975_hajos_dsdp29_cretaceous", 88): [1, 2, 3, None, 4, 5, 6, 7],
+    ("1975_hajos_dsdp29_cretaceous", 89): [None, None, None, 1, 2, 3, 4, 5, 6, None, 7, None, None],
+    ("1975_hajos_dsdp29_cretaceous", 91): [None, None, 1, 2, 3, 4, 5, 6],
+    ("1975_hajos_dsdp29_cretaceous", 92): [1, None, 3, None, None],
+    ("1975_hajos_dsdp29_cretaceous", 94): [2, 1, 3, 4, 5, 6],
+})
+
+MANUAL_BOXES.update({
+    ("1975_hajos_dsdp29_cretaceous", 34): {3: (177, 947, 530, 1303)},
+    ("1975_hajos_dsdp29_cretaceous", 38): {12: (385, 790, 506, 914), 16: (462, 914, 553, 1178)},
+    ("1975_hajos_dsdp29_cretaceous", 61): {6: (779, 1382, 1431, 2005)},
+    ("1975_hajos_dsdp29_cretaceous", 68): {3: (203, 806, 853, 1407)},
+    ("1975_hajos_dsdp29_cretaceous", 70): {3: (189, 804, 831, 1396)},
+    ("1975_hajos_dsdp29_cretaceous", 71): {1: (132, 160, 784, 771), 2: (804, 160, 1443, 771)},
+    ("1975_hajos_dsdp29_cretaceous", 73): {2: (795, 163, 1445, 776), 4: (795, 780, 1445, 1396)},
+    ("1975_hajos_dsdp29_cretaceous", 75): {3: (798, 806, 1430, 1414), 5: (798, 1421, 1430, 2013)},
+    ("1975_hajos_dsdp29_cretaceous", 79): {3: (119, 804, 767, 1405)},
+    ("1975_hajos_dsdp29_cretaceous", 92): {2: (879, 188, 1512, 802), 4: (879, 807, 1512, 1421)},
 })
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.

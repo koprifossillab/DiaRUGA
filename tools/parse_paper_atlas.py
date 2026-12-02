@@ -258,6 +258,15 @@ PAPER_META = {
         short="1991 Baldauf 케르겔렌",
         crop_prefix="1991bal",
     ),
+    # 남태평양 DSDP Leg 29 Site 275 후기 백악기 규조(P38 아홉째 편). 새 종이 많고
+    # TEM·SEM 도판이 절반이다. 규조 아닌 도판(Archaeomonadaceae·규질편모조류)은 뺐다
+    "1975_hajos_dsdp29_cretaceous": dict(
+        atlas_key="1975-hajos-cretaceous",
+        title="Hajós, M. (1975) 남태평양 DSDP Leg 29 Site 275 후기 백악기 규조 "
+              "(Init. Rep. DSDP 29, ch.26 · doi:10.2973/dsdp.proc.29.126.1975)",
+        short="1975 Hajós 백악기",
+        crop_prefix="1975haj",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
