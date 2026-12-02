@@ -709,6 +709,15 @@ PAPER_META = {
         short="1978 Schrader 메시니안",
         crop_prefix="1978sge",
     ),
+    # 북대서양 가더 드리프트 ODP Site 983 고해상 플라이스토세 규조 생층서(P38 · C 묶음)
+    "1999_koc_hodell_odp162_gardar_drift": dict(
+        atlas_key="1999-koc-gardar",
+        title="Koç, N., Hodell, D.A., Kleiven, H. & Labeyrie, L. (1999) 가더 드리프트 "
+              "ODP Site 983 고해상 플라이스토세 규조 생층서 "
+              "(Proc. ODP Sci. Results 162, ch.4)",
+        short="1999 Koç 가더 드리프트",
+        crop_prefix="1999koc",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

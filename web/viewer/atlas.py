@@ -143,6 +143,7 @@ AREA_OF = {
     "1984-gombos-southatlantic": "global",     # DSDP Leg 73 남대서양 중앙 Hole 520 (P38 C 묶음)
     "1982-martini-philippine": "global",       # DSDP Leg 59·60 필리핀해 (P38 C 묶음)
     "1978-schrader-messinian": "global",       # DSDP Leg 42A 지중해 메시니안 (P38 C 묶음)
+    "1999-koc-gardar": "global",               # ODP Leg 162 가더 드리프트 Site 983 (P38 C 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }

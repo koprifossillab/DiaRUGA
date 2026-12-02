@@ -6828,3 +6828,26 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_SG78, 13): {4: (698, 128, 791, 640)},
 })
+
+# 1999 Koç 외 (ODP 162 ch.4, 북대서양 가더 드리프트 Site 983) — 디지털 낱장, 캡션이 도판 아래
+# 같은 쪽(p.11·12 = Plate 1·2). 모두 SEM. 한 사진에 두 종이 있는 Plate 1 의 7
+# (*N. reinholdii* 왼쪽 아래 · *N. fossilis* 오른쪽 위)·Plate 2 의 4(*Proboscia curvirostris*
+# 와 *N. fossilis*)는 가를 틈이 없어 앞의 이름으로 뒀다(306 선례)
+_KH99 = "1999_koc_hodell_odp162_gardar_drift"
+SOURCE[_KH99] = {1: (11, 11), 2: (12, 12)}
+CAPTIONS[_KH99] = {
+    1: {1: "Thalassiosira oestrupii", 2: "Thalassiosira oestrupii", 3: "Thalassiosira oestrupii",
+        4: "Proboscia curvirostris", 5: "Neodenticula seminae", 6: "Neodenticula seminae",
+        7: "Nitzschia reinholdii", 8: "Nitzschia fossilis", 9: "Nitzschia fossilis"},
+    2: {1: "Thalassiosira jouseae", 2: "Thalassiosira jouseae", 3: "Thalassiosira gravida",
+        4: "Proboscia curvirostris", 5: "Nitzschia fossilis", 6: "Proboscia alata",
+        7: "Actinocyclus oculatus", 8: "Actinocyclus oculatus", 9: "Stephanopyxis turris"},
+}
+PARAMS.update({
+    (_KH99, 11): dict(margin="0.03,0.05,0.03,0.25"),
+    (_KH99, 12): dict(margin="0.03,0.05,0.03,0.25"),
+})
+ASSIGN.update({
+    (_KH99, 11): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None],
+    (_KH99, 12): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None, None, None],
+})
