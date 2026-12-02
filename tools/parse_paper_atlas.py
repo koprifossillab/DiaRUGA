@@ -427,6 +427,13 @@ PAPER_META = {
         short="1980 Barron 일본 동북 앞바다",
         crop_prefix="1980bar",
     ),
+    # 서태평양 연변(일본해·필리핀해) DSDP Leg 31 Site 299·301·302 의 플라이오세~플라이스토세 규조(P38 B 묶음). 도판의 시료는 전부 동해(일본해) 시추공이다
+    "1975_koizumi_dsdp31_western_pacific_margin": dict(
+        atlas_key="1975-koizumi-westmargin",
+        title="Koizumi, I. (1975) 서태평양 연변 DSDP Leg 31 신제3기 규조 (Init. Rep. DSDP 31, ch.39 · doi:10.2973/dsdp.proc.31.139.1975)",
+        short="1975 Koizumi 서태평양 연변",
+        crop_prefix="1975koi",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

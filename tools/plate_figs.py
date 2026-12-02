@@ -4303,3 +4303,86 @@ MANUAL_BOXES.update({
     (_B80, 35): {17: (1370, 558, 1434, 790), 25: (1320, 805, 1475, 1328),
                  33: (1316, 1350, 1452, 1778)},
 })
+
+# 1975 Koizumi (DSDP 31 ch.39) — 캡션은 도판 앞쪽(p.30~31 · 33 · 35 · 37~38 · 40), 도판은
+# p.32 · 34 · 36 · 39 · 41. 저자명은 빼고 옮겼고 `forma` 는 `f.` 로 줄였다. OCR 의 `wax.`·
+# `war.` 는 `var.`, `jasciculata` 는 `fasciculata`, `manifesto` 는 `manifesta`, `nordenskiòldi`
+# 는 렌더한 쪽대로 원문 `nordenskiöldi` 로 둔다
+_K75 = "1975_koizumi_dsdp31_western_pacific_margin"
+SOURCE[_K75] = {1: (30, 32), 2: (33, 34), 3: (35, 36), 4: (37, 39), 5: (40, 41)}
+CAPTIONS[_K75] = {
+    1: {1: "Denticula seminae", 2: "Denticula seminae", 3: "Denticula seminae",
+        **{k: "Denticula seminae var. fossilis" for k in range(4, 13)},
+        **{k: "Denticula kamtschatica" for k in range(13, 21)},
+        **{k: "Denticula hyalina" for k in range(21, 27)},
+        27: "Denticula dimorpha", 28: "Denticula dimorpha",
+        29: "Rhizosolenia praebergonii", 30: "Rhizosolenia praebergonii",
+        31: "Rhizosolenia hebetata", 32: "Rhizosolenia hebetata",
+        33: "Rhizosolenia styliformis",
+        34: "Rhizosolenia hebetata",
+        35: "Rhizosolenia curvirostris", 36: "Rhizosolenia curvirostris",
+        37: "Rhizosolenia curvirostris",
+        38: "Rhizosolenia alata",
+        39: "Rhizosolenia sp. a",
+        40: "Rhizosolenia sp. e",
+        **{k: "Pseudoeunotia doliolus" for k in range(41, 46)},
+        46: "Nitzschia fossilis",
+        47: "Nitzschia reinholdii", 48: "Nitzschia reinholdii",
+        49: "Nitzschia cyclidrius",
+        50: "Thalassionema nitzschioides", 51: "Thalassionema nitzschioides",
+        52: "Rouxia californica"},
+    2: {**{k: "Actinocyclus divisus" for k in (1, 2, 3, 4)},
+        5: "Bacterosira fragilis", 6: "Bacterosira fragilis",
+        **{k: "Actinocyclus curvatulus" for k in (7, 8, 9, 10)},
+        **{k: "Actinocyclus ochotensis" for k in (11, 12, 13)},
+        **{k: "Actinocyclus oculatus" for k in (14, 15, 16, 17)},
+        18: "Coscinodiscus excentricus", 19: "Coscinodiscus excentricus",
+        20: "Coscinodiscus excentricus var. fasciculata"},
+    3: {**{k: "Coscinodiscus excentricus var. jousei" for k in (1, 2, 3, 4)},
+        5: "Coscinodiscus excentricus var. leasareolatus",
+        6: "Coscinodiscus marginatus",
+        7: "Coscinodiscus marginatus f. fossilis",
+        **{k: "Coscinodiscus pustulatus" for k in (8, 9, 10)},
+        11: "Coscinodiscus nodulifer", 12: "Coscinodiscus nodulifer",
+        13: "Coscinodiscus radiatus var. 1", 14: "Coscinodiscus radiatus var. 1",
+        15: "Roperia tesselata", 16: "Roperia tesselata",
+        17: "Pseudopodosira elegans"},
+    4: {1: "Hemidiscus simplicissimus",
+        2: "Hemidiscus cuneiformis",
+        **{k: "Stephanopyxis dimorpha" for k in (3, 4, 5, 6)},
+        7: "Stephanopyxis horridus", 8: "Stephanopyxis horridus",
+        9: "Thalassiosira antiqua",
+        **{k: "Thalassiosira decipiens" for k in range(10, 15)},
+        **{k: "Thalassiosira convexa" for k in range(15, 21)},
+        21: "Thalassiosira nativa", 22: "Thalassiosira nativa",
+        23: "Thalassiosira hyalina",
+        24: "Thalassiosira nordenskiöldi",
+        25: "Thalassiosira kryophila", 26: "Thalassiosira kryophila",
+        27: "Thalassiosira nidulus", 28: "Thalassiosira nidulus",
+        29: "Porosira glacialis"},
+    5: {1: "Porosira glacialis", 2: "Porosira glacialis",
+        3: "Thalassiosira oestrupi", 4: "Thalassiosira oestrupi",
+        5: "Thalassiosira undulosa",
+        6: "Thalassiosira manifesta",
+        **{k: "Thalassiosira gravida f. fossilis" for k in range(7, 13)},
+        **{k: "Thalassiosira zabelinae" for k in range(13, 18)},
+        **{k: "Thalassiosira usatschevii" for k in range(18, 22)},
+        22: "Thalassiosira lineata",
+        23: "Thalassiosira sp. 1", 24: "Thalassiosira sp. 1"},
+}
+PARAMS.update({(_K75, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in (32, 34, 36, 39, 41)})
+ASSIGN.update({
+    (_K75, 32): [*range(1, 30), 32, 35, 31, 34, 37, 40, 30, 36, 33, 52, 41, None, 51, 44, 45,
+                 46, 48, 49, 42, 47, 50, 43],
+    (_K75, 34): [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 10, 13, 14, 15, 16, 20, 18, 19, 17],
+    (_K75, 36): [1, 3, 4, 17, 2, 8, 5, 7, 9, 6, 11, 13, 10, 12, 15, 16, 14],
+    (_K75, 39): [1, 2, 3, 4, 10, 8, 5, 6, 7, 11, 9, 15, 16, 17, 18, 13, 14, 19, 20, 12, 22,
+                 23, 27, 21, 24, 29, 25, 26, 28],
+    (_K75, 41): [1, 2, 3, 5, 6, 4, 9, 10, 7, 8, 12, 14, 15, 11, 13, 18, 16, 17, 23, 19, 24,
+                 20, 21, 22],
+})
+# Plate 1 의 38·39 는 37(휜 Rhizosolenia)의 상자 안에 들어 있어 따로 안 잡혔다
+MANUAL_BOXES.update({
+    (_K75, 32): {38: (1168, 948, 1242, 1308), 39: (1258, 1032, 1337, 1332)},
+})
