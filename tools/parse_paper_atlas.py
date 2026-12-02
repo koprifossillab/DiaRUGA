@@ -448,6 +448,13 @@ PAPER_META = {
         short="1980 Koizumi 엠퍼러 해산열",
         crop_prefix="1980koi",
     ),
+    # 북서태평양 기요(평정해산) 다섯 ODP Leg 144 의 제4기 규조(P38 B 묶음). 해면 침골·와편모조류·식물규소체 도판은 빼고 규조 그림만 넣었다
+    "1995_fenner_odp144_western_pacific_guyots": dict(
+        atlas_key="1995-fenner-guyots",
+        title="Fenner, J. (1995) 북서태평양 기요 다섯의 상부 신제3기 규질 미화석 — 규조 중심 (Proc. ODP Sci. Results 144, ch.3 · doi:10.2973/odp.proc.sr.144.003.1995)",
+        short="1995 Fenner 서태평양 기요",
+        crop_prefix="1995fen",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

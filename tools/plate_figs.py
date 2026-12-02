@@ -4499,3 +4499,59 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_K80, 17): {11: (80, 546, 258, 724), 15: (338, 1013, 584, 1257), 21: (1234, 588, 1450, 1808)},
 })
+
+# 1995 Fenner (ODP 144 SR ch.3) — 디지털 낱장, 캡션이 도판 아래에 있다(p.22~25). 규조만 넣는다:
+# Plate 1 전부(해양 부유성), Plate 2 의 19~25(담수 규조 — 1~18 은 해면 침골·와편모조류·
+# 식물규소체), Plate 4 의 1~8(9~12 는 해면 침골). **Plate 3 은 규조가 없어 통째로 뺐다**
+# (Archaeomonadacea·해면 침골). Plate 4 의 7 `Diatom resting spore` 은 속명이 없어 뺐다.
+# `Hemidiscus? sp.`·`Hemidiscus cuneiformis var.`·`Thalassiosira jouseae (T. nidulus)` 의
+# 괄호는 — 앞의 둘은 원문대로, 셋째는 이명 괄호라 이름에 안 넣었다
+_F95 = "1995_fenner_odp144_western_pacific_guyots"
+SOURCE[_F95] = {1: (22, 22), 2: (23, 23), 4: (25, 25)}
+CAPTIONS[_F95] = {
+    1: {1: "Chaetoceros messanensis",
+        2: "Cyclotella litoralis", 3: "Cyclotella litoralis",
+        4: "Pseudotriceratium cinnamomeum",
+        5: "Hemidiscus sp. 1",
+        6: "Actinocyclus sp. 1",
+        7: "Actinocyclus curvatulus",
+        8: "Coscinodiscus radiatus",
+        9: "Thalassiosira sp.",
+        10: "Hemidiscus? sp.",
+        11: "Nitzschia interruptestriata",
+        12: "Denticulopsis lauta",
+        13: "Neodenticula seminae", 14: "Neodenticula seminae", 15: "Neodenticula seminae",
+        16: "Thalassiosira sp. 1",
+        17: "Hemidiscus cuneiformis var.",
+        18: "Thalassiosira aff. decipiens",
+        19: "Neodenticula kamtschatica", 20: "Neodenticula kamtschatica",
+        21: "Neodenticula kamtschatica"},
+    2: {19: "Cocconeis placentula",
+        20: "Aulacoseira sp.",
+        21: "Fragilaria sp.",
+        22: "Cyclotella radiosa",
+        23: "Fragilaria sp.", 24: "Fragilaria sp.",
+        25: "Diploneis sp."},
+    4: {1: "Coscinodiscus pacificus",
+        2: "Rhaphoneis surirelloides",
+        3: "Planktoniella sol",
+        4: "Diploneis bombus",
+        5: "Thalassiosira jouseae",
+        6: "Asteromphalus ornithopus",
+        8: "Xanthiopyxis sp."},
+}
+PARAMS.update({(_F95, pg): dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+               for pg, b in ((22, 0.255), (23, 0.283), (25, 0.237))})
+ASSIGN.update({
+    (_F95, 22): [1, 2, 3, 4, 6, 7, 8, 5, 12, 11, 9, 10, 13, 14, 15, 16, 17, 18, 19, 21, 20],
+    # Plate 2 는 담수 규조 19~25 만 — 나머지는 해면 침골·와편모조류·식물규소체
+    (_F95, 23): [None] * 15 + [22, None, 25, 21, None, 19, 20, 23, None],
+    # Plate 4 는 그림이 맞닿아 상자가 덩이로 붙었다 — 규조 일곱은 손 상자로
+    (_F95, 25): [None, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_F95, 23): {24: (1148, 1332, 1188, 1402)},
+    (_F95, 25): {1: (55, 30, 855, 850), 2: (795, 32, 872, 158), 3: (850, 28, 1452, 628),
+                 4: (748, 718, 892, 1008), 5: (1108, 668, 1402, 962), 6: (172, 868, 718, 1424),
+                 8: (1262, 1078, 1398, 1308)},
+})
