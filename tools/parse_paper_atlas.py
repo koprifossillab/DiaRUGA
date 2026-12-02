@@ -398,6 +398,16 @@ PAPER_META = {
         short="2003 Maruyama 산리쿠",
         crop_prefix="2003mar",
     ),
+    # 북서태평양 디트로이트 해산 ODP Hole 884B 올리고세~전기 중기 마이오세 규조
+    # (P38 · B 묶음). 스캔 권 — 도판 Plate 1~9, 새 종 Thalassiosira praefraga
+    "1995_gladenkov_barron_odp145_detroit": dict(
+        atlas_key="1995-gladenkov-detroit",
+        title="Gladenkov, A.Y. & Barron, J.A. (1995) 북서태평양 디트로이트 해산 ODP Hole 884B "
+              "올리고세~전기 중기 마이오세 규조 생층서 "
+              "(Proc. ODP Sci. Results 145, ch.2 · doi:10.2973/odp.proc.sr.145.105.1995)",
+        short="1995 Gladenkov 디트로이트",
+        crop_prefix="1995gla",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
