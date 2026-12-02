@@ -108,6 +108,7 @@ AREA_OF = {
     "1975-koizumi-westmargin": "korea",       # DSDP Leg 31 · 도판 시료가 전부 동해 Site 299·301·302 (P38 B 묶음)
     "1975-koizumi-nwpacific": "global",        # 1975 Koizumi 북서태평양 (P38 B 묶음)
     "1980-koizumi-emperor": "global",          # 1980 Koizumi 엠퍼러 해산열 (P38 B 묶음)
+    "1995-fenner-guyots": "global",            # 1995 Fenner 서태평양 기요 (P38 B 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }
