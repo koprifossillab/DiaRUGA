@@ -267,6 +267,11 @@ SOURCE = {
     "1973_schrader_dsdp18_northeast_pacific": {
         n: (72 + 2 * n, 73 + 2 * n) for n in range(1, 27)
     },
+    # P38 C 묶음. DSDP 39 ch.1 Fenner 1977 — 274 처럼 캡션은 짝수 쪽(Plate 1 이 pdf p.60),
+    # 도판은 다음 홀수 쪽이다
+    "1977_fenner_dsdp39_atlantic": {
+        n: (58 + 2 * n, 59 + 2 * n) for n in range(1, 38)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -2578,6 +2583,51 @@ CAPTIONS = {
       11: "Pyxilla johnsoniana",
       12: "Hemiaulus sp. 3"},
  },
+ # 1977 Fenner (P38 C · DSDP 39 ch.1) — 텍스트 레이어에서 저자·연도를 떼고 옮겼다.
+ # OCR 이 `?` 를 `P.`·`l` 로 깬 자리(`gorbunowiP.`·`weissiP.`·`elegansl`·`oblongal`·
+ # `schulziP.`·`Thalassiosirai`)와 `danger`(→ claviger)는 렌더해 읽었다. 같은 논문의
+ # 다른 자리와 어긋난 인쇄 오식(`Cosinodiscus`·`ploymorphus`·`kittonia`)은 맞췄다.
+ # `Liostephania stage of …` 는 그 속(Asterolampra·Asteromphalus·C. tabularis)으로,
+ # 모르는 종이면 indet. 로 적었다. Plate 33 의 9~12(Archaeomonadaceae)는 규조가 아니라 뺐다
+ "1977_fenner_dsdp39_atlantic": {
+  1: {1: 'Hemidiscus cuneiformis', 2: 'Genus and species indet.', 3: 'Hemidiscus karstenii', 4: 'Stictodiscus sp.', 5: 'Stictodiscus sp.', 6: 'Coscinodiscus praenitidus', 7: 'Stictodiscus sp. 1', 8: 'Coscinodiscus lentiginosus', 9: 'Coscinodiscus praenitidus', 10: 'Pseudostictodiscus picus', 11: 'Coscinodiscus lentiginosus', 12: 'Coscinodiscus lentiginosus', 13: 'Coscinodiscus lentiginosus', 14: 'Stictodiscus californicus var. nitida', 15: 'Coscinodiscus praenitidus'},
+  2: {1: 'Kozloviella sp.', 2: 'Coscinodiscus bulliens', 3: 'Coscinodiscus bulliens', 4: 'Brightwellia hyperborea', 5: 'Brightwellia coronata'},
+  3: {1: 'Brightwellia coronata', 2: 'Coscinodiscus sp. 6', 3: 'Coscinodiscus praenitidus', 4: 'Glyphodiscus sp.', 5: 'Stictodiscus californicus var. nitida', 6: 'Coscinodiscus sp. 7', 7: 'Thalassiosira? sp. 1', 8: 'Thalassiosira? sp. 1', 9: 'Coscinodiscus sp. 7', 10: 'Melosira sulcata'},
+  4: {1: 'Coscinodiscus demergitus n. sp.', 2: 'Coscinodiscus demergitus n. sp.', 3: 'Coscinodiscus demergitus n. sp.', 4: 'Coscinodiscus aff. tabularis', 5: 'Coscinodiscus oligocenicus', 6: 'Coscinodiscus oligocenicus', 7: 'Coscinodiscus oligocenicus', 8: 'Coscinodiscus oligocenicus', 9: 'Coscinodiscus oligocenicus', 10: 'Coscinodiscus oligocenicus', 11: 'Genus and species indet. 2', 12: 'Melosira concentrica'},
+  5: {1: 'Thalassiosira eccentrica var. leasareolatus', 2: 'Coscinodiscus sp. 3', 3: 'Coscinodiscus sp. 8', 4: 'Coscinodiscus sp. 8', 5: 'Genus and species indet.', 6: 'Coscinodiscus sp. 4', 7: 'Coscinodiscus vetustissimus'},
+  6: {1: 'Coscinodiscus sp. 2', 2: 'Coscinodiscus sp. 2', 3: 'Stephanopyxis inordinata', 4: 'Stephanopyxis inordinata', 5: 'Coscinodiscus gorbunowi?', 6: 'Coscinodiscus sp. 5', 7: 'Coscinodiscus sp. 1', 8: 'Coscinodiscus sp. 1', 9: 'Actinoptychus undulatus', 10: 'Melosira sulcata', 11: 'Melosira sulcata'},
+  7: {1: 'Coscinodiscus heteroporus', 2: 'Coscinodiscus heteroporus', 3: 'Coscinodiscus apiculatus', 4: 'Coscinodiscus decrescens', 5: 'Coscinodiscus sp.', 6: 'Coscinodiscus radiatus', 7: 'Melosira sp. 1', 8: 'Melosira sp. 1', 9: 'Melosira sp. 1'},
+  8: {1: 'Coscinodiscus heteroporus', 2: 'Coscinodiscus aff. radiatus', 3: 'Coscinodiscus marginatus', 4: 'Coscinodiscus subtilis', 5: 'Coscinodiscus subtilis', 6: 'Coscinodiscus subtilis', 7: 'Coscinodiscus marginatus'},
+  9: {1: 'Coscinodiscus perforatus', 2: 'Pterotheca kittoniana var. kamtschatika', 3: 'Craspedodiscus aff. elegans', 4: 'Thalassiosira sp.', 5: 'Pterotheca kittoniana var. kamtschatika', 6: 'Coscinodiscus perforatus', 7: 'Coscinodiscus lentiginosus', 8: 'Coscinodiscus lentiginosus', 9: 'Coscinodiscus curvatulus'},
+  10: {1: 'Actinocyclus sp.', 2: 'Pseudopodosira bella', 3: 'Pseudopodosira bella', 4: 'Pseudopodosira aspera', 5: 'Pseudopodosira aspera', 6: 'Pseudopodosira bella', 7: 'Pseudopodosira bella', 8: 'Pseudopodosira bella', 9: 'Pseudopodosira sp.', 10: 'Coscinodiscus sellatus', 11: 'Coscinodiscus excavatus var. tuberosa', 12: 'Coscinodiscus excavatus var. tuberosa', 13: 'Coscinodiscus excavatus var. semilunaris', 14: 'Coscinodiscus excavatus var. semilunaris'},
+  11: {1: 'Coscinodiscus excavatus var. tuberosa n. var.', 2: 'Coscinodiscus excavatus var. tuberosa n. var.', 3: 'Coscinodiscus excavatus var. tuberosa n. var.', 4: 'Coscinodiscus excavatus var. quadriocellata', 5: 'Schimperiella antarctica', 6: 'Hyalodiscus elegans', 7: 'Hyalodiscus elegans'},
+  12: {1: 'Stephanopyxis superba', 2: 'Stephanopyxis punctata', 3: 'Pterotheca sp.', 4: 'Pterotheca sp. 4', 5: 'Pterotheca gracillima n. sp.', 6: 'Pterotheca gracillima n. sp.', 7: 'Stephanopyxis turris', 8: 'Stephanopyxis turris', 9: 'Stephanopyxis turris', 10: 'Stephanopyxis grunowii', 11: 'Stephanopyxis marginata', 12: 'Stephanopyxis corona', 13: 'Stephanopyxis grunowii'},
+  13: {1: 'Coscinodiscus superbus', 2: 'Coscinodiscus superbus', 3: 'Coscinodiscus superbus', 4: 'Coscinodiscus superbus', 5: 'Coscinodiscus superbus', 6: 'Melosira sulcata', 7: 'Stephanogonia horridus', 8: 'Stephanogonia horridus', 9: 'Stephanogonia horridus'},
+  14: {1: 'Coscinodiscus superbus', 2: 'Coscinodiscus superbus', 3: 'Coscinodiscus superbus', 4: 'Coscinodiscus superbus', 5: 'Hyalodiscus elegans', 6: 'Melosira westii', 7: 'Melosira sulcata', 8: 'Skelettonema stylifera', 9: 'Pseudopyxilla dubia'},
+  15: {1: 'Actinoptychus splendens', 2: 'Glyphodiscus dubiosus', 3: 'Glyphodiscus dubiosus', 4: 'Actinocyclus ingens', 5: 'Aulacodiscus sp. 1', 6: 'Stephanogonia reticulata', 7: 'Podosira polita', 8: 'Podosira polita', 9: 'Auliscus sp.', 10: 'Stephanogonia reticulata', 11: 'Melosira westii'},
+  16: {1: 'Actinoptychus intermedius', 2: 'Actinoptychus intermedius', 3: 'Rylandsia sp.', 4: 'Rylandsia biradiata', 5: 'Asterolampra sp.', 6: 'Asterolampra acutiloba', 7: 'Melosira architecturalis', 8: 'Melosira architecturalis', 9: 'Melosira architecturalis', 10: 'Melosira architecturalis', 11: 'Melosira architecturalis', 12: 'Melosira architecturalis', 13: 'Melosira sulcata', 14: 'Melosira sulcata', 15: 'Melosira sulcata', 16: 'Melosira sulcata', 17: 'Melosira sulcata', 18: 'Melosira subornata', 19: 'Genus and species indet. (Liostephania stage)'},
+  17: {1: 'Pseudopyxilla dubia', 2: 'Pseudopyxilla dubia', 3: 'Pseudopyxilla dubia', 4: 'Pseudopyxilla dubia', 5: 'Pseudopyxilla dubia', 6: 'Pseudopyxilla dubia', 7: 'Pseudopyxilla sp.', 8: 'Pterotheca aculeifera', 9: 'Pterotheca aculeifera', 10: 'Pterotheca aculeifera', 11: 'Pterotheca aculeifera', 12: 'Pterotheca aculeifera', 13: 'Pterotheca aculeifera', 14: 'Pterotheca aculeifera', 15: 'Pterotheca aculeifera', 16: 'Pterotheca aculeifera', 17: 'Pterotheca aculeifera', 18: 'Pterotheca aculeifera', 19: 'Pterotheca aculeifera', 20: 'Pterotheca aculeifera', 21: 'Pterotheca aculeifera', 22: 'Pterotheca uralica', 23: 'Pterotheca sp. 1', 24: 'Asteromphalus aff. robustus'},
+  18: {1: 'Coscinodiscus tabularis', 2: 'Genus and species indet. (Liostephania stage)', 3: 'Asterolampra aff. grevillei', 4: 'Asterolampra sp.', 5: 'Asteromphalus sp.', 6: 'Genus and species indet.', 7: 'Genus and species indet. (Liostephania stage)', 8: 'Asterolampra sp.', 9: 'Pseudopodosira elegans?', 10: 'Asteromphalus sp.', 11: 'Melosira westii', 12: 'Asterolampra sp.', 13: 'Asteromphalus sp.'},
+  19: {1: 'Pyrgupyxis gracilis', 2: 'Pyrgupyxis gracilis', 3: 'Pyrgupyxis gracilis', 4: 'Pyrgupyxis gracilis var. saratoviana', 5: 'Pyrgupyxis gracilis var. saratoviana', 6: 'Pyrgupyxis gracilis var. saratoviana', 7: 'Pyrgupyxis gracilis var. saratoviana', 8: 'Pyrgupyxis prolongata', 9: 'Pyrgupyxis sp.', 10: 'Thalassionema nitzschioides var. parva', 11: 'Pyrgupyxis johnsoniana', 12: 'Pyrgupyxis gracilis var. buccinalis', 13: 'Pyrgupyxis gracilis var. buccinalis', 14: 'Pyrgupyxis sp. 1', 15: 'Pyrgupyxis sp. 1', 16: 'Pyrgupyxis sp. 1', 17: 'Pyrgupyxis sp. 2', 18: 'Pyrgupyxis gracilis var. buccinalis'},
+  20: {1: 'Pyrgupyxis johnsoniana', 2: 'Pyrgupyxis caput-avis', 3: 'Pyrgupyxis caput-avis', 4: 'Hemiaulus echinulatus?', 5: 'Hemiaulus exiguus', 6: 'Hemiaulus sp.', 7: 'Thalassionema hirosakiensis', 8: 'Thalassionema nitzschioides var. parva', 9: 'Rhizosolenia sp. 1', 10: 'Rhizosolenia hebetata var. subacuta', 11: 'Rhizosolenia hebetata var. subacuta', 12: 'Rhizosolenia sp. e', 13: 'Rhizosolenia sp.', 14: 'Monobranchia sp.', 15: 'Monobranchia simplex', 16: 'Monobranchia unicornuta', 17: 'Pyrgupyxis caput-avis var. gracilis', 18: 'Pyrgupyxis johnsoniana', 19: 'Monobranchia sp. 1'},
+  21: {1: 'Hemiaulus bipons', 2: 'Hemiaulus proteus?', 3: 'Hemiaulus proteus', 4: 'Hemiaulus proteus', 5: 'Hemiaulus sp.', 6: 'Hemiaulus weissii', 7: 'Hemiaulus weissii', 8: 'Hemiaulus weissii', 9: 'Hemiaulus weissii?', 10: 'Hemiaulus weissii', 11: 'Hemiaulus polymorphus', 12: 'Hemiaulus sp. 7', 13: 'Hemiaulus polycystinorum', 14: 'Hemiaulus polycystinorum', 15: 'Hemiaulus aff. weissii', 16: 'Hemiaulus aff. hostilis', 17: 'Hemiaulus aff. hostilis'},
+  22: {1: 'Pseudorocella barbadensis', 2: 'Pseudorocella barbadensis', 3: 'Pseudorocella barbadensis', 4: 'Hemiaulus polycystinorum', 5: 'Hemiaulus polycystinorum', 6: 'Hemiaulus mucronatus', 7: 'Hemiaulus polycystinorum', 8: 'Hemiaulus polycystinorum', 9: 'Hemiaulus polycystinorum', 10: 'Hemiaulus polycystinorum', 11: 'Hemiaulus crenatus', 12: 'Hemiaulus crenatus', 13: 'Hemiaulus polymorphus', 14: 'Hemiaulus polycystinorum var. dissona n. var.', 15: 'Hemiaulus polycystinorum var. dissona n. var.', 16: 'Hemiaulus polycystinorum var. dissona n. var.'},
+  23: {1: 'Hemiaulus polycystinorum', 2: 'Hemiaulus polycystinorum', 3: 'Hemiaulus polycystinorum', 4: 'Hemiaulus polycystinorum', 5: 'Hemiaulus polycystinorum var. mesolepta', 6: 'Hemiaulus polycystinorum var. mesolepta', 7: 'Hemiaulus polycystinorum var. mesolepta', 8: 'Hemiaulus polycystinorum var. mesolepta', 9: 'Hemiaulus polycystinorum var. mesolepta', 10: 'Hemiaulus polymorphus', 11: 'Hemiaulus polymorphus', 12: 'Hemiaulus sp. 1', 13: 'Pseudorocella barbadensis', 14: 'Pseudorocella barbadensis', 15: 'Pseudorocella barbadensis', 16: 'Pseudorocella barbadensis'},
+  24: {1: 'Xanthiopyxis structuralis n. sp.', 2: 'Xanthiopyxis structuralis n. sp.', 3: 'Xanthiopyxis structuralis n. sp.', 4: 'Xanthiopyxis structuralis n. sp.', 5: 'Xanthiopyxis structuralis n. sp.', 6: 'Hemiaulus sp. 3', 7: 'Hemiaulus polycystinorum var. mesolepta', 8: 'Hemiaulus subacutus', 9: 'Hemiaulus sp. 7', 10: 'Hemiaulus sp.', 11: 'Riedelia longicornis', 12: 'Hemiaulus sp. 6', 13: 'Hemiaulus mucronatus', 14: 'Hemiaulus subacutus', 15: 'Hemiaulus altus', 16: 'Trinacria pileolus', 17: 'Trinacria pileolus', 18: 'Riedelia longicornis'},
+  25: {1: 'Genus and species indet. (A)', 2: 'Riedelia tenuicornis', 3: 'Riedelia altar', 4: 'Genus and species indet. (A)', 5: 'Hemiaulus sp. 2', 6: 'Hemiaulus incisus', 7: 'Genus and species indet.', 8: 'Hemiaulus incisus', 9: 'Riedelia tenuicornis', 10: 'Genus and species indet. (A)', 11: 'Riedelia claviger', 12: 'Hemiaulus klushnikovii', 13: 'Riedelia altar', 14: 'Hemiaulus klushnikovii', 15: 'Hemiaulus klushnikovii'},
+  26: {1: 'Riedelia alata', 2: 'Riedelia alata', 3: 'Riedelia sublevata n. sp.', 4: 'Riedelia sublevata n. sp.', 5: 'Riedelia sublevata n. sp.', 6: 'Pseudorutilaria monomembranacea', 7: 'Goniothecium odontella', 8: 'Pseudorutilaria monomembranacea', 9: 'Ploiaria petasiformis', 10: 'Riedelia sp. 1', 11: 'Hemiaulus weissflogii', 12: 'Riedelia borealis', 13: 'Campylosira sp.', 14: 'Campylosira sp.', 15: 'Riedelia sublevata n. sp.', 16: 'Sceptroneis pesplanus', 17: 'Hemiaulus? stabilus n. sp.', 18: 'Riedelia borealis'},
+  27: {1: 'Goniothecium odontella', 2: 'Trinacria subcapitata', 3: 'Eunotogramma weissii var. producta', 4: 'Eunotogramma weissii var. producta', 5: 'Eunotogramma weissii var. producta', 6: 'Triceratium delicatum', 7: 'Trinacria subcapitata', 8: 'Trinacria subcapitata', 9: 'Trinacria excavata f. tetragona', 10: 'Trinacria excavata f. tetragona', 11: 'Trinacria excavata f. tetragona', 12: 'Eucampia balaustium', 13: 'Eucampia balaustium', 14: 'Eucampia balaustium', 15: 'Eucampia balaustium', 16: 'Sceptroneis pesplanus'},
+  28: {1: 'Triceratium groningensis', 2: 'Triceratium groningensis', 3: 'Pseudodimerogramma sp. 1', 4: 'Pseudodimerogramma sp. 1', 5: 'Triceratium sp.', 6: 'Stictodiscus parallelus', 7: 'Triceratium condecorum', 8: 'Triceratium seychellense', 9: 'Pseudodimerogramma sp. 1', 10: 'Pseudodimerogramma sp. 1', 11: 'Triceratium sp. 1'},
+  29: {1: 'Triceratium condecorum', 2: 'Trinacria simulacrum', 3: 'Raphoneis sp. 1', 4: 'Sceptroneis sp. 1', 5: 'Triceratium indefinitum', 6: 'Raphoneis angustata', 7: 'Triceratium indefinitum', 8: 'Eunotogramma productum', 9: 'Triceratium castelliferum'},
+  30: {1: 'Triceratium schulzii', 2: 'Triceratium schulzii', 3: 'Triceratium schulzii', 4: 'Triceratium schulzii', 5: 'Triceratium schulzii', 6: 'Triceratium schulzii', 7: 'Triceratium schulzii', 8: 'Triceratium schulzii', 9: 'Triceratium schulzii', 10: 'Triceratium schulzii', 11: 'Triceratium schulzii', 12: 'Triceratium barbadense', 13: 'Triceratium barbadense', 14: 'Triceratium barbadense', 15: 'Triceratium schulzii var. quadrilobata n. var.', 16: 'Triceratium schulzii var. quadrilobata n. var.', 17: 'Triceratium schulzii var. quadrilobata n. var.', 18: 'Triceratium schulzii var. quadrilobata n. var.', 19: 'Triceratium schulzii var. quadrilobata n. var.', 20: 'Triceratium schulzii var. quadrilobata n. var.', 21: 'Triceratium inconspicuum', 22: 'Triceratium inconspicuum', 23: 'Triceratium inconspicuum var. trilobata n. var.', 24: 'Triceratium inconspicuum var. trilobata n. var.', 25: 'Triceratium inconspicuum var. trilobata n. var.', 26: 'Triceratium inconspicuum var. trilobata n. var.', 27: 'Triceratium brachiatum', 28: 'Triceratium brachiatum', 29: 'Triceratium brachiatum', 30: 'Triceratium brachiatum', 31: 'Triceratium brachiatum'},
+  31: {1: 'Triceratium acutangulum', 2: 'Trinacria simulacrum', 3: 'Biddulphia tridens', 4: 'Biddulphia tridens', 5: 'Biddulphia tridens', 6: 'Peponia sp. 1', 7: 'Eunotogramma variabile', 8: 'Sceptroneis ligulatus n. sp.', 9: 'Sceptroneis ligulatus n. sp.', 10: 'Sceptroneis ligulatus n. sp.', 11: 'Biddulphia tridens', 12: 'Biddulphia tridens', 13: 'Hemiaulus ornithocephalus', 14: 'Hemiaulus ornithocephalus', 15: 'Eunotogramma variabile', 16: 'Eunotogramma variabile'},
+  32: {1: 'Biddulphia weissflogii', 2: 'Cymatosira sp. 1', 3: 'Cymatosira sp. 1', 4: 'Cymatosira sp. 1', 5: 'Cymatosira sp. 1', 6: 'Rutilariopsis sp.', 7: 'Cymatonitzschia aff. marina', 8: 'Sceptroneis tenue', 9: 'Baxteria formosa', 10: 'Cymatosira sp. 2', 11: 'Cymatosira aff. debyi', 12: 'Genus and species indet.', 13: 'Cymatosira sp. 4', 14: 'Cymatosira sp. 3', 15: 'Rutilariopsis sp.', 16: 'Rutilariopsis sp. 1', 17: 'Cymatosira sp. 4', 18: 'Cymatosira sp. 5', 19: 'Rutilariopsis? sp.', 20: 'Kisseleviella aff. carina', 21: 'Denticula hustedtii', 22: 'Nitzschia aff. miocenica', 23: 'Nitzschia aff. miocenica', 24: 'Nitzschia sp. 2', 25: 'Nitzschia sp. 1', 26: 'Nitzschia sp.', 27: 'Nitzschia panduraeformis', 28: 'Nitzschia panduraeformis', 29: 'Nitzschia panduraeformis', 30: 'Rutilariopsis ventricosa n. comb.', 31: 'Rutilariopsis ventricosa n. comb.'},
+  33: {1: 'Rouxia sp. 1', 2: 'Navicula sp. 2', 3: 'Diploneis sp.', 4: 'Campyloneis grevillei', 5: 'Thalassionema nitzschioides var. parva', 6: 'Navicula sp. 1', 7: 'Eunotogramma variabile', 8: 'Genus and species indet.', 13: 'Mastogloia splendida', 14: 'Mastogloia splendida', 15: 'Thalassiothrix longissima', 16: 'Thalassiothrix longissima', 17: 'Thalassiothrix longissima', 18: 'Thalassiothrix longissima', 19: 'Thalassiothrix longissima', 20: 'Thalassiothrix longissima', 21: 'Thalassionema robusta', 22: 'Thalassionema robusta', 23: 'Synedra miocenica'},
+  34: {1: 'Cladogramma? cebuense', 2: 'Cladogramma? cebuense', 3: 'Ceratophora sp.', 4: 'Ceratophora sp.', 5: 'Ceratophora sp.', 6: 'Ceratophora sp.', 7: 'Chaetoceros sp.', 8: 'Chaetoceros sp. 1', 9: 'Chaetoceros sp. 2', 10: 'Chaetoceros sp.', 11: 'Xanthiopyxis sp. B', 12: 'Xanthiopyxis sp. 1', 13: 'Xanthiopyxis sp. A', 14: 'Xanthiopyxis sp. A', 15: 'Xanthiopyxis umbonata', 16: 'Genus and species indet. (1)', 17: 'Genus and species indet. (1)', 18: 'Genus and species indet. (1)', 19: 'Genus and species indet. (4)', 20: 'Dicladia sp. 2', 21: 'Dicladia sp. 2', 22: 'Dicladia sp. 1', 23: 'Genus and species indet. (resting spore)', 24: 'Liradiscus ovalis', 25: 'Liradiscus ovalis', 26: 'Chaetoceros sp.', 27: 'Genus and species indet. (resting spore)', 28: 'Genus and species indet. (resting spore)', 29: 'Chaetoceros sp.', 30: 'Chaetoceros sp.', 31: 'Genus and species indet.', 32: 'Genus and species indet. (resting spore)', 33: 'Genus and species indet. (resting spore)', 34: 'Stephanogonia striolata'},
+  35: {1: 'Dicladia sp. 2', 2: 'Xanthiopyxis sp. 2', 3: 'Xanthiopyxis sp. 2', 4: 'Xanthiopyxis diaphana', 5: 'Xanthiopyxis diaphana', 6: 'Xanthiopyxis sp. 1', 7: 'Xanthiopyxis hirsuta', 8: 'Xanthiopyxis hirsuta', 9: 'Xanthiopyxis oblonga', 10: 'Xanthiopyxis sp. 3', 11: 'Xanthiopyxis sp. 3', 12: 'Xanthiopyxis sp. 3', 13: 'Xanthiopyxis sp. 3', 14: 'Xanthiopyxis sp. 3', 15: 'Xanthiopyxis sp. C', 16: 'Xanthiopyxis sp. C', 17: 'Xanthiopyxis sp.', 18: 'Xanthiopyxis oblonga?', 19: 'Xanthiopyxis sp. 4', 20: 'Xanthiopyxis ovalis', 21: 'Xanthiopyxis ovalis', 22: 'Xanthiopyxis ovalis', 23: 'Liradiscus bipolaris', 24: 'Liradiscus bipolaris', 25: 'Xanthiopyxis acrolopha', 26: 'Xanthiopyxis acrolopha'},
+  36: {1: 'Xanthiopyxis hystrix', 2: 'Xanthiopyxis hystrix', 3: 'Xanthiopyxis sp. 4', 4: 'Xanthiopyxis sp. 4', 5: 'Xanthiopyxis sp. 5', 6: 'Xanthiopyxis sp. 5', 7: 'Chaetoceros panduraeformis', 8: 'Chaetoceros panduraeformis', 9: 'Xanthiopyxis sp. B', 10: 'Xanthiopyxis sp. B', 11: 'Xanthiopyxis sp.', 12: 'Chaetoceros panduraeformis', 13: 'Genus and species indet.', 14: 'Genus and species indet.', 15: 'Genus and species indet.', 16: 'Genus and species indet.'},
+  37: {1: 'Xanthiopyxis globosa', 2: 'Xanthiopyxis globosa', 3: 'Triceratium schulzii?', 4: 'Genus and species indet. (resting spore)', 5: 'Genus and species indet. (resting spore)', 6: 'Craspedodiscus aff. elegans', 7: 'Riedelia sp.', 8: 'Chaetoceros sp.', 9: 'Genus and species indet. (resting spore)', 10: 'Stephanopyxis reticulata', 11: 'Stephanopyxis reticulata', 12: 'Liradiscus sp. 1', 13: 'Xanthiopyxis sp. b', 14: 'Xanthiopyxis sp. b', 15: 'Hemiaulus sp. 5', 16: 'Coscinodiscus excavatus var. quadriocellata', 17: 'Riedelia claviger', 18: 'Pyrgupyxis johnsoniana', 19: 'Pyrgupyxis gracilis var. saratoviana', 20: 'Pyrgupyxis gracilis var. saratoviana'},
+ },
 }
 
 
@@ -2872,6 +2922,24 @@ MANUAL_BOXES = {
     ("2002_censarek_so_miocene_thesis", 79): {
         7: (243, 1193, 696, 1422),
     },
+ # 1977 Fenner (P38 C) — 맞닿은 그림이 한 상자로 붙은 자리를 손으로 갈랐다
+    ("1977_fenner_dsdp39_atlantic", 75): {4: (144, 935, 717, 1512), 5: (144, 1525, 625, 2002)},
+    ("1977_fenner_dsdp39_atlantic", 79): {2: (794, 174, 941, 320)},
+    ("1977_fenner_dsdp39_atlantic", 87): {9: (1345, 1445, 1442, 1800), 5: (1215, 1785, 1442, 2012)},
+    ("1977_fenner_dsdp39_atlantic", 89): {8: (480, 1040, 958, 1345), 3: (955, 953, 1428, 1579)},
+    ("1977_fenner_dsdp39_atlantic", 91): {5: (140, 695, 561, 1112), 6: (140, 1122, 500, 1485), 19: (832, 1086, 1098, 1345), 16: (875, 1348, 1200, 1672), 11: (1262, 1459, 1469, 1652), 18: (1014, 1662, 1469, 1997)},
+    ("1977_fenner_dsdp39_atlantic", 93): {18: (126, 620, 423, 1430), 7: (126, 1438, 489, 2040), 19: (425, 627, 572, 1068), 2: (430, 1072, 605, 1512), 4: (497, 1490, 795, 2046)},
+    ("1977_fenner_dsdp39_atlantic", 95): {12: (630, 1197, 865, 1432), 11: (140, 1420, 1009, 2025)},
+    ("1977_fenner_dsdp39_atlantic", 97): {15: (799, 1335, 958, 1758), 16: (928, 1598, 1081, 2012)},
+    ("1977_fenner_dsdp39_atlantic", 99): {2: (135, 180, 432, 1442), 3: (275, 180, 661, 1328)},
+    ("1977_fenner_dsdp39_atlantic", 103): {3: (149, 1227, 379, 1388), 16: (640, 1700, 1446, 2046)},
+    ("1977_fenner_dsdp39_atlantic", 109): {5: (690, 167, 1151, 772), 15: (688, 772, 1151, 2025)},
+    ("1977_fenner_dsdp39_atlantic", 115): {4: (890, 556, 970, 880), 7: (750, 842, 1109, 1247)},
+    ("1977_fenner_dsdp39_atlantic", 119): {26: (730, 1765, 915, 1925), 30: (711, 1925, 1034, 2045)},
+    ("1977_fenner_dsdp39_atlantic", 121): {8: (1106, 775, 1223, 1114)},
+    ("1977_fenner_dsdp39_atlantic", 123): {2: (655, 178, 805, 1153), 13: (622, 782, 688, 1142), 20: (661, 1143, 770, 1532), 27: (661, 1510, 912, 2049), 28: (958, 1404, 1210, 2023), 29: (1203, 1404, 1462, 2023)},
+    ("1977_fenner_dsdp39_atlantic", 129): {2: (436, 169, 704, 890), 12: (381, 905, 814, 1100), 6: (1036, 707, 1205, 810), 7: (1076, 818, 1218, 1079), 8: (1245, 735, 1457, 1085), 19: (1245, 1092, 1457, 1523)},
+    ("1977_fenner_dsdp39_atlantic", 133): {10: (148, 586, 430, 1052), 16: (143, 1014, 811, 2017), 17: (790, 1140, 1145, 2017), 12: (630, 680, 850, 768), 14: (630, 790, 851, 1076)},
 }
 
 # 1976 Fenner·Schrader·Wienigk (DSDP 35 부록 III) — 스캔 낱장, 그림이 붙은 자리가 많다 — 붙거나 조각나 손으로 잰 상자(200 dpi · margin 없음)
@@ -3541,6 +3609,44 @@ ASSIGN = {
     ("1991_fryxell_odp119_eucampia", 9): [None],
     ("1991_fryxell_odp119_eucampia", 10): [None],
     ("1991_fryxell_odp119_eucampia", 11): [None],
+ # 1977 Fenner (P38 C) — thr 200 · grow 3 · 감싸인 상자 안 걷음(PARAMS). 쪽 번호는 pdf
+ ("1977_fenner_dsdp39_atlantic", 61): [1, 5, 4, 6, 2, 3, 15, 7, 9, 8, 10, 11, 12, 13, 14],
+ ("1977_fenner_dsdp39_atlantic", 63): [1, 4, 2, 3, 5],
+ ("1977_fenner_dsdp39_atlantic", 65): [1, 2, 3, 4, 8, 9, 5, 10, 7, 6],
+ ("1977_fenner_dsdp39_atlantic", 67): [1, 2, 3, 4, 12, 5, 6, 8, 9, 7, 10, 11],
+ ("1977_fenner_dsdp39_atlantic", 69): [1, 2, '3a', '3b', 6, '4a', '5a', '5b', '4b', 7],
+ ("1977_fenner_dsdp39_atlantic", 71): [1, 11, 2, 7, 8, 3, 10, 6, 4, 5, 9],
+ ("1977_fenner_dsdp39_atlantic", 73): [1, 9, 8, 3, 4, 5, 2, 6, 7],
+ ("1977_fenner_dsdp39_atlantic", 75): [1, 2, 3, None, None, 6, 7],
+ ("1977_fenner_dsdp39_atlantic", 77): [1, 2, 3, 6, 4, 5, 7, 9, 8],
+ ("1977_fenner_dsdp39_atlantic", 79): [1, None, None, 10, 3, 6, 9, None, None, 4, 13, 11, 5, 14, 7, 12, 8],
+ ("1977_fenner_dsdp39_atlantic", 81): [1, 4, 2, 3, 5, 7, 6],
+ ("1977_fenner_dsdp39_atlantic", 83): [1, 2, None, 9, 8, 3, 10, 11, 6, 4, 7, 12, 13, 5],
+ ("1977_fenner_dsdp39_atlantic", 85): [1, 6, 2, 7, 3, 4, 9, 8, 5],
+ ("1977_fenner_dsdp39_atlantic", 87): [1, 7, 2, 3, 8, 4, 6, None],
+ ("1977_fenner_dsdp39_atlantic", 89): [1, 2, 4, 10, 7, 11, None, 9, None, 5, 6],
+ ("1977_fenner_dsdp39_atlantic", 91): [7, 1, 2, 8, 9, None, 13, 14, 15, 12, None, 10, 17, None, 3, 4],
+ ("1977_fenner_dsdp39_atlantic", 93): [1, 8, 9, 10, 11, 12, 13, 15, 16, 14, 20, 21, 17, None, None, 22, 3, 23, 24, None, 5, 6],
+ ("1977_fenner_dsdp39_atlantic", 95): [1, 2, 3, 5, 4, 6, 7, 8, 9, None, 13, 10],
+ ("1977_fenner_dsdp39_atlantic", 97): [1, 2, 3, 5, 7, 8, 4, 6, 9, 10, 12, 13, 18, 11, None, 17, 14],
+ ("1977_fenner_dsdp39_atlantic", 99): [None, 4, 10, 6, 5, 9, 8, 1, 11, 7, 12, 18, 13, 19, 17, 15, 16, 14],
+ ("1977_fenner_dsdp39_atlantic", 101): ['2a', '2b', 1, 5, 3, 4, 6, 16, 9, 17, 7, 11, 8, 15, '10a', 12, '10b', 13, 14],
+ ("1977_fenner_dsdp39_atlantic", 103): [4, 1, 5, 2, 6, None, 7, 10, 9, 11, '14a', '14b', 15, None, None, None, 8, 13, None, 12, None, None],
+ ("1977_fenner_dsdp39_atlantic", 105): [5, 1, 12, 13, 9, 6, 14, 2, 8, 7, 3, 15, 11, 16, 10, 4, None],
+ ("1977_fenner_dsdp39_atlantic", 107): [7, 8, 11, 10, 1, 6, 2, 9, 3, 4, 14, 18, 15, 12, 13, 5, 16, 17],
+ ("1977_fenner_dsdp39_atlantic", 109): [3, 2, None, 4, 6, 1, 12, 8, 9, 7, None, 10, None, '11b', '11a', 14, 13, None],
+ ("1977_fenner_dsdp39_atlantic", 111): [1, 3, 4, 5, 8, 7, None, 9, 2, 6, 10, 18, 12, 11, 15, 14, 13, 16, 17],
+ ("1977_fenner_dsdp39_atlantic", 113): [1, 2, 3, 4, 6, 7, 5, 8, 9, 10, 11, 16, '13a', 14, 12, '13b', 15],
+ ("1977_fenner_dsdp39_atlantic", 115): [1, 2, None, 3, 5, 6, 11, 8, 9, 10],
+ ("1977_fenner_dsdp39_atlantic", 117): [1, 2, 3, 4, 5, 6, 7, 9, 8],
+ ("1977_fenner_dsdp39_atlantic", 119): [1, 5, 6, 7, 9, 8, 2, 3, 4, 11, 10, 17, 13, 12, 18, 14, 15, 23, 16, 22, 19, 20, 24, 31, 25, 21, 27, 28, None, 29],
+ ("1977_fenner_dsdp39_atlantic", 121): [1, 2, 3, None, 4, 5, 10, 7, 6, 11, None, None, 9, None, None, 12, None, 13, 14, 15, 16],
+ ("1977_fenner_dsdp39_atlantic", 123): [1, None, 3, 4, 6, 7, 8, 5, 15, 9, 10, 11, 14, 17, 31, 12, 30, None, 16, 18, 21, 22, 19, 25, None, 23, 24, 26],
+ ("1977_fenner_dsdp39_atlantic", 125): [1, 4, 2, 3, 5, 6, 18, 7, 19, 20, 8, 17, None, 22, 23, 16, None, 15, 21, None, None, 13, 14],
+ ("1977_fenner_dsdp39_atlantic", 127): [1, 3, 4, 5, 11, 6, 13, 7, 2, 8, 9, 12, 15, 14, 16, 10, 24, 17, 23, 25, 20, 22, 18, 21, 19, 27, 26, 28, 30, 34, 29, 32, 31, 33],
+ ("1977_fenner_dsdp39_atlantic", 129): [1, None, 3, 4, 5, None, None, 10, 9, 11, 13, 18, 17, None, 14, 15, 16, 23, 24, 26, 22, 25, 20, 21],
+ ("1977_fenner_dsdp39_atlantic", 131): [1, 2, 3, 4, 5, 6, 7, 9, 8, 10, 11, 13, 12, 14, 15, 16],
+ ("1977_fenner_dsdp39_atlantic", 133): [1, 2, 3, 4, 5, None, 7, 6, 11, None, 8, 13, 15, 9, 19, 20, 18],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -3883,6 +3989,10 @@ CROP_TAG = {
 # `min_area` 를 안 낮추면 작은 그림 둘(6·28)을 놓친다.
 # **`--probe` 로 상자 수를 캡션의 그림 수와 맞춰 놓고 짚는다.**
 PARAMS = {
+    # 1977 Fenner(P38 C) — 그림이 빽빽해 기본값(grow 9)이면 한 덩어리로 붙는다. 작은
+    # 그림이 큰 그림의 상자 안에 들어앉은 자리가 많아 감싸인 상자도 걷지 않는다
+    **{("1977_fenner_dsdp39_atlantic", p): dict(thr=200, grow=3, drop_nested=False)
+       for p in range(61, 134, 2)},
     # **감싸인 상자를 걷으면 Fig 13 이 사라진다** — Fig 7(큰 원반)의 상자가
     # 12·13 을 통째로 감싼다. 여기서는 걷지 않는다
     ("1936_skvortzov_ampen_neogene", 41):
