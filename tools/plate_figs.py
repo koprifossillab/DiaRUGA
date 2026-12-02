@@ -148,6 +148,10 @@ SOURCE = {
     "1990_gersonde_harwood_odp113_cretaceous_vegetative": {
         n: (n + 19, n + 19) for n in range(1, 20)
     },
+    # P38 · 113 ch.26 — 백악기 휴면포자·황금조 낭포(Harwood & Gersonde). Plate 1 이 pdf p.13
+    "1990_harwood_gersonde_odp113_cretaceous_resting_spores": {
+        n: (n + 12, n + 12) for n in range(1, 12)
+    },
     # P38 다섯째 편. 114 ch.5 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.23
     "1991_fenner_odp114_pliocene_quaternary": {
         n: (n + 22, n + 22) for n in range(1, 4)
@@ -1797,6 +1801,21 @@ CAPTIONS = {
   18: {1: '?Microorbis convexus', 2: '?Microorbis convexus', 3: '?Microorbis convexus', 4: '?Microorbis convexus', 5: 'Bilingua rossii sp. nov.', 6: 'Bilingua rossii sp. nov.', 7: 'Bilingua rossii sp. nov.', 8: '?Microorbis convexus', 9: 'Bilingua rossii sp. nov.'},
   19: {1: 'Gladius trispinosus var. tenuis var. nov.', 2: 'Gladius trispinosus var. tenuis var. nov.', 3: 'Amblypyrgus campanellus sp. nov.', 4: 'Amblypyrgus campanellus sp. nov.', 5: 'Microorbis convexus sp. nov.', 6: 'Microorbis convexus sp. nov.', 7: 'Basilicostephanus mirabilis sp. nov.', 8: 'Basilicostephanus mirabilis sp. nov.', 9: 'Gladius trispinosus sp. nov.', 10: 'Gladius trispinosus sp. nov.', 11: 'Gladius perfectus sp. nov.', 12: 'Gladius perfectus sp. nov.', 13: 'Gladius perfectus sp. nov.'},
  },
+ # 1990 Harwood & Gersonde (113 ch.26 · 백악기 휴면포자) — **규조만 싣는다.** Plate 9 의
+ # 5·7~15 와 Plate 10 전부는 황금조 낭포(*Archaeomonas* spp.)와 내골격 와편모조
+ # (*Carduifolia toxon*)라 뺐다 — 자르지도 않는다
+ "1990_harwood_gersonde_odp113_cretaceous_resting_spores": {
+  1: {1: 'Cypellachaetes intricatus n. sp.', 2: 'Cypellachaetes intricatus n. sp.', 3: 'Cypellachaetes intricatus n. sp.', 4: 'Cypellachaetes intricatus n. sp.', 5: 'Calyptosporium perexiguum n. sp.', 6: 'Pseudopyxilla spp.', 7: 'Pseudopyxilla spp.', 8: 'Pseudopyxilla systena n. sp.', 9: 'Pseudopyxilla systena n. sp.', 10: 'Pseudopyxilla furcata n. sp.', 11: 'Pseudopyxilla furcata n. sp.', 12: 'Pseudopyxilla furcata n. sp.', 13: 'Pseudopyxilla furcata n. sp.', 14: 'Pseudopyxilla furcata n. sp.', 15: 'Pseudopyxilla furcata n. sp.'},
+  2: {1: 'Dasyangea dactylethra n. sp.', 2: 'Dasyangea dactylethra n. sp.', 3: 'Dasyangea dactylethra n. sp.', 4: 'Dasyangea dactylethra n. sp.', 5: 'Dasyangea dactylethra n. sp.', 6: 'Dasyangea dactylethra n. sp.', 7: 'Dasyangea dactylethra n. sp.', 8: 'Calyptosporium maximum n. sp.', 9: 'Meristosolen cylindratus n. sp.', 10: 'Meristosolen cylindratus n. sp.', 11: 'Calyptosporium galeolum n. sp.', 12: 'Calyptosporium galeolum n. sp.', 13: 'Calyptosporium galeolum n. sp.', 14: 'Calyptosporium galeolum n. sp.', 15: 'Calyptosporium galeolum n. sp.', 16: 'Calyptosporium galeolum n. sp.'},
+  3: {1: 'Crossophialus paterus n. sp.', 2: 'Crossophialus paterus n. sp.', 3: 'Crossophialus paterus n. sp.', 4: 'Crossophialus gyroscolus n. sp.', 5: 'Crossophialus gyroscolus n. sp.', 6: 'Crossophialus gyroscolus n. sp.', 7: 'Crossophialus glabrus n. sp.', 8: 'Calyptosporium effalum n. sp.', 9: 'Crossophialus glabrus n. sp.'},
+  4: {1: 'Hyalotrochus radiatus n. sp.', 2: 'Hyalotrochus radiatus n. sp.', 3: 'Hyalotrochus radiatus n. sp.', 4: 'Hyalotrochus radiatus n. sp.', 5: 'Hyalotrochus incompositus n. sp.', 6: 'Hyalotrochus incompositus n. sp.', 7: 'Hyalotrochus incompositus n. sp.', 8: 'Hyalotrochus incompositus n. sp.', 9: 'Hyalotrochus incompositus n. sp.', 10: 'Hyalotrochus incompositus n. sp.', 11: 'Calyptosporium lentiginosum n. sp.', 12: 'Calyptosporium lentiginosum n. sp.', 13: 'Calyptosporium lentiginosum n. sp.'},
+  5: {1: 'Calyptosporium exasperatum n. sp.', 2: 'Calyptosporium exasperatum n. sp.', 3: 'Calyptosporium exasperatum n. sp.', 4: 'Calyptosporium exasperatum n. sp.', 5: 'Calyptosporium exasperatum n. sp.', 6: 'Calyptosporium exasperatum n. sp.', 7: 'Calyptosporium exasperatum n. sp.', 8: 'Calyptosporium exasperatum n. sp.', 9: 'Calyptosporium exasperatum n. sp.', 10: 'Calyptosporium exasperatum n. sp.', 11: 'Calyptosporium exasperatum n. sp.'},
+  6: {1: 'Calyptosporium carinatum n. sp.', 2: 'Calyptosporium carinatum n. sp.', 3: 'Calyptosporium carinatum n. sp.', 4: 'Calyptosporium carinatum n. sp.', 5: 'Calyptosporium carinatum n. sp.', 6: 'Calyptosporium carinatum n. sp.', 7: 'Calyptosporium carinatum n. sp.', 8: 'Calyptosporium cyclacaenum n. sp.', 9: 'Calyptosporium cyclacaenum n. sp.', 10: 'Calyptosporium cyclacaenum n. sp.', 11: 'Calyptosporium cyclacaenum n. sp.', 12: 'Calyptosporium cyclacaenum n. sp.'},
+  7: {1: 'Calyptosporium effalum n. sp.', 2: 'Calyptosporium effalum n. sp.', 3: 'Calyptosporium effalum n. sp.', 4: 'Calyptosporium effalum n. sp.', 5: 'Calyptosporium effalum n. sp.', 6: 'Calyptosporium effalum n. sp.', 7: 'Calyptosporium effalum n. sp.', 8: 'Calyptosporium effalum n. sp.'},
+  8: {1: 'Calyptosporium maximum n. sp.', 2: 'Calyptosporium maximum n. sp.', 3: 'Calyptosporium maximum n. sp.', 4: 'Calyptosporium maximum n. sp.', 5: 'Calyptosporium maximum n. sp.', 6: 'Calyptosporium maximum n. sp.', 7: 'Calyptosporium maximum n. sp.', 8: 'Calyptosporium maximum n. sp.'},
+  9: {1: 'Calyptosporium pustulatum n. sp.', 2: 'Calyptosporium pustulatum n. sp.', 3: 'Calyptosporium pustulatum n. sp.', 4: 'Calyptosporium spp.', 6: 'Calyptosporium pustulatum n. sp.'},
+  11: {1: 'Calyptosporium lentiginosum n. sp.', 2: 'Calyptosporium lentiginosum n. sp.', 3: 'Calyptosporium lentiginosum n. sp.', 4: 'Hyalotrochus sp.', 5: 'Hyalotrochus sp.', 6: 'Hyalotrochus sp.', 7: 'Hyalotrochus radiatus n. sp.', 8: 'Hyalotrochus radiatus n. sp.'},
+ },
  # 1991 Baldauf & Barron (P38 셋째 편) — 원문 그대로, 저자명은 앞선 편들처럼 뺀다.
  # 텍스트 레이어가 OCR 이라(`fiyxellae`·`Barren`·Plate 1 의 `7.` 이 `1.` 로) 캡션을
  # 렌더해 읽었다. Plate 3·4 는 SEM(겉모습·부분 확대)이다
@@ -2534,6 +2553,16 @@ ASSIGN = {
  ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 36): [1, 2, 3, 4, 10, 12, 5, 9, 7, 11, 6, 8],
  ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 37): [1, 2, 5, 6, 3, 4, 7, 8, None, None, 9, None, None],
  ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 38): [None, 1, 2, 3, 4, None, None, 7, 9, 10, 8, None, None, None, 13, None, None],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 13): [1, 2, 3, 4, None, 5, 6, 7, 12, 13, 14, 8, 9, 11, 10, 15],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 14): [1, 2, None, None, None, None, None, 8, 4, 5, 6, 7, 11, 12, 9, 10, 16, 15, 13, 14],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 15): [1, 2, 3, 4, 5, 7, 8, 6, 9],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 16): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 11, 12],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 17): [1, 3, 4, 5, 6, 2, 7, 8, 10, 11, 9],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 18): [3, 1, 2, 6, 7, 4, 5, 12, 8, 9, 10, 11],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 19): [1, 2, 3, 4, 6, 5, 8, 7],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 20): [1, 2, 3, 4, 5, 8, 6, 7],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 21): [1, 2, 3, 4, None, 6, None, None, None, None, None, None, None, None, None, None, None],
+ ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 23): [None, 3, 6, 5, 4, None],
  ("1990_gersonde_odp113_taxonomy", 7): [1, 2, 4, 5, 3, 6, 7],
  ("1990_gersonde_odp113_taxonomy", 8): [1, 2, 3, 4, 5],
  ("1990_gersonde_odp113_taxonomy", 9): [1, 2, 3, 4, 5, 6, 7, 8, 9],
@@ -2708,6 +2737,8 @@ MANUAL_BOXES.update({
     ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 33): {2: (522, 139, 946, 554), 8: (528, 1100, 1122, 1493)},
     ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 34): {4: (1160, 150, 1470, 405), 5: (1160, 358, 1465, 600)},
     ("1990_gersonde_harwood_odp113_cretaceous_vegetative", 38): {5: (1019, 146, 1367, 469), 6: (1151, 302, 1500, 656), 11: (519, 568, 1156, 995), 12: (516, 1005, 1011, 1511)},
+    ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 14): {3: (1058, 117, 1510, 574)},
+    ("1990_harwood_gersonde_odp113_cretaceous_resting_spores", 23): {1: (47, 214, 565, 769), 2: (486, 214, 947, 774), 7: (748, 1161, 1104, 1559), 8: (1098, 1159, 1442, 1564)},
 })
 
 # 1991 Baldauf & Barron — 밝은 띠에서 위아래로 갈렸거나 가운데 홈만 잡힌 그림
@@ -2877,6 +2908,9 @@ PARAMS = {
     **{("1990_gersonde_harwood_odp113_cretaceous_vegetative", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((20, 0.213), (21, 0.213), (22, 0.243), (23, 0.250), (24, 0.218), (25, 0.220), (26, 0.216), (27, 0.219), (28, 0.228), (29, 0.226), (30, 0.230), (31, 0.205), (32, 0.220), (33, 0.213), (34, 0.228), (35, 0.199), (36, 0.239), (37, 0.221), (38, 0.239))},
+    **{("1990_harwood_gersonde_odp113_cretaceous_resting_spores", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((13, 0.229), (14, 0.226), (15, 0.209), (16, 0.252), (17, 0.224), (18, 0.224), (19, 0.212), (20, 0.244), (21, 0.224), (22, 0.243), (23, 0.227))},
     # 1991 Fenner — 같은 방식
     **{("1991_fenner_odp114_pliocene_quaternary", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
