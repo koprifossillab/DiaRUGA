@@ -7233,3 +7233,89 @@ MANUAL_BOXES.update({
     (_JK74, 16): {5: (555, 455, 912, 780)},
     (_JK74, 20): {10: (105, 1315, 483, 1660)},
 })
+
+
+# ─── 1973 Hajós (P38 · DSDP 13 ch.34.5 · 지중해 플라이스토세·플라이오세 규조) ───
+# 스캔 권. 캡션은 홀수 쪽, 도판은 다음 짝수 쪽이다(Plate n = 쪽 951+2n · pdf p.8+2n).
+# 쪽 머리말(`PLATE n` 까지)과 쪽 번호는 여백으로 걷는다
+_H73 = "1973_hajos_dsdp13_mediterranean"
+SOURCE[_H73] = {n: (951 + 2 * n, 8 + 2 * n) for n in range(1, 10)}
+for _p, _top in {10: 0.070, 12: 0.067, 14: 0.073, 16: 0.067, 18: 0.065, 20: 0.079,
+                 22: 0.080, 24: 0.082, 26: 0.065}.items():
+    PARAMS[(_H73, _p)] = dict(margin=f"0,{_top + 0.006:.3f},0,0.070")
+# 저자명은 뗐다(변종 사이에 끼인 것까지). **규조가 아닌 그림은 안 실었다** — Plate 1 의
+# 1~13(Archaeomonas · 규질편모조 Mesocena·Dictyocha · Hermesinum), Plate 9 의 7·8(Porifera)
+# · 13(Cymatiosphaera) · 14~17(Phytolitharia). 원문의 오식은 고쳐 적었다 —
+# `Rhososolenia` → `Rhizosolenia` · `fragilaria` → `Fragilaria` · `paralellus` →
+# `parallelus` · `oestrupi` → `oestrupii`. `brauni` · `gorjanovichi` · `kutzingii` 는
+# 그 시대 철자라 그대로 뒀다
+CAPTIONS[_H73] = {
+    1: {**{k: "Melosira granulata" for k in (14, 15, 17, 18)},
+        16: "Melosira granulata var. angustissima", 19: "Melosira westii",
+        20: "Paralia sulcata", 21: "Paralia sulcata", 22: "Cyclotella comta",
+        23: "Cyclotella sp.", 24: "Cyclotella sp."},
+    2: {1: "Paralia sulcata var. biseriata", 2: "Podosira sp.", 3: "Podosira sp.",
+        4: "Hyalodiscus scoticus", 5: "Hyalodiscus sp.", 6: "Stephanopyxis turris",
+        7: "Thalassiosira oestrupii", 8: "Thalassiosira oestrupii",
+        9: "Thalassiosira decipiens", 10: "Thalassiosira decipiens",
+        **{k: "Stephanodiscus astrea" for k in (11, 12, 19)},
+        13: "Stephanodiscus astrea var. minutula", 14: "Stephanodiscus astrea var. minutula",
+        15: "Coscinodiscus excentricus var. micropora",
+        16: "Coscinodiscus excentricus var. micropora",
+        17: "Coscinodiscus curvatulus var. macropunctata",
+        18: "Coscinodiscus curvatulus var. macropunctata"},
+    3: {**{k: "Coscinodiscus oculus-iridis" for k in (1, 2, 5)},
+        **{k: "Coscinodiscus excentricus" for k in (3, 4, 10)},
+        6: "Coscinodiscus nitidus", 7: "Coscinodiscus marginatus",
+        8: "Coscinodiscus hustedtii", 9: "Coscinodiscus hustedtii"},
+    4: {**{k: "Coscinodiscus excentricus" for k in (1, 2, 4)},
+        3: "Coscinodiscus kutzingii", 5: "Coscinodiscus kutzingii",
+        6: "Coscinodiscus divisus", 7: "Coscinodiscus divisus",
+        8: "Coscinodiscus curvatulus var. arcuata", 9: "Coscinodiscus curvatulus var. arcuata",
+        10: "Stictodiscus parallelus var. balearica", 11: "Actinoptychus reinholdii"},
+    5: {1: "Asteromphalus robustus", 2: "Actinoptychus senarius", 3: "Actinoptychus senarius",
+        **{k: "Actinocyclus octonarius var. crassa" for k in (4, 5, 10)},
+        6: "Actinocyclus octonarius var. minuta",
+        7: "Actinocyclus octonarius var. tenella", 9: "Actinocyclus octonarius var. tenella",
+        8: "Actinocyclus octonarius"},
+    6: {1: "Rhizosolenia sp. IV", 2: "Bacteriastrum comosum",
+        3: "Chaetoceros sp. VI", 4: "Chaetoceros sp. VI", 5: "Chaetoceros gastridium",
+        6: "Triceratium balearicum var. biquadrata",
+        7: "Grammatophora undulata", 8: "Grammatophora undulata",
+        9: "Grammatophora oceanica var. macilenta", 11: "Grammatophora oceanica var. macilenta",
+        10: "Grammatophora angulosa var. islandica", 12: "Grammatophora sp. I",
+        13: "Sceptroneis caducea",
+        **{k: "Fragilaria inflata var. istvanffyi" for k in (14, 15, 16)},
+        17: "Asterionella sp.", 18: "Plagiogramma staurophorum"},
+    7: {1: "Dimerogramma marinum", 2: "Thalassionema nitzschioides",
+        3: "Fragilaria hirosakiensis", 4: "Campylosira sp.", 5: "Cocconeis scutellum",
+        6: "Cocconeis sp. I", 7: "Rhaphoneis surirella", 8: "Cocconeis britannica",
+        9: "Cocconeis ornata var. signata", 10: "Cocconeis costata",
+        11: "Cocconeis pediculus", 12: "Cocconeis scutellum",
+        13: "Achnanthes fimbriata", 14: "Achnanthes brevipes",
+        **{k: "Mastogloia sp. II" for k in (15, 16, 17, 18)}},
+    8: {**{k: "Mastogloia brauni" for k in (1, 2, 5)},
+        3: "Mastogloia sp. II", 4: "Mastogloia sp. II",
+        6: "Diploneis gorjanovichi", 7: "Diploneis ovalis", 8: "Diploneis bombus",
+        9: "Diploneis notabilis", 10: "Navicula comoides", 11: "Navicula pseudotuscula",
+        12: "Navicula impercepta", 13: "Denticula hustedtii", 14: "Denticula hustedtii",
+        15: "Amphora minuta var. interrupta", 16: "Pinnularia eburnea",
+        17: "Amphora holsatica", 18: "Navicula humerosa"},
+    9: {1: "Epithemia zebra var. saxonica", 2: "Amphora sp.",
+        3: "Rhopalodia gibba var. ventricosa", 4: "Epithemia sorex",
+        5: "Epithemia turgida", 6: "Rhopalodia gibba", 9: "Pseudoeunotia doliolus",
+        10: "Fragilariopsis pliocena", 11: "Nitzschia granulata",
+        12: "Campylodiscus clypeus var. bicostata"},
+}
+ASSIGN.update({
+    (_H73, 10): [None] * 13 + [14, 15, 16, 17, 19, 18, 20, 21, 23, 24, 22],
+    (_H73, 12): [1, 2, 3, 4, 7, 8, 5, 6, 9, 10, 14, 11, 12, 13, 19, 15, 16, 17, 18],
+    (_H73, 14): [1, 2, 3, 5, 6, 4, 7, 8, 10, 9],
+    (_H73, 16): [1, 2, 4, 3, 5, 6, 8, 7, 9, 10, 11],
+    (_H73, 18): [1, 2, 3, 4, 5, 7, 6, 10, 8, 9],
+    (_H73, 20): [1, 2, 3, 4, 5, 6, 8, 9, 7, 10, 11, 12, 13, 15, 14, 16, 17, 18],
+    (_H73, 22): [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 10, 14, 15, 16, 17, 18, 13],
+    (_H73, 24): [1, 2, 3, 4, 5, 8, 9, 6, 7, 11, 12, 18, 10, 17, 15, 16, 13, 14],
+    (_H73, 26): [1, 2, 3, 4, 5, 6, None, 9, 10, None, 11, None, None, None, None, 12,
+                 None, None],
+})

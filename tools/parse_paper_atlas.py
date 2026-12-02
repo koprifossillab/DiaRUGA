@@ -518,6 +518,15 @@ PAPER_META = {
         short="1974 Jousé 티모르 해구",
         crop_prefix="1974jou",
     ),
+    # 지중해 DSDP Leg 13 의 제4기·플라이오세 규조(P38 · C 묶음). 스캔 권 — 캡션은
+    # 홀수 쪽, 도판은 다음 짝수 쪽. 규질편모조·에브리디아·해면 골편·식물규소체는 뺐다
+    "1973_hajos_dsdp13_mediterranean": dict(
+        atlas_key="1973-hajos-mediterranean",
+        title="Hajós, M. (1973) 지중해 DSDP Leg 13 규조 "
+              "(Init. Rep. DSDP 13 pt.2, ch.34.5 · doi:10.2973/dsdp.proc.13.134-5.1973)",
+        short="1973 Hajós 지중해",
+        crop_prefix="1973haj",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
