@@ -546,6 +546,13 @@ PAPER_META = {
         short="1978 Jousé·Mukhina 흑해",
         crop_prefix="1978jou",
     ),
+    # 열대 인도양 DSDP Leg 24 Site 238(중앙 인도양 해령 동쪽)의 신생대 규조(P38 C 묶음). Thalassiosira burckliana·T. convexa var. aspinosa·T. miocenica·Nitzschia indica·Roperia praetesselata 의 원기재 도판이다. Plate 13(처트 단면)은 뺐다
+    "1974_schrader_dsdp24_tropical_indian": dict(
+        atlas_key="1974-schrader-indian",
+        title="Schrader, H.-J. (1974) 열대 인도양 DSDP Leg 24 신생대 부유 규조 층서 (Init. Rep. DSDP 24, ch.22 · doi:10.2973/dsdp.proc.24.122.1974)",
+        short="1974 Schrader 열대 인도양",
+        crop_prefix="1974sch",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

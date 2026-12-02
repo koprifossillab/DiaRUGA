@@ -1,0 +1,6081 @@
+{
+ "atlas": {
+  "key": "1974-schrader-indian",
+  "title": "Schrader, H.-J. (1974) 열대 인도양 DSDP Leg 24 신생대 부유 규조 층서 (Init. Rep. DSDP 24, ch.22 · doi:10.2973/dsdp.proc.24.122.1974)",
+  "short": "1974 Schrader 열대 인도양",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "0732cb2fbbee6132109792c779d286051c35a0cc101a4a97d9655138ca4e1131",
+  "note": "도판 21장 · 그림 399개 · 종 항목 112개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Thalassiosira nativa sensu Burckle",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nativa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig17.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig14.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig15.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig16.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig19.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig20.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassiosira burckliana n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira burckliana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig21.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig22.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig23.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig24.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig25.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 38,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl1_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Thalassiosira convexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": null
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Thalassiosira praeconvexa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira praeconvexa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Thalassiosira convexa var. aspinosa n. var.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira convexa",
+   "rank": "infraspecies",
+   "infra": "var. aspinosa n. var.",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13a",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig13a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig18.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig19.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig20.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl2_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Thalassiosira plicata n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira plicata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Actinocyclus cf. curvatulus",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Thalassiosira antarctica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig11.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 42,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl3_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Thalassiosira symbolophora n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira symbolophora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Thalassiosira sp. I",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Coscinodiscus cf. lineatus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig12.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig13.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Thalassiosira sp. II",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig15.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Thalassiosira sp. III",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig18.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 44,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl4_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Nitzschia marina",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia marina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia reinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig12.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig18.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig19.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Nitzschia miocenica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig10.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig11.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig06.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Nitzschia cf. marina",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig14.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Nitzschia indica n. sp.",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia indica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig16.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl5_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Pseudoeunotia doliolus",
+   "genus": "Pseudoeunotia",
+   "binomial": "Pseudoeunotia doliolus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Nitzschia fossilis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig11.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig13.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig14.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig15.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig16.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig17.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig18.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig21.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Nitzschia cf. fossilis",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig19.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Nitzschia sp. 1",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig23.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Nitzschia cylindrica-fossilis (?) transitional form",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cylindrica-fossilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig25.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "35",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig35.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Nitzschia cylindrica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cylindrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig26.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig27.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig28.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig29.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig30.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig31.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig32.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "33",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig33.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "34",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig34.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "36",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig36.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "37",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig37.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "38",
+     "book_page": 48,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl6_fig38.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Nitzschia marina-miocenica group (transitional forms)",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Nitzschia sp. 2",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Nitzschia jouseae",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia jouseae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig14.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig15.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig16.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig17.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig18.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig19.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig20.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig21.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig22.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Nitzschia praereinholdii",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia praereinholdii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig24.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig25.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Nitzschia praereinholdii-fossilis group",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig27.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Nitzschia praereinholdii-jouseae group",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig29.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 50,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl7_fig30.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Asteromphalus heptactis",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus heptactis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Asterolampra marylandica",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra marylandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Asteromphalus flabellatus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus flabellatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Asteromphalus elegans",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Asterolampra grevillei",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra grevillei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Asteromphalus robustus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Asteromphalus hookerii (?)",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus hookerii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Rhizosolenia praebergonii",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia praebergonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Rhizosolenia bergonii",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia bergonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata f. hiemalis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "infraspecies",
+   "infra": "f. hiemalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Rhizosolenia firma",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia firma",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Asterolampra acutiloba",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra acutiloba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Asterolampra affinis",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra affinis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Asteromphalus arachne",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus arachne",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Asteromphalus sp. 1",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 54,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Thalassiosira sp. 7 (Thalassiosira lineata)",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig01.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Coscinodiscus lineatus var. ellipticus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lineatus",
+   "rank": "infraspecies",
+   "infra": "var. ellipticus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig06.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig07.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Thalassiosira sp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Thalassiosira sp. 6",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 56,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl10_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Actinocyclus curvatulus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus curvatulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Coscinodiscus excentricus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus excentricus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig11.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Coscinodiscus lineatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus lineatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Thalassiosira excentrica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira excentrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Coscinodiscus tabularis var. egregius",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus tabularis",
+   "rank": "infraspecies",
+   "infra": "var. egregius",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig03.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig04.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig05.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig06.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig07.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig04.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig09.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "10a",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig10a.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Asteromphalus peterssonii n. comb.",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus peterssonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig11.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig12.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Asteromphalus spp. (various species)",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig16.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig17.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig18.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig20.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig21.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Asterolampra sp.",
+   "genus": "Asterolampra",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig22.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Asteromphalus sp.",
+   "genus": "Asteromphalus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl12_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Roperia praetesselata n. sp.",
+   "genus": "Roperia",
+   "binomial": "Roperia praetesselata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig13.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Thalassiosira cf. excentrica",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig06.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl14_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Nitzschia interrupta",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia interrupta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig03.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig05.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig06.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig10.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Nitzschia cf. interrupta",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig08.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Nitzschia sp. 4",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig12.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Nitzschia porteri",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia porteri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig14.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig08.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig09.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Nitzschia sp. 13",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Nitzschia sp. 8",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig16.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig17.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig18.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig19.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus plicatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig21.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig22.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig25.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig26.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig09.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig10.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig11.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig12.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig13.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig14.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig15.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig05.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig06.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 1",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig23.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 2",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig27.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 3",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig29.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig30.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig31.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl15_fig32.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 4",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig03.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig03.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 5",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Coscinodiscus plicatus group 6",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl16_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. elongatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. elongatus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus f. lanceolata",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "f. lanceolata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig04.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus forma",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig06.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Actinocyclus moronensis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus moronensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig09.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig10.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig11.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus var. javanicus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "infraspecies",
+   "infra": "var. javanicus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Actinocyclus ellipticus spec. 1",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ellipticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig14.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl17_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Coscinodiscus africanus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus africanus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig06.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Coscinodiscus cf. gigas var. diorama",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": "var. diorama",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig10.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Cussia sp. 1",
+   "genus": "Cussia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl18_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Anaulus sp. 1",
+   "genus": "Anaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Biddulphia moholensis",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia moholensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig02.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Thalassionema lineata",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema lineata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig04.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Thalassiothrix longissima",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix longissima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6a",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig6a.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Thalassiothrix monospina n. sp.",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix monospina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig08.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig09.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Triceratium cinnamomeum var. minor",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cinnamomeum",
+   "rank": "infraspecies",
+   "infra": "var. minor",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig11.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig12.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig13.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig05.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Cussia lancettula",
+   "genus": "Cussia",
+   "binomial": "Cussia lancettula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig14.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig15.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Gen. et sp. indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Actinocyclus ehrenbergii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ehrenbergii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig18.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig19.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig16.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Hemidiscus cuneiformis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus cuneiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig20.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig21.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig22.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig23.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig24.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl19_fig25.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Actinocyclus ehrenbergii var. tenella",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ehrenbergii",
+   "rank": "infraspecies",
+   "infra": "var. tenella",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Actinocyclus sp. 1",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig04.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Triceratium cinnamomeum",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cinnamomeum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig08.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Triceratium cinnamomeum f. quadrangulata",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cinnamomeum",
+   "rank": "infraspecies",
+   "infra": "f. quadrangulata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Triceratium cinnamomeum forma",
+   "genus": "Triceratium",
+   "binomial": "Triceratium cinnamomeum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Rouxia moholensis",
+   "genus": "Rouxia",
+   "binomial": "Rouxia moholensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig12.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig13.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig14.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Rouxia californica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl20_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Coscinodiscus yabei",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus yabei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Roperia tesselata",
+   "genus": "Roperia",
+   "binomial": "Roperia tesselata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig09.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig10.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig11.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig12.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 78,
+     "pdf_page": 79,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl21_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Thalassiosira miocenica n. sp.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig01.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig02.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig03.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig04.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig05.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig11.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig12.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Pleurosigma sp.",
+   "genus": "Pleurosigma",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Coscinodiscus nodulifer",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus nodulifer",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig15.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Trinacria regina",
+   "genus": "Trinacria",
+   "binomial": "Trinacria regina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Stephanopyxis turris",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1974-schrader-indian/crops/pl22_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  }
+ ]
+}
