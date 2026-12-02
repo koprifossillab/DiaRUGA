@@ -143,6 +143,10 @@ SOURCE = {
     "1990_gersonde_odp113_taxonomy": {
         n: (n + 6, n + 6) for n in range(1, 7)
     },
+    # P38 다섯째 편. 114 ch.5 — 캡션이 도판 아래 같은 쪽에 있다. Plate 1 이 pdf p.23
+    "1991_fenner_odp114_pliocene_quaternary": {
+        n: (n + 22, n + 22) for n in range(1, 4)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1598,6 +1602,16 @@ CAPTIONS = {
    **{k: "Chaetoceros sp. A" for k in (9, 10, 11)},
    **{k: "Corethron criophilum" for k in (12, 13, 14, 15)}},
  },
+ # 1991 Fenner (P38 다섯째 편) — 원문 그대로. Plate 1 의 `kolbei` 두 꼴(볼록·납작)은
+ # 원문이 유형으로 적은 것이라 이름에 넣지 않는다. Plate 2·3 은 SEM
+ "1991_fenner_odp114_pliocene_quaternary": {
+  1: {1: "Thalassiosira kolbei", 2: "Hemidiscus karstenii", 3: "Thalassiosira elliptipora",
+   4: "Thalassiosira kolbei"},
+  2: {1: "Actinocyclus ingens f. planus", 2: "Actinocyclus ingens f. planus",
+   3: "Thalassiosira kolbei", 4: "Thalassiosira kolbei"},
+  3: {1: "Simonseniella barboi", 2: "Thalassiosira elliptipora", 3: "Simonseniella barboi",
+   4: "Nitzschia weaveri", 5: "Thalassiosira vulnifica"},
+ },
  # 1990 Gersonde (P38 넷째 편) — 원문 그대로, 저자명은 뺀다. 새 이름 꼬리
  # (`sp. nov.`·`var. nov.`·`stat. nov.`·`comb. nov.`)는 원문 그대로 남긴다.
  # Plate 3·4·5 는 SEM 이 섞였다(5 의 4·7 만 LM). Plate 1 의 2 는 원문이 꼬리 없이
@@ -2336,6 +2350,11 @@ ASSIGN = {
  ("1990_gersonde_odp113_taxonomy", 10): [1, 2, 3, 4, 5, None, None, None, None, None],
  ("1990_gersonde_odp113_taxonomy", 11): [1, 2, 3, None, 6, 4, 5, 8, 9, 7, None],
  ("1990_gersonde_odp113_taxonomy", 12): [2, 1, 3, 4, 5],
+ # 1991 Fenner (P38) — 바탕이 검은 사진판이라 도판 전체가 상자 하나로 잡힌다.
+ # 그 상자를 버리고 그림마다 손으로 그렸다(MANUAL_BOXES)
+ ("1991_fenner_odp114_pliocene_quaternary", 23): [None],
+ ("1991_fenner_odp114_pliocene_quaternary", 24): [None],
+ ("1991_fenner_odp114_pliocene_quaternary", 25): [None],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -2411,6 +2430,17 @@ MANUAL_BOXES.update({
 # 1990 Gersonde — SEM 부분 확대의 오른쪽 밝은 테두리에서 상자가 끊겼다
 MANUAL_BOXES.update({
     ("1990_gersonde_odp113_taxonomy", 10): {6: (798, 1080, 1482, 1498)},
+})
+
+# 1991 Fenner — 검은 바탕 사진판. 번호·축척 막대가 들도록 아래를 넉넉히 잡았다
+MANUAL_BOXES.update({
+    ("1991_fenner_odp114_pliocene_quaternary", 23): {1: (40, 160, 845, 960), 2: (900, 195, 1400, 510),
+                3: (40, 960, 705, 1610), 4: (730, 660, 1455, 1610)},
+    ("1991_fenner_odp114_pliocene_quaternary", 24): {1: (130, 160, 760, 830), 2: (830, 180, 1465, 850),
+                3: (130, 830, 650, 1590), 4: (830, 915, 1465, 1590)},
+    ("1991_fenner_odp114_pliocene_quaternary", 25): {1: (70, 20, 715, 560), 2: (775, 20, 1430, 570),
+                3: (70, 600, 525, 1410), 4: (630, 565, 820, 1410),
+                5: (830, 680, 1430, 1350)},
 })
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.
@@ -2514,6 +2544,10 @@ PARAMS = {
     **{("1990_gersonde_odp113_taxonomy", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((7, 0.220), (8, 0.222), (9, 0.228), (10, 0.236), (11, 0.240), (12, 0.210))},
+    # 1991 Fenner — 같은 방식
+    **{("1991_fenner_odp114_pliocene_quaternary", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((23, 0.202), (24, 0.211), (25, 0.285))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

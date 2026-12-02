@@ -213,6 +213,15 @@ PAPER_META = {
         short="1990 Gersonde 분류",
         crop_prefix="1990gtx",
     ),
+    # 남극해 대서양 쪽 ODP Leg 114 플라이오세 후기~제4기 규조 정량 층서
+    # (P38 다섯째 편). 도판 셋 — 검은 바탕 사진판이라 크롭은 전부 손 상자다
+    "1991_fenner_odp114_pliocene_quaternary": dict(
+        atlas_key="1991-fenner-atlantic",
+        title="Fenner, J.M. (1991) 남극해 대서양 쪽 플라이오세 후기~제4기 규조 정량 층서 "
+              "(Proc. ODP Sci. Results 114, ch.5 · doi:10.2973/odp.proc.sr.114.133.1991)",
+        short="1991 Fenner 남대서양",
+        crop_prefix="1991fen",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "
