@@ -5865,3 +5865,67 @@ MANUAL_BOXES.update({
                   8: (104, 860, 482, 1125), 12: (104, 1125, 482, 1545)},
     (_BA87, 33): {17: (594, 1085, 652, 1533), 19: (839, 1033, 952, 1491)},
 })
+
+# 1986 Ciesielski (DSDP 90 ch.15, 채텀 라이즈 Site 594) — 스캔 낱장, 캡션이 도판 아래 같은 쪽
+# (p.18~23 = Plate 1~6). 저자명·배율·시료는 뺐다. 꼴 표시 `(flat form)`(Plate 1 의 10)은
+# 1980 Barron 처럼 이름에 안 넣었다. OCR 이 깨진 `Acünocyclus`·`van schraderi` 는 렌더해
+# 읽은 대로(`Actinocyclus`·`var. schraderi`) 적었다
+_CI86 = "1986_ciesielski_dsdp90_chatham_rise"
+SOURCE[_CI86] = {n: (17 + n, 17 + n) for n in range(1, 7)}
+CAPTIONS[_CI86] = {
+    1: {**{k: "Cosmiodiscus insignis" for k in range(1, 6)},
+        6: "Coscinodiscus elliptopora", 7: "Stephanopyxis turris",
+        8: "Actinocyclus ingens var. nodus", 9: "Actinocyclus ingens var. nodus",
+        10: "Actinocyclus ingens"},
+    2: {**{k: "Denticulopsis hustedtii" for k in range(1, 5)},
+        **{k: "Denticulopsis dimorpha" for k in range(5, 9)},
+        **{k: "Denticulopsis hyalina" for k in range(9, 15)},
+        **{k: "Denticulopsis punctata f. hustedtii" for k in range(15, 20)},
+        **{k: "Denticulopsis nicobarica" for k in range(20, 23)},
+        **{k: "Denticulopsis punctata" for k in range(23, 26)},
+        26: "Rocella gelida var. schraderi"},
+    3: {**{k: "Nitzschia reinholdii" for k in range(1, 5)},
+        5: "Nitzschia januaria",
+        6: "Nitzschia interfrigidaria", 7: "Nitzschia interfrigidaria",
+        **{k: "Nitzschia weaveri" for k in range(8, 13)},
+        13: "Nitzschia angulata", 14: "Nitzschia aff. donahuensis",
+        15: "Nitzschia praereinholdii", 16: "Nitzschia miocenica",
+        17: "Thalassionema nitzschioides", 18: "Nitzschia denticuloides",
+        **{k: "Rhaphoneis sp. 1" for k in (19, 20, 21)},
+        22: "Rhizosolenia barboi"},
+    4: {**{k: "Coscinodiscus kolbei" for k in range(1, 5)},
+        5: "Cosmiodiscus insignis f. triangula", 6: "Cosmiodiscus insignis f. triangula",
+        **{k: "Coscinodiscus yabei" for k in range(7, 11)}},
+    5: {**{k: "Coscinodiscus lewisianus" for k in (1, 2, 3, 4, 11)},
+        5: "Coscinodiscus lewisianus var. robustus",
+        6: "Actinocyclus ellipticus var. spiralis", 7: "Actinocyclus ellipticus var. spiralis",
+        8: "Actinocyclus ellipticus", 9: "Cymatosira sp.",
+        10: "Cestodiscus peplum", 12: "Coscinodiscus rhombicus"},
+    6: {**{k: "Rhaphoneis amphiceros" for k in (1, 2, 3)},
+        4: "Rhaphoneis sp. 2", 5: "Rhaphoneis sp. 2", 6: "Rhaphoneis parilis",
+        7: "Cosmiodiscus insignis f. triangula", 8: "Cosmiodiscus insignis f. triangula",
+        9: "Lithodesmium reynoldsii", 10: "Lithodesmium reynoldsii",
+        11: "Coscinodiscus praenitidus"},
+}
+PARAMS.update({(_CI86, pg): dict(margin="0.03,0.06,0.03,0.16") for pg in range(18, 24)})
+ASSIGN.update({
+    # 1·8 은 세로로 맞닿아 한 상자 — 손 상자
+    (_CI86, 18): [2, 3, 4, 5, 6, None, 7, 9, 10, None],
+    (_CI86, 19): [1, 2, 3, 4, 5, 6, 7, 8, 17, 18, 19, 15, 16, 9, 11, 12, 13, 10, 14,
+                  21, 22, 24, 25, 26, 23, 20, None, None, None],
+    # 22(휜 Rhizosolenia)의 상자가 21 을 감싼다 — 21 만 손 상자로 따로 뜬다
+    (_CI86, 20): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 22, 20,
+                  18, 19, None, None, None],
+    # 1~4 가 겹쳐 놓여 한 상자 — 손 상자(서로 겹친 원이라 이웃이 비친다)
+    (_CI86, 21): [None, 5, 6, 7, 8, 10, 9, None, None, None, None],
+    # 1·5 는 세로로 맞닿아 한 상자 — 손 상자
+    (_CI86, 22): [None, 2, 3, 4, 7, 6, 8, 10, 12, 11, 9, None, None, None],
+    (_CI86, 23): [1, 2, 3, 4, 5, 9, 10, 7, 6, 11, 8, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_CI86, 18): {1: (101, 645, 553, 1105), 8: (101, 1105, 553, 1585)},
+    (_CI86, 20): {21: (1210, 1000, 1310, 1495)},
+    (_CI86, 21): {1: (81, 186, 650, 755), 2: (500, 200, 870, 740),
+                  3: (81, 755, 485, 1255), 4: (410, 755, 870, 1260)},
+    (_CI86, 22): {1: (102, 152, 416, 800), 5: (102, 800, 416, 1232)},
+})

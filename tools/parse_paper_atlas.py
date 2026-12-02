@@ -569,6 +569,16 @@ PAPER_META = {
         short="1987 Baldauf 북대서양",
         crop_prefix="1987bal",
     ),
+    # 남서태평양 채텀 라이즈 Site 594 중기 마이오세~제4기 규조 생층서(P38 · C 묶음).
+    # 스캔 권 — 캡션이 도판 아래 같은 쪽
+    "1986_ciesielski_dsdp90_chatham_rise": dict(
+        atlas_key="1986-ciesielski-chatham",
+        title="Ciesielski, P.F. (1986) 남서태평양 채텀 라이즈 DSDP Site 594 "
+              "중기 마이오세~제4기 규조 생층서 "
+              "(Init. Rep. DSDP 90, ch.15 · doi:10.2973/dsdp.proc.90.115.1986)",
+        short="1986 Ciesielski 채텀 라이즈",
+        crop_prefix="1986cie",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
