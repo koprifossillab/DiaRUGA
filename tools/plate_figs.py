@@ -7431,3 +7431,31 @@ ASSIGN.update({
     (_KS96, 13): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None, None, None],
     (_KS96, 14): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None],
 })
+
+# 1993 Lange & Berger (ODP 130 ch.30, 서적도 태평양 온통자바 Hole 806B) — 디지털 낱장,
+# 캡션이 도판 아래 같은 쪽(p.13~15 = Plate 1~3). Plate 1·2 는 광학, Plate 3 은 SEM.
+# 저자명·시료·꼴 설명은 뺐다. 변종 이름 `var. oestrupii` 는 원문대로 남겼다
+_LB93 = "1993_lange_berger_odp130_ontong_java"
+SOURCE[_LB93] = {n: (12 + n, 12 + n) for n in range(1, 4)}
+CAPTIONS[_LB93] = {
+    1: {**{k: "Azpeitia nodulifera" for k in (1, 2, 3)},
+        **{k: "Roperia tesselata" for k in (4, 5, 6)},
+        7: "Hemidiscus cuneiformis", 8: "Hemidiscus cuneiformis"},
+    2: {1: "Thalassiosira leptopus", 2: "Azpeitia africana",
+        3: "Thalassiosira oestrupii var. oestrupii", 4: "Rhizosolenia bergonii",
+        5: "Thalassiosira oestrupii var. venrickae", 6: "Azpeitia neocrenulata",
+        7: "Azpeitia sp.", 8: "Nitzschia marina", 9: "Ethmodiscus gazellae"},
+    3: {1: "Azpeitia nodulifera", 2: "Azpeitia neocrenulata",
+        3: "Thalassionema nitzschioides var. parva", 4: "Thalassiothrix sp.",
+        5: "Azpeitia africana", 6: "Azpeitia sp."},
+}
+PARAMS.update({
+    (_LB93, 13): dict(margin="0.03,0.05,0.03,0.2"),
+    (_LB93, 14): dict(margin="0.03,0.05,0.03,0.2"),
+    (_LB93, 15): dict(margin="0.03,0.05,0.03,0.2"),
+})
+ASSIGN.update({
+    (_LB93, 13): [1, 2, 3, 4, 5, 6, 7, 8, None, None, None, None],
+    (_LB93, 14): [1, 2, 3, 4, 5, 7, 8, 9, 6, None, None, None, None, None, None, None, None, None, None],
+    (_LB93, 15): [1, 2, 3, 4, 5, 6, None, None, None, None, None, None, None, None],
+})

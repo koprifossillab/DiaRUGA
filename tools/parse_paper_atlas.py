@@ -781,6 +781,15 @@ PAPER_META = {
         short="1996 Koç 아이슬란드해",
         crop_prefix="1996koc",
     ),
+    # 서적도 태평양 온통자바 ODP Hole 806B 제4기 규조 생산·보존(P38 · C 묶음). 디지털 낱장
+    "1993_lange_berger_odp130_ontong_java": dict(
+        atlas_key="1993-lange-ontongjava",
+        title="Lange, C.B. & Berger, W.H. (1993) 서적도 태평양 ODP Hole 806B "
+              "제4기 규조 생산·보존 "
+              "(Proc. ODP Sci. Results 130, ch.30 · doi:10.2973/odp.proc.sr.130.011.1993)",
+        short="1993 Lange 온통자바",
+        crop_prefix="1993lan",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
