@@ -6909,3 +6909,71 @@ ASSIGN.update({
     # 6·7 은 균류 포자로 본 것이라 뺐다
     (_FM90, 31): [1, 2, 3, 4, 5, None, None, 9, 8, 10],
 })
+
+# P38 C 묶음. DSDP 67 ch.14 (Jousé, Kazarina & Mukhina 1982 · 과테말라 앞바다 중미 해구
+# Site 494~499) — 스캔 권. 캡션이 도판 아래 같은 쪽(Plate 1~5 = pdf p.13~17).
+# Plate 3 의 15(Mesocena elliptica)·16(Dictyocha fibula)은 규질편모조라 뺐다.
+# **Plate 3 의 3 은 캡션에 없다** — 도판에는 번호 3 이 찍힌 원반이 있는데 캡션이
+# `2.` 다음에 `4-5.` 로 건너뛴다. 이름을 지어 붙이지 않고 자르지 않았다.
+# OCR 이 깬 것: `elliptka` → *elliptica* · `smithu` → *smithii* · `Coscinodiscusperforatus` ·
+# `Nitzschiaprolongata` 는 띄었다. 1 의 14·15 는 원문이 `Thalassiosira domifacta
+# (Coscinodiscus domifactus Hendey)` — 괄호 속 기재명은 뗐다
+_J82 = "1982_jouse_dsdp67_middle_america_trench"
+SOURCE[_J82] = {n: (12 + n, 12 + n) for n in range(1, 6)}
+CAPTIONS[_J82] = {
+    1: {**{k: "Coscinodiscus crenulatus" for k in (1, 2, 3)},
+        4: "Coscinodiscus nodulifer", 5: "Coscinodiscus nodulifer",
+        6: "Thalassiosira lineata", 7: "Thalassiosira kozlovii",
+        8: "Roperia tesselata", 9: "Roperia tesselata",
+        **{k: "Thalassiosira oestrupii" for k in (10, 11, 12, 13)},
+        14: "Thalassiosira domifacta", 15: "Thalassiosira domifacta"},
+    2: {1: "Coscinodiscus africanus", 2: "Asteromphalus imbricatus",
+        3: "Rhizosolenia styliformis", 4: "Planktoniella sol",
+        5: "Asteromphalus arachne", 6: "Actinocyclus aff. curvatulus",
+        7: "Coscinodiscus perforatus", 8: "Nitzschia marina",
+        9: "Pseudoeunotia doliolus", 10: "Pseudotriceratium cinnamomeum",
+        11: "Thalassiothrix sp."},
+    3: {1: "Coscinodiscus pseudoincertus", 2: "Thalassiosira plicata",
+        4: "Thalassiosira leptopus var. elliptica",
+        5: "Thalassiosira leptopus var. elliptica",
+        6: "Nitzschia reinholdii",
+        7: "Nitzschia prolongata", 14: "Nitzschia prolongata",
+        8: "Nitzschia fossilis", 9: "Nitzschia fossilis",
+        10: "Thalassiosira sp. 5", 11: "Rhizosolenia matuyamai",
+        12: "Bogorovia mediopunctata", 13: "Nitzschia jouseae",
+        17: "Thalassiosira convexa"},
+    4: {**{k: "Paralia sulcata" for k in (1, 2, 3)},
+        4: "Hyalodiscus scoticus",
+        5: "Stephanodiscus sp.", 6: "Stephanodiscus sp.",
+        7: "Cyclotella striata", 8: "Cyclotella striata",
+        9: "Cocconeis distans", 10: "Diploneis bombus",
+        11: "Cyclotella stylorum", 17: "Cyclotella stylorum",
+        12: "Surirella fastuosa", 13: "Navicula sp.", 14: "Nitzschia sp.",
+        15: "Anorthoneis sp.", 16: "Cymbella ventricosa"},
+    5: {1: "Actinoptychus splendens",
+        2: "Actinoptychus undulatus", 5: "Actinoptychus undulatus",
+        3: "Actinoptychus bipunctatus", 4: "Actinoptychus bipunctatus",
+        6: "Diploneis smithii", 7: "Navicula radiosa",
+        8: "Rhaphoneis amphiceros", 9: "Pinnularia mesolepta",
+        10: "Stauroneis phoenicenteron", 11: "Navicula clavata",
+        12: "Diploneis crabro", 13: "Eunotia septentrionalis",
+        14: "Diploneis lineata"},
+}
+PARAMS.update({(_J82, pg): dict(thr=215, grow=3, min_area=3000, min_side=40,
+                                margin="0.03,0.08,0.03,0.19")
+               for pg in range(13, 18)})
+ASSIGN.update({
+    (_J82, 13): [1, 2, 3, 6, 8, 4, 7, 9, 5, 10, 14, 11, 15, 13, 12],
+    (_J82, 14): [1, 2, 3, 4, 5, 9, 8, 7, 6, 10, 11],
+    # 3 은 캡션에 없어 자르지 않았다 · 15·16 은 규질편모조라 뺐다
+    (_J82, 15): [1, 2, None, 4, 6, 7, 9, 8, 5, 11, 12, 13, 14, 10, None, None, 17],
+    # 4·6 과 9·10·11·15·17 이 맞붙어 각각 한 상자로 잡혔다 — 손 상자로 바꿨다
+    (_J82, 16): [1, 3, None, 5, 2, 7, 12, None, 8, 13, 14, 16],
+    (_J82, 17): [1, 2, 4, 5, 3, 8, 10, 11, 6, 9, 7, 14, 12, 13],
+})
+MANUAL_BOXES.update({
+    (_J82, 16): {4: (915, 0, 1340, 410), 6: (920, 412, 1245, 722),
+                 9: (530, 712, 760, 1068), 11: (765, 712, 1135, 1100),
+                 10: (580, 1070, 845, 1215), 15: (575, 1228, 832, 1442),
+                 17: (880, 1070, 1366, 1561)},
+})

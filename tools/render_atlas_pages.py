@@ -164,6 +164,7 @@ LEFT_PARITY = {
     "1995-hemphill-santabarbara": "odd",  # P38 · 디지털 낱장
     "1991-fourtanier-indian": "odd",  # P38 · 낱장
     "1990-fenner-westindian": "odd",  # P38 · 낱장
+    "1982-jouse-guatemala": "odd",  # P38 · 낱장
 }
 
 SOURCES = [
@@ -335,6 +336,8 @@ SOURCES = [
      PAPERS_NAS, "1991_fourtanier_odp121_equatorial_indian.pdf"),
     ("1990-fenner-westindian", "1990 Fenner·Mikkelsen 서인도양", "main", "본문",
      PAPERS_NAS, "1990_fenner_mikkelsen_odp115_western_indian.pdf"),
+    ("1982-jouse-guatemala", "1982 Jousé 외 중미 해구", "main", "본문",
+     PAPERS_NAS, "1982_jouse_dsdp67_middle_america_trench.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
