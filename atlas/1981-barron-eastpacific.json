@@ -375,7 +375,7 @@
    "genus": "Coscinodiscus",
    "binomial": "Coscinodiscus temperei",
    "rank": "infraspecies",
-   "infra": "var. delicata n. var.",
+   "infra": "var. delicata",
    "authority": null,
    "genus_guess": false,
    "placements": [
@@ -749,7 +749,7 @@
    "genus": "Bogorovia",
    "binomial": "Bogorovia paleacea",
    "rank": "infraspecies",
-   "infra": "var. elongata n. var.",
+   "infra": "var. elongata",
    "authority": null,
    "genus_guess": false,
    "placements": [
@@ -1372,7 +1372,7 @@
    "genus": "Annellus",
    "binomial": "Annellus californicus",
    "rank": "infraspecies",
-   "infra": "var. hannai n. var.",
+   "infra": "var. hannai",
    "authority": null,
    "genus_guess": false,
    "placements": [
