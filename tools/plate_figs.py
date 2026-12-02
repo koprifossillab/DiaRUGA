@@ -7376,3 +7376,31 @@ ASSIGN.update({
     # 1·7(스펙트럼)과 5·6(해면 골편)은 뺀다
     (_KE90, 5): [None, None, None, 2, 3, 4, None, None, 8, None, None],
 })
+
+# 1996 Burckle (ODP 150 ch.2, 뉴저지 대륙 주변부) — 디지털 낱장, 캡션이 도판 아래 같은 쪽
+# (p.18·19 = Plate 1·2). 저자명·시료는 뺐다. Plate 1 의 8 은 한 번호에 왼쪽
+# (*D. novaecaesaraea*) · 오른쪽(*D. penelliptica*) 두 개체라 8a·8b 로 갈랐다.
+# `novaecaesaraea` 는 인쇄가 뭉개진 것을 렌더해 읽었다
+_BK96 = "1996_burckle_odp150_new_jersey"
+SOURCE[_BK96] = {1: (18, 18), 2: (19, 19)}
+CAPTIONS[_BK96] = {
+    1: {**{k: "Delphineis novaecaesaraea" for k in (1, 3, 5, 6, "8a")},
+        **{k: "Delphineis penelliptica" for k in (2, 4, "8b")},
+        7: "Coscinodiscus temperei var. delicata", 9: "Actinocyclus ingens",
+        10: "Actinoptychus undulatus", 11: "Actinocyclus tenellus",
+        12: "Thalassiosira cf. eccentrica"},
+    2: {1: "Coscinodiscus temperei var. delicata",
+        2: "Denticulopsis punctata var. hustedtii", 3: "Denticulopsis punctata var. hustedtii",
+        4: "Denticulopsis lauta", 5: "Denticulopsis hustedtii",
+        6: "Stephanogonia actinoptychus", 7: "Actinocyclus ingens", 8: "Azpeitia endoi",
+        9: "Actinocyclus ellipticus", 10: "Rhizosolenia miocenica", 11: "Melosira westii",
+        12: "Coscinodiscus lewisianus", 13: "Thalassiosira grunowii",
+        14: "Coscinodiscus marginatus"},
+}
+PARAMS.update({(_BK96, pg): dict(margin="0.03,0.04,0.03,0.15") for pg in (18, 19)})
+ASSIGN.update({
+    # 상자 9 는 그림 8 의 두 개체(왼쪽 8a · 오른쪽 8b)라 손 상자로 가른다
+    (_BK96, 18): [2, 3, 5, 6, 1, 4, 7, 9, None, 10, 12, 11],
+    (_BK96, 19): [2, 3, 4, 5, 1, 6, 8, 7, 9, 10, 11, 12, 13, 14],
+})
+MANUAL_BOXES[(_BK96, 18)] = {"8a": (576, 830, 790, 1085), "8b": (770, 793, 976, 1085)}
