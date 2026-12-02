@@ -297,6 +297,15 @@ PAPER_META = {
         short="1973 Koizumi 북태평양",
         crop_prefix="1973koi",
     ),
+    # 북동태평양 DSDP Leg 18 Site 173·178·181·182 신생대 규조(P38 B 묶음) — 새 종이
+    # 많다(Denticula hyalina · Nitzschia praereinholdii · Thalassiothrix miocenica …)
+    "1973_schrader_dsdp18_northeast_pacific": dict(
+        atlas_key="1973-schrader-northeastpacific",
+        title="Schrader, H.-J. (1973) 북동태평양 DSDP Leg 18 신생대 규조 "
+              "(Init. Rep. DSDP 18, ch.17 · doi:10.2973/dsdp.proc.18.117.1973)",
+        short="1973 Schrader 북동태평양",
+        crop_prefix="1973sch",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
