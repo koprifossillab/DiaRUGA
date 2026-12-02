@@ -408,6 +408,17 @@ PAPER_META = {
         short="1995 Gladenkov 디트로이트",
         crop_prefix="1995gla",
     ),
+    # 동태평양 파나마 분지 DSDP Site 157·158 중기 마이오세~상부 플라이스토세
+    # 규질편모조·규조 층서(P38 · C 묶음). 스캔 권 — 캡션은 짝수 쪽, 도판은 홀수 쪽.
+    # Plate 1~7 은 규질편모조라 안 넣었다(규조는 Plate 8~17)
+    "1973_bukry_foster_dsdp16_panama_basin": dict(
+        atlas_key="1973-bukry-panama",
+        title="Bukry, D. & Foster, J.H. (1973) 동태평양 파나마 분지 DSDP Leg 16 "
+              "규질편모조·규조 층서 "
+              "(Init. Rep. DSDP 16, ch.29 · doi:10.2973/dsdp.proc.16.129.1973)",
+        short="1973 Bukry 파나마 분지",
+        crop_prefix="1973buk",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다

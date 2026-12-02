@@ -4872,3 +4872,79 @@ MANUAL_BOXES.update({
     ("1995_gladenkov_barron_odp145_detroit", 20): {
         "30a": (1280, 545, 1402, 760), "30b": (1398, 545, 1509, 760)},
 })
+
+
+# ─── 1973 Bukry & Foster (P38 · DSDP 16 ch.29 · 동태평양 파나마 분지) ───
+# 스캔 권. 캡션은 짝수 쪽, 도판은 다음 홀수 쪽이다(Plate n = p.22+2n · p.23+2n).
+# Plate 1~7 은 규질편모조라 뺐다 — 규조는 Plate 8~17 이다. 맨 위 두 상자는 쪽 머리말
+# (`SILICOFLAGELLATE AND DIATOM STRATIGRAPHY`)이라 `None`. 철자는 인쇄대로 뒀다
+# (`gigas diorma` · `vetutissimus`). 저자명과 개념 표시(`s. s.`·`s. l.`)는 뗐고,
+# 꺾쇠의 꼴 설명(`[8-section]`)은 같은 속의 다른 꼴을 가르므로 괄호로 남겼다
+_BF73 = "1973_bukry_foster_dsdp16_panama_basin"
+SOURCE[_BF73] = {n: (22 + 2 * n, 23 + 2 * n) for n in range(8, 18)}
+CAPTIONS[_BF73] = {
+    8: {1: "Actinocyclus ehrenbergii", 2: "Actinocyclus ehrenbergii",
+        3: "Actinocyclus ellipticus", 4: "Actinocyclus ingens", 5: "Actinocyclus sp.",
+        6: "Arachnoidiscus ornatus",
+        **{k: "Actinoptychus senarius" for k in (7, 8, 9)},
+        10: "Actinoptychus sp. cf. A. vulgaris monicae",
+        11: "Actinoptychus sp. (8-section)"},
+    9: {1: "Actinoptychus sp.", 2: "Actinoptychus sp.",
+        3: "Asterolampra marylandica", 4: "Asterolampra marylandica",
+        5: "Asterolampra sp. (6-section)", 6: "Asterolampra sp. (7-section)"},
+    10: {1: "Asterolampra sp. (8-section)",
+         2: "Asteromphalus arachne", 3: "Asteromphalus arachne",
+         4: "Asteromphalus brookei", 5: "Asteromphalus brookei",
+         **{k: "Asteromphalus decorus" for k in (6, 7, 8, 9)}},
+    11: {1: "Asteromphalus heptactis", 2: "Asteromphalus heptactis",
+         3: "Asteromphalus imbricatus", 4: "Asteromphalus imbricatus",
+         5: "Asteromphalus moronensis", 6: "Asteromphalus moronensis",
+         7: "Asteromphalus sp. (?transitional to Asterolampra)"},
+    12: {1: "Asteromphalus wyvillii", 2: "Coscinodiscus africanus",
+         3: "Coscinodiscus asteromphalus",
+         4: "Coscinodiscus curvatulus", 5: "Coscinodiscus curvatulus",
+         **{k: "Coscinodiscus elongatus" for k in (6, 7, 8)}},
+    # 5 는 한 사진에 두 종이다 — 원문이 "[at left]"·"[at right]" 로 갈라 적어 둘로 잘랐다
+    13: {1: "Coscinodiscus gigas diorma",
+         **{k: "Coscinodiscus lineatus" for k in (2, 3, 4)},
+         "5a": "Coscinodiscus lineatus", "5b": "Coscinodiscus excentricus",
+         6: "Coscinodiscus lewisianus", 7: "Coscinodiscus lewisianus",
+         8: "Coscinodiscus marginatus", 9: "Coscinodiscus nodulifer",
+         10: "Coscinodiscus paleaceus", 11: "Coscinodiscus plicatus"},
+    14: {1: "Coscinodiscus vetutissimus", 2: "Coscinodiscus sp. (irregular margin)",
+         3: "Craspedodiscus coscinodiscus",
+         4: "Denticula hustedtii", 5: "Denticula hustedtii", 6: "Denticula lauta",
+         7: "Ethmodiscus rex",
+         **{k: "Fragilariopsis pliocena" for k in (8, 9, 10)},
+         11: "Hemidiscus cuneiformis", 12: "Hemidiscus cuneiformis"},
+    15: {1: "Liostephania sp.", 2: "Nitzschia marina", 3: "Pleurosigma sp.",
+         4: "Pseudoeunotia doliolus", 5: "Rhizosolenia bergonii",
+         **{k: "Chaetoceros sp." for k in (6, 7, 8)},
+         **{k: "Roperia tesselata" for k in (9, 10, 11)}},
+    16: {1: "Stictodiscus sp. cf. S. californicus", 2: "Stictodiscus sp. cf. S. californicus",
+         **{k: "Stictodiscus trigonus" for k in (3, 4, 5, 6)},
+         7: "Thalassionema nitzschioides", 8: "Thalassionema nitzschioides",
+         9: "Thalassiothrix sp.",
+         10: "Triceratium cinnamomeum", 11: "Triceratium cinnamomeum",
+         12: "?Triceratium thumii"},
+    17: {1: "Auliscus sp.", 2: "Bacteriastrum sp.", 3: "Biddulphia sp.",
+         4: "Diploneis sp.", 5: "Grammatophora sp.", 6: "Navicula sp.",
+         7: "Surirella sp.", 8: "Thalassiosira decipiens", 9: "Triceratium sp."},
+}
+ASSIGN.update({
+    (_BF73, 39): [None, None, 1, 2, 3, 5, 4, 6, 8, 7, 9, 11, 10],
+    (_BF73, 41): [None, None, 1, 2, 3, 4, 5, 6],
+    (_BF73, 43): [None, None, 1, 2, 3, 5, 6, 4, 7, 8, 9],
+    (_BF73, 45): [None, None, 1, 2, 3, 4, 5, 7, 6],
+    (_BF73, 47): [None, None, 1, 2, 4, 3, 5, 6, 7, 8],
+    (_BF73, 49): [None, None, 1, 2, 3, 4, None, 11, 6, 7, 8, 9, 10],
+    (_BF73, 51): [None, None, 1, 2, 3, 4, 5, 6, 7, 11, 12, 8, 9, 10],
+    (_BF73, 53): [None, None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    (_BF73, 55): [None, None, 1, 2, 3, 5, 6, 4, 11, 10, 7, 8, 12, 9],
+    (_BF73, 57): [None, None, 1, 2, 3, 6, 4, 9, 7, 5, 8],
+})
+# Plate 13 의 5 는 한 사진의 두 개체(왼쪽 C. lineatus · 오른쪽 C. excentricus)라 가운데서 가른다
+MANUAL_BOXES.update({
+    (_BF73, 49): {"5a": (809, 760, 1120, 1055), "5b": (1110, 760, 1448, 1055)},
+})
+
