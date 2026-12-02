@@ -144,9 +144,18 @@ def contact(im: Image.Image, bs: list, path: Path) -> None:
     """상자마다 번호를 적은 대조 시트. **사람이 이걸 보고 Fig 번호를 짚는다.**"""
     rgb = im.convert("RGB")
     d = ImageDraw.Draw(rgb)
+    # **번호가 작으면 시트를 줄여 볼 때 못 읽는다**(P38 · 1700px 쪽을 줄여 보면
+    # 기본 글꼴이 3px 가 된다). 흰 바탕에 크게 쓴다
+    try:
+        from PIL import ImageFont
+        font = ImageFont.load_default(size=max(18, im.size[0] // 45))
+    except TypeError:          # Pillow < 10.1
+        font = None
     for i, (x0, y0, x1, y1) in enumerate(bs, 1):
         d.rectangle([x0, y0, x1, y1], outline=(220, 0, 0), width=3)
-        d.text((x0 + 4, y0 + 4), str(i), fill=(220, 0, 0))
+        tb = d.textbbox((x0 + 4, y0 + 4), str(i), font=font)
+        d.rectangle(tb, fill=(255, 255, 255))
+        d.text((x0 + 4, y0 + 4), str(i), fill=(220, 0, 0), font=font)
     rgb.save(path)
 
 

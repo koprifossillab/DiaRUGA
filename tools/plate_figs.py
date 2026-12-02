@@ -123,6 +123,14 @@ SOURCE = {
     "1990_gersonde_burckle_odp113_weddell": {
         1: (25, 25), 2: (26, 26), 3: (27, 27), 4: (28, 28), 5: (29, 29),
     },
+    # Iwai & Winter 2002 (Proc. ODP Sci. Results 178, ch.35 · Data Report ·
+    # doi:10.2973/odp.proc.sr.178.235.2002). 도판 33장이 pdf 25~57 쪽이고
+    # **캡션이 각 도판 위 같은 쪽에 있다**(1990 과 같은 배치, 위아래만 반대).
+    # 디지털 원본이라 판마다 이미지 한 장(158 ppi)이 들었다 — 그림 하나하나는
+    # 상자 검출로 가른다 (P38 3단계의 첫 편)
+    "2002_iwai_winter_odp178_peninsula_taxonomy": {
+        n: (n + 24, n + 24) for n in range(1, 34)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1063,6 +1071,354 @@ CAPTIONS = {
    14: "Thalassiosira inura",
   },
  },
+ # Iwai & Winter 2002 (Proc. ODP Sci. Results 178, ch.35) — **디지털 원본 텍스트
+ # 레이어라 OCR 오류가 없다**(쪽마다 pdftotext 로 뽑아 옮겼다 · P38). 원문 표기
+ # 그대로다 — `hiemalris`(보통은 *hiemalis*) · `marujanica`(보통은 *marujamica*)
+ # 는 원문이 그렇게 찍혀 있다. `2a, 2b` 처럼 꼬리가 붙은 것은 한 개체의 초점
+ # 면이 다른 두 장이라 같은 그림 번호다(크롭만 갈린다)
+ "2002_iwai_winter_odp178_peninsula_taxonomy": {
+  1: {
+   **{k: "Denticulopsis simonsenii" for k in range(1, 7)},
+   7: "Denticulopsis vulgaris", 8: "Denticulopsis vulgaris",
+   9: "Denticulopsis hustedtii", 13: "Denticulopsis hustedtii", 14: "Denticulopsis hustedtii",
+   10: "Denticulopsis praehyalina",
+   11: "Crucidenticula sp. cf. Crucidenticula var. pacifica",
+   12: "Crucidenticula sp. cf. Crucidenticula var. pacifica",
+   **{k: "Denticulopsis crassa" for k in range(15, 19)},
+   19: "Denticulopsis dimorpha var. areolata",
+   20: "Denticulopsis ovata",
+  },
+  2: {
+   **{k: "Denticulopsis sp. cf. Denticulopsis delicata" for k in range(1, 5)},
+   5: "Nitzschia cylindrica", 6: "Nitzschia cylindrica",
+   7: "Nitzschia pliocena",
+   8: "Nitzschia sp. cf. Nitzschia pliocena",
+   **{k: "Denticulopsis delicata" for k in range(9, 17)},
+   17: "Nitzschia cf. Nitzschia marina",
+  },
+  3: {
+   **{k: "Fragilariopsis kerguelensis" for k in (1, 2, 3)},
+   4: "Fragilariopsis sp. aff. Fragilariopsis kerguelensis",
+   5: "Nitzschia spp.",
+   6: "Nitzschia angulata",
+   7: "Fragilariopsis sp. aff. Fragilariopsis barronii",
+   8: "Nitzschia sp. A sensu Gersonde, 1991",
+   9: "Nitzschia spp.",
+   10: "Denticulopsis maccollumii",
+   11: "Fragilariopsis cf. Fragilariopsis praeinterfrigidaria",
+   12: "Fragilariopsis cf. Fragilariopsis praeinterfrigidaria",
+   **{k: "Fragilariopsis praeinterfrigidaria" for k in (13, 14, 15)},
+   16: "Fragilariopsis interfrigidaria s.s.",
+   17: "Fragilariopsis interfrigidaria (coarse punctation)",
+   **{k: "Fragilariopsis weaveri" for k in (18, 19, 20)},
+  },
+  4: {
+   1: "Nitzschia clementia", 2: "Nitzschia clementia",
+   3: "Fragilariopsis lacrima",
+   4: "Nitzschia spp.",
+   **{k: "Fragilariopsis pseudonana" for k in (5, 6, 7)},
+   8: "Nitzschia cf. Fragilariopsis arcula",
+   **{k: "Nitzschia spp." for k in (9, 10, 11)},
+   12: "Fragilariopsis sp. aff. Fragilariopsis barronii 2",
+   13: "Fragilariopsis sp. aff. Fragilariopsis barronii 2",
+   **{k: "Nitzschia spp." for k in (14, 15, 16, 17)},
+   18: "Nitzschia januaria",
+   **{k: "Fragilariopsis praecurta" for k in range(19, 24)},
+   24: "Fragilariopsis cf. Fragilariopsis praecurta",
+   **{k: "Fragilariopsis aurica" for k in range(25, 29)},
+  },
+  5: {
+   1: "Rouxia naviculoides", 2: "Rouxia naviculoides",
+   **{k: "Rouxia peragalli" for k in range(3, 8)},
+   8: "Rouxia diploneides",
+   9: "Rouxia isopolica",
+   10: "Rouxia heteropolara var. A of Harwood and Maruyama, 1992",
+   11: "Rouxia heteropolara var. A of Harwood and Maruyama, 1992",
+   12: "Rouxia naviculoides?",
+   13: "Rouxia californica", 14: "Rouxia californica",
+   15: "Thalassionema nitzschioides var. parvum",
+   16: "Thalassionema nitzschioides var. parvum",
+   17: "Synedra? sp.",
+   18: "Thalassionema nitzschioides",
+   19: "Thalassiothrix antarctica",
+   20: "Thalassiothrix frauenfeldii",
+   21: "Proboscia alata",
+   22: "Chaetoceros sp. A of Harwood and Maruyama, 1992",
+   23: "Proboscia praebarboi",
+   24: "Gen. et sp. indet. 317",
+  },
+  6: {
+   **{k: "Grammatophora sp." for k in (1, 2, 3, 4)},
+   5: "Achnanthes sp.",
+   6: "Amphora sp.", 7: "Amphora sp.",
+   8: "Gen. et sp. indet. B of Harwood et al., 2000",
+   9: "Delphineis spp.", 10: "Delphineis spp.",
+   11: "Cocconeis californica",
+   12: "Cocconeis sp. cf. Cocconeis californica",
+   13: "Cocconeis sp.", 14: "Cocconeis sp.",
+   15: "Cocconeis aff. costata",
+   16: "Cocconeis costata",
+   17: "Diploneis sp.",
+   # **캡션과 도판의 번호가 18 뒤에서 하나 밀렸다.** 도판에는 그림이 22개
+   # 인쇄돼 있는데 캡션은 21까지만 적고 19 를 두 번 썼다("15, 19. Cocconeis
+   # aff. costata" · "19. Cocconeis aff. fasciolata"). 도판의 15 와 19 는 같은
+   # 모양(굵은 늑골 + 점열)이라 앞의 것이 맞고, 뒤의 셋은 모양으로 짚었다 —
+   # 20 은 늑골 사이가 넓은 fasciolata 꼴, 21 은 가는 방사 점열의 큰 타원,
+   # 22 는 긴 피침꼴이다. **원문이 말한 것이 아니라 읽은 것이다** (P38)
+   18: "Rhabdonema spp.", 22: "Rhabdonema spp.",
+   19: "Cocconeis aff. costata",
+   20: "Cocconeis aff. fasciolata",
+   21: "Cocconeis? sp.",
+  },
+  7: {
+   **{k: "Rhizosolenia styliformis" for k in (1, 2, 3)},
+   4: "Rhizosolenia hebetata f. hiemalris", 5: "Rhizosolenia hebetata f. hiemalris",
+   6: "Rhizosolenia setigera",
+   7: "Rhizosolenia minima",
+   8: "Rhizosolenia sp. D of Harwood and Maruyama, 1992",
+   9: "Rhizosolenia sp. aff. Rhizosolenia hebetata f. bidens",
+   10: "Rhizosolenia costata var. A of Harwood and Maruyama, 1992",
+   11: "Rhizosolenia costata",
+   12: "Eucampia antarctica",
+   13: "Corethron sp.",
+   14: "Dactyliosolen antarcticus",
+  },
+  8: {
+   1: "Thalassiosira sp.",
+   2: "Gen. et sp. indet.",
+   3: "Stephanogonia spp.", 4: "Stephanogonia spp.",
+   5: "Melosira omma", 6: "Melosira omma",
+   7: "Paralia sulcata",
+   8: "Melosira? sp.",
+  },
+  9: {
+   1: "Stephanopyxis spp.", 2: "Stephanopyxis spp.", 4: "Stephanopyxis spp.",
+   3: "Stephanopyxis superba",
+  },
+  10: {
+   1: "Thalassiosira torokina",
+   2: "Thalassiosira? sp.",
+   3: "Coscinodiscus? sp.",
+   4: "Stellarima microtrias",
+  },
+  11: {
+   **{k: "Thalassiosira complicata" for k in (1, 2, 3, 4, 6, 7, 8, 9)},
+   5: "Thalassiosira sp. cf. Thalassiosira complicata",
+  },
+  12: {
+   1: "Thalassiosira complicata",
+   2: "Thalassiosira inura s.s.", 3: "Thalassiosira inura s.s.",
+   4: "Thalassiosira sp. cf. Thalassiosira gracilis",
+   5: "Thalassiosira sp. 1 aff. Thalassiosira inura",
+   6: "Thalassiosira sp. 1 aff. Thalassiosira inura",
+   **{k: "Thalassiosira oliverana–Thalassiosira inura group" for k in (7, 8, 9, 10)},
+  },
+  13: {
+   **{k: "Thalassiosira sp. 2 aff. Thalassiosira inura" for k in (1, 2, 3, 4)},
+  },
+  14: {
+   1: "Thalassiosira oliverana s.s.", 2: "Thalassiosira oliverana s.s.",
+   3: "Stellarima spp.",
+   4: "Thalassiosira oliverana var. sparsa",
+   5: "Thalassiosira sp. cf. Thalassiosira oliverana",
+   6: "Thalassiosira sp. cf. Thalassiosira oliverana var. sparsa",
+   7: "Thalassiosira sp. cf. Thalassiosira oliverana var. sparsa",
+   8: "Thalassiosira sp. 1 aff. Thalassiosira inura",
+   9: "Thalassiosira sp. 1 aff. Thalassiosira inura",
+   10: "Thalassiosira sp. aff. Thalassiosira oliverana",
+   11: "Thalassiosira? sp.",
+  },
+  15: {
+   1: "Thalassiosira vulnifica",
+   2: "Thalassiosira mahoodii",
+   3: "Actinocyclus ingens s.s.",
+   4: "Thalassiosira striata",
+   5: "Actinocyclus ingens var. ovalis",
+   6: "Thalassiosira torokina", 7: "Thalassiosira torokina",
+  },
+  16: {
+   **{k: "Thalassiosira oestrupii" for k in (1, 2, 3, 4, 5, 6, 7, 10)},
+   8: "Thalassiosira tetraoestrupii", 9: "Thalassiosira tetraoestrupii",
+   11: "Thalassiosira spp.", 12: "Thalassiosira spp.", 14: "Thalassiosira spp.",
+   13: "Thalassiosira cf. Thalassiosira lambimarginata",
+  },
+  17: {
+   1: "Thalassiosira aff. trifulta", 2: "Thalassiosira aff. trifulta",
+   **{k: "Thalassiosira spp." for k in (3, 4, 5, 6, 7, 8)},
+   9: "Thalassiosira nativa", 10: "Thalassiosira nativa",
+   11: "Thalassiosira baldaufii?",
+   12: "Thalassiosira aff. trifulta group", 13: "Thalassiosira aff. trifulta group",
+   **{k: "Thalassiosira spp." for k in (14, 15, 16, 17, 18, 19)},
+   20: "Actinocyclus sp.",
+   21: "Thalassiosira sp. g of Fenner et al., 1976",
+   22: "Thalassiosira sp. g of Fenner et al., 1976",
+  },
+  18: {
+   1: "Thalassiosira spp.", 2: "Thalassiosira spp.",
+   3: "Porosira? spp.",
+   4: "Thalassiosira spp.",
+   **{k: "Thalassiosira sp. aff Thalassiosira marujanica of Akiba, 1986" for k in (5, 6, 8)},
+   7: "Thalassiosira spp.",
+   9: "Porosira? spp.",
+  },
+  19: {
+   **{k: "Thalassiosira aff. trifulta group" for k in (1, 2, 3, 4, 5, 6, 8)},
+   7: "Thalassiosira praenidulus",
+  },
+  20: {
+   1: "Thalassiosira lentiginosa", 4: "Thalassiosira lentiginosa",
+   2: "Thalassiosira lentiginosa var. ovalis",
+   3: "Actinocyclus octonarius",
+   **{k: "Actinocyclus karstenii" for k in (5, 6, 7, 8)},
+  },
+  21: {
+   1: "Azpeitia nodulifera", 3: "Azpeitia nodulifera",
+   2: "Hemidiscus cuneiformis",
+   4: "Azpeitia tabularis",
+   5: "Hemidiscus karstenii",
+   6: "Azpeitia endoi", 7: "Azpeitia endoi",
+   8: "Actinocyclus actinochilus",
+   9: "Actinocyclus sp. cf. Actinocyclus octonarius",
+  },
+  22: {
+   1: "Coscinodiscus sp. cf. Coscinodiscus radiatus",
+   2: "Thalassiosira sp. 2.105",
+   3: "Coscinodiscus elegans",
+   4: "Coscinodiscus sp. A sensu Akiba, 1986",
+   5: "Thalassiosira spp.",
+   6: "Thalassiosira sp. cf. Thalassiosira gersondei",
+   7: "Thalassiosira gersondei",
+   8: "Thalassiosira spp.",
+  },
+  23: {
+   1: "Schimperiella antarctica", 2: "Schimperiella antarctica",
+   3: "Stellarima spp.", 4: "Stellarima spp.",
+   5: "Coscinodiscus spp.",
+   6: "Chaetoceros spp.", 7: "Chaetoceros spp.",
+  },
+  24: {
+   1: "Thalassiosira antarctica",
+   2: "Thalassiosira gracilis",
+   3: "Fragilariopsis kerguelensis",
+   4: "Thalassiosira lentiginosa",
+   5: "Stellarima spp.",
+   6: "Thalassiosira torokina",
+   7: "Thalassiosira spp.",
+   8: "Actinocyclus karstenii",
+   9: "Thalassiothrix antarctica",
+  },
+  25: {
+   1: "Fragilariopsis kerguelensis",
+   2: "Fragilariopsis aurica",
+   3: "Fragilariopsis barronii",
+   4: "Nitzschia cf. Nitzschia reinholdii",
+   5: "Nitzschia spp.",
+   **{k: "Fragilariopsis interfrigidaria" for k in (6, 7, 8)},
+   9: "Rouxia spp.", 10: "Rouxia spp.",
+   11: "Stephanopyxis grunowii",
+   12: "Rhizosolenia hebetata f. hiemalris",
+   13: "Rhizosolenia sp. C of Harwood and Maruyama, 1992",
+   **{k: "Stephanopyxis spp." for k in (14, 15, 16)},
+   17: "Paralia sulcata",
+  },
+  26: {
+   1: "Actinocyclus karstenii",
+   2: "Actinocyclus actinochilus",
+   3: "Thalassiosira sp. cf. Thalassiosira complicata",
+   4: "Thalassiosira spp.",
+   5: "Actinocyclus spp.",
+   6: "Thalassiosira sp. aff. Thalassiosira oestrupii",
+   7: "Thalassiosira oliverana var. sparsa",
+   8: "Thalassiosira inura", 9: "Thalassiosira inura",
+  },
+  27: {
+   1: "Thalassiosira oliverana group?",
+   2: "Thalassiosira striata",
+   3: "Thalassiosira cf. Thalassiosira inura",
+   4: "Thalassiosira vulnifica",
+   5: "Actinocyclus karstenii",
+   6: "Eucampia antarctica",
+   7: "Thalassiosira tetraoestrupii",
+   8: "Thalassiosira oestrupii",
+   9: "Actinocyclus karstenii",
+   10: "Chaetoceros sp.",
+   11: "Navicula sp.",
+   12: "Cocconeis sp. cf. Cocconeis californica",
+  },
+  28: {
+   1: "Denticulopsis simonsenii", 2: "Denticulopsis simonsenii",
+   **{k: "Denticulopsis delicata" for k in (3, 4, 5)},
+   6: "Nitzschia spp.",
+   7: "Fragilariopsis aurica",
+   8: "Fragilariopsis praecurta",
+   9: "Nitzschia pusilla",
+   10: "Fragilariopsis arcula?",
+   11: "Nitzschia aff. angulata",
+   12: "Nitzschia sp.",
+   13: "Nitzschia sp. cf. Nitzschia reinholdii",
+   14: "Fragilariopsis sp. cf. Fragilariopsis grossepunctata",
+   15: "Rouxia californica",
+   16: "Thalassiothrix antarctica",
+   17: "Gen. et sp. indet.",
+   18: "Rhizosolenia styliformis", 19: "Rhizosolenia styliformis",
+   20: "Gen. et. sp. indet.",
+   21: "Basilicostephanus? sp.",
+   **{k: "Chaetoceros spp." for k in range(22, 29)},
+  },
+  29: {
+   # 원문이 4 를 두 번 적었다 — "1, 4. Actinocyclus ingens s.s." 와
+   # "4. Actinocyclus sp.". 도판의 4 는 조각이라 모양으로 못 가른다 — 둘 다
+   # Actinocyclus 이니 **속까지만 말하는 쪽**(`sp.`)을 붙였다 (P38)
+   1: "Actinocyclus ingens s.s.",
+   2: "Actinocyclus? sp.",
+   3: "Azpeitia nodulifera",
+   4: "Actinocyclus sp.",
+   5: "Thalassiosira spp.",
+   6: "Stephanopyxis sp.",
+   7: "Hyalodiscus sp.",
+   8: "Delphineis sp.",
+   9: "Paralia sulcata",
+   10: "Gen. et sp. indet.",
+   11: "Porosira spp.",
+   12: "Cocconeis sp. aff. Cocconeis costata",
+  },
+  30: {
+   1: "Gen. et sp. indet.",
+   2: "Coscinodiscus marginatus",
+   **{k: "Thalassiosira aff. trifulta group" for k in (3, 4, 9)},
+   5: "Porosira sp.", 10: "Porosira sp.",
+   6: "Gen. et sp. indet.",
+   7: "Thalassiosira? spp.",
+   8: "Thalassiosira spp.",
+   11: "Thalassiosira spp.", 12: "Thalassiosira spp.",
+  },
+  31: {
+   1: "Stephanopyxis sp.",
+   2: "Stephanopyxis turris",
+   3: "Stephanogonia sp.",
+   4: "Stellarima spp.",
+   5: "Coscinodiscus marginatus",
+   6: "Melosira omma",
+  },
+  32: {
+   1: "Odontella sp.",
+   2: "Paralia sulcata",
+   3: "Trinacria sp.",
+   4: "Rhizosolenia hebetata f. hiemalris",
+   5: "Rhizosolenia setigera",
+   6: "Corethron sp.", 7: "Corethron sp.",
+  },
+  33: {
+   1: "Actinocyclus sp. cf. Actinocyclus actinochilus",
+   2: "Actinocyclus sp. cf. Actinocyclus octonarius",
+   3: "Hemidiscus? sp.",
+   4: "Thalassiosira spp.", 5: "Thalassiosira spp.",
+   6: "Azpeitia gombosii?",
+   7: "Actinocyclus sp. aff. octonarius",
+   8: "Thalassiosira oliverana s.s.",
+   9: "Thalassiosira sp. cf. Thalassiosira oliverana var. sparsa",
+  },
+ },
 }
 
 
@@ -1635,6 +1991,56 @@ ASSIGN = {
    None, None, 7, 8, 6, 5, 9, 14, 15, 10, 13, 11, 12, 16],
  ("1990_gersonde_burckle_odp113_weddell", 29): [
    1, 3, 6, 2, 4, 5, 10, 11, 12, 13, 7, 8, 9, None, 14],
+ # 2002 Iwai & Winter (P38) — 디지털 원본 사진 격자. **`2a`·`2b` 는 한 개체의
+ # 초점 면이 다른 두 장**이라 상자가 따로 잡히면 꼬리를 달아 따로 자르고,
+ # 붙어서 한 상자가 되면 그 상자를 그림 번호 하나로 자른다(손으로 가르지
+ # 않는다 — 같은 개체다). 앞쪽 `None` 은 캡션 글자(이탤릭 밑줄이 상자로 잡힌다)
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 25): [None, None, 1, "2a", "2b", 3, 4, 5, "6a", "6b", "7a", "7b", "8a", "8b",
+   "9a", "9b", "10a", "10b", 11, "12a", "12b", 13, "14a", "14b", 19, 16, 18, 15, 17, 20],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 26): ["1a", "1b", 2, 6, 7, 8, 5, "3a", "3b", 4, "17a", "17b", 10, 13, 14, 15, 9,
+   12, 16, 11],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 27): [*[None] * 10, 1, 2, 3, 4, 7, 8, 9, 6, 10, 5, 13, 17, 19, 11, 12, 14, 18,
+   16, 20, 15],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 28): [*[None] * 7, 1, 2, 3, 4, 5, 6, 7, 10, 11, 14, 9, 8, 12, 13, 15, 17, 16, 18,
+   22, 23, 21, 24, 27, 19, 20, 25, 26, 28],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 29): [None, None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 18, 19, 20, 21, 22, 15,
+   17, 13, 14, 23, 24, 16],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 30): [None, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 18, 11, 12, 17, 15, 16, 13, 14, 22, 21,
+   20, 19],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 31): [1, 2, 4, 5, 6, 7, 8, 3, 9, 11, 10, 12, 13, 14],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 32): [1, "2a", "2b", 5, 6, 3, 4, 7, 8],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 33): [None, None, None, 1, 2, 3, 4],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 34): ["1a", "1b", 4, "2a", "2b", 3],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 35): [1, 3, "5a", 2, 4, "5b", 7, 9, 6, 8],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 36): [1, 2, 3, "4a", "4b", 5, 6, 7, 10, 8, 9],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 37): [1, 2, "3a", "3c", "4a", "4b"],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 38): [2, 3, 1, 4, 5, 7, 6, 8, 10, "11a", "11b", 9],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 39): [None, 1, 2, 3, 5, 4, 6, 7],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 40): [None, "1a", "1b", 4, 5, 3, 2, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 41): [1, 3, 4, 2, 11, 5, 6, 7, 8, 9, 10, 13, "14a", "14b", 15, 12, 16, 17, 20, 21,
+   18, 19, 22],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 42): ["1a", "1b", "3a", 4, "3b", 2, "3c", 5, 6, 7, 8, 9],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 43): [None, "1a", 2, 3, "1b", 6, 4, 5, 8, 7],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 44): [None, None, None, 1, 3, 2, 6, 4, 5, 7, 8],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 45): [None, 1, 2, 3, 5, 4, 9, 6, 7, 8],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 46): [None, 1, 3, 2, 4, 5, 6, 7, 8],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 47): [1, "2a", "2b", 3, "4a", "4b", 7, 5, 6],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 48): [None, None, "1a", "1b", "2a", "2b", 3, 4, 5, 9, 6, 8, 7],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 49): [None, None, None, 10, 4, 5, 6, 7, 8, 9, 1, 3, 2, 12, 13, 11, 14, 15, 16, 17],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 50): [None, None, 1, 2, 3, 5, 4, "6a", "6b", 8, 7, 9, None, None],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 51): ["2a", "2b", 1, None, 3, 4, 5, 6, 8, 7, 10, 11, 9, 12],
+ # 8·27·28 은 바탕이 연한 회색 타일이라 자동 상자가 안쪽 조각만 잡았다(19·33·35)
+ # — 걷고 MANUAL_BOXES 로 쓴다
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 52): [*[None] * 6, 12, 13, "1a", "1b", 2, 5, 6, 7, 10, 9, 3, 4, None, 11, 21, 22,
+   14, 16, 17, 19, 23, 26, 15, 24, 20, 18, None, 25, None],
+ # 1·2 는 바탕 타일 안의 밝은 자리가 덩어리를 갈라 자동 상자가 어긋났다(3 이
+ # 1 의 바깥으로 · 2·4·5 가 2 의 조각) — MANUAL_BOXES
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 53): ["3a", None, None, None, None, 5, 4, "3b", 7, 8, 6, 12, 9, 10, 11],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 54): [None, 1, "2a", "2b", None, 3, 4, None, None, 5, 6, 7, 9, "10a", "10b", 8, 11, 12],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 55): [None, None, 4, "1a", "2a", "1b", None, None, "2b", 3, 5, None, 6],
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 56): [3, 1, 2, 6, 4, 5, 7],
+ # 4 와 5 는 다른 개체인데 타일이 붙어 한 상자가 됐다(8) — MANUAL_BOXES 로 가른다
+ ("2002_iwai_winter_odp178_peninsula_taxonomy", 57): [None, None, None, None, 2, 3, 1, None, 6, 7, 8, None, 9, None, None],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -1652,6 +2058,24 @@ MANUAL_BOXES.update({
     ("1990_gersonde_burckle_odp113_weddell", 28): {
         1: (117, 153, 505, 619), 2: (430, 153, 892, 619),
         3: (928, 151, 1210, 478), 4: (1180, 151, 1474, 478),
+    },
+})
+
+# 2002 Iwai & Winter — 바탕이 연한 타일이라 자동 상자가 조각만 잡았거나, 다른
+# 개체 둘이 붙어 한 상자가 된 자리. 좌표는 200dpi · margin 0 렌더 위다
+MANUAL_BOXES.update({
+    ("2002_iwai_winter_odp178_peninsula_taxonomy", 52): {
+        8: (770, 767, 869, 1040),
+        27: (1257, 1487, 1366, 1612),
+        28: (1188, 1634, 1414, 1821),
+    },
+    ("2002_iwai_winter_odp178_peninsula_taxonomy", 53): {
+        1: (237, 481, 514, 767),
+        2: (619, 480, 868, 728),
+    },
+    ("2002_iwai_winter_odp178_peninsula_taxonomy", 57): {
+        4: (254, 898, 598, 1267),
+        5: (598, 898, 956, 1267),
     },
 })
 
@@ -1728,7 +2152,11 @@ PARAMS = {
     # 그림 번호 활자는 `min_area` 가 거른다
     **{("1990_gersonde_burckle_odp113_weddell", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.05,0.03,{b}")
-       for pg, b in ((25, 0.235), (26, 0.235), (27, 0.235), (28, 0.235), (29, 0.235))},
+       for pg, b in ((25, 0.235), (26, 0.235), (27, 0.235), (28, 0.235), (29, 0.235))},    # 2002 Iwai & Winter — 디지털 원본 사진 격자(1990 과 같은 값). 캡션이 도판
+    # **위**에 있어 그 글자가 상자 한두 개로 잡히는데 `margin` 대신 `ASSIGN`
+    # 에서 `None` 으로 걷는다(쪽마다 캡션 길이가 달라 여백을 재는 것보다 싸다)
+    **{("2002_iwai_winter_odp178_peninsula_taxonomy", pg):
+       dict(grow=3, min_area=3000, min_side=40) for pg in range(25, 58)},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

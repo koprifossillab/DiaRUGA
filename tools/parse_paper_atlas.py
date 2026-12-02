@@ -179,6 +179,16 @@ PAPER_META = {
         short="1990 Gersonde 웨델해",
         crop_prefix="1990ger",
     ),
+    # 남극반도 ODP Leg 178 신제3기 규조 분류 노트(P38 3단계의 첫 편). 같은 권
+    # ch.29(Winter & Iwai 2002 · 기준면 · 210)의 짝이다 — 그쪽은 도판이 없고
+    # 이쪽은 기준면 표가 없다. ODP 는 출처 표기만 요구한다(P38 2절)
+    "2002_iwai_winter_odp178_peninsula_taxonomy": dict(
+        atlas_key="2002-iwai-peninsula",
+        title="Iwai, M. & Winter, D. (2002) 남극반도 ODP Leg 178 신제3기 규조 분류 노트 "
+              "(Proc. ODP Sci. Results 178, ch.35 · doi:10.2973/odp.proc.sr.178.235.2002)",
+        short="2002 Iwai 남극반도",
+        crop_prefix="2002iwa",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
@@ -205,6 +215,10 @@ GENUS_ABBREV = {
 
 # 속 자리의 약자 — 대문자로 시작해 점으로 끝나는 첫 낱말(`C.`·`Th.`)
 ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
+
+
+# 속·종을 다 모른다는 표기 — 원문에 `Gen. et. sp.` 처럼 점이 하나 더 찍힌 것도 있다
+INDET = re.compile(r"^Gen\. et\.? sp\. indet\.")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
@@ -400,6 +414,12 @@ def build(paper: str) -> dict:
         e = entry(seq, first_plate, ACT_TAIL.sub("", name).strip(),
                    placements=placements)
         e["name"] = name          # 원문 그대로(n. sp./n. comb. 꼬리 포함) 되살린다
+        # **속도 모른다고 적은 이름은 속 칸을 비운다** (P38). `Gen. et sp. indet.`
+        # 를 `name_fields` 가 속 `Gen.` 으로 읽는다 — 그대로 두면 속 필터에
+        # `Gen.` 이라는 속이 뜬다. 항목은 남긴다: `… B of Harwood et al., 2000`
+        # 처럼 다른 논문이 같은 꼬리표로 부르는 것이 있어 찾을 거리가 된다
+        if INDET.match(name):
+            e["genus"] = ""
         if e["genus"] and e["genus"].endswith("."):
             raise SystemExit(f"속이 약자로 남았다: {name!r}")
         abbr = [(pl, fig) for pl, fig in occurrences[name] if (pl, fig) in printed]

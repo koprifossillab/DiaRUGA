@@ -1,0 +1,7185 @@
+{
+ "atlas": {
+  "key": "2002-iwai-peninsula",
+  "title": "Iwai, M. & Winter, D. (2002) 남극반도 ODP Leg 178 신제3기 규조 분류 노트 (Proc. ODP Sci. Results 178, ch.35 · doi:10.2973/odp.proc.sr.178.235.2002)",
+  "short": "2002 Iwai 남극반도",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "65443bf4c65ad01be618935c373fe98f9805174a7d3f4140eca9469cddb54124",
+  "note": "도판 33장 · 그림 408개 · 종 항목 179개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Denticulopsis simonsenii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis simonsenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig2a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig6a.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig1a.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Denticulopsis vulgaris",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis vulgaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig7a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig8a.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Denticulopsis hustedtii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig9a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig13.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig14a.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Denticulopsis praehyalina",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis praehyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig10a.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Crucidenticula sp. cf. Crucidenticula var. pacifica",
+   "genus": "Crucidenticula",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": "var. pacifica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig12a.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Denticulopsis crassa",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis crassa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig15.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig16.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig17.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Denticulopsis dimorpha var. areolata",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis dimorpha",
+   "rank": "infraspecies",
+   "infra": "var. areolata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Denticulopsis ovata",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis ovata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 25,
+     "pdf_page": 25,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Denticulopsis sp. cf. Denticulopsis delicata",
+   "genus": "Denticulopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig1a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig3a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Nitzschia cylindrica",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia cylindrica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Nitzschia pliocena",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pliocena",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Nitzschia sp. cf. Nitzschia pliocena",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Denticulopsis delicata",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis delicata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig15.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig03.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig04.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Nitzschia cf. Nitzschia marina",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 26,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig17a.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Fragilariopsis kerguelensis",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis kerguelensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig03.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Fragilariopsis sp. aff. Fragilariopsis kerguelensis",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Nitzschia spp.",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig09.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig15.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig16.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig05.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Nitzschia angulata",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia angulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Fragilariopsis sp. aff. Fragilariopsis barronii",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Nitzschia sp. A sensu Gersonde, 1991",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Denticulopsis maccollumii",
+   "genus": "Denticulopsis",
+   "binomial": "Denticulopsis maccollumii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Fragilariopsis cf. Fragilariopsis praeinterfrigidaria",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig11.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Fragilariopsis praeinterfrigidaria",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis praeinterfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig13.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig14.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Fragilariopsis interfrigidaria s.s.",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Fragilariopsis interfrigidaria (coarse punctation)",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Fragilariopsis weaveri",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis weaveri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig18.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig19.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 27,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Nitzschia clementia",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia clementia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Fragilariopsis lacrima",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis lacrima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Fragilariopsis pseudonana",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis pseudonana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Nitzschia cf. Fragilariopsis arcula",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Fragilariopsis sp. aff. Fragilariopsis barronii 2",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig12.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Nitzschia januaria",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia januaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Fragilariopsis praecurta",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis praecurta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig19.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig20.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig21.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig22.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig23.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Fragilariopsis cf. Fragilariopsis praecurta",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Fragilariopsis aurica",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis aurica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig25.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig26.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig27.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 28,
+     "pdf_page": 28,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig28.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig02.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Rouxia naviculoides",
+   "genus": "Rouxia",
+   "binomial": "Rouxia naviculoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Rouxia peragalli",
+   "genus": "Rouxia",
+   "binomial": "Rouxia peragalli",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Rouxia diploneides",
+   "genus": "Rouxia",
+   "binomial": "Rouxia diploneides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Rouxia isopolica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia isopolica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Rouxia heteropolara var. A of Harwood and Maruyama, 1992",
+   "genus": "Rouxia",
+   "binomial": "Rouxia heteropolara",
+   "rank": "infraspecies",
+   "infra": "var. A of Harwood and Maruyama, 1992",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig10.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Rouxia naviculoides?",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Rouxia californica",
+   "genus": "Rouxia",
+   "binomial": "Rouxia californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig14.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides var. parvum",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "infraspecies",
+   "infra": "var. parvum",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Synedra? sp.",
+   "genus": "Synedra?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Thalassiothrix antarctica",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig19.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig09.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Thalassiothrix frauenfeldii",
+   "genus": "Thalassiothrix",
+   "binomial": "Thalassiothrix frauenfeldii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Proboscia alata",
+   "genus": "Proboscia",
+   "binomial": "Proboscia alata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Chaetoceros sp. A of Harwood and Maruyama, 1992",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Proboscia praebarboi",
+   "genus": "Proboscia",
+   "binomial": "Proboscia praebarboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Gen. et sp. indet. 317",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 29,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Grammatophora sp.",
+   "genus": "Grammatophora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Achnanthes sp.",
+   "genus": "Achnanthes",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Amphora sp.",
+   "genus": "Amphora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Gen. et sp. indet. B of Harwood et al., 2000",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Delphineis spp.",
+   "genus": "Delphineis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Cocconeis californica",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis californica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Cocconeis sp. cf. Cocconeis californica",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Cocconeis sp.",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig13.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Cocconeis aff. costata",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig15.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Cocconeis costata",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis costata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Diploneis sp.",
+   "genus": "Diploneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Rhabdonema spp.",
+   "genus": "Rhabdonema",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig18.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Cocconeis aff. fasciolata",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Cocconeis? sp.",
+   "genus": "Cocconeis?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 30,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Rhizosolenia styliformis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia styliformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig18.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Rhizosolenia hebetata f. hiemalris",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia hebetata",
+   "rank": "infraspecies",
+   "infra": "f. hiemalris",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig12.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Rhizosolenia setigera",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia setigera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Rhizosolenia minima",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia minima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Rhizosolenia sp. D of Harwood and Maruyama, 1992",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Rhizosolenia sp. aff. Rhizosolenia hebetata f. bidens",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": "f. bidens",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Rhizosolenia costata var. A of Harwood and Maruyama, 1992",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia costata",
+   "rank": "infraspecies",
+   "infra": "var. A of Harwood and Maruyama, 1992",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Rhizosolenia costata",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia costata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Eucampia antarctica",
+   "genus": "Eucampia",
+   "binomial": "Eucampia antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Corethron sp.",
+   "genus": "Corethron",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig13.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig06.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Dactyliosolen antarcticus",
+   "genus": "Dactyliosolen",
+   "binomial": "Dactyliosolen antarcticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 31,
+     "pdf_page": 31,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Thalassiosira sp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Gen. et sp. indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig2a.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig17.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig10.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig01.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Stephanogonia spp.",
+   "genus": "Stephanogonia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Melosira omma",
+   "genus": "Melosira",
+   "binomial": "Melosira omma",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Paralia sulcata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig17.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig09.png"
+    },
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Melosira? sp.",
+   "genus": "Melosira?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 32,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Stephanopyxis spp.",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig14.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig15.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Stephanopyxis superba",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis superba",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 33,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Thalassiosira torokina",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira torokina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig1a.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig06.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Thalassiosira? sp.",
+   "genus": "Thalassiosira?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig2a.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig11a.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Coscinodiscus? sp.",
+   "genus": "Coscinodiscus?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Stellarima microtrias",
+   "genus": "Stellarima",
+   "binomial": "Stellarima microtrias",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 34,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Thalassiosira complicata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira complicata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Thalassiosira sp. cf. Thalassiosira complicata",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 35,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig5a.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Thalassiosira inura s.s.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira inura",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Thalassiosira sp. cf. Thalassiosira gracilis",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig4a.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Thalassiosira sp. 1 aff. Thalassiosira inura",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig05.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig06.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig08.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Thalassiosira oliverana–Thalassiosira inura group",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig07.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 36,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Thalassiosira sp. 2 aff. Thalassiosira inura",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig3a.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 37,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig4a.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Thalassiosira oliverana s.s.",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Stellarima spp.",
+   "genus": "Stellarima",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig03.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig4a.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig05.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Thalassiosira oliverana var. sparsa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "infraspecies",
+   "infra": "var. sparsa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Thalassiosira sp. cf. Thalassiosira oliverana",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Thalassiosira sp. cf. Thalassiosira oliverana var. sparsa",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": "var. sparsa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig06.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig07.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Thalassiosira sp. aff. Thalassiosira oliverana",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 38,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Thalassiosira vulnifica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira vulnifica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Thalassiosira mahoodii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira mahoodii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Actinocyclus ingens s.s.",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig03.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Thalassiosira striata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira striata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig2a.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Actinocyclus ingens var. ovalis",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "infraspecies",
+   "infra": "var. ovalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 39,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig1a.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig03.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig04.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig10.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Thalassiosira tetraoestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira tetraoestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig09.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Thalassiosira spp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig11.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig12.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig14.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig03.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig04.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig06.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig08.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig14a.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig15.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig16.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig17.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig18.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig19.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig1a.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig04.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig07.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig05.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig08.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig07.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig04.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig05.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig08.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig11.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig12.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig04.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Thalassiosira cf. Thalassiosira lambimarginata",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 40,
+     "pdf_page": 40,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Thalassiosira aff. trifulta",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Thalassiosira nativa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nativa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig09.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Thalassiosira baldaufii?",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Thalassiosira aff. trifulta group",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig12.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig13.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig1a.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig02.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig03.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig04.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig06.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig08.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig03.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig04.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Actinocyclus sp.",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig20.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 116,
+   "item_no": null,
+   "name": "Thalassiosira sp. g of Fenner et al., 1976",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig21.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 41,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 117,
+   "item_no": null,
+   "name": "Porosira? spp.",
+   "genus": "Porosira?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig3a.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 118,
+   "item_no": null,
+   "name": "Thalassiosira sp. aff Thalassiosira marujanica of Akiba, 1986",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig06.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 42,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 119,
+   "item_no": null,
+   "name": "Thalassiosira praenidulus",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira praenidulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 43,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 120,
+   "item_no": null,
+   "name": "Thalassiosira lentiginosa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira lentiginosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig04.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 121,
+   "item_no": null,
+   "name": "Thalassiosira lentiginosa var. ovalis",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira lentiginosa",
+   "rank": "infraspecies",
+   "infra": "var. ovalis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 122,
+   "item_no": null,
+   "name": "Actinocyclus octonarius",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 123,
+   "item_no": null,
+   "name": "Actinocyclus karstenii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus karstenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig05.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig07.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 44,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig08.png"
+    },
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig08.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig01.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig05.png"
+    },
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 124,
+   "item_no": null,
+   "name": "Azpeitia nodulifera",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia nodulifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig03.png"
+    },
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig3a.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 125,
+   "item_no": null,
+   "name": "Hemidiscus cuneiformis",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus cuneiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 126,
+   "item_no": null,
+   "name": "Azpeitia tabularis",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia tabularis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 127,
+   "item_no": null,
+   "name": "Hemidiscus karstenii",
+   "genus": "Hemidiscus",
+   "binomial": "Hemidiscus karstenii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 128,
+   "item_no": null,
+   "name": "Azpeitia endoi",
+   "genus": "Azpeitia",
+   "binomial": "Azpeitia endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig06.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 129,
+   "item_no": null,
+   "name": "Actinocyclus actinochilus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus actinochilus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig08.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 130,
+   "item_no": null,
+   "name": "Actinocyclus sp. cf. Actinocyclus octonarius",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 45,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig09.png"
+    },
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 131,
+   "item_no": null,
+   "name": "Coscinodiscus sp. cf. Coscinodiscus radiatus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 132,
+   "item_no": null,
+   "name": "Thalassiosira sp. 2.105",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 133,
+   "item_no": null,
+   "name": "Coscinodiscus elegans",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 134,
+   "item_no": null,
+   "name": "Coscinodiscus sp. A sensu Akiba, 1986",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 135,
+   "item_no": null,
+   "name": "Thalassiosira sp. cf. Thalassiosira gersondei",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 136,
+   "item_no": null,
+   "name": "Thalassiosira gersondei",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira gersondei",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 46,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 137,
+   "item_no": null,
+   "name": "Schimperiella antarctica",
+   "genus": "Schimperiella",
+   "binomial": "Schimperiella antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig01.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig2a.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 138,
+   "item_no": null,
+   "name": "Coscinodiscus spp.",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 139,
+   "item_no": null,
+   "name": "Chaetoceros spp.",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig06.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 47,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig07.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig22.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig23.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig24.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig25.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig26.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig27.png"
+    },
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 140,
+   "item_no": null,
+   "name": "Thalassiosira antarctica",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira antarctica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig1a.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 141,
+   "item_no": null,
+   "name": "Thalassiosira gracilis",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira gracilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 24,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 48,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig2a.png"
+    }
+   ],
+   "extra": {},
+   "line": 24
+  },
+  {
+   "seq": 142,
+   "item_no": null,
+   "name": "Fragilariopsis barronii",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis barronii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 143,
+   "item_no": null,
+   "name": "Nitzschia cf. Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 144,
+   "item_no": null,
+   "name": "Fragilariopsis interfrigidaria",
+   "genus": "Fragilariopsis",
+   "binomial": "Fragilariopsis interfrigidaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig06.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig07.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 145,
+   "item_no": null,
+   "name": "Rouxia spp.",
+   "genus": "Rouxia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig09.png"
+    },
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 146,
+   "item_no": null,
+   "name": "Stephanopyxis grunowii",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 147,
+   "item_no": null,
+   "name": "Rhizosolenia sp. C of Harwood and Maruyama, 1992",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 25,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 49,
+     "pdf_page": 49,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 25
+  },
+  {
+   "seq": 148,
+   "item_no": null,
+   "name": "Actinocyclus spp.",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 26
+  },
+  {
+   "seq": 149,
+   "item_no": null,
+   "name": "Thalassiosira sp. aff. Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig6a.png"
+    }
+   ],
+   "extra": {},
+   "line": 26
+  },
+  {
+   "seq": 150,
+   "item_no": null,
+   "name": "Thalassiosira inura",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira inura",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig08.png"
+    },
+    {
+     "plate": 26,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 50,
+     "pdf_page": 50,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 26
+  },
+  {
+   "seq": 151,
+   "item_no": null,
+   "name": "Thalassiosira oliverana group?",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oliverana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 152,
+   "item_no": null,
+   "name": "Thalassiosira cf. Thalassiosira inura",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 153,
+   "item_no": null,
+   "name": "Chaetoceros sp.",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 154,
+   "item_no": null,
+   "name": "Navicula sp.",
+   "genus": "Navicula",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 27,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 51,
+     "pdf_page": 51,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 27
+  },
+  {
+   "seq": 155,
+   "item_no": null,
+   "name": "Nitzschia pusilla",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia pusilla",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 156,
+   "item_no": null,
+   "name": "Fragilariopsis arcula?",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 157,
+   "item_no": null,
+   "name": "Nitzschia aff. angulata",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 158,
+   "item_no": null,
+   "name": "Nitzschia sp.",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 159,
+   "item_no": null,
+   "name": "Nitzschia sp. cf. Nitzschia reinholdii",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 160,
+   "item_no": null,
+   "name": "Fragilariopsis sp. cf. Fragilariopsis grossepunctata",
+   "genus": "Fragilariopsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 161,
+   "item_no": null,
+   "name": "Gen. et. sp. indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 162,
+   "item_no": null,
+   "name": "Basilicostephanus? sp.",
+   "genus": "Basilicostephanus?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 28,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 52,
+     "pdf_page": 52,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 28
+  },
+  {
+   "seq": 163,
+   "item_no": null,
+   "name": "Actinocyclus? sp.",
+   "genus": "Actinocyclus?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 164,
+   "item_no": null,
+   "name": "Stephanopyxis sp.",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig06.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig1a.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 165,
+   "item_no": null,
+   "name": "Hyalodiscus sp.",
+   "genus": "Hyalodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 166,
+   "item_no": null,
+   "name": "Delphineis sp.",
+   "genus": "Delphineis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 167,
+   "item_no": null,
+   "name": "Porosira spp.",
+   "genus": "Porosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 168,
+   "item_no": null,
+   "name": "Cocconeis sp. aff. Cocconeis costata",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 29,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 53,
+     "pdf_page": 53,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 29
+  },
+  {
+   "seq": 169,
+   "item_no": null,
+   "name": "Coscinodiscus marginatus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig2a.png"
+    },
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 170,
+   "item_no": null,
+   "name": "Porosira sp.",
+   "genus": "Porosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig05.png"
+    },
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig10a.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 171,
+   "item_no": null,
+   "name": "Thalassiosira? spp.",
+   "genus": "Thalassiosira?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 30,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 54,
+     "pdf_page": 54,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 30
+  },
+  {
+   "seq": 172,
+   "item_no": null,
+   "name": "Stephanopyxis turris",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig2a.png"
+    }
+   ],
+   "extra": {},
+   "line": 31
+  },
+  {
+   "seq": 173,
+   "item_no": null,
+   "name": "Stephanogonia sp.",
+   "genus": "Stephanogonia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 31,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 55,
+     "pdf_page": 55,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 31
+  },
+  {
+   "seq": 174,
+   "item_no": null,
+   "name": "Odontella sp.",
+   "genus": "Odontella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 32
+  },
+  {
+   "seq": 175,
+   "item_no": null,
+   "name": "Trinacria sp.",
+   "genus": "Trinacria",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 32,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 56,
+     "pdf_page": 56,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 32
+  },
+  {
+   "seq": 176,
+   "item_no": null,
+   "name": "Actinocyclus sp. cf. Actinocyclus actinochilus",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 177,
+   "item_no": null,
+   "name": "Hemidiscus? sp.",
+   "genus": "Hemidiscus?",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 178,
+   "item_no": null,
+   "name": "Azpeitia gombosii?",
+   "genus": "Azpeitia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  },
+  {
+   "seq": 179,
+   "item_no": null,
+   "name": "Actinocyclus sp. aff. octonarius",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 33,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 57,
+     "pdf_page": 57,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 33
+  }
+ ]
+}
