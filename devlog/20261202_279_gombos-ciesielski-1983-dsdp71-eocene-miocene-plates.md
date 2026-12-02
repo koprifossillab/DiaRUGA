@@ -1,6 +1,6 @@
-# NNN Gombos & Ciesielski 1983 남서대서양 에오세~마이오세 도판 — P38 DSDP 71 ch.24
+# 279 Gombos & Ciesielski 1983 남서대서양 에오세~마이오세 도판 — P38 DSDP 71 ch.24
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp71`(하위 작업 — 하루치 브랜치로 옮길 때 번호를 매긴다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp71` 에서 옮겼다)
 
 P38 A 묶음 **DSDP 71 ch.24**(Gombos & Ciesielski 1983, 남서대서양 DSDP Hole 511·513A
 후기 에오세~전기 마이오세 규조). 같은 권 ch.23(Gombos 단독)의 다음 장이다. 새 종 여덟

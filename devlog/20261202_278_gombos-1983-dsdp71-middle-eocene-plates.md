@@ -1,6 +1,6 @@
-# NNN Gombos 1983 남대서양 중기 에오세 도판 — P38 DSDP 71 ch.23
+# 278 Gombos 1983 남대서양 중기 에오세 도판 — P38 DSDP 71 ch.23
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp71`(하위 작업 — 하루치 브랜치로 옮길 때 번호를 매긴다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp71` 에서 옮겼다)
 
 P38 A 묶음 **DSDP 71 ch.23**(Gombos 1983, 포클랜드 고원 DSDP Site 512 중기 에오세
 (루테티아절) 규조). 275(Ciesielski · ch.25)와 같은 권이다. *Hemiaulus vitreus* ·
