@@ -195,6 +195,11 @@ SOURCE = {
     "1976_hajos_dsdp35_tasman_eocene": {
         n: (16 + 2 * n, 17 + 2 * n) for n in range(1, 26) if n != 18
     },
+    # P38 · 119 ch.36 Fryxell 1991 (Eucampia antarctica 겨울·여름 단계) — 캡션이 도판
+    # 아래에 같이 있다(pdf p.8~11). Figure 1~4 는 크기 분포 막대그래프라 뺐다
+    "1991_fryxell_odp119_eucampia": {
+        n: (n + 7, n + 7) for n in range(1, 5)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1922,6 +1927,15 @@ CAPTIONS = {
   24: {1: 'Pyrgupyxis johnsoniana var. intermedia', 2: 'Pyrgupyxis johnsoniana var. intermedia', 3: 'Pyrgupyxis eocena', 4: 'Pyrgupyxis eocena', 5: 'Pyrgupyxis eocena', 6: 'Pyrgupyxis johnsoniana', 7: 'Pyrgupyxis johnsoniana', 8: 'Pyrgupyxis eocena', 9: 'Pyrgupyxis eocena', 10: 'Pyrgupyxis johnsoniana', 11: 'Pyrgupyxis johnsoniana', 12: 'Pyrgupyxis johnsoniana'},
   25: {1: 'Goniothecium odontella', 2: 'Goniothecium odontella', 3: 'Hercotheca inermis', 4: 'Hercotheca inermis', 5: 'Kisseleviella carina', 6: 'Kisseleviella carina', 7: 'Kisseleviella carina', 8: 'Kisseleviella carina', 9: 'Kisseleviella carina', 10: 'Rouxia rouxioides n. comb.', 11: 'Rouxia rouxioides n. comb.', 12: 'Rouxia rouxioides n. comb.', 13: 'Rouxia rouxioides n. comb.', 14: 'Kisseleviella carina'},
  },
+ # 1991 Fryxell (P38 · 119 ch.36) — 텍스트 레이어(스캔 OCR 이지만 깨끗하다)를 옮겼다.
+ # 그림은 모두 SEM 이고 이름은 두 변종뿐이다. 2A·2B 는 한 개체의 전체와 확대라
+ # 번호 2 하나에 이름을 두고 ASSIGN 에서 꼬리 a·b 로 가른다
+ "1991_fryxell_odp119_eucampia": {
+  1: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. antarctica', 4: 'Eucampia antarctica var. antarctica'},
+  2: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. recta', 4: 'Eucampia antarctica var. recta'},
+  3: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. antarctica', 4: 'Eucampia antarctica var. antarctica', 5: 'Eucampia antarctica var. antarctica'},
+  4: {1: 'Eucampia antarctica var. antarctica', 2: 'Eucampia antarctica var. antarctica', 3: 'Eucampia antarctica var. antarctica', 4: 'Eucampia antarctica var. recta', 5: 'Eucampia antarctica var. recta'},
+ },
 }
 
 
@@ -2232,6 +2246,20 @@ MANUAL_BOXES.update({
     ("1976_hajos_dsdp35_tasman_eocene", 49): {6: (996, 198, 1116, 468), 7: (996, 475, 1116, 748)},
     ("1976_hajos_dsdp35_tasman_eocene", 51): {1: (105, 178, 488, 435), 3: (105, 438, 666, 1010)},
     ("1976_hajos_dsdp35_tasman_eocene", 67): {10: (664, 627, 799, 944), 12: (664, 944, 799, 1279)},
+})
+
+# 1991 Fryxell (P38 · 119 ch.36) — SEM 판, 전부 손 상자. 좌표는 200 dpi ·
+# margin 0,0.07,0,<아래> 로 트림한 이미지 위다. 맞닿은 변은 pad(40)만큼 안으로
+# 들여 잡았다. Plate 2 의 2B 는 1·2A·3 위에 얹힌 오린 사진이라 사각형에 이웃이 든다
+MANUAL_BOXES.update({
+    ("1991_fryxell_odp119_eucampia", 8): {1: (150, 145, 580, 795), '2a': (640, 145, 1090, 795), 3: (1150, 145, 1540, 795),
+                 4: (150, 855, 775, 1525), '2b': (835, 855, 1540, 1525)},
+    ("1991_fryxell_odp119_eucampia", 9): {1: (120, 130, 740, 800), '2a': (790, 130, 1490, 800), '2b': (460, 520, 1150, 1000),
+                 3: (120, 830, 700, 1490), 4: (750, 960, 1490, 1490)},
+    ("1991_fryxell_odp119_eucampia", 10): {1: (220, 125, 830, 890), 2: (885, 125, 1490, 890), 3: (210, 925, 605, 1500),
+                  4: (650, 925, 880, 1500), 5: (925, 925, 1490, 1500)},
+    ("1991_fryxell_odp119_eucampia", 11): {1: (140, 130, 770, 440), 3: (140, 470, 770, 920), 4: (140, 955, 770, 1525),
+                  2: (800, 130, 1455, 790), 5: (800, 815, 1455, 1525)},
 })
 
 ASSIGN = {
@@ -2791,6 +2819,12 @@ ASSIGN = {
     ("1976_hajos_dsdp35_tasman_eocene", 63): [None, 1, 2, 3, 6, 7, 4, 5, 9, 8],
     ("1976_hajos_dsdp35_tasman_eocene", 65): [None, None, 3, 4, 5, 1, 2, 6, 7, 8, 9, 12, 10, 11],
     ("1976_hajos_dsdp35_tasman_eocene", 67): [None, None, 1, 2, 3, 7, 8, 5, 6, None, 11, 4, 9, 13, 14, None, None, None, None, None],
+    # 1991 Fryxell (P38 · 119 ch.36) — SEM 사진을 빈틈없이 붙인 판이라 쪽 전체가
+    # 상자 하나로 잡힌다. 버리고 그림은 MANUAL_BOXES 로 잰다(273 Fenner 와 같다)
+    ("1991_fryxell_odp119_eucampia", 8): [None],
+    ("1991_fryxell_odp119_eucampia", 9): [None],
+    ("1991_fryxell_odp119_eucampia", 10): [None],
+    ("1991_fryxell_odp119_eucampia", 11): [None],
 }
 
 # 1990 Gersonde & Burckle — 닿아 있는 원반 쌍은 자동 상자 하나를 둘로 가른다
@@ -3059,6 +3093,10 @@ PARAMS = {
     **{("1983_gombos_ciesielski_dsdp71_eocene_miocene", pg):
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((27, 0.272), (28, 0.238), (29, 0.214), (30, 0.241), (31, 0.239), (32, 0.229), (33, 0.24), (34, 0.222), (35, 0.228), (36, 0.23), (37, 0.231), (38, 0.213), (39, 0.247), (40, 0.238), (41, 0.252), (42, 0.267), (43, 0.261), (44, 0.274), (45, 0.239), (46, 0.229), (47, 0.247), (48, 0.259), (49, 0.236), (50, 0.227), (51, 0.252))},
+    # 1991 Fryxell (119 ch.36) — 캡션이 도판 아래. 아래 여백은 쪽마다 텍스트 레이어의
+    # 첫 `Plate` 높이, 위는 머리말 줄을 걷는다
+    **{("1991_fryxell_odp119_eucampia", pg): dict(margin=f"0,0.07,0,{b}")
+       for pg, b in ((8, 0.227), (9, 0.244), (10, 0.235), (11, 0.228))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

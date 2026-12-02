@@ -1,0 +1,240 @@
+{
+ "atlas": {
+  "key": "1991-fryxell-eucampia",
+  "title": "Fryxell, G.A. (1991) 케르겔렌 고원과 남극 수렴대 남쪽의 규조 Eucampia antarctica 겨울·여름 생장 단계 비교 (Proc. ODP Sci. Results 119, ch.36 · doi:10.2973/odp.proc.sr.119.139.1991)",
+  "short": "1991 Fryxell Eucampia",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "055c05094c6e98846521ea10ae49f37fbf59199d5a8ab081de3e9620ed5e62a6",
+  "note": "도판 4장 · 그림 18개 · 종 항목 2개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Eucampia antarctica var. antarctica",
+   "genus": "Eucampia",
+   "binomial": "Eucampia antarctica",
+   "rank": "infraspecies",
+   "infra": "var. antarctica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 8,
+     "pdf_page": 8,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 8,
+     "pdf_page": 8,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig2a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 8,
+     "pdf_page": 8,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 8,
+     "pdf_page": 8,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 9,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 9,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig2a.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 10,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 10,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 10,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 10,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 10,
+     "pdf_page": 10,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 11,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 11,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 11,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Eucampia antarctica var. recta",
+   "genus": "Eucampia",
+   "binomial": "Eucampia antarctica",
+   "rank": "infraspecies",
+   "infra": "var. recta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 9,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 9,
+     "pdf_page": 9,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 11,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 11,
+     "pdf_page": 11,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  }
+ ]
+}

@@ -298,6 +298,16 @@ PAPER_META = {
         short="2003 Bohaty 케르겔렌",
         crop_prefix="2003boh",
     ),
+    # 케르겔렌 고원·프리즈만·웨델해의 *Eucampia antarctica* 두 변종(var. antarctica ·
+    # var. recta)의 겨울·여름 단계 SEM 비교(P38 · 119 ch.36). 도판 넷이 전부 SEM 이다
+    "1991_fryxell_odp119_eucampia": dict(
+        atlas_key="1991-fryxell-eucampia",
+        title="Fryxell, G.A. (1991) 케르겔렌 고원과 남극 수렴대 남쪽의 규조 "
+              "Eucampia antarctica 겨울·여름 생장 단계 비교 "
+              "(Proc. ODP Sci. Results 119, ch.36 · doi:10.2973/odp.proc.sr.119.139.1991)",
+        short="1991 Fryxell Eucampia",
+        crop_prefix="1991fry",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
