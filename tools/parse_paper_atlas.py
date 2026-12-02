@@ -330,6 +330,15 @@ PAPER_META = {
         short="1978 Dzinoridze 노르웨이 분지",
         crop_prefix="1978dzi",
     ),
+    # 북대서양 로콜 고원 DSDP Leg 81(Site 552~555) 신생대 규조(P38 C 묶음) — 에오세~홀로세.
+    # Plate 10~13 은 Site 553A 의 에오세 규조라 이름 없는 `Genus and species indet.` 가 많다
+    "1984_baldauf_dsdp81_rockall": dict(
+        atlas_key="1984-baldauf-rockall",
+        title="Baldauf, J.G. (1984) 북대서양 로콜 고원 DSDP Leg 81 신생대 규조 생층서·고해양 "
+              "(Init. Rep. DSDP 81, ch.7 · doi:10.2973/dsdp.proc.81.107.1984)",
+        short="1984 Baldauf 로콜 고원",
+        crop_prefix="1984bal",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)

@@ -124,6 +124,7 @@ LEFT_PARITY = {
     "1973-koizumi-northpacific": "odd",     # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
     "1973-schrader-northeastpacific": "odd",  # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
     "1978-dzinoridze-norwegian": "odd",     # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
+    "1984-baldauf-rockall": "odd",          # P38 · 스캔 낱장(캡션이 도판 아래)
     "2003-bohaty-kerguelen": "odd",         # P38 · 디지털 낱장
     "1991-fryxell-eucampia": "odd",         # P38 · 스캔 낱장
     "1991-fenner-paleocene": "odd",         # P38 · 스캔 낱장
@@ -233,6 +234,8 @@ SOURCES = [
      PAPERS_NAS, "1973_schrader_dsdp18_northeast_pacific.pdf"),
     ("1978-dzinoridze-norwegian", "1978 Dzinoridze 노르웨이 분지", "main", "본문",
      PAPERS_NAS, "1978_dzinoridze_dsdp38_norwegian.pdf"),
+    ("1984-baldauf-rockall", "1984 Baldauf 로콜 고원", "main", "본문",
+     PAPERS_NAS, "1984_baldauf_dsdp81_rockall.pdf"),
     ("2003-bohaty-kerguelen", "2003 Bohaty 케르겔렌", "main", "본문",
      PAPERS_NAS, "2003_bohaty_odp183_kerguelen_neogene.pdf"),
     ("1991-fryxell-eucampia", "1991 Fryxell Eucampia", "main", "본문",

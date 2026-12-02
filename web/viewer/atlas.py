@@ -100,6 +100,7 @@ AREA_OF = {
     "1973-koizumi-northpacific": "global",  # DSDP Leg 19 북태평양·베링해 (P38 B · Akiba & Yanagisawa 처럼 global)
     "1973-schrader-northeastpacific": "global",  # DSDP Leg 18 북동태평양 (P38 B)
     "1978-dzinoridze-norwegian": "global",  # DSDP Leg 38 노르웨이·그린란드 해 (P38 C)
+    "1984-baldauf-rockall": "global",       # DSDP Leg 81 북대서양 로콜 고원 (P38 C)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
     "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
