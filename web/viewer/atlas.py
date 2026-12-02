@@ -89,6 +89,7 @@ AREA_OF = {
     "1990-gersonde-taxonomy": "antarctic",  # ODP Leg 113 웨델해 분류편 (P38)
     "1991-fenner-atlantic": "antarctic",    # ODP Leg 114 남극해 대서양 쪽 (P38)
     "1990-gersonde-cretaceous": "antarctic",  # ODP Leg 113 웨델해 백악기 영양세포 (P38)
+    "1990-harwood-cretaceous": "antarctic",   # ODP Leg 113 웨델해 백악기 휴면포자 (P38)
     "1976-schrader-southpacific": "antarctic",  # DSDP Leg 35 남태평양 벨링스하우젠해 (P38)
     "1983-ciesielski-subantarctic": "antarctic",  # DSDP Leg 71 아남극 포클랜드 고원 (P38)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)

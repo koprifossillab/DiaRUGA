@@ -223,6 +223,15 @@ PAPER_META = {
         short="1990 Gersonde 백악기",
         crop_prefix="1990gcr",
     ),
+    # 같은 자리의 짝 편(ch.26) — 휴면포자. 황금조 낭포·와편모조 그림은 뺐다
+    # (`plate_figs.CAPTIONS` 머리말). 목록에 doi 가 비어 있어 쪽으로 적는다
+    "1990_harwood_gersonde_odp113_cretaceous_resting_spores": dict(
+        atlas_key="1990-harwood-cretaceous",
+        title="Harwood, D.M. & Gersonde, R. (1990) 웨델해 ODP Leg 113 Site 693 백악기 전기 규조 "
+              "2부: 휴면포자 (Proc. ODP Sci. Results 113:403–425)",
+        short="1990 Harwood 백악기",
+        crop_prefix="1990har",
+    ),
     # 남극해 대서양 쪽 ODP Leg 114 플라이오세 후기~제4기 규조 정량 층서
     # (P38 다섯째 편). 도판 셋 — 검은 바탕 사진판이라 크롭은 전부 손 상자다
     "1991_fenner_odp114_pliocene_quaternary": dict(
