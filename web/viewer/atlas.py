@@ -145,6 +145,7 @@ AREA_OF = {
     "1982-jouse-guatemala": "global",  # DSDP Leg 67 과테말라 앞바다 중미 해구 (P38 C 묶음)
     "1980-bukry-northwestatlantic": "global",  # DSDP Leg 51–53 북서대서양 (P38 C 묶음)
     "1984-fenner-paleogene": "global",         # DSDP Leg 75 남대서양·적도 태평양·인도양 (P38 C)
+    "1990-kaczmarska-bengalfan": "global",     # ODP Leg 116 벵골 선상지 (P38 C 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
     "2003-sanfilippo-australianbight": "global",  # ODP Leg 182 그레이트 오스트레일리안 바이트 Site 1128 (P38)
