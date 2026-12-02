@@ -6733,3 +6733,59 @@ MANUAL_BOXES.update({
                  7: (903, 1321, 1521, 2041)},
 })
 PARAMS.update({(_B04, pg): dict(pad=0) for pg in (23, 24, 25)})
+# P38 C 묶음. ODP 146 (Pt. 2) ch.17 (Hemphill-Haley & Fourtanier 1995 · 산타바버라 분지
+# Site 893) — 디지털 권. 캡션이 도판 아래 같은 쪽에 있다(Plate 1~5 = pdf p.13~17).
+# 텍스트 레이어의 OCR 오식 둘은 고쳐 적었다: `Cydotella` → *Cyclotella* · `costatiim` →
+# *costatum*(글자를 잘못 읽은 것이다).
+# Plate 4 의 6·7·9·10·12·15 는 원문이 "robust forms of T. nitzschioides
+# ("Thalassionema cf. hirosakiensis")" 라 적었다 — 머리 이름(T. nitzschioides)으로 둔다.
+# Plate 5 의 휴면포자는 원문이 종을 적었으므로 그 종 이름에 `(resting spore)` 를 붙였다
+_HH95 = "1995_hemphill_haley_fourtanier_odp146_santa_barbara"
+SOURCE[_HH95] = {n: (12 + n, 12 + n) for n in range(1, 6)}
+CAPTIONS[_HH95] = {
+    1: {k: "Thalassiosira simonsenii var. minor n. var." for k in range(1, 7)},
+    2: {1: "Actinoptychus senarius", 2: "Actinoptychus vulgaris",
+        3: "Azpeitia tabularis", 4: "Cyclotella litoralis",
+        5: "Coscinodiscus oculus-iridis",
+        **{k: "Coscinodiscus radiatus" for k in (6, 7, 8)},
+        9: "Delphineis surirella",
+        10: "Delphineis surirella var. australis", 11: "Delphineis surirella var. australis",
+        12: "Rhaphoneis margaritalimbata", 13: "Rhaphoneis margaritalimbata",
+        14: "Hemidiscus cuneiformis", 15: "Neodenticula seminae",
+        16: "Fragilariopsis doliolus"},
+    3: {1: "Nitzschia interruptestriata", 2: "Nitzschia interruptestriata",
+        3: "Skeletonema costatum",
+        **{k: "Stephanopyxis dimorpha" for k in (4, 5, 9, 10)},
+        6: "Proboscia alata", 7: "Thalassiosira oestrupii",
+        8: "Thalassiosira eccentrica"},
+    4: {**{k: "Thalassionema nitzschioides var. parva" for k in (1, 3, 4)},
+        **{k: "Thalassionema nitzschioides" for k in (2, *range(5, 19))},
+        19: "Thalassiothrix longissima"},
+    5: {1: "Chaetoceros radicans (resting spore)",
+        2: "Chaetoceros diadema (resting spore)",
+        3: "Chaetoceros debilis (resting spore)",
+        4: "Chaetoceros vanheurckii (resting spore)",
+        5: "Chaetoceros vanheurckii? (resting spore)",
+        6: "Chaetoceros vanheurckii (resting spore)",
+        7: "Chaetoceros didymus? (resting spore)",
+        8: "Chaetoceros cinctus (resting spore)",
+        9: "Navicula sp.", 10: "Diploneis sp.",
+        **{k: "Cocconeis spp." for k in (11, 12, 13)},
+        14: "Rhaphoneis psammicola",
+        15: "Rhizosolenia barboi", 16: "Neodenticula koizumii"},
+}
+PARAMS.update({(_HH95, pg): dict(thr=235, grow=5, min_area=3000, min_side=40,
+                                 margin=f"0.03,0.05,0.03,{b}")
+               for pg, b in {13: 0.24, 14: 0.24, 15: 0.27, 16: 0.15, 17: 0.16}.items()})
+# 캡션 글줄도 상자로 잡힌다 — 그림 뒤에 오는 것을 `None` 으로 걷었다
+ASSIGN.update({
+    (_HH95, 13): [1, 2, None, 3, 4, 5, None, 6, None, None],
+    (_HH95, 14): [1, 2, 3, 4, 7, 6, 5, 8, 16, 14, 15, 9, 10, 11, 12, 13] + [None] * 15,
+    (_HH95, 15): [1, 2, 3, 5, 4, 6, 9, 10, 8, 7] + [None] * 15,
+    (_HH95, 16): list(range(1, 16)) + [19, 18, 17, 16] + [None] * 17,
+    # 15 는 캡션 첫 줄과 한 상자로 붙었다 — 손 상자로 바꿨다
+    (_HH95, 17): [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 11, 10, 14, 16, None] + [None] * 17,
+})
+MANUAL_BOXES.update({
+    (_HH95, 17): {15: (67, 1344, 918, 1442)},
+})
