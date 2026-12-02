@@ -3449,3 +3449,71 @@ MANUAL_BOXES.update({
         4: (383, 475, 440, 597), 5: (477, 257, 564, 382), 6: (470, 442, 574, 563),
         34: (436, 1708, 497, 1987)},
 })
+
+
+# ─── 2002 Olschesky & Laws (P38 · ODP 185 ch.7 · 북서태평양 Site 1149) ───
+# 디지털 권 data report. 캡션이 도판 위에 같이 있다(Plate P1~P9 = p.23~31). 2005 Winter
+# 와 같은 회색 판이라 같은 문턱으로 판째 잡는다. 철자는 인쇄대로 뒀다(`Thalssiosira`
+# · `Roperioa tesselate` · `Rosiella` · `Nitschia cf. sisula` · `hepatis`) — 약자만
+# 폈다(P1 의 6 `T.` · P4 의 7 `A.`)
+SOURCE["2002_olschesky_laws_odp185_nwpacific"] = {n: (22 + n, 22 + n) for n in range(1, 10)}
+CAPTIONS["2002_olschesky_laws_odp185_nwpacific"] = {
+    1: {1: "Thalassiosira antiqua", 2: "Thalassiosira antiqua",
+        3: "Thalassiosira convexa", 4: "Thalassiosira convexa",
+        5: "Thalassiosira decipiens", 6: "Thalassiosira eccentrica",
+        7: "Thalassiosira gravida", 8: "Thalassiosira jouseae",
+        9: "Thalssiosira leptopus"},
+    2: {1: "Thalassiosira lineata", 2: "Thalassiosira oestrupii",
+        3: "Thalassiosira plicata", 4: "Thalassiosira symbolophora",
+        5: "Thalassiosira symmetrica", 6: "Thalassiosira trifulta",
+        7: "Thalassiosira sp. A"},
+    3: {1: "Coscinodiscus asteromphalus", 2: "Coscinodiscus curvatulus",
+        3: "Coscinodiscus endoi",
+        4: "Coscinodiscus marginatus", 5: "Coscinodiscus marginatus",
+        6: "Azpeitia nodulifera var. cyclopus", 7: "Azpeitia nodulifera",
+        8: "Coscinodiscus radiatus", 9: "Coscinodiscus tabularis"},
+    4: {1: "Actinocyclus cubitus", 2: "Actinocyclus curvatulus",
+        3: "Actinocyclus ellipticus", 4: "Actinocyclus ellipticus var. elongatus",
+        5: "Actinocyclus ingens", 6: "Actinocyclus octonarius",
+        7: "Actinocyclus oculatus"},
+    # 3 은 원문 "Arachnoidiscus schmidtii n. sp. Hajos" — 이 논문이 세운 이름이 아니라
+    # `n. sp.` 를 뺐다(붙이면 도감이 이 논문의 신종으로 읽는다)
+    5: {1: "Actinoptychus senarius", 2: "Actinoptychus splendens",
+        3: "Arachnoidiscus schmidtii", 4: "Asteromphalus arachne",
+        5: "Asteromphalus hepatis", 6: "Azpeitia neocrenulata"},
+    # P7 의 9 는 원문 "Unknown species A" — `Unknown` 이 속으로 읽히지 않게 270 의
+    # `Gen. et sp. indet.` 꼴로 적었다
+    6: {1: "Rhizosolenia praebergonii", 2: "Roperioa tesselate",
+        3: "Rosiella tatsunokuchiensis", 4: "Rosiella cf. tatsunokuchiensis",
+        5: "Rouxia californica", 6: "Gomphonema cf. affine",
+        7: "Simonseniella barboi", 8: "Simonseniella curvirostris"},
+    7: {1: "Bacteriosira bathyomphala", 2: "Bacteriosira bathyomphala",
+        3: "Cocconeis cf. pseudomarginata", 4: "Surirella cf. ovada",
+        5: "Delphineis simonsenii", 6: "Delphineis surirella",
+        7: "Navicula cf. flanatica", 8: "Epithemia sp. A",
+        9: "Gen. et sp. indet. A", 10: "Diploneis smithii", 11: "Navicula lyrella"},
+    8: {1: "Nitzschia fossilis", 2: "Nitzschia interruptestriata",
+        3: "Nitzschia interruptestriata", 4: "Nitzschia jouseae",
+        5: "Nitzschia kolackzeckii", 6: "Nitzschia marina",
+        7: "Nitzschia pliocena", 8: "Nitzschia reinholdii",
+        9: "Nitzschia rolandii", 10: "Nitzschia cf. sicula",
+        11: "Nitschia cf. sisula", 12: "Pseudoeunotia doliolus"},
+    9: {**{k: "Denticulopsis simonsenii" for k in (1, 2, 3, 6, 7)},
+        4: "Denticulopsis hyalina", 5: "Denticulopsis hyalina",
+        8: "Neodenticula koizumii", 9: "Neodenticula koizumii",
+        10: "Neodenticula seminae"},
+}
+PARAMS.update({("2002_olschesky_laws_odp185_nwpacific", pg):
+               dict(thr=240, grow=3, min_area=20000, min_side=80)
+               for pg in range(23, 32)})
+ASSIGN.update({
+    ("2002_olschesky_laws_odp185_nwpacific", 23): [1, 2, 3, 4, 5, 6, 7, 9, 8],
+    ("2002_olschesky_laws_odp185_nwpacific", 24): [2, 3, 1, 4, 5, 6, 7],
+    ("2002_olschesky_laws_odp185_nwpacific", 25): [1, 3, 2, 5, 4, 6, 7, 8, 9],
+    ("2002_olschesky_laws_odp185_nwpacific", 26): [2, 3, 1, 4, 5, 7, 6],
+    ("2002_olschesky_laws_odp185_nwpacific", 27): [1, 2, 3, 4, 6, 5],
+    ("2002_olschesky_laws_odp185_nwpacific", 28): [1, 2, 3, 4, 5, 6, 7, 8],
+    ("2002_olschesky_laws_odp185_nwpacific", 29): [1, 2, 3, 4, 5, 7, 6, 8, 10, 11, 9],
+    ("2002_olschesky_laws_odp185_nwpacific", 30): [1, 2, 3, 4, 5, 6, 9, 8, 7, 10, 12, 11],
+    ("2002_olschesky_laws_odp185_nwpacific", 31): [4, 5, 1, 2, 3, 6, 7, 8, 9, 10],
+})

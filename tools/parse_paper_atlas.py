@@ -329,6 +329,16 @@ PAPER_META = {
         short="2005 Winter 북서태평양",
         crop_prefix="2005win",
     ),
+    # 북서태평양 ODP Hole 1149A 플라이오세~후기 플라이스토세 규조(P38 · B 묶음).
+    # data report — 도판 P1~P9
+    "2002_olschesky_laws_odp185_nwpacific": dict(
+        atlas_key="2002-olschesky-nwpacific",
+        title="Olschesky, K.S. & Laws, R.A. (2002) 북서태평양 ODP Leg 185 Hole 1149A "
+              "플라이오세~후기 플라이스토세 규조 생층서 자료 "
+              "(Proc. ODP Sci. Results 185, ch.2 · doi:10.2973/odp.proc.sr.185.007.2002)",
+        short="2002 Olschesky 북서태평양",
+        crop_prefix="2002ols",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
