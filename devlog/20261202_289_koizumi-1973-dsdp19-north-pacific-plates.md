@@ -1,6 +1,6 @@
-# NNN Koizumi 1973 북태평양·베링해 DSDP 19 도판 — P38 B 묶음 첫 편
+# 289 Koizumi 1973 북태평양·베링해 DSDP 19 도판 — P38 B 묶음 첫 편
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp18-19`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp18-19` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 19 ch.30**(Koizumi 1973, *The Late Cenozoic Diatoms
 of Sites 183–193, Leg 19*). 북태평양·베링해 시추공의 후기 신생대 규조 — *Denticula

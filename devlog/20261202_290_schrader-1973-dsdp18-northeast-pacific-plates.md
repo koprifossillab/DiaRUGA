@@ -1,6 +1,6 @@
-# NNN Schrader 1973 북동태평양 DSDP 18 도판 — P38 B 묶음 둘째 편
+# 290 Schrader 1973 북동태평양 DSDP 18 도판 — P38 B 묶음 둘째 편
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp18-19`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp18-19` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **DSDP 18 ch.17**(Schrader 1973, *Cenozoic Diatoms from the
 Northeast Pacific, Leg 18*). Site 173·178·181·182 의 신생대 규조이고, 새 종이 많다 —
