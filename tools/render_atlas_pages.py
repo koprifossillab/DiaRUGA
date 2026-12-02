@@ -173,6 +173,7 @@ LEFT_PARITY = {
     "1984-fenner-paleogene": "odd",         # P38 · 낱장(캡션이 도판 아래)
     "1990-kaczmarska-bengalfan": "odd",     # P38 · 디지털 낱장(캡션이 도판 아래)
     "1996-burckle-newjersey": "odd",        # P38 · 디지털 낱장(캡션이 도판 아래)
+    "1996-koc-iceland": "odd",              # P38 · 디지털 낱장(캡션이 도판 아래)
 }
 
 SOURCES = [
@@ -362,6 +363,8 @@ SOURCES = [
      PAPERS_NAS, "1990_kaczmarska_ehrman_odp116_bengal_fan.pdf"),
     ("1996-burckle-newjersey", "1996 Burckle 뉴저지", "main", "본문",
      PAPERS_NAS, "1996_burckle_odp150_new_jersey.pdf"),
+    ("1996-koc-iceland", "1996 Koç 아이슬란드해", "main", "본문",
+     PAPERS_NAS, "1996_koc_scherer_odp151_iceland_sea.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))

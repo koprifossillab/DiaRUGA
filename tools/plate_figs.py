@@ -7404,3 +7404,30 @@ ASSIGN.update({
     (_BK96, 19): [2, 3, 4, 5, 1, 6, 8, 7, 9, 10, 11, 12, 13, 14],
 })
 MANUAL_BOXES[(_BK96, 18)] = {"8a": (576, 830, 790, 1085), "8b": (770, 793, 976, 1085)}
+# 1996 Koç & Scherer (ODP 151 ch.4, 아이슬란드해 Site 907) — 디지털 낱장, 캡션이 도판 아래
+# 같은 쪽(p.12~14 = Plate 1~3). 모두 SEM. 저자명·시료·꼴 설명은 뺐다
+_KS96 = "1996_koc_scherer_odp151_iceland_sea"
+SOURCE[_KS96] = {n: (11 + n, 11 + n) for n in range(1, 4)}
+CAPTIONS[_KS96] = {
+    1: {1: "Thalassiothrix miocenica", 2: "Thalassiosira nidulus",
+        3: "Nitzschia pseudocylindrica", 4: "Proboscia barboi",
+        5: "Stephanogonia hanzawae", 6: "Stephanogonia hanzawae",
+        7: "Thalassionema lineatum", 8: "Coscinodiscus norwegicus", 9: "Coscinodiscus norwegicus"},
+    2: {1: "Denticulopsis hustedtii", 2: "Denticulopsis hustedtii",
+        3: "Denticulopsis praedimorpha", 4: "Cymatosira biharensis",
+        5: "Ikebea tenuis", 6: "Ikebea tenuis", 7: "Thalassiosira grunowii",
+        8: "Thalassiosira yabei", 9: "Actinocyclus ingens"},
+    3: {1: "Proboscia praebarboi", 2: "Proboscia praebarboi", 3: "Rhaphoneis ossiformis",
+        4: "Synedra pulchella", 5: "Synedra pulchella", 6: "Nitzschia donahuensis",
+        7: "Rhizosolenia norwegica", 8: "Rhizosolenia norwegica", 9: "Rhizosolenia miocenica"},
+}
+PARAMS.update({
+    (_KS96, 12): dict(margin="0.03,0.05,0.03,0.25"),
+    (_KS96, 13): dict(margin="0.03,0.05,0.03,0.22"),
+    (_KS96, 14): dict(margin="0.03,0.05,0.03,0.22"),
+})
+ASSIGN.update({
+    (_KS96, 12): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None],
+    (_KS96, 13): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None, None, None],
+    (_KS96, 14): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None],
+})
