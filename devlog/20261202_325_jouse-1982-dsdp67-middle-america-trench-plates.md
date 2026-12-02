@@ -1,6 +1,6 @@
-# NNN Jousé 외 1982 중미 해구 도판 — P38 C 묶음
+# 325 Jousé 외 1982 중미 해구 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/c-small3`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small3` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 67 ch.14**(Jousé, Kazarina & Mukhina 1982, 과테말라 앞바다 중미 해구
 DSDP Site 494~499 의 플라이오세·플라이스토세 규조 분포 · doi:10.2973/dsdp.proc.67.114.1982).

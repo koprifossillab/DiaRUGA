@@ -1,6 +1,6 @@
-# NNN Fenner & Mikkelsen 1990 서인도양 도판 — P38 C 묶음
+# 324 Fenner & Mikkelsen 1990 서인도양 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/c-small3`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small3` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 115 ch.24**(Fenner & Mikkelsen 1990, 서인도양 마스카렌 고원·차고스 해령의
 에오세·올리고세 규조 — 분류·층서·고생태 · doi:10.2973/odp.proc.sr.115.207.1990). 권역은

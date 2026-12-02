@@ -1,6 +1,6 @@
-# NNN Hemphill-Haley & Fourtanier 1995 산타바버라 분지 도판 — P38 C 묶음
+# 322 Hemphill-Haley & Fourtanier 1995 산타바버라 분지 도판 — P38 C 묶음
 
-2026-12-02 · sclee · 브랜치 `p38/c-small3`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/c-small3` 에서 옮겼다)
 
 P38 C 묶음의 **ODP 146 Pt.2 ch.17**(Hemphill-Haley & Fourtanier 1995, 북동태평양 산타바버라
 분지 ODP Site 893 의 지난 11만 4천 년 규조 기록 · doi:10.2973/odp.proc.sr.146-2.280.1995).
