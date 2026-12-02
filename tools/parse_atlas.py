@@ -117,6 +117,12 @@ def name_fields(headword: str) -> dict:
     words = plain.split()
     m = INFRA.search(plain)
     bino = binomial(plain)
+    # **속명 앞의 `?` 는 저자가 속을 의심한 것이다**(1990 Gersonde & Harwood
+    # 의 `?Microorbis convexus`). 이름 끝의 `?` 와 같이 `unreadable` 로 두고,
+    # 속 칸에는 `?` 를 뗀 속명을 둔다 — `?Microorbis` 라는 속이 하나 생기면 안 된다
+    doubt = bool(words) and words[0].startswith("?")
+    if doubt:
+        bino = None
     # **수준을 먼저 가른다.** `Rhizosolenia group` 은 `group` 이 종소명 꼴이라
     # 이명법 규칙을 그냥 통과한다 — 색인에서는 `***Rhizosolenia*** group` 처럼
     # 표제어 밖에 있어 `harvest_worms` 가 애초에 안 묻는 이름이다. 여기서
@@ -129,7 +135,7 @@ def name_fields(headword: str) -> dict:
         rank = "unreadable"
     return {
         "name": plain,
-        "genus": words[0] if words else None,
+        "genus": (words[0].lstrip("?") if doubt else words[0]) if words else None,
         "binomial": bino,
         "rank": rank,
         "infra": plain[m.start():] if m else None,

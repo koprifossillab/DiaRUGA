@@ -213,6 +213,16 @@ PAPER_META = {
         short="1990 Gersonde 분류",
         crop_prefix="1990gtx",
     ),
+    # 웨델해 ODP Leg 113 Site 693 의 백악기 전기(앱트절 후기~알브절 전기) 규조 —
+    # 영양세포 편(ch.25). 새 속 12 · 새 종 22 의 원기재 도판이다. 크롭 표시가 209 와
+    # 겹쳐 `1990gcr` 로 갈랐다(`plate_figs.CROP_TAG`)
+    "1990_gersonde_harwood_odp113_cretaceous_vegetative": dict(
+        atlas_key="1990-gersonde-cretaceous",
+        title="Gersonde, R. & Harwood, D.M. (1990) 웨델해 ODP Leg 113 Site 693 백악기 전기 규조 "
+              "1부: 영양세포 (Proc. ODP Sci. Results 113:365–402 · doi:10.2973/odp.proc.sr.113.127.1990)",
+        short="1990 Gersonde 백악기",
+        crop_prefix="1990gcr",
+    ),
     # 남극해 대서양 쪽 ODP Leg 114 플라이오세 후기~제4기 규조 정량 층서
     # (P38 다섯째 편). 도판 셋 — 검은 바탕 사진판이라 크롭은 전부 손 상자다
     "1991_fenner_odp114_pliocene_quaternary": dict(
