@@ -6370,3 +6370,66 @@ MANUAL_BOXES.update({
     # Plate 9 — 12 는 겹친 두 장
     (_B80b, 27): {12: (915, 1455, 1435, 1810)},
 })
+# 1987 Baldauf (DSDP 94 ch.15, 북대서양 중·고위도) — 스캔 낱장, 캡션이 도판 아래 같은 쪽
+# (p.29~34 = Plate 1~6). 저자명·시료·크기는 뺐다. 규질편모조 *Mesocena quadrangula*
+# (Plate 3 의 1 · Plate 6 의 11)는 뺐다. 그림 번호에 붙은 `?`(Plate 5 의 `10?`·`13?`)는
+# 그 개체의 동정이 의심스럽다는 뜻이라 이름 끝에 붙였다 — 파서가 `unreadable` 로 읽는다.
+# `Trinacria sp. cf. T. excavata` 는 `Trinacria cf. excavata` 로, `Nitzschia sp. 2 of
+# Baldauf (1985a)` 는 `Nitzschia sp. 2` 로 적었다. 철자는 인쇄대로(`Rizosolenia`·`Diogramma`)
+_BA87 = "1987_baldauf_dsdp94_north_atlantic"
+SOURCE[_BA87] = {n: (28 + n, 28 + n) for n in range(1, 7)}
+CAPTIONS[_BA87] = {
+    1: {1: "Coscinodiscus marginatus", 2: "Thalassiosira leptopus",
+        3: "Coscinodiscus nodulifer", 7: "Coscinodiscus nodulifer",
+        4: "Craspedodiscus coscinodiscus", 5: "Coscinodiscus rhombicus",
+        6: "Coscinodiscus nodulifer var. cyclopus", 8: "Coscinodiscus cf. marginatus",
+        9: "Coscinodiscus lewisianus"},
+    2: {1: "Actinocyclus ingens", 2: "Actinocyclus curvatulus", 14: "Actinocyclus curvatulus",
+        3: "Thalassiosira cf. oestrupii",
+        4: "Thalassiosira oestrupii", 6: "Thalassiosira oestrupii",
+        5: "Thalassiosira convexa", 7: "Thalassiosira eccentrica",
+        **{k: "Thalassiosira fraga" for k in (8, 12, 13)},
+        9: "Roperia tesselata", 10: "Thalassiosira sp. 1", 11: "Thalassiosira sp. 2"},
+    3: {2: "Asteromphalus flabellatus", 3: "Asteromphalus sp.",
+        4: "Asteromphalus robustus", 5: "Podosira glacialis",
+        6: "Trinacria cf. excavata", 7: "Trinacria excavata",
+        8: "Diploneis sp.", 9: "Grammatophora sp."},
+    4: {1: "Thalassiosira plicata", 2: "Thalassiosira symbolophora",
+        3: "Thalassiosira eccentrica", 4: "Macrora stella",
+        5: "Actinocyclus sp.", 6: "Actinoptychus undulatus",
+        7: "Hemidiscus cuneiformis", 8: "Hemidiscus cuneiformis",
+        9: "Actinoptychus bipunctatus", 10: "Cestodiscus pulchellus"},
+    5: {1: "Nitzschia marina", 4: "Nitzschia marina",
+        **{k: "Nitzschia reinholdii" for k in (2, 3, 6)},
+        **{k: "Nitzschia fossilis" for k in (5, 7, 8)}, 10: "Nitzschia fossilis?",
+        9: "Pseudoeunotia doliolus",
+        **{k: "Denticulopsis seminae group" for k in (11, 12, 14, 15, 16)},
+        13: "Denticulopsis seminae group?",
+        17: "Nitzschia interrupta", 18: "Nitzschia sp. 1", 19: "Nitzschia sp. 1",
+        20: "Nitzschia sp. 2", 21: "Synedra jouseana", 22: "Diogramma sp."},
+    6: {**{k: "Rhizosolenia bergonii" for k in (1, 2, 6, 9)},
+        3: "Rhizosolenia hebetata", 4: "Rhizosolenia sp. 1", 8: "Rhizosolenia sp. 1",
+        5: "Rhizosolenia sp. 2", 7: "Rizosolenia styliformis",
+        10: "Bacteriastrum hyalinum", 12: "Denticulopsis hustedtii"},
+}
+# 캡션이 도판 아래 두 줄 남짓이라 아래 20% 를 걷어도 캡션 첫 줄이 상자로 남는다 — None 으로 둔다
+PARAMS.update({(_BA87, pg): dict(margin="0.03,0.06,0.03,0.2") for pg in range(29, 35)})
+ASSIGN.update({
+    # 3·6 은 맞닿아 한 상자 — 손 상자
+    (_BA87, 29): [1, 2, 5, None, 4, 8, 9, 7, None, None],
+    # 1·5·8·12 는 세로로 이어져 한 상자 — 손 상자
+    (_BA87, 30): [None, 4, 2, 3, 7, 6, 9, 11, 10, 14, 13, None],
+    (_BA87, 31): [None, 2, 3, 4, 5, 9, 8, 7, 6, None, None, None, None],
+    (_BA87, 32): [1, 2, 3, 5, 4, 6, 7, 8, 9, 10, None, None, None, None],
+    # 17(가는 Nitzschia)·19 는 조각으로 갈라졌다 — 손 상자
+    (_BA87, 33): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 22, 21, 12, 20, 11, None, None,
+                  None, 18, None, 16, 14, 15, None, None],
+    # 휜 Rhizosolenia 들이 엇갈려 놓여 사각형에 이웃이 비친다 — 그대로 둔다
+    (_BA87, 34): [2, 4, 6, 8, 1, 9, 3, 5, 7, None, 10, None, 12, None],
+})
+MANUAL_BOXES.update({
+    (_BA87, 29): {3: (81, 624, 529, 1095), 6: (81, 1095, 529, 1573)},
+    (_BA87, 30): {1: (104, 141, 482, 505), 5: (104, 505, 482, 860),
+                  8: (104, 860, 482, 1125), 12: (104, 1125, 482, 1545)},
+    (_BA87, 33): {17: (594, 1085, 652, 1533), 19: (839, 1033, 952, 1491)},
+})

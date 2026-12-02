@@ -607,6 +607,15 @@ PAPER_META = {
         short="1978 Bukry 블레이크 노즈",
         crop_prefix="1978buk",
     ),
+    # 북대서양 중·고위도 DSDP Leg 94 신제3기·제4기 규조 생층서(P38 · C 묶음).
+    # 스캔 권 — 캡션이 도판 아래 같은 쪽
+    "1987_baldauf_dsdp94_north_atlantic": dict(
+        atlas_key="1987-baldauf-northatlantic",
+        title="Baldauf, J.G. (1987) 북대서양 중·고위도 DSDP Leg 94 규조 생층서 "
+              "(Init. Rep. DSDP 94, ch.15 · doi:10.2973/dsdp.proc.94.115.1987)",
+        short="1987 Baldauf 북대서양",
+        crop_prefix="1987bal",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
