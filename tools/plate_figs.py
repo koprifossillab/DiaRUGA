@@ -5254,3 +5254,142 @@ MANUAL_BOXES.update({
                   '1c': (78, 1240, 850, 1915)},
 })
 
+# 1978 Jousé & Mukhina (DSDP 42 part 2 ch.42 · 흑해) — 한 쪽에 캡션 둘(PLATE 2·3,
+# 4·5 …)이 오고 도판이 그 뒤 두 쪽에 온다. Plate 1 만 캡션 하나다. 대부분 SEM.
+# 뺀 것: Plate 1 의 9(Archaeomonas)·14(Hermesinum, ebridian), Plate 19 의 10·11 과
+# Plate 21 의 4·5(Archaeomonas), Plate 23 의 8~10(Distephanus, 규질편모조).
+# 인쇄 오식 셋을 같은 논문의 다른 표기로 맞췄다 — `ehrengergii`(Plate 3) →
+# `ehrenbergii`, `dubious`(Plate 8) → `dubius`, `stockesiansus`(Plate 4) →
+# `stokesianus`. `servant-vildary`·`pontica`·`kutzingiana` 는 원문대로 둔다.
+# Plate 12 의 `Thalassiosiral sp.` 는 렌더하면 `Thalassiosira? sp.` 이고, Plate 22 의
+# `2Rhizosolenia sp.` 는 `?Rhizosolenia sp.` 로 읽었다. Plate 21 의 6 은 원문
+# `Melosira moniliformis v. hispida Hust.?` — 저자를 걷고 `?` 를 붙여 둔다
+_J78 = "1978_jouse_mukhina_dsdp42_black_sea"
+SOURCE[_J78] = {1: (14, 15), **{n: (16 + 3 * ((n - 2) // 2), 17 + 3 * ((n - 2) // 2) + (n % 2))
+                                for n in range(2, 24)}}
+_Csv = "Cyclotella servant-vildary"
+_Cse = "Cyclotella servant-vildary var. elegans"
+_Csr = "Cyclotella servant-vildary f. robusta"
+_Jcar = "Stephanodiscus carconensis"
+_Jpon = "Stephanodiscus pontica"
+_Jdub = "Stephanodiscus dubius"
+_Jpg = "Melosira praegranulata"
+_Jast = "Stephanodiscus astraea"
+_Jnor = "Coscinodiscus normannii"
+CAPTIONS[_J78] = {
+    1: {1: "Actinoptychus undulatus", 2: "Actinoptychus undulatus",
+        3: "Actinoptychus undulatus", 4: "Actinocyclus ehrenbergii", 5: "Paralia sulcata",
+        6: "Diploneis elliptica", 7: "Cocconeis scutellum", 8: "Cocconeis placentula",
+        10: "Amphora sp.", 11: "Chaetoceros danicus", 12: "Rhizosolenia bezrukovii",
+        13: "Rhizosolenia bezrukovii"},
+    2: {**{k: _Jcar for k in range(1, 5)}, 5: "Thalassiosira aff. subsalina",
+        6: "Thalassiosira aff. subsalina", 7: "Actinocyclus ehrenbergii",
+        **{k: "Rhaphoneis maeotica" for k in range(8, 15)}, 15: "Stephanodiscus sp."},
+    3: {**{k: "Actinocyclus ehrenbergii" for k in range(1, 5)},
+        **{k: "Cyclotella praekutzingiana" for k in range(5, 12)}, 12: _Jcar, 13: _Jcar},
+    4: {**{k: _Jcar for k in range(1, 5)}, 5: "Stephanodiscus niagarae",
+        6: "Actinocyclus ehrenbergii",
+        **{k: "Coscinodiscus stokesianus" for k in range(7, 10)},
+        10: "Stephanodiscus prohantzschii", 11: "Stephanodiscus prohantzschii",
+        12: "Cyclotella proshkinae"},
+    5: {**{k: "Melosira papilio" for k in (1, 2, 11, 12, 13, 14)},
+        **{k: _Jpg for k in range(3, 10)}, 10: "Melosira praeislandica",
+        15: "Stephanodiscus speciosus", 16: "Stephanodiscus speciosus"},
+    6: {**{k: "Stephanodiscus kanitzii" for k in range(1, 6)},
+        **{k: "Stephanodiscus matrensis" for k in range(6, 9)},
+        9: "Stephanodiscus marginatus", 10: "Coscinodiscus aff. gorbunovii",
+        **{k: _Jpon for k in range(11, 14)}, 14: "Thalassiosira makarovae",
+        15: "Melosira bellicosa", 16: "Melosira hibschii"},
+    7: {k: _Jpon for k in range(1, 13)},
+    8: {1: _Csv, 2: _Cse, 3: _Jdub, **{k: _Jpon for k in range(4, 13)}},
+    9: {1: _Jdub, 2: _Jdub, 3: "Stephanodiscus marginatus", 4: "Thalassiosira sp.",
+        **{k: "Melosira elegans" for k in range(5, 8)}, 8: _Jpg, 9: _Jpg,
+        **{k: "Melosira praegranulata f. curvata" for k in range(10, 17)}},
+    10: {**{k: _Cse for k in range(1, 5)}, **{k: _Csv for k in range(5, 16)}},
+    11: {**{k: _Csv for k in (1, 2, *range(4, 12))}, 3: _Csr, 12: _Cse},
+    12: {1: "Stephanodiscus speciosus", 2: "Melosira hibschii", 3: "Melosira hibschii",
+         4: "Stephanodiscus matrensis", 5: "Thalassiosira? sp.",
+         6: "Melosira hibschii (spore)", 7: "Melosira hibschii (spore)",
+         8: _Jpg, 9: _Jpg, 11: _Jpg,
+         **{k: "Melosira bellicosa" for k in (10, 12, 13, 14, 15)}},
+    13: {**{k: _Jdub for k in range(1, 10)}, **{k: _Jcar for k in range(10, 13)}},
+    14: {1: _Cse, 2: _Cse, **{k: _Csv for k in (3, 4, 7, 8)},
+         5: "Cyclotella comta var. radiosa", 6: "Cyclotella comta var. radiosa",
+         9: _Csr, 10: _Csr, 11: "Stephanodiscus niagarae",
+         12: "Coscinodiscus aff. variabilis", 13: "Coscinodiscus aff. variabilis"},
+    15: {1: _Jast, **{k: "Cyclotella corona" for k in range(2, 11)},
+         11: "Stephanodiscus hantzschii",
+         **{k: "Rhaphoneis linearis" for k in range(12, 15)}},
+    16: {**{k: _Jnor for k in range(1, 11)}, 11: "Coscinodiscus sp.",
+         12: "Coscinodiscus sp."},
+    17: {**{k: "Stephanodiscus astraea var. intermedia" for k in range(1, 4)},
+         **{k: _Jast for k in range(4, 11)}, 11: "Stephanodiscus gravitoides",
+         12: "Stephanodiscus gravitoides"},
+    18: {**{k: _Jnor for k in (1, 2, 3, 4, 5, 6, 10, 11, 12)}, 7: "Coscinodiscus sp.",
+         8: "Coscinodiscus sp.", 9: "Thalassiosira subsalina"},
+    19: {**{k: "Thalassiosira aff. oestrupii" for k in range(1, 6)},
+         **{k: "Cyclotella caspia" for k in range(6, 10)}, 12: "Cyclotella kutzingiana",
+         13: "Achnanthes lanceolata", 14: "Rhaphoneis sp.", 15: "Rhaphoneis sp."},
+    20: {**{k: "Cyclotella kutzingiana" for k in range(1, 9)}, 9: "Cyclotella caspia",
+         10: "Cyclotella caspia", 11: "Diploneis elliptica", 12: _Jast, 13: _Jast},
+    21: {1: _Jast, 2: _Jast, 3: _Jast, 6: "Melosira moniliformis v. hispida?",
+         7: "Stephanodiscus hantzschii", 8: "Stephanodiscus hantzschii",
+         **{k: "Thalassiosira subsalina" for k in range(9, 13)}},
+    22: {1: _Jast, 2: "Stephanodiscus astraea var. intermedia",
+         **{k: "Thalassiosira aff. oestrupii" for k in range(3, 7)},
+         7: "Asteromphalus robustus", 8: "Cyclotella caspia", 9: "Hyalodiscus scoticus",
+         10: "Bacteriastrum hyalinum", 11: "Thalassionema nitzschioides",
+         12: "Rhizosolenia calcar-avis", 13: "Rhizosolenia alata",
+         14: "?Rhizosolenia sp.", 15: "Rhizosolenia setigera"},
+    23: {1: "Chaetoceros peruvianus", 2: "Chaetoceros peruvianus",
+         3: "Chaetoceros sp. (spore)", 4: "Cocconeis scutellum",
+         5: "Rhopalodia gibberula", 6: "Paralia sulcata", 7: "Nitzschia sp."},
+}
+PARAMS.update({(_J78, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in {v[1] for v in SOURCE[_J78].values()}})
+ASSIGN.update({
+    # Plate 1 — 9(Archaeomonas)·14(Hermesinum)은 뺐다. 4 는 상자가 둘로 갈렸다(손 상자)
+    (_J78, 15): [1, 2, 3, 6, None, 5, None, 10, 7, None, None, 8, 11, 12, 13],
+    (_J78, 17): [1, 2, 3, 5, 4, 6, 10, 11, 7, 8, 9, None, 12, 14, 15, 13],
+    (_J78, 18): [1, 2, 3, 4, 6, None, 5, 9, 8, 7, 11, 10, 12, 13],
+    (_J78, 20): [1, None, 3, None, 4, 6, 5, 10, 7, 11, 9, 8, 12],
+    (_J78, 21): [1, 2, 3, 4, 5, 7, 8, 6, 10, 11, 12, 13, 9, 14, 15, 16],
+    (_J78, 23): [1, 2, None, 4, 7, None, 9, 10, 11, 12, 14, 15, 16, 13],
+    (_J78, 24): [1, 2, 3, 6, 4, 5, None, 7, 8, 9, 11, 12, 10],
+    (_J78, 26): [1, 3, 2, 5, 4, 6, 7, 8, 9, 11, 10, 12],
+    (_J78, 27): [1, 2, 3, 4, 8, 5, 6, 11, 12, 7, 10, 9, 14, 15, 16, 13],
+    (_J78, 29): [1, 2, 3, None, 5, 6, 8, None, 10, 11, None, 13, 14, 15],
+    (_J78, 30): [1, 2, 3, 4, 5, 6, 8, 7, 9, 10, 11, 12],
+    (_J78, 32): [1, 2, 3, 5, 6, 4, 7, 8, 9, 10, 11, 14, 13, 15, 12],
+    (_J78, 33): list(range(1, 13)),
+    (_J78, 35): [1, 2, 3, 4, 6, 5, 7, 13, 8, 12, None, 9, 10, 11],
+    (_J78, 36): [1, 2, 3, 4, 5, 6, 9, 7, 8, 10, 11, 12, 13, 14],
+    (_J78, 38): [1, None, None, 3, None, None, None, None, None, 8, 9, 10, 11,
+                 None, None, None, None, None],
+    (_J78, 39): [1, 2, 3, 6, 4, 5, 7, 8, 9, 10, 11, 12],
+    (_J78, 41): [1, 2, 3, 4, 5, 6, 8, 9, 7, 10, 11, 12],
+    # Plate 19 — 10·11 은 Archaeomonas 라 뺐다
+    (_J78, 42): [None, None, 3, 6, 8, None, None, None, None, None, 12, 14, 13, 15],
+    (_J78, 44): [1, 2, 3, 4, 6, 5, None, 7, None, None, None, None, 10, None, 11, None, 12, 13],
+    # Plate 21 — 4·5 는 Archaeomonas 라 뺐다
+    (_J78, 45): [1, 3, 2, None, None, 6, 7, 8, 9, 11, 12, 10, None],
+    (_J78, 47): [1, 2, 3, 6, 5, 4, 7, 9, 8, 11, 14, 15, 12, 13, 10],
+    # Plate 23 — 8~10 은 규질편모조(Distephanus)라 뺐다
+    (_J78, 48): [4, 1, 2, 5, 3, 7, 6, None, None, None],
+})
+# 한 상자에 둘 셋이 묶였거나 상자가 조각난 자리
+MANUAL_BOXES.update({
+    (_J78, 15): {4: (60, 495, 470, 888)},
+    (_J78, 20): {2: (592, 123, 993, 532)},
+    (_J78, 23): {3: (990, 115, 1392, 490), 8: (990, 490, 1392, 900),
+                 5: (65, 872, 300, 1145), 6: (295, 872, 565, 1145)},
+    (_J78, 29): {4: (118, 405, 484, 778), 7: (118, 778, 484, 1140),
+                 9: (925, 776, 1308, 1135), 12: (925, 1135, 1308, 1532)},
+    (_J78, 38): {2: (582, 75, 988, 500), 4: (110, 515, 536, 940), 7: (110, 940, 536, 1305),
+                 5: (582, 515, 988, 942), 6: (1020, 518, 1445, 940),
+                 12: (1068, 1408, 1455, 1825)},
+    (_J78, 42): {1: (130, 60, 530, 445), 4: (130, 450, 530, 785), 7: (130, 785, 530, 1168),
+                 2: (590, 65, 975, 405), 5: (590, 405, 975, 772),
+                 9: (1058, 800, 1408, 1190)},
+    (_J78, 44): {9: (1100, 725, 1420, 1042), 8: (608, 955, 997, 1322)},
+})
