@@ -175,6 +175,12 @@ SOURCE = {
     "1983_gombos_ciesielski_dsdp71_eocene_miocene": {
         n: (n + 26, n + 26) for n in range(1, 26)
     },
+    # P38 DSDP 36 ch.11 (Gombos 1977 · 포클랜드 고원) — 277 처럼 캡션은 짝수 쪽
+    # (Plate 1 이 pdf p.30), 도판은 다음 홀수 쪽이다. Plate 41 은 퇴적물 시야
+    # (×300) 두 장이라 뺐다 — 낱개 그림이 아니다
+    "1977_gombos_dsdp36_falkland": {
+        n: (28 + 2 * n, 29 + 2 * n) for n in range(1, 43) if n != 41
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1731,6 +1737,54 @@ CAPTIONS = {
   24: {1: 'Rossiella sp.', 2: 'Rossiella sp.', 3: 'Synedra jouseana', 4: 'Synedra jouseana', 5: 'Synedra jouseana', 6: 'Synedra jouseana', 7: 'Synedra jouseana', 8: 'Sceptroneis ligulatus', 9: 'Pleurosigma sp.', 10: 'Rhizosolenia praebarboi'},
   25: {1: 'Genus and species uncertain #1', 2: 'Genus and species uncertain #1', 3: 'Genus and species uncertain #1', 4: 'Genus and species uncertain #1', 5: 'Genus and species uncertain #2', 6: 'Genus and species uncertain #2', 7: 'Genus and species uncertain #2', 8: 'Genus and species uncertain #3', 9: 'Genus and species uncertain #3'},
  },
+ # 1977 Gombos (P38 · DSDP 36 ch.11 · 포클랜드 고원·말비나스 외분지) — 텍스트 레이어가
+ # 깨끗해 저자명만 빼고 옮겼다. Plate 1 의 "Figures 1-6 Eucampia balaustium" 은
+ # 시료 목록이 1~5 이고 6 은 바로 아래 Bogorovia 의 것이라 1~5 로 읽었다.
+ # `(?)` 는 이름 끝 `?` 로(270 과 같다). Plate 15 의 4~6 `"artifacts"` 와
+ # 변종 `v.`·`n.v.` 꼬리는 원문대로(278·279 뒤로 파서가 읽는다)
+ "1977_gombos_dsdp36_falkland": {
+  1: {1: 'Eucampia balaustium', 2: 'Eucampia balaustium', 3: 'Eucampia balaustium', 4: 'Eucampia balaustium', 5: 'Eucampia balaustium', 6: 'Bogorovia veniamini', 7: 'Bogorovia veniamini', 8: 'Charcotia actinochilus'},
+  2: {1: 'Actinocyclus ingens?', 2: 'Actinocyclus ingens?', 3: 'Genus et species indet. D', 4: 'Genus et species indet. D', 5: 'Stephanopyxis turris', 6: 'Coscinodiscus endoi', 7: 'Coscinodiscus endoi'},
+  3: {1: 'Coscinodiscus elliptopora', 2: 'Coscinodiscus elliptopora', 3: 'Coscinodiscus elliptopora', 4: 'Coscinodiscus lentiginosus', 5: 'Coscinodiscus lentiginosus', 6: 'Coscinodiscus elliptopora'},
+  4: {1: 'Coscinodiscus vulnificus n. sp.', 2: 'Coscinodiscus vulnificus n. sp.', 3: 'Coscinodiscus vulnificus n. sp.', 4: 'Cosmiodiscus insignis', 5: 'Cosmiodiscus insignis', 6: 'Thalassiosira nordenskioldii', 7: 'Thalassiosira nordenskioldii', 8: 'Hemidiscus karstenii'},
+  5: {1: 'Thalassiosira cf. oestrupii', 2: 'Thalassiosira cf. oestrupii', 3: 'Coscinodiscus endoi', 4: 'Thalassiosira cf. burckliana', 5: 'Coscinodiscus marginatus', 6: 'Cocconeis sp.', 7: 'Cocconeis sp.', 8: 'Cestodiscus ? sp.'},
+  6: {1: 'Arachnoidiscus cf. ehrenbergii', 2: 'Chaetoceros sp. B', 3: 'Coscinodiscus kolbei', 4: 'Bruniopsis mirabilis'},
+  7: {1: 'Nitzschia praeinterfrigidaria', 2: 'Nitzschia praeinterfrigidaria', 3: 'Nitzschia interfrigidaria', 4: 'Nitzschia cylindrica', 5: 'Nitzschia cylindrica', 6: 'Nitzschia cf. efferans', 7: 'Nitzschia sp. A', 8: 'Nitzschia sp. A', 9: 'Nitzschia sp. B', 10: 'Rouxia naviculoides', 11: 'Rouxia naviculoides', 12: 'Rouxia antarctica', 13: 'Rouxia californica', 14: 'Rouxia heteropolara', 15: 'Rouxia heteropolara'},
+  8: {1: 'Denticula hustedtii', 2: 'Denticula hustedtii', 3: 'Denticula hustedtii', 4: 'Denticula hustedtii', 5: 'Denticula hustedtii?', 6: 'Denticula lauta', 7: 'Denticula lauta', 8: 'Denticula nicobarica', 9: 'Denticula cf. dimorpha', 10: 'Denticula cf. dimorpha', 11: 'Denticula dimorpha', 12: 'Denticula lauta', 13: 'Nitzschia kerguelensis', 14: 'Nitzschia kerguelensis', 15: 'Nitzschia pliocena', 16: 'Nitzschia separanda', 17: 'Nitzschia fossilis', 18: 'Nitzschia clementei n. sp.', 19: 'Nitzschia clementei n. sp.', 20: 'Nitzschia clementei n. sp.', 21: 'Nitzschia cf. efferans'},
+  9: {1: 'Rouxia heteropolara', 2: 'Nitzschia kerguelensis', 3: 'Coscinodiscus elliptopora'},
+  10: {1: 'Genus et species indet. D', 2: 'Genus et species indet. D', 3: 'Genus et species indet. D'},
+  11: {1: 'Eucampia balaustium'},
+  12: {1: 'Bogorovia veniamini', 2: 'Bogorovia veniamini', 3: 'Bogorovia veniamini', 4: 'Bogorovia veniamini', 5: 'Synedra jouseana', 6: 'Synedra jouseana v. A', 7: 'Synedra jouseana', 8: 'Genus et species indet. C', 9: 'Denticula cf. antarctica', 10: 'Denticula cf. antarctica'},
+  13: {1: 'Sceptroneis caduceus', 2: 'Sceptroneis caduceus', 3: 'Sceptroneis grunowii', 4: 'Sceptroneis grunowii', 5: 'Sceptroneis sp.', 6: 'Sceptroneis sp. A', 7: 'Sceptroneis sp. B', 8: 'Sceptroneis sp. B', 9: 'Nitzschia denticuloides', 10: 'Nitzschia denticuloides', 11: 'Nitzschia denticuloides'},
+  14: {1: 'Rhaphoneis aff. belgica', 2: 'Rhaphoneis aff. belgica', 3: 'Rhaphoneis aff. belgica', 4: 'Rhaphoneis aff. belgica', 5: 'Rhaphoneis cf. amphiceros v. elongata', 6: 'Rhaphoneis aff. belgica', 7: 'Rhaphoneis sp. B', 8: 'Rhaphoneis sp. A', 9: 'Grammatophora sp.'},
+  15: {1: 'Hemiaulus polymorphus', 2: 'Hemiaulus polymorphus', 3: 'Hemiaulus incisus', 4: 'Hemiaulus "artifacts"', 5: 'Hemiaulus "artifacts"', 6: 'Hemiaulus "artifacts"', 7: 'Hemiaulus clavinger'},
+  16: {1: 'Hemiaulus incurvus', 2: 'Hemiaulus incurvus', 3: 'Hemiaulus incurvus', 4: 'Hemiaulus incurvus', 5: 'Hemiaulus incurvus', 6: 'Hemiaulus incurvus', 7: 'Hemiaulus incurvus'},
+  17: {1: 'Hemiaulus incurvus', 2: 'Hemiaulus incurvus', 3: 'Hemiaulus incurvus', 4: 'Hemiaulus cf. ambiguus', 5: 'Hemiaulus subacutus', 6: 'Hemiaulus subacutus', 7: 'Hemiaulus subacutus', 8: 'Hemiaulus subacutus'},
+  18: {1: 'Hemiaulus polymorphus', 2: 'Hemiaulus polymorphus', 3: 'Hemiaulus polymorphus', 4: 'Hemiaulus polymorphus', 5: 'Hemiaulus polycystinorum'},
+  19: {1: 'Hemiaulus sp. A', 2: 'Hemiaulus sp. A', 3: 'Hemiaulus sp. B', 4: 'Hemiaulus disimilis', 5: 'Hemiaulus ? sp. C', 6: 'Hemiaulus elegans', 7: 'Hemiaulus elegans'},
+  20: {1: 'Hemiaulus sp. D', 2: 'Hemiaulus sp. D', 3: 'Hemiaulus altus', 4: 'Hemiaulus altus', 5: 'Hemiaulus inaequilaterus n. sp.', 6: 'Hemiaulus inaequilaterus n. sp.', 7: 'Hemiaulus inaequilaterus n. sp.'},
+  21: {1: 'Pyrgupyxis prolongata', 2: 'Pyrgupyxis prolongata', 3: 'Pyrgupyxis prolongata', 4: 'Pyrgupyxis prolongata', 5: 'Pyrgupyxis prolongata', 6: 'Pyrgupyxis prolongata', 7: 'Pyrgupyxis prolongata', 8: 'Pyrgupyxis johnsoniana v. corniculum', 9: 'Pyrgupyxis johnsoniana v. corniculum', 10: 'Pyrgupyxis johnsoniana v. corniculum', 11: 'Pyrgupyxis sp. B'},
+  22: {1: 'Pyrgupyxis sp. A', 2: 'Pyrgupyxis sp. A', 3: 'Pyrgupyxis cf. johnsoniana', 4: 'Pyrgupyxis johnsoniana', 5: 'Pyrgupyxis johnsoniana', 6: 'Pyrgupyxis eocena', 7: 'Pyrgupyxis eocena', 8: 'Pyrgupyxis johnsoniana', 9: 'Pyrgupyxis sp. B', 10: 'Pyrgupyxis sp. B', 11: 'Pyrgupyxis prolongata'},
+  23: {1: 'Pterotheca aculeifera', 2: 'Pterotheca aculeifera', 3: 'Pterotheca sp. A', 4: 'Pterotheca sp. A', 5: 'Pterotheca danica', 6: 'Rhizosolenia sp. A', 7: 'Rhizosolenia sp. B'},
+  24: {1: 'Chaetoceros sp. A', 2: 'Chaetoceros sp. A', 3: 'Chaetoceros sp. A', 4: 'Chaetoceros sp. A', 5: 'Chaetoceros sp. A', 6: 'Chaetoceros sp. A'},
+  25: {1: 'Asterolampra vulgaris', 2: 'Asterolampra insignis', 3: 'Asterolampra vulgaris', 4: 'Asterolampra insignis', 5: 'Asterolampra vulgaris', 6: 'Stictodiscus californicus v. nitida', 7: 'Stictodiscus californicus v. nitida'},
+  26: {1: 'Actinoptychus undulatus s.l.', 2: 'Actinoptychus undulatus s.l.', 3: 'Actinoptychus undulatus s.l.', 4: 'Arachnoidiscus cf. ehrenbergii', 5: 'Melosira architecturalis', 6: 'Melosira architecturalis', 7: 'Melosira architecturalis'},
+  27: {1: 'Stephanopyxis ? sp.', 2: 'Coscinodiscus cf. vetutissimus', 3: 'Brightwellia pulchra', 4: 'Brightwellia pulchra', 5: 'Stephanopyxis cf. simonseni', 6: 'Craspedodiscus molleri'},
+  28: {1: 'Stephanopyxis sp. A', 2: 'Stephanopyxis sp. A', 3: 'Stephanopyxis grunowii', 4: 'Stephanopyxis grunowii', 5: 'Stephanopyxis grunowii', 6: 'Stephanopyxis cf. schenckii'},
+  29: {1: 'Stephanopyxis superba', 2: 'Stephanopyxis superba', 3: 'Stephanopyxis superba', 4: 'Stephanopyxis superba', 5: 'Stephanopyxis cf. grunowii'},
+  30: {1: 'Stephanopyxis superba v. bispinosa n.v.', 2: 'Stephanopyxis superba v. bispinosa n.v.', 3: 'Stephanopyxis superba v. trispinosa n.v.', 4: 'Stephanopyxis superba v. trispinosa n.v.', 5: 'Stephanopyxis superba v. trispinosa n.v.', 6: 'Stephanopyxis superba v. trispinosa n.v.', 7: 'Stephanopyxis cf. hyalomarginata', 8: 'Stephanopyxis superba v. bispinosa n.v.', 9: 'Stephanopyxis superba v. trispinosa n.v.'},
+  31: {1: 'Stephanopyxis grunowii', 2: 'Stephanopyxis grunowii', 3: 'Stephanopyxis eocenica', 4: 'Stephanopyxis eocenica', 5: 'Stephanopyxis cf. eocenica', 6: 'Stephanopyxis hyalomarginata', 7: 'Stephanopyxis grunowii'},
+  32: {1: 'Stephanopyxis grunowii', 2: 'Stephanopyxis grunowii', 3: 'Stephanopyxis grunowii'},
+  33: {1: 'Triceratium unguiculatum', 2: 'Triceratium cf. pulvinar', 3: 'Triceratium unguiculatum'},
+  34: {1: 'Triceratium unguiculatum', 2: 'Triceratium unguiculatum', 3: 'Triceratium unguiculatum', 4: 'Triceratium unguiculatum', 5: 'Triceratium unguiculatum', 6: 'Triceratium unguiculatum'},
+  35: {1: 'Trinacria simulacrum', 2: 'Trinacria simulacrum', 3: 'Trinacria simulacrum', 4: 'Trinacria simulacrum'},
+  36: {1: 'Trinacria simulacrum', 2: 'Trinacria simulacrum', 3: 'Trinacria simulacrum', 4: 'Trinacria simulacrum'},
+  37: {1: 'Triceratium cf. tessellatum', 2: 'Triceratium cf. tessellatum', 3: 'Trinacria pileolus', 4: 'Trinacria pileolus', 5: 'Triceratium abyssorum', 6: 'Trinacria excavata'},
+  38: {1: 'Trinacria cf. pileolus', 2: 'Triceratium crenulatum', 3: 'Trinacria aries', 4: 'Trinacria aries', 5: 'Triceratium gracillium', 6: 'Trinacria aries'},
+  39: {1: 'Odontotropis klavsenii', 2: 'Odontotropis klavsenii', 3: 'Odontotropis klavsenii', 4: 'Odontotropis klavsenii'},
+  40: {1: 'Goniothecium odontella', 2: 'Genus et species indet. B', 3: 'Genus et species indet. B', 4: 'Genus et species indet. A', 5: 'Coscinodiscus vigilans', 6: 'Coscinodiscus vigilans', 7: 'Pseudorutilaria monile', 8: 'Genus et species indet. A', 9: 'Eunotia cf. monodon', 10: 'Pterotheca ?'},
+  42: {1: 'Coscinodiscus vulnificus n. sp.', 2: 'Coscinodiscus vulnificus n. sp.'},
+ },
  # 1983 Ciesielski (P38 일곱째 편 · DSDP 71 ch.25) — 텍스트 레이어(ABBYY)를 저자명 빼고
  # 옮겼다. 깨진 셋(`trianguia` · `/m>mscM/wm` · Plate 4 의 줄 순서)은 렌더해 읽었다.
  # Plate 2 의 13~16 은 원문이 "(transitional to N. interfrigidaria)" 를 덧붙였다 —
@@ -2545,6 +2599,48 @@ ASSIGN = {
     ("1983_gombos_dsdp71_middle_eocene", 15): [1, 2],
     ("1983_gombos_dsdp71_middle_eocene", 16): [1, 2, 3, None, None, 5, 6],
     ("1983_gombos_dsdp71_middle_eocene", 17): [1, 2, 3, 5, 4],
+ # 1977 Gombos (P38 · DSDP 36 ch.11) — 쪽마다 첫 상자는 머리말 글자라 버린다
+    ("1977_gombos_dsdp36_falkland", 31): [None, 1, 2, 4, 5, 3, 7, 6, 8],
+    ("1977_gombos_dsdp36_falkland", 33): [None, 1, 2, 3, 4, 5, 6, 7],
+    ("1977_gombos_dsdp36_falkland", 35): [None, 2, 3, 1, 4, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 37): [None, 1, 2, 3, 4, 5, 6, 7, 8],
+    ("1977_gombos_dsdp36_falkland", 39): [None, 1, 2, 3, 4, 5, 6, 7, 8],
+    ("1977_gombos_dsdp36_falkland", 41): [None, 1, 2, 3, 4],
+    ("1977_gombos_dsdp36_falkland", 43): [None, 1, 2, 3, 4, 5, 6, 15, 9, 14, 7, 8, 13, 12, 10, 11],
+    ("1977_gombos_dsdp36_falkland", 45): [None, 5, 1, 3, 4, 6, 7, 2, 8, 9, 10, 11, 12, 13, 14, 19, 18, 15, 16, 20, 21, 17],
+    ("1977_gombos_dsdp36_falkland", 47): [None, 1, 2, 3],
+    ("1977_gombos_dsdp36_falkland", 49): [None, 1, None, None, 3],
+    ("1977_gombos_dsdp36_falkland", 51): [None, 1],
+    ("1977_gombos_dsdp36_falkland", 53): [None, 7, 1, 2, 3, 6, 5, 8, 4, 9, 10],
+    ("1977_gombos_dsdp36_falkland", 55): [None, 1, 2, 3, 6, 4, 5, 11, 7, 9, 10, 8],
+    ("1977_gombos_dsdp36_falkland", 57): [None, 1, 5, 2, 3, 4, 8, 6, 7, 9],
+    ("1977_gombos_dsdp36_falkland", 59): [None, 1, 3, 2, 4, 7, 6, 5],
+    ("1977_gombos_dsdp36_falkland", 61): [None, 1, 3, 2, 4, 5, 6, 7],
+    ("1977_gombos_dsdp36_falkland", 63): [None, 1, 2, 3, 4, 8, 7, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 65): [None, 1, 2, 4, 3, 5],
+    ("1977_gombos_dsdp36_falkland", 67): [None, 3, 1, 2, 4, 5, 6, 7],
+    ("1977_gombos_dsdp36_falkland", 69): [None, 3, 1, 4, 2, 7, 6, 5],
+    ("1977_gombos_dsdp36_falkland", 71): [None, 2, 7, 1, 3, 4, 5, 6, 11, 9, 10, 8],
+    ("1977_gombos_dsdp36_falkland", 73): [None, 1, 2, 4, 5, 3, 6, 8, 7, 11, 9, 10],
+    ("1977_gombos_dsdp36_falkland", 75): [None, 1, 4, 2, 3, 7, 6, 5],
+    ("1977_gombos_dsdp36_falkland", 77): [None, 1, None, None, None, 4, 3, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 79): [None, 1, 2, 3, 4, 5, 7, 6],
+    ("1977_gombos_dsdp36_falkland", 81): [None, 1, 2, 3, 4, 5, 6, 7],
+    ("1977_gombos_dsdp36_falkland", 83): [None, 1, 2, 3, 4, 6, 5],
+    ("1977_gombos_dsdp36_falkland", 85): [None, 1, 2, 3, 4, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 87): [None, None, None, None, 2, None, 3, 4, 5],
+    ("1977_gombos_dsdp36_falkland", 89): [None, 1, 2, 3, 4, 5, 6, 7, 8, 9, None],
+    ("1977_gombos_dsdp36_falkland", 91): [None, None, None, 3, None, None, None, 5, 4, 7, 6],
+    ("1977_gombos_dsdp36_falkland", 93): [None, 1, 2, 3],
+    ("1977_gombos_dsdp36_falkland", 95): [None, 2, 1, 3],
+    ("1977_gombos_dsdp36_falkland", 97): [None, 1, 2, 4, 3, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 99): [None, 1, 2, 4, 3],
+    ("1977_gombos_dsdp36_falkland", 101): [None, 1, None, 3, None, None, None, None],
+    ("1977_gombos_dsdp36_falkland", 103): [None, 1, 2, 3, 4, 5, 6],
+    ("1977_gombos_dsdp36_falkland", 105): [None, 1, 2, 3, 5, 4, 6],
+    ("1977_gombos_dsdp36_falkland", 107): [None, None, None, None, None, None, None, None, None, None, None, None],
+    ("1977_gombos_dsdp36_falkland", 109): [None, 4, 1, 2, 3, 5, 6, 7, 9, 8, 10],
+    ("1977_gombos_dsdp36_falkland", 113): [None, 1, 2],
  # 1976 Schrader (P38) — DSDP 스캔. 쪽마다 앞의 상자 둘(셋)은 머리말 글자라 버린다.
  # **한 번호가 두 장(초점·면을 달리한 짝)을 가리키는 자리가 많다** — 번호가 두 장
  # 사이에 찍혀 있다. 따로 잡히면 `a`·`b` 를 단다(Plate 13 의 `4a`·`4b` 는 원문 표기)
@@ -2703,6 +2799,18 @@ MANUAL_BOXES.update({
     ("1975_mccollum_dsdp28_southern_ocean", 41): {7: (454, 1179, 590, 1875)},
     ("1975_mccollum_dsdp28_southern_ocean", 45): {2: (580, 215, 738, 903)},
     ("1975_mccollum_dsdp28_southern_ocean", 49): {11: (165, 1222, 385, 1872), 12: (468, 1222, 694, 1883), 13: (816, 1340, 1055, 1876), 14: (1144, 1358, 1390, 1872)},
+})
+
+# 1977 Gombos — 큰 원반·삼각 개체가 밝은 띠에서 조각나(Plate 29·31·36·39),
+# SEM 한 장이 겹친 상자 셋으로(Plate 24 의 2), 가장자리 띠가 따로(Plate 10 의 2)
+# 잡혔다. 조각을 버리고 그림 하나를 감싸게 다시 그렸다
+MANUAL_BOXES.update({
+    ("1977_gombos_dsdp36_falkland", 49): {2: (517, 855, 1112, 1255)},
+    ("1977_gombos_dsdp36_falkland", 77): {2: (742, 291, 1390, 815)},
+    ("1977_gombos_dsdp36_falkland", 87): {1: (234, 300, 662, 726)},
+    ("1977_gombos_dsdp36_falkland", 91): {1: (232, 296, 579, 973), 2: (636, 282, 982, 973)},
+    ("1977_gombos_dsdp36_falkland", 101): {2: (754, 512, 1403, 1089), 4: (757, 1183, 1397, 1760)},
+    ("1977_gombos_dsdp36_falkland", 107): {1: (852, 258, 1464, 789), 2: (258, 560, 888, 1083), 3: (758, 1093, 1489, 1654), 4: (440, 1121, 624, 1868)},
 })
 
 # 크롭 이름의 논문 표시를 기본값(해 + 첫 저자 세 글자)에서 바꾸는 것.

@@ -93,6 +93,7 @@ AREA_OF = {
     "1983-ciesielski-subantarctic": "antarctic",  # DSDP Leg 71 아남극 포클랜드 고원 (P38)
     "1983-gombos-eocene": "antarctic",      # DSDP Leg 71 남대서양 포클랜드 고원 (P38)
     "1983-gombos-oligocene": "antarctic",   # DSDP Leg 71 남서대서양 포클랜드 고원 (P38)
+    "1977-gombos-falkland": "antarctic",    # DSDP Leg 36 포클랜드 고원·말비나스 외분지 (P38)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "2017-yun-ulleung": "korea",
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
