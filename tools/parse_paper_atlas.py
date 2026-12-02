@@ -340,6 +340,16 @@ PAPER_META = {
         short="1977 Fenner 대서양",
         crop_prefix="1977fen",
     ),
+    # 노르웨이해 DSDP Leg 38 Site 336~348 신생대 규조(P38 C 묶음) — 45판. 새 종이 많다
+    # (Rhizosolenia bulbosa · Sceptroneis mayenica · Cymatosira coronata …). 같은 해
+    # Schrader 첫 저자 편(274 · `1976sch`)이 있어 크롭 표시는 `1976snw`(`plate_figs.CROP_TAG`)
+    "1976_schrader_fenner_dsdp38_norwegian_sea": dict(
+        atlas_key="1976-schrader-norwegiansea",
+        title="Schrader, H.-J. & Fenner, J. (1976) 노르웨이해 DSDP Leg 38 신생대 규조 "
+              "생층서·분류 (Init. Rep. DSDP 38, ch.30 · doi:10.2973/dsdp.proc.38.130.1976)",
+        short="1976 Schrader 노르웨이해",
+        crop_prefix="1976snw",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
