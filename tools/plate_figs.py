@@ -166,6 +166,12 @@ SOURCE = {
     "1975_mccollum_dsdp28_southern_ocean": {
         n: (24 + 2 * n, 25 + 2 * n) for n in range(1, 17)
     },
+    # P38 DSDP 71 ch.23·24 (Gombos 1983 · Gombos & Ciesielski 1983) — 275 와 같은 권,
+    # 캡션이 도판 아래에 같이 있다. ch.24 의 Plate 26 은 Rocella 가 모인 시야(×200)
+    # 두 장이라 뺐다 — 낱개 그림이 아니다
+    "1983_gombos_dsdp71_middle_eocene": {
+        n: (n + 9, n + 9) for n in range(1, 9)
+    },
 }
 
 # 논문 → 도판 → {그림 번호: 캡션에 찍힌 학명}
@@ -1676,6 +1682,19 @@ CAPTIONS = {
   2: {1: 'Fragilariopsis heardensis n. sp.', 2: 'Fragilariopsis heardensis n. sp.', 3: 'Fragilariopsis heardensis n. sp.', 4: 'Fragilariopsis heardensis n. sp.', 5: 'Fragilariopsis heardensis n. sp.', 6: 'Fragilariopsis heardensis n. sp.', 7: 'Fragilariopsis heardensis n. sp.', 8: 'Fragilariopsis clementia', 9: 'Fragilariopsis clementia', 10: 'Fragilariopsis lacrima', 11: 'Fragilariopsis lacrima', 12: 'Synedropsis sp. B', 13: 'Fragilariopsis kerguelensis', 14: 'Rouxia sp. 1', 15: 'Fragilariopsis interfrigidaria', 16: 'Fragilariopsis interfrigidaria', 17: 'Fragilariopsis interfrigidaria', 18: 'Fragilariopsis interfrigidaria', 19: 'Entopyla sp.'},
   3: {1: 'Azpeitia harwoodii n. sp.', 2: 'Azpeitia harwoodii n. sp.', 3: 'Azpeitia harwoodii n. sp.', 4: 'Azpeitia harwoodii n. sp.', 5: 'Azpeitia harwoodii n. sp.', 6: 'Azpeitia harwoodii n. sp.', 7: 'Rouxia sp. 1', 8: 'Rouxia sp. 1', 9: 'Fragilariopsis heardensis n. sp.', 10: 'Azpeitia harwoodii n. sp.', 11: 'Azpeitia harwoodii n. sp.', 12: 'Azpeitia harwoodii n. sp.', 13: 'Azpeitia harwoodii n. sp.'},
  },
+ # 1983 Gombos (DSDP 71 ch.23 · 남대서양 중기 에오세) — 텍스트 레이어(디지털 조판에
+ # 가깝다)를 저자명 빼고 옮겼다. `n.f.`·`n. sp.` 꼬리는 원문대로. Plate 7·8 의
+ # `Genus and species uncertain` 은 원문이 incertae sedis 로 둔 규조다
+ "1983_gombos_dsdp71_middle_eocene": {
+  1: {1: 'Asterolampra affinis', 2: 'Asterolampra grevillei', 3: 'Asterolampra sp.', 4: 'Asterolampra uraster', 5: 'Asterolampra uraster', 6: 'Asterolampra uraster', 7: 'Asterolampra uraster', 8: 'Asterolampra uraster', 9: 'Asterolampra distincta', 10: 'Asterolampra distincta', 11: 'Odontotropis sp.', 12: 'Triceratium cf. T. russlandicum'},
+  2: {1: 'Coscinodiscus oligocenicus s.l.', 2: 'Coscinodiscus oligocenicus s.l.', 3: 'Coscinodiscus oligocenicus s.l.', 4: 'Coscinodiscus oligocenicus s.l.', 5: 'Bergonia angelica', 6: 'Bergonia angelica', 7: 'Bergonia angelica', 8: 'Bergonia angelica', 9: 'Triceratium cf. T. russlandicum', 10: 'Pseudotriceratium chenevieri', 11: 'Pseudotriceratium chenevieri', 12: 'Pseudotriceratium chenevieri'},
+  3: {1: 'Craspedodiscus moelleri', 2: 'Craspedodiscus moelleri', 3: 'Craspedodiscus moelleri', 4: 'Craspedodiscus moelleri', 5: 'Brightwellia imperfecta', 6: 'Craspedodiscus splendidus', 7: 'Craspedodiscus splendidus', 8: 'Rhizosolenia sp.', 9: 'Pterotheca danica', 10: 'Rylandsia biradiata'},
+  4: {1: 'Hemiaulus vitreus n. sp.', 2: 'Hemiaulus vitreus n. sp.', 3: 'Hemiaulus vitreus n. sp.', 4: 'Hemiaulus vitreus n. sp.', 5: 'Trinacria excavata f. inflata n.f.', 6: 'Trinacria excavata f. inflata n.f.', 7: 'Trinacria excavata f. inflata n.f.', 8: 'Trinacria excavata f. inflata n.f.', 9: 'Trinacria excavata f. inflata n.f.', 10: 'Trinacria excavata f. inflata n.f.', 11: 'Trinacria excavata f. tetragona', 12: 'Praecymatosira monomembranacea', 13: 'Praecymatosira monomembranacea', 14: 'Coscinodiscus marginatus'},
+  5: {1: 'Tubaformis unicornis n. sp.', 2: 'Tubaformis unicornis n. sp.', 3: 'Tubaformis unicornis n. sp.', 4: 'Tubaformis unicornis n. sp.', 5: 'Tubaformis unicornis n. sp.', 6: 'Tubaformis unicornis n. sp.'},
+  6: {1: 'Tubaformis unicornis n. sp.', 2: 'Tubaformis unicornis n. sp.'},
+  7: {1: 'Genus and species uncertain #1', 2: 'Genus and species uncertain #1', 3: 'Genus and species uncertain #1', 4: 'Genus and species uncertain #1', 5: 'Genus and species uncertain #1', 6: 'Genus and species uncertain #1'},
+  8: {1: 'Genus and species uncertain #2', 2: 'Genus and species uncertain #2', 3: 'Genus and species uncertain #2', 4: 'Genus and species uncertain #2', 5: 'Genus and species uncertain #2'},
+ },
  # 1983 Ciesielski (P38 일곱째 편 · DSDP 71 ch.25) — 텍스트 레이어(ABBYY)를 저자명 빼고
  # 옮겼다. 깨진 셋(`trianguia` · `/m>mscM/wm` · Plate 4 의 줄 순서)은 렌더해 읽었다.
  # Plate 2 의 13~16 은 원문이 "(transitional to N. interfrigidaria)" 를 덧붙였다 —
@@ -2454,6 +2473,17 @@ ASSIGN = {
  ("1983_ciesielski_dsdp71_subantarctic", 29): [6, 1, 5, 3, 7, 2, 4, 9, 8, 10],
  ("1983_ciesielski_dsdp71_subantarctic", 30): [1, 2, 3, 4, 5, 6, 9, 8, 7],
  ("1983_ciesielski_dsdp71_subantarctic", 31): [1, 2, 3, 4, 5, 6],
+    # 1983 Gombos 두 편 — 행·열 순서로 매긴 것을 대조 시트로 확인했다. 손으로 짚은 쪽은
+    # 사진 타일이 맞붙어 상자가 조각난 자리(23 p13 의 1~4, 24 p46 전부)와 상자가 그림을
+    # 덜 잡은 자리다
+    ("1983_gombos_dsdp71_middle_eocene", 10): [1, 2, 4, 3, 5, 6, 7, 8, 11, 9, 10, 12],
+    ("1983_gombos_dsdp71_middle_eocene", 11): [1, 3, 2, 4, 6, 8, 5, 7, 9, 10, 11, 12],
+    ("1983_gombos_dsdp71_middle_eocene", 12): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    ("1983_gombos_dsdp71_middle_eocene", 13): [None, None, None, None, None, None, 5, 6, 7, 8, 9, 10, 11, 12, 14, 13],
+    ("1983_gombos_dsdp71_middle_eocene", 14): [2, 1, 4, 3, 5, 6],
+    ("1983_gombos_dsdp71_middle_eocene", 15): [1, 2],
+    ("1983_gombos_dsdp71_middle_eocene", 16): [1, 2, 3, None, None, 5, 6],
+    ("1983_gombos_dsdp71_middle_eocene", 17): [1, 2, 3, 5, 4],
  # 1976 Schrader (P38) — DSDP 스캔. 쪽마다 앞의 상자 둘(셋)은 머리말 글자라 버린다.
  # **한 번호가 두 장(초점·면을 달리한 짝)을 가리키는 자리가 많다** — 번호가 두 장
  # 사이에 찍혀 있다. 따로 잡히면 `a`·`b` 를 단다(Plate 13 의 `4a`·`4b` 는 원문 표기)
@@ -2581,6 +2611,8 @@ MANUAL_BOXES.update({
 # 1983 Ciesielski — Plate 3 의 4 는 5 와 겹쳐 붙은 SEM 이라 상자가 왼쪽을 잘랐다
 MANUAL_BOXES.update({
     ("1983_ciesielski_dsdp71_subantarctic", 27): {4: (95, 765, 795, 1345)},
+    ("1983_gombos_dsdp71_middle_eocene", 13): {1: (75, 185, 405, 540), 2: (425, 185, 752, 540), 3: (770, 185, 1100, 540), 4: (1122, 185, 1452, 540)},
+    ("1983_gombos_dsdp71_middle_eocene", 16): {4: (836, 690, 1425, 1085)},
 })
 
 # 1976 Schrader — 이웃 그림끼리 붙어 한 상자가 된 자리와, 끝이 옅어 상자가
@@ -2719,6 +2751,10 @@ PARAMS = {
        dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
        for pg, b in ((25, 0.244), (26, 0.227), (27, 0.213), (28, 0.211), (29, 0.206),
                      (30, 0.211), (31, 0.214))},
+    # 1983 Gombos 두 편 — 같은 방식(p27·p51 은 텍스트 레이어가 없어 렌더에서 잰 값)
+    **{("1983_gombos_dsdp71_middle_eocene", pg):
+       dict(grow=3, min_area=3000, min_side=40, margin=f"0.03,0.06,0.03,{b}")
+       for pg, b in ((10, 0.243), (11, 0.236), (12, 0.238), (13, 0.237), (14, 0.197), (15, 0.22), (16, 0.199), (17, 0.227))},
 }
 
 # 1985 는 쪽마다 머리말·쪽번호 폭이 달라 한 여백 값으로 안 된다. 없으면

@@ -249,6 +249,15 @@ PAPER_META = {
         short="1983 Ciesielski 아남극",
         crop_prefix="1983cie",
     ),
+    # 남대서양 포클랜드 고원 DSDP Site 512 중기 에오세 규조(P38). *Hemiaulus vitreus*·
+    # *Trinacria excavata* f. *inflata*·*Tubaformis unicornis*(새 속) 의 원기재 도판이다
+    "1983_gombos_dsdp71_middle_eocene": dict(
+        atlas_key="1983-gombos-eocene",
+        title="Gombos, A.M., Jr. (1983) 남대서양 DSDP Leg 71 중기 에오세 규조 "
+              "(Init. Rep. DSDP 71, ch.23 · doi:10.2973/dsdp.proc.71.123.1983)",
+        short="1983 Gombos 중기 에오세",
+        crop_prefix="1983gom",
+    ),
     # 케르겔렌 고원 ODP Hole 1138A 신제3기 규조·테프라 층서(P38 여덟째 편).
     # *Azpeitia harwoodii* · *Fragilariopsis heardensis* 의 원기재 도판이다
     "2003_bohaty_odp183_kerguelen_neogene": dict(
@@ -299,7 +308,8 @@ ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
 
 # 속·종을 다 모른다는 표기 — 원문에 `Gen. et. sp.` 처럼 점이 하나 더 찍힌 것도 있고,
 # 1992 Harwood & Maruyama 는 `Genus et species indet. #2` 처럼 풀어 쓴다
-INDET = re.compile(r"^Gen(?:\.|us) et\.? (?:sp\.|species) indet\.")
+# 1983 Gombos(P38)는 `Genus and species uncertain #1` 로 쓴다
+INDET = re.compile(r"^Gen(?:\.|us) (?:et\.?|and) (?:sp\.|species) (?:indet\.|uncertain)")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
@@ -387,9 +397,11 @@ def build(paper: str) -> dict:
     # 화면에 보일 `name` 은 원문 그대로(꼬리 포함) 둔다
     # 라틴어 순서(`sp. nov.`)도 같다 — 1936 Skvortzov 넷과 1990 Gersonde(P38)
     # 의 *Asteromphalus* 둘이 이것 때문에 학명 없이 `genus_only` 로 떨어졌다.
-    # `var. nov.`·`stat. nov.`·`comb. nov.` 는 `GENUS_ONLY` 에 안 걸려 그대로 둔다
+    # `var. nov.`·`stat. nov.`·`comb. nov.` 는 `GENUS_ONLY` 에 안 걸려 그대로 둔다.
+    # 1983 Gombos(P38)의 `n.v.`(새 변종)·`n.f.`(새 품종)도 떼어야 종 아래 이름 칸에
+    # 꼬리가 안 붙는다 — 275 의 `n. subsp.` 와 같은 고장이다
     ACT_TAIL = re.compile(
-        r"\s*,?\s*(?:n\.\s*(?:sp|subsp|comb|gen)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
+        r"\s*,?\s*(?:n\.\s*(?:sp|subsp|comb|gen|v|f)\.?|sp\.\s*nov\.?)\s*$", re.IGNORECASE)
 
     def merge_comma(name: str) -> str:
         return COMMA_BEFORE_ACT.sub(r"\1", name).strip()
