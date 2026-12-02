@@ -156,6 +156,7 @@ LEFT_PARITY = {
     "1987-baldauf-northatlantic": "odd",    # P38 · 스캔 낱장(캡션이 도판 아래)
     "1986-ciesielski-chatham": "odd",       # P38 · 스캔 낱장(캡션이 도판 아래)
     "1985-winsborough-middleamerica": "odd",  # P38 · 스캔 낱장(캡션이 도판 아래)
+    "1980-bukry-northwestatlantic": "odd",  # P38 · 스캔 낱장(캡션 짝수 쪽 · 도판 홀수 쪽)
 }
 
 SOURCES = [
@@ -311,6 +312,8 @@ SOURCES = [
      PAPERS_NAS, "1986_ciesielski_dsdp90_chatham_rise.pdf"),
     ("1985-winsborough-middleamerica", "1985 Winsborough 중미 해구", "main", "본문",
      PAPERS_NAS, "1985_winsborough_abbott_dsdp84_middle_america_trench.pdf"),
+    ("1980-bukry-northwestatlantic", "1980 Bukry 북서대서양", "main", "본문",
+     PAPERS_NAS, "1980_bukry_dsdp51_northwest_atlantic.pdf"),
 ]
 
 OUT = Path(os.environ.get("DIARUGA_ATLAS_ROOT", "/data3/DiaRUGA/atlas"))
