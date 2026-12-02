@@ -441,6 +441,16 @@ PAPER_META = {
         short="2001 Winter 버뮤다 라이즈",
         crop_prefix="2001win",
     ),
+    # 프램 해협 Hole 908A · 북동 그린란드 대륙주변부 Hole 913B 후기 팔레오진 규조
+    # (P38 · C 묶음). 디지털 권 — 캡션이 도판 아래 같은 쪽에 있다
+    "1996_scherer_koc_odp151_norwegian_greenland": dict(
+        atlas_key="1996-scherer-greenland",
+        title="Scherer, R.P. & Koç, N. (1996) 북부 노르웨이-그린란드해 ODP Leg 151 "
+              "후기 팔레오진 규조 생층서와 고환경 "
+              "(Proc. ODP Sci. Results 151, ch.5 · doi:10.2973/odp.proc.sr.151.155.1996)",
+        short="1996 Scherer 그린란드해",
+        crop_prefix="1996sch",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
