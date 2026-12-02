@@ -690,6 +690,15 @@ PAPER_META = {
         short="1984 Gombos 남대서양",
         crop_prefix="1984gsa",
     ),
+    # 필리핀해 DSDP Leg 59·60 플라이오세·제4기 규조 등(P38 · C 묶음). 규조 도판만 넣었다
+    "1982_martini_dsdp60_philippine_sea": dict(
+        atlas_key="1982-martini-philippine",
+        title="Martini, E. (1982) 필리핀해 DSDP Leg 59·60 플라이오세·제4기 규조·"
+              "규질편모조·해면 골편·내골격 와편모조 "
+              "(Init. Rep. DSDP 60, ch.29)",
+        short="1982 Martini 필리핀해",
+        crop_prefix="1982mar",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

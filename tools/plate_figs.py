@@ -6753,3 +6753,29 @@ PARAMS.update({
 ASSIGN.update({
     (_GO84a, 6): [1, 2, 3, 4, 7, 8, 5, 6, 9, None, None, None],
 })
+
+# 1982 Martini (DSDP 60 ch.29, 필리핀해 Leg 59·60) — 스캔 낱장, 캡션이 도판 아래 같은 쪽.
+# **규조는 Plate 1·2(p.7·8) 뿐이다** — Plate 3 은 규질편모조·내골격 와편모조·방산충,
+# Plate 4 는 해면 골편이라 뺐다. 배율·시료는 뺐다. `Wallichi` 는 종소명이라 소문자로
+_MA82 = "1982_martini_dsdp60_philippine_sea"
+SOURCE[_MA82] = {1: (7, 7), 2: (8, 8)}
+CAPTIONS[_MA82] = {
+    1: {1: "Ethmodiscus rex", 2: "Ethmodiscus rex", 3: "Ethmodiscus rex",
+        4: "Nitzschia cf. bicapitata", 5: "Nitzschia sp.", 6: "Nitzschia bicapitata",
+        7: "Asterolampra marylandica"},
+    2: {1: "Hemidiscus cuneiformis", 2: "Thalassiosira leptopus", 3: "Asteromphalus hookeri",
+        4: "Coscinodiscus africanus", 5: "Thalassionema sp.", 6: "Asteromphalus cf. brookei",
+        7: "Thalassiosira sp.", 8: "Pseudotriceratium wallichi"},
+}
+# Plate 2 의 3·4·6·8 은 옅은 회색 바탕이라 조각으로 갈려 손 상자다
+PARAMS.update({
+    (_MA82, 7): dict(margin="0.03,0.05,0.03,0.18"),
+    (_MA82, 8): dict(margin="0.03,0.05,0.03,0.18"),
+})
+ASSIGN.update({
+    (_MA82, 7): [1, 2, 4, 3, 5, 6, 7, None, None, None, None, None, None, None, None, None, None],
+    (_MA82, 8): [1, 2, 5, None, None, None, None, None, 7, None, None, None, None, None, None, None, None, None, None, None, None],
+})
+MANUAL_BOXES.update({
+    (_MA82, 8): {3: (107, 713, 580, 1149), 4: (618, 713, 1089, 1147), 6: (111, 1158, 547, 1509), 8: (1058, 1153, 1484, 1509)},
+})
