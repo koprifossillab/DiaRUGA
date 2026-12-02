@@ -4,7 +4,7 @@
   "title": "Hajós, M. (1975) 남태평양 DSDP Leg 29 Site 275 후기 백악기 규조 (Init. Rep. DSDP 29, ch.26 · doi:10.2973/dsdp.proc.29.126.1975)",
   "short": "1975 Hajós 백악기",
   "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
-  "source_sha256": "d71c208ffcdd0b4363dc9c0a92a43ccc83b1a2a1709acb71965e967c5aa1c917",
+  "source_sha256": "884d719220780b1823e81b12f3449d3a4b5df86c869e668e647a44fdea50d3c0",
   "note": "도판 34장 · 그림 336개 · 종 항목 123개"
  },
  "entries": [
@@ -3357,7 +3357,7 @@
    "genus": "Gladius",
    "binomial": "Gladius pacificus",
    "rank": "infraspecies",
-   "infra": "f. minor n. f.",
+   "infra": "f. minor",
    "authority": null,
    "genus_guess": false,
    "placements": [
@@ -5237,7 +5237,7 @@
   {
    "seq": 114,
    "item_no": null,
-   "name": "Coscinodiscus sp. ?",
+   "name": "?Coscinodiscus sp.",
    "genus": "Coscinodiscus",
    "binomial": null,
    "rank": "genus_only",
@@ -5285,10 +5285,10 @@
   {
    "seq": 115,
    "item_no": null,
-   "name": "Chasea bicornis ?",
+   "name": "?Chasea bicornis",
    "genus": "Chasea",
-   "binomial": "Chasea bicornis",
-   "rank": "species",
+   "binomial": null,
+   "rank": "unreadable",
    "infra": null,
    "authority": null,
    "genus_guess": false,
@@ -5437,7 +5437,7 @@
   {
    "seq": 120,
    "item_no": null,
-   "name": "Hemiaulus sp. ?",
+   "name": "?Hemiaulus sp.",
    "genus": "Hemiaulus",
    "binomial": null,
    "rank": "genus_only",
@@ -5474,7 +5474,7 @@
   {
    "seq": 121,
    "item_no": null,
-   "name": "Biddulphia vel Hemiaulus sp. ?",
+   "name": "?Biddulphia vel Hemiaulus sp.",
    "genus": "Biddulphia",
    "binomial": null,
    "rank": "genus_only",
@@ -5526,11 +5526,11 @@
   {
    "seq": 123,
    "item_no": null,
-   "name": "Coscinodiscus lineatus f. fossilis ?",
+   "name": "?Coscinodiscus lineatus f. fossilis",
    "genus": "Coscinodiscus",
-   "binomial": "Coscinodiscus lineatus",
-   "rank": "infraspecies",
-   "infra": "f. fossilis ?",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": "f. fossilis",
    "authority": null,
    "genus_guess": false,
    "placements": [

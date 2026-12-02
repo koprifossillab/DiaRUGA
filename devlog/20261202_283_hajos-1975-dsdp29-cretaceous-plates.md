@@ -1,6 +1,6 @@
-# NNN Hajós 1975 남태평양 DSDP 29 후기 백악기 도판 — P38 3단계 아홉째 편
+# 283 Hajós 1975 남태평양 DSDP 29 후기 백악기 도판 — P38 3단계 아홉째 편
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp29` (하위 작업 — 번호는 묶을 때 정한다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp29` 에서 옮겼다)
 
 P38 A 묶음 **DSDP 29 ch.26** — Hajós, M. (with Stradner, H.) 1975, "Late Cretaceous
 Archaeomonadaceae, Diatomaceae, and Silicoflagellatae from the South Pacific Ocean,
@@ -37,10 +37,12 @@ Deep Sea Drilling Project, Leg 29, Site 275". 캠벨 고원 남동쪽 Site 275 �
   캡션의 기재(5 = 격벽이 비치는 *S.* cf. *weyprechtii* 투과상, 6 = 고리 사이 삼각
   틈이 보이는 *S. megapora* 외면)를 사진과 맞춰 **인쇄 6 → 캡션 5, 인쇄 7 → 캡션 6**
   으로 놓았다
-- **의문부 `?` 는 이름 뒤로 옮겼다** — `?Coscinodiscus sp.` 를 그대로 두면
-  `name_fields` 가 속을 `?Coscinodiscus` 로, `?Chasea bicornis` 는 이명법을
-  `?chasea bicornis` 로 읽는다. `Coscinodiscus sp. ?` · `Chasea bicornis ?` 로 적어 속은
-  바로 읽히고 원문의 의문은 이름에 남는다. 여섯 자리(Plate 24·25·27·34×2·38×2)
+- **의문부 `?` 는 원문대로 이름 앞에 둔다** (모을 때 고쳤다). 하위 작업은 `?` 를
+  이름 뒤로 옮겼었다(`Chasea bicornis ?`) — 그때의 파서는 앞의 `?` 를 속 이름에 붙였기
+  때문이다. 그런데 **떨어진 뒤의 `?` 는 의심 표시로 안 읽혀** *Chasea bicornis* 와
+  *Coscinodiscus lineatus* f. *fossilis* 가 확정 종·품종으로 들어갔다. 280 이 앞의 `?` 를
+  `unreadable` 로 읽고 속 칸에서 `?` 를 떼게 고쳤으므로 원문 꼴로 되돌렸다 — 여덟
+  자리(Plate 24·25·27·34×3·38×2). 두 자리가 `unreadable`, 나머지는 `sp.` 라 `genus_only`
 - **도판 머리 학명 하나가 그림 전부에 걸리는 도판** — Plate 21(*Stephanopyxis* sp.) ·
   23(*S. turris*) · 32(*Triceratium kennetti*). 그림마다 같은 이름을 적었다
 - **Plate 19 의 5** "Unidentified lid of a permanent diatom-spore" 는
