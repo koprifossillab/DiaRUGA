@@ -161,8 +161,9 @@ class AtlasImportTest(DiaRUGATestCase):
         # Gersonde & Harwood 1990 백악기(P38 · 항목 30) — 서른하나. Harwood & Gersonde 1990(P38 · 항목 22) — 서른둘.
         # DSDP 35 부록 Fenner 외 1976(P38 · 항목 85)·Hajós 1976(P38 · 항목 86) — 서른넷.
         # Hajós 1975 백악기(P38 · 항목 123) — 서른다섯.
-        # Fryxell 1991 Eucampia(P38 · 항목 2) — 서른여섯
-        self.assertEqual(Atlas.objects.count(), 36)
+        # Fryxell 1991 Eucampia(P38 · 항목 2) — 서른여섯.
+        # Gombos 1977 포클랜드(P38 · 항목 127) — 서른일곱
+        self.assertEqual(Atlas.objects.count(), 37)
         # 2,751 이었다가 **논문 캡션의 속명 약자를 펴면서 셋이 합쳐졌다**(211 ·
         # 2001 브랜스필드의 `C. fasciolata`·`T. antarctica`·`F. ritscheri` 가
         # 같은 논문의 온전한 이름과 한 항목이 됐다). P38 의 179 를 더해 2,927,
@@ -171,8 +172,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # 70 을 더해 3,329, 24 를 더해 3,353, 70 을 더해 3,423,
         # 30 을 더해 3,453, 22 를 더해 3,475,
         # 85 를 더해 3,560, 86 을 더해 3,646,
-        # 123 을 더해 3,769, 2 를 더해 3,771
-        self.assertEqual(total_e, 3771)
+        # 123 을 더해 3,769, 2 를 더해 3,771, 127 을 더해 3,898
+        self.assertEqual(total_e, 3898)
         # **속 자리에 약자가 남아 있으면 안 된다** (211). `C.` 가 속 필터에
         # 속처럼 뜨고 `binomial` 이 `C. centralis` 라 학명·산출·기준면을 하나도
         # 못 짚는다 — 14건이 그랬다. 파서가 못 편 것은 여기서 잡힌다
