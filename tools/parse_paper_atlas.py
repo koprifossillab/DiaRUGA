@@ -653,6 +653,14 @@ PAPER_META = {
         short="1984 Fenner 고제3기 부유 규조",
         crop_prefix="1984fen",
     ),
+    # 벵골 선상지 끝 ODP Site 717 황철석화 규조(P38 C 묶음)
+    "1990_kaczmarska_ehrman_odp116_bengal_fan": dict(
+        atlas_key="1990-kaczmarska-bengalfan",
+        title="Kaczmarska, I. & Ehrman, J.M. (1990) 벵골 선상지 끝 퇴적물의 황철석화 규조 "
+              "(Proc. ODP Sci. Results 116, ch.20 · doi:10.2973/odp.proc.sr.116.129.1990)",
+        short="1990 Kaczmarska 벵골 선상지",
+        crop_prefix="1990kac",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

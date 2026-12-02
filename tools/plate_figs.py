@@ -6598,3 +6598,20 @@ ASSIGN.update({
     (_FE84, 26): [1, 2, 4, 3, 5, 6, 7, 8],
     (_FE84, 27): [1, 2, 5, 4, 6, 3, 8, 7],
 })
+
+# 1990 Kaczmarska & Ehrman (ODP 116 ch.20, 벵골 선상지 끝) — 디지털 낱장, 캡션이 도판 아래
+# 같은 쪽(p.4·5 = Plate 1·2). 황철석으로 바뀐 규조 각의 SEM·광학 사진. Plate 1 은 넷 다
+# *Triceratium favus* 한 종의 세부다. Plate 2 의 1·7(원소 스펙트럼)과 5·6(해면 골편)은 뺐다
+_KE90 = "1990_kaczmarska_ehrman_odp116_bengal_fan"
+SOURCE[_KE90] = {1: (4, 4), 2: (5, 5)}
+CAPTIONS[_KE90] = {
+    1: {k: "Triceratium favus" for k in (1, 2, 3, 4)},
+    2: {2: "Coscinodiscus radiatus", 3: "Thalassiosira oestrupii var. venrickae",
+        4: "Ethmodiscus sp.", 8: "Triceratium favus"},
+}
+PARAMS.update({(_KE90, pg): dict(margin="0.03,0.06,0.03,0.2") for pg in (4, 5)})
+ASSIGN.update({
+    (_KE90, 4): [1, 2, 3, 4, None, None, None],
+    # 1·7(스펙트럼)과 5·6(해면 골편)은 뺀다
+    (_KE90, 5): [None, None, None, 2, 3, 4, None, None, 8, None, None],
+})
