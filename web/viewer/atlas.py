@@ -108,6 +108,7 @@ AREA_OF = {
     "2003-maruyama-sanriku": "global",      # ODP Leg 186 산리쿠 앞바다 Site 1150·1151 — 태평양 쪽 (P38)
     "1995-gladenkov-detroit": "global",     # ODP Leg 145 디트로이트 해산 Hole 884B (P38)
     "1973-bukry-panama": "global",          # DSDP Leg 16 동태평양 파나마 분지 Site 157·158 (P38)
+    "2001-winter-bermuda": "global",        # ODP Leg 172 북대서양 버뮤다 라이즈 Hole 1063D (P38)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
     "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)
