@@ -1,0 +1,5209 @@
+{
+ "atlas": {
+  "key": "1978-dzinoridze-norwegian",
+  "title": "Dzinoridze, R.N., Jousé, A.P., Koroleva-Golikova, G.S., Kozlova, G.E., Nagaeva, G.S., Petrushevskaya, M.G. & Strelnikova, N.I. (1978) 노르웨이 분지 신생대 규조·방산충 층서 (Init. Rep. DSDP 38–41 Suppl., ch.19)",
+  "short": "1978 Dzinoridze 노르웨이 분지",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "e35280386570b0857af814d11da4606dc54a03a706eb1ccb604aa7a149212718",
+  "note": "도판 19장 · 그림 272개 · 종 항목 147개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Stephanopyxis turris var. arctica",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "infraspecies",
+   "infra": "var. arctica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig1a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig3a.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Stephanopyxis turris var. intermedia",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "infraspecies",
+   "infra": "var. intermedia",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Stephanopyxis turris var. cylindrus",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "infraspecies",
+   "infra": "var. cylindrus",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig8a.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig04.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Stephanopyxis grunowii var.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Melosira architecturalis",
+   "genus": "Melosira",
+   "binomial": "Melosira architecturalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Sceletonema utriculosum",
+   "genus": "Sceletonema",
+   "binomial": "Skeletonema utriculosum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 58,
+     "pdf_page": 59,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl1_fig13a.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Coscinodiscus argus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus argus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Coscinodiscus monicae",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus monicae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig5a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig6a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Coscinodiscus asteromphalus var. hybrida",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus asteromphalus",
+   "rank": "infraspecies",
+   "infra": "var. hybrida",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig8a.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 60,
+     "pdf_page": 61,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl2_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Coscinodiscus debilis",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus debilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Coscinodiscus decrescens",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus decrescens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Coscinodiscus aff. tenerrimus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig4a.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Coscinodiscus obscurus var. minor",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus obscurus",
+   "rank": "infraspecies",
+   "infra": "var. minor",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Coscinodiscus decrescenoides",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus decrescenoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Coscinodiscus symbolophorus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus symbolophorus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus bulliens",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus bulliens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Coscinodiscus aff. africanus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 62,
+     "pdf_page": 63,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl3_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Coscinodiscus senarius",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus senarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig2a.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Podosira aff. maxima",
+   "genus": "Podosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Coscinodiscus simbirskianus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus simbirskianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Stictodiscus kittonianus",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus kittonianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Pseudostictodiscus ovetschkinii",
+   "genus": "Pseudostictodiscus",
+   "binomial": "Pseudostictodiscus ovetschkinii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig11a.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Trochosira trochlea",
+   "genus": "Trochosira",
+   "binomial": "Trochosira trochlea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig12.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Trochosira mirabilis",
+   "genus": "Trochosira",
+   "binomial": "Trochosira mirabilis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Trochosira spinosa",
+   "genus": "Trochosira",
+   "binomial": "Trochosira spinosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 64,
+     "pdf_page": 65,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl4_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Craspedodiscus coscinodiscus",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus coscinodiscus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig1a.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Pyxilla oligocaenica var. tenuis",
+   "genus": "Pyxilla",
+   "binomial": "Pyxilla oligocaenica",
+   "rank": "infraspecies",
+   "infra": "var. tenuis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig2a.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Rhizosolenia sp. 1",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig4a.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Craspedodiscus oblongus",
+   "genus": "Craspedodiscus",
+   "binomial": "Craspedodiscus oblongus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 66,
+     "pdf_page": 67,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl5_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Actinoptychus undulatus",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus undulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig1a.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig2a.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Brightwellia imperfecta",
+   "genus": "Brightwellia",
+   "binomial": "Brightwellia imperfecta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Asterolampra vulgaris",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra vulgaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Asterolampra marylandica",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra marylandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Rylandsia biradiata",
+   "genus": "Rylandsia",
+   "binomial": "Rylandsia biradiata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Asterolampra insignis",
+   "genus": "Asterolampra",
+   "binomial": "Asterolampra insignis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 68,
+     "pdf_page": 69,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl6_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Hemiaulus polymorphus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polymorphus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Hemiaulus sp. 1",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig11.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig13a.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Hemiaulus danicus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus danicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig14.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig15.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig16.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 70,
+     "pdf_page": 71,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl7_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum var. polycystinorum",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "infraspecies",
+   "infra": "var. polycystinorum",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig1a.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Hemiaulus polycystinorum var. mesolepta",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus polycystinorum",
+   "rank": "infraspecies",
+   "infra": "var. mesolepta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig2a.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Biddulphia ruthenica",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia ruthenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Hemiaulus sp. 3",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig4a.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Hemiaulus sp. 4",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig5a.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Hemiaulus longicornis",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus longicornis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Hemiaulus klushnikovii",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus klushnikovii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 72,
+     "pdf_page": 73,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl8_fig9a.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Hemiaulus sp. 5",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Hemiaulus unicornutus",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus unicornutus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Pterotheca clavata",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca clavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Pterotheca aculeifera",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca aculeifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Pterotheca spada",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca spada",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Pseudopyxilla sp. 3",
+   "genus": "Pseudopyxilla",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Pseudopyxilla sp. 2",
+   "genus": "Pseudopyxilla",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Dicladia sp. sensu Kanaya, 1957",
+   "genus": "Dicladia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig12a.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Chaetoceros sp.",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig14.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Hercotheca? sp. sensu Kanaya, 1957",
+   "genus": "Hercotheca",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Pterotheca costata",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca costata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig19.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig20.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig21.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig22.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 74,
+     "pdf_page": 75,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl9_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Triceratium barbadense",
+   "genus": "Triceratium",
+   "binomial": "Triceratium barbadense",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Pseudotriceratium chenevieri",
+   "genus": "Pseudotriceratium",
+   "binomial": "Pseudotriceratium chenevieri",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Trinacria excavata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig4a.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Trinacria excavata f. tetragona",
+   "genus": "Trinacria",
+   "binomial": "Trinacria excavata",
+   "rank": "infraspecies",
+   "infra": "f. tetragona",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Trinacria ventricosa",
+   "genus": "Trinacria",
+   "binomial": "Trinacria ventricosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Trinacria subcoronata",
+   "genus": "Trinacria",
+   "binomial": "Trinacria subcoronata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Xanthiopyxis oblonga",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis oblonga",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig8a.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig9a.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Xanthiopyxis umbonata",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis umbonata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig11.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig12.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Cymatosira sp. B",
+   "genus": "Cymatosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig14.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig15.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig16.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Sceptroneis grunowii",
+   "genus": "Sceptroneis",
+   "binomial": "Sceptroneis grunowii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Grunowiella sp.",
+   "genus": "Grunowiella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Navicula directa",
+   "genus": "Navicula",
+   "binomial": "Navicula directa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 76,
+     "pdf_page": 77,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl10_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Actinoptychus thumii",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus thumii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Stephanopyxis turris var.",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis turris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Rhizosolenia sp. 2",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Stictodiscus enlensteinii",
+   "genus": "Stictodiscus",
+   "binomial": "Stictodiscus enlensteinii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Biddulphia deodora",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia deodora",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Actinocyclus ingens",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ingens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Genus indet.",
+   "genus": "",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig18.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Actinocyclus sp.",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Raphidodiscus marylandicus",
+   "genus": "Raphidodiscus",
+   "binomial": "Raphidodiscus marylandicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Hyalodiscus oculatus n. sp.",
+   "genus": "Hyalodiscus",
+   "binomial": "Hyalodiscus oculatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl12_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Coscinodiscus aff. asteromphalus",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Coscinodiscus kurzii",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus kurzii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Coscinodiscus stellaris",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus stellaris",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig05.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 82,
+   "item_no": null,
+   "name": "Raphoneis sp.",
+   "genus": "Raphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 83,
+   "item_no": null,
+   "name": "Raphoneis gemmifera",
+   "genus": "Raphoneis",
+   "binomial": "Rhaphoneis gemmifera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 84,
+   "item_no": null,
+   "name": "Raphoneis amphiceros var. angularis",
+   "genus": "Raphoneis",
+   "binomial": "Rhaphoneis amphiceros",
+   "rank": "infraspecies",
+   "infra": "var. angularis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 85,
+   "item_no": null,
+   "name": "Chaetoceros pliocenum",
+   "genus": "Chaetoceros",
+   "binomial": "Chaetoceros pliocenum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig11.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 86,
+   "item_no": null,
+   "name": "Synedra jouseana f. linearis",
+   "genus": "Synedra",
+   "binomial": "Synedra jouseana",
+   "rank": "infraspecies",
+   "infra": "f. linearis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl13_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 87,
+   "item_no": null,
+   "name": "Stephanopyxis corona",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis corona",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 88,
+   "item_no": null,
+   "name": "Stephanopyxis marginata",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis marginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig05.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig06.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 89,
+   "item_no": null,
+   "name": "Stephanopyxis spinossima",
+   "genus": "Stephanopyxis",
+   "binomial": "Stephanopyxis spinossima",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 90,
+   "item_no": null,
+   "name": "Pseudotriceratium notabile",
+   "genus": "Pseudotriceratium",
+   "binomial": "Pseudotriceratium notabile",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 91,
+   "item_no": null,
+   "name": "Biddulphia thuomey",
+   "genus": "Biddulphia",
+   "binomial": "Biddulphia thuomey",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 92,
+   "item_no": null,
+   "name": "Cocconeis vitrea",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis vitrea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl14_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 93,
+   "item_no": null,
+   "name": "Goniothecium decoratum",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium decoratum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig03.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 94,
+   "item_no": null,
+   "name": "Goniothecium odontella var. danica",
+   "genus": "Goniothecium",
+   "binomial": "Goniothecium odontella",
+   "rank": "infraspecies",
+   "infra": "var. danica",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 95,
+   "item_no": null,
+   "name": "Muelleriopsis limbata",
+   "genus": "Muelleriopsis",
+   "binomial": "Muelleriopsis limbata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 96,
+   "item_no": null,
+   "name": "Stephanogonia polyacantha",
+   "genus": "Stephanogonia",
+   "binomial": "Stephanogonia polyacantha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig08.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 97,
+   "item_no": null,
+   "name": "Cladogramma ellipticum",
+   "genus": "Cladogramma",
+   "binomial": "Cladogramma ellipticum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 98,
+   "item_no": null,
+   "name": "Cladogramma dubium",
+   "genus": "Cladogramma",
+   "binomial": "Cladogramma dubium",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 99,
+   "item_no": null,
+   "name": "Stephanogonia hanzawae",
+   "genus": "Stephanogonia",
+   "binomial": "Stephanogonia hanzawae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig12.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 100,
+   "item_no": null,
+   "name": "Actinocyclus cholnokyi",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus cholnokyi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig13.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 101,
+   "item_no": null,
+   "name": "Paralia sulcata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 102,
+   "item_no": null,
+   "name": "Pseudopodosira wittii",
+   "genus": "Pseudopodosira",
+   "binomial": "Pseudopodosira wittii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig16.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 103,
+   "item_no": null,
+   "name": "Triceratium sp.",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl15_fig19.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 104,
+   "item_no": null,
+   "name": "Melosira sulcata",
+   "genus": "Melosira",
+   "binomial": "Melosira sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 105,
+   "item_no": null,
+   "name": "Hemiaulus kittonii",
+   "genus": "Hemiaulus",
+   "binomial": "Hemiaulus kittonii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 106,
+   "item_no": null,
+   "name": "Hemiaulus aff. subacatus",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 107,
+   "item_no": null,
+   "name": "Coscinodiscus sp.",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl16_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 108,
+   "item_no": null,
+   "name": "Xanthiopyxis ovalis?",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 109,
+   "item_no": null,
+   "name": "Xanthiopyxis globosa",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis globosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 110,
+   "item_no": null,
+   "name": "Periptera sp.",
+   "genus": "Periptera",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 111,
+   "item_no": null,
+   "name": "Periptera tetracladia",
+   "genus": "Periptera",
+   "binomial": "Periptera tetracladia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 112,
+   "item_no": null,
+   "name": "Xanthiopyxis biscoctiformis",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis biscoctiformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 113,
+   "item_no": null,
+   "name": "Periptera sp. 2",
+   "genus": "Periptera",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 114,
+   "item_no": null,
+   "name": "Xanthiopyxis sp.",
+   "genus": "Xanthiopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 115,
+   "item_no": null,
+   "name": "Xanthiopyxis acrolopha",
+   "genus": "Xanthiopyxis",
+   "binomial": "Xanthiopyxis acrolopha",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 116,
+   "item_no": null,
+   "name": "Stephanogonia poligona",
+   "genus": "Stephanogonia",
+   "binomial": "Stephanogonia poligona",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl17_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 117,
+   "item_no": null,
+   "name": "Raphoneis lancettula",
+   "genus": "Raphoneis",
+   "binomial": "Rhaphoneis lancettula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 118,
+   "item_no": null,
+   "name": "Raphoneis sp. 1",
+   "genus": "Raphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 119,
+   "item_no": null,
+   "name": "Gyrodiscus vortex",
+   "genus": "Gyrodiscus",
+   "binomial": "Gyrodiscus vortex",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 120,
+   "item_no": null,
+   "name": "Stephanopyxis sp.",
+   "genus": "Stephanopyxis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 121,
+   "item_no": null,
+   "name": "Pseudotriceratium radiosoreticulatum",
+   "genus": "Pseudotriceratium",
+   "binomial": "Pseudotriceratium radiosoreticulatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 122,
+   "item_no": null,
+   "name": "Pyxilla caputavis",
+   "genus": "Pyxilla",
+   "binomial": "Pyxilla caputavis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig11.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig12.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig13.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 123,
+   "item_no": null,
+   "name": "Rhizosolenia manifica n. sp.",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia manifica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 124,
+   "item_no": null,
+   "name": "Pseudopyxilla directa",
+   "genus": "Pseudopyxilla",
+   "binomial": "Pseudopyxilla directa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl18_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 125,
+   "item_no": null,
+   "name": "Actinocyclus oculatus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus oculatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 126,
+   "item_no": null,
+   "name": "Coscinodiscus endoi",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus endoi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 127,
+   "item_no": null,
+   "name": "Thalassiosira zabelinae",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira zabelinae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig03.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 128,
+   "item_no": null,
+   "name": "Thalassiosira sp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 129,
+   "item_no": null,
+   "name": "Thalassiosira aff. manifesta",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig07.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig08.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig09.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 130,
+   "item_no": null,
+   "name": "Rhizosolenia miocenica",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl19_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 131,
+   "item_no": null,
+   "name": "Denticula hustedtii",
+   "genus": "Denticula",
+   "binomial": "Denticula hustedtii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig02.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 132,
+   "item_no": null,
+   "name": "Denticula punctata",
+   "genus": "Denticula",
+   "binomial": "Denticula punctata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig03.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 133,
+   "item_no": null,
+   "name": "Denticula seminae",
+   "genus": "Denticula",
+   "binomial": "Denticula seminae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig05.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig12.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig13.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 134,
+   "item_no": null,
+   "name": "Denticula kamtschatica",
+   "genus": "Denticula",
+   "binomial": "Denticula kamtschatica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 135,
+   "item_no": null,
+   "name": "Denticula lauta",
+   "genus": "Denticula",
+   "binomial": "Denticula lauta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig08.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig09.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 136,
+   "item_no": null,
+   "name": "Pterotheca reticulata",
+   "genus": "Pterotheca",
+   "binomial": "Pterotheca reticulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 137,
+   "item_no": null,
+   "name": "Thalassiosira nidulus",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nidulus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 138,
+   "item_no": null,
+   "name": "Raphoneis sp. 2",
+   "genus": "Raphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 139,
+   "item_no": null,
+   "name": "Nitzschia sp. 1",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 140,
+   "item_no": null,
+   "name": "Nitzschia sp. 2",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig20.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 141,
+   "item_no": null,
+   "name": "Nitzschia aff. extincta",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig21.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 142,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig22.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig23.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 143,
+   "item_no": null,
+   "name": "Thalassiosira decipiens",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira decipiens",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 144,
+   "item_no": null,
+   "name": "Thalassiosira nativa",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira nativa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig25.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 145,
+   "item_no": null,
+   "name": "Rhizosolenia barboi",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia barboi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig26.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 146,
+   "item_no": null,
+   "name": "Thalassiosira gravida f. fossilis",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira gravida",
+   "rank": "infraspecies",
+   "infra": "f. fossilis",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig27.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig28.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 147,
+   "item_no": null,
+   "name": "Thalassiosira hyalina",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira hyalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig29.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-dzinoridze-norwegian/crops/pl20_fig30.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  }
+ ]
+}

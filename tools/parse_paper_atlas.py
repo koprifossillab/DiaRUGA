@@ -318,6 +318,18 @@ PAPER_META = {
         short="1973 Schrader 북동태평양",
         crop_prefix="1973sch",
     ),
+    # 노르웨이·그린란드 해 DSDP Leg 38 신생대 규조(P38 C 묶음) — 팔레오세~플라이스토세
+    # 를 한 장에 담았다. Plate 1~20 이 규조(Strelnikova · Jousé · Koroleva-Golikova &
+    # Nagaeva · Dzinoridze)이고 21~41 은 방산충이라 안 넣는다. DOI 는 장 목록에 비어 있다
+    "1978_dzinoridze_dsdp38_norwegian": dict(
+        atlas_key="1978-dzinoridze-norwegian",
+        title="Dzinoridze, R.N., Jousé, A.P., Koroleva-Golikova, G.S., Kozlova, G.E., "
+              "Nagaeva, G.S., Petrushevskaya, M.G. & Strelnikova, N.I. (1978) "
+              "노르웨이 분지 신생대 규조·방산충 층서 "
+              "(Init. Rep. DSDP 38–41 Suppl., ch.19)",
+        short="1978 Dzinoridze 노르웨이 분지",
+        crop_prefix="1978dzi",
+    ),
     # 남서대서양 DSDP Hole 511·513A 후기 에오세~전기 마이오세 규조(P38). 새 종 여덟
     # (*Asterolampra gradiata*·*A. tela*·*Thalassiosira hydra* 등)의 원기재 도판이다.
     # 같은 해 Gombos 첫 저자 편이 둘이라 크롭 표시는 `1983gci`(`plate_figs.CROP_TAG`)
@@ -439,7 +451,8 @@ ABBREV = re.compile(r"^([A-Z][a-z]?)\.(?=\s)")
 # 속·종을 다 모른다는 표기 — 원문에 `Gen. et. sp.` 처럼 점이 하나 더 찍힌 것도 있고,
 # 1992 Harwood & Maruyama 는 `Genus et species indet. #2` 처럼 풀어 쓴다
 # 1983 Gombos(P38)는 `Genus and species uncertain #1` 로 쓴다
-INDET = re.compile(r"^Gen(?:\.|us) (?:et\.?|and) (?:sp\.|species) (?:indet\.|uncertain)")
+# 1978 Dzinoridze 외(P38)는 종 없이 `Genus indet.` 로만 쓴다
+INDET = re.compile(r"^Gen(?:\.|us) (?:(?:et\.?|and) (?:sp\.|species) )?(?:indet\.|uncertain)")
 
 
 def expand_abbrev(caps: dict, table: dict) -> dict[tuple[int, object], str]:
