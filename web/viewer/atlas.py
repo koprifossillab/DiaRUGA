@@ -98,6 +98,7 @@ AREA_OF = {
     "1986-akiba-northpacific": "global",    # DSDP Leg 87 난카이 해곡·일본 해구 · 북태평양 규조대 (P38)
     "1977-gombos-falkland": "antarctic",    # DSDP Leg 36 포클랜드 고원·말비나스 외분지 (P38)
     "1973-koizumi-northpacific": "global",  # DSDP Leg 19 북태평양·베링해 (P38 B · Akiba & Yanagisawa 처럼 global)
+    "1973-schrader-northeastpacific": "global",  # DSDP Leg 18 북동태평양 (P38 B)
     "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
     "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
     "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
