@@ -1,6 +1,6 @@
-# NNN Winter 2005 북서태평양 도판 — P38 ODP 191 ch.2
+# 298 Winter 2005 북서태평양 도판 — P38 ODP 191 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/odp-b`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-b` 에서 옮겼다)
 
 P38 B 묶음(북태평양·동해)의 **ODP 191 ch.2**(Winter, Arney & Wise 2005, 북서태평양
 일본 동쪽 심해 평원 ODP Site 1179 상부 마이오세~플라이스토세 규조 생층서). 북태평양
@@ -48,7 +48,7 @@ P38 B 묶음(북태평양·동해)의 **ODP 191 ch.2**(Winter, Arney & Wise 2005
 
 ## 남은 것
 
-- devlog 번호(`NNN`)·도감 수는 통합 때 매긴다
+- devlog 번호·도감 수는 통합 때 매겼다(298~301 · 도감 53 · 항목 4,950)
 - `sync_paper_plate_images.py --only 2005_winter_odp191_northwest_pacific` ·
   `render_atlas_pages.py --only 2005-winter-nwpacific` 는 모을 때 돌린다
 - AlgaeBase 7종

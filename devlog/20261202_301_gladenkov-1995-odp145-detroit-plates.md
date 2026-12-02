@@ -1,6 +1,6 @@
-# NNN Gladenkov & Barron 1995 디트로이트 해산 도판 — P38 ODP 145 ch.2
+# 301 Gladenkov & Barron 1995 디트로이트 해산 도판 — P38 ODP 145 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/odp-b`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-b` 에서 옮겼다)
 
 P38 B 묶음의 **ODP 145 ch.2**(Gladenkov & Barron 1995, 북서태평양 디트로이트 해산 동쪽 사면
 ODP Hole 884B 올리고세~전기 중기 마이오세 규조 생층서). 북태평양 올리고세·전기 마이오세
@@ -54,7 +54,7 @@ ODP Hole 884B 올리고세~전기 중기 마이오세 규조 생층서). 북태�
 
 ## 남은 것
 
-- devlog 번호(`NNN`)·도감 수는 통합 때 매긴다
+- devlog 번호·도감 수는 통합 때 매겼다(298~301 · 도감 53 · 항목 4,950)
 - `sync_paper_plate_images.py --only 1995_gladenkov_barron_odp145_detroit` ·
   `render_atlas_pages.py --only 1995-gladenkov-detroit` 는 모을 때 돌린다
 - AlgaeBase 14종

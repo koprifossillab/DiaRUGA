@@ -1,6 +1,6 @@
-# NNN Maruyama & Shiono 2003 산리쿠 앞바다 도판 — P38 ODP 186 ch.2
+# 300 Maruyama & Shiono 2003 산리쿠 앞바다 도판 — P38 ODP 186 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/odp-b`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-b` 에서 옮겼다)
 
 P38 B 묶음의 **ODP 186 ch.2**(Maruyama & Shiono 2003, 일본 해구 육지 쪽 산리쿠 앞바다
 ODP Site 1150·1151 중기 마이오세~플라이스토세 규조 생층서). 도판은 넷뿐인데 전부
@@ -44,7 +44,7 @@ p.36 은 3개). 그래서 **합쳐진 상자를 버리고(`ASSIGN` 의 `None`), 
 
 ## 남은 것
 
-- devlog 번호(`NNN`)·도감 수는 통합 때 매긴다
+- devlog 번호·도감 수는 통합 때 매겼다(298~301 · 도감 53 · 항목 4,950)
 - `sync_paper_plate_images.py --only 2003_maruyama_shiono_odp186_sanriku` ·
   `render_atlas_pages.py --only 2003-maruyama-sanriku` 는 모을 때 돌린다
 - AlgaeBase 1종

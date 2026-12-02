@@ -1,6 +1,6 @@
-# NNN Olschesky & Laws 2002 북서태평양 도판 — P38 ODP 185 ch.2
+# 299 Olschesky & Laws 2002 북서태평양 도판 — P38 ODP 185 ch.2
 
-2026-12-02 · sclee · 브랜치 `p38/odp-b`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-b` 에서 옮겼다)
 
 P38 B 묶음의 **ODP 185 ch.2**(Olschesky & Laws 2002, 북서태평양 ODP Hole 1149A
 플라이오세~후기 플라이스토세 규조 data report). 북태평양 *Neodenticula* 대와 적도
@@ -45,7 +45,7 @@ P38 B 묶음의 **ODP 185 ch.2**(Olschesky & Laws 2002, 북서태평양 ODP Hole
 
 ## 남은 것
 
-- devlog 번호(`NNN`)·도감 수는 통합 때 매긴다
+- devlog 번호·도감 수는 통합 때 매겼다(298~301 · 도감 53 · 항목 4,950)
 - `sync_paper_plate_images.py --only 2002_olschesky_laws_odp185_nwpacific` ·
   `render_atlas_pages.py --only 2002-olschesky-nwpacific` 는 모을 때 돌린다
 - AlgaeBase 12종
