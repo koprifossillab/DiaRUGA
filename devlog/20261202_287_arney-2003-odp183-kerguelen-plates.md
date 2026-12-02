@@ -1,6 +1,6 @@
-# NNN Arney 외 2003 케르겔렌 고원 Site 1140 도판 — P38 ODP 183 ch.6
+# 287 Arney 외 2003 케르겔렌 고원 Site 1140 도판 — P38 ODP 183 ch.6
 
-2026-12-02 · sclee · 브랜치 `p38/odp-small-a` (하위 작업 — 하루치 브랜치로 옮길 때 번호를 단다)
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/odp-small-a` 에서 옮겼다)
 
 P38 A 묶음의 **ODP 183 ch.6**(Arney, McGonigal, Ladner & Wise 2003, 케르겔렌 고원 ODP
 Site 1140 하부 올리고세~중기 마이오세 규조 생층서). 276(Bohaty 외 2003 · 같은 권 ch.9)의
