@@ -7159,3 +7159,77 @@ ASSIGN.update({
     (_G84, 15): [1, 2, 3, 5, 4, 7, 6, 8, 9],
     (_G84, 16): [1, 2, 3, 4, 5, 6, 7, 8, 11, 9, 10],
 })
+
+
+# ─── 1974 Jousé & Kazarina (P38 · DSDP 27 ch.42 · 티모르 해구 Site 262 플라이스토세) ───
+# 스캔 권. 캡션은 짝수 쪽, 도판은 다음 홀수 쪽이다(Plate n = 쪽 931+2n · pdf p.6+2n).
+# Plate 1~3 은 광학, 4~7 은 전자현미경 사진이다. 쪽 머리말(`PLATE n` 까지)과 쪽 번호는
+# 여백으로 걷는다
+_JK74 = "1974_jouse_kazarina_dsdp27_timor"
+SOURCE[_JK74] = {n: (931 + 2 * n, 6 + 2 * n) for n in range(1, 8)}
+for _p, _top in {8: 0.076, 10: 0.074, 12: 0.086, 14: 0.107, 16: 0.099, 18: 0.102,
+                 20: 0.090}.items():
+    PARAMS[(_JK74, _p)] = dict(margin=f"0,{_top + 0.006:.3f},0,0.065")
+# 저자명과 배율·시료는 뗐다. 원문의 오식 둘은 고쳐 적었다 — `erenbergii` → `ehrenbergii`,
+# `hialinum` → `hyalinum`(1996 Scherer 의 `Eurosia` 와 같은 처리). `(w.s.m.)` 는 뗐다
+CAPTIONS[_JK74] = {
+    1: {1: "Actinocyclus ellipticus f. lanceolata",
+        2: "Actinocyclus ehrenbergii var. tenella", 3: "Actinocyclus ehrenbergii var. tenella",
+        4: "Actinoptychus bipunctatus", 5: "Actinoptychus bipunctatus",
+        6: "Actinoptychus undulatus", 7: "Asteromphalus arachne", 8: "Asteromphalus sp.",
+        9: "Bacteriastrum hyalinum", 10: "Cyclotella striata",
+        11: "Cocconeis pseudomarginata", 12: "Cocconeis sp.", 13: "Planktoniella sol"},
+    2: {1: "Coscinodiscus africanus", 2: "Coscinodiscus crenulatus",
+        3: "Coscinodiscus domifactus", 4: "Coscinodiscus nodulifer",
+        5: "Coscinodiscus nodulifer", 6: "Coscinodiscus nitidus",
+        **{k: "Coscinodiscus sp. A" for k in (7, 8, 9)},
+        10: "Diploneis bombus", 11: "Diploneis suspecta", 12: "Diploneis sp.",
+        13: "Glyphodesmis nancoorense",
+        14: "Hemidiscus cuneiformis", 15: "Hemidiscus cuneiformis",
+        16: "Nitzschia interrupta", 17: "Nitzschia panduriformis", 18: "Nitzschia marina",
+        19: "Pseudoeunotia doliolus"},
+    3: {1: "Rhizosolenia alata", 2: "Rhizosolenia bergonii", 3: "Rhizosolenia bergonii",
+        4: "Rhizosolenia styliformis", 5: "Rhizosolenia styliformis",
+        6: "Rhizosolenia sp.", 7: "Rhizosolenia sp.", 8: "Roperia tesselata",
+        9: "Thalassionema nitzschioides", 10: "Thalassionema nitzschioides",
+        **{k: "Thalassiosira oestrupii" for k in range(11, 16)},
+        16: "Thalassiosira sp. A", 17: "Thalassiosira sp. C",
+        18: "Thalassiosira sp. B", 19: "Thalassiosira sp. B"},
+    4: {1: "Actinocyclus ellipticus f. lanceolata", 2: "Asteromphalus arachne",
+        3: "Asteromphalus aff. robustus", 4: "Asterolampra marylandica",
+        5: "Bacteriastrum hyalinum", 6: "Coscinodiscus africanus",
+        7: "Coscinodiscus crenulatus var. nodulifer",
+        8: "Coscinodiscus crenulatus var. nodulifer",
+        9: "Coscinodiscus lineatus",
+        **{k: "Coscinodiscus nodulifer" for k in (10, 11, 12)}},
+    5: {1: "Coscinodiscus aff. nodulifer", 2: "Coscinodiscus aff. nodulifer",
+        3: "Coscinodiscus radiatus", 4: "Coscinodiscus sp. A", 5: "Coscinodiscus sp. A",
+        **{k: "Hemidiscus cuneiformis" for k in (6, 7, 8)},
+        9: "Navicula oblonga", 10: "Nitzschia interrupta", 11: "Nitzschia interrupta",
+        12: "Nitzschia marina"},
+    6: {1: "Nitzschia marina", **{k: "Planktoniella sol" for k in (2, 3, 4)},
+        5: "Rhizosolenia styliformis", 6: "Roperia tesselata", 7: "Roperia tesselata",
+        8: "Roperia tesselata var. ovata",
+        **{k: "Thalassionema nitzschioides" for k in (9, 10, 11)},
+        12: "Thalassiosira oestrupii"},
+    7: {**{k: "Thalassiosira oestrupii" for k in (1, 2, 3)},
+        4: "Thalassiosira oestrupii aff. var. plana",
+        5: "Thalassiosira oestrupii aff. var. plana",
+        **{k: "Thalassiosira sp. A" for k in (6, 7, 8, 9)},
+        10: "Thalassiosira sp. C", 11: "Thalassiothrix sp.",
+        12: "Triceratium cinnamomeum"},
+}
+ASSIGN.update({
+    (_JK74, 8): [1, 2, 3, 4, 6, 7, 5, 8, 9, 10, 11, 12, 13],
+    (_JK74, 10): [1, 3, 2, 4, 6, 5, 7, 8, 11, 13, 9, 10, 12, 19, 18, 14, 16, 17, 15],
+    (_JK74, 12): [1, 2, 3, 4, 5, 7, 6, 12, 9, 11, 8, 10, 13, 14, 15, 17, 18, 16, 19],
+    (_JK74, 14): list(range(1, 13)),
+    (_JK74, 16): [1, 2, 3, 4, None, None, 6, 7, 8, 9, None, 10, 12, 11],
+    (_JK74, 18): [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 10, 11],
+    (_JK74, 20): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, 12, 11],
+})
+# Plate 5 의 5 와 Plate 7 의 10 은 가장자리의 밝은 띠가 따로 잡혀 손으로 잡았다
+MANUAL_BOXES.update({
+    (_JK74, 16): {5: (555, 455, 912, 780)},
+    (_JK74, 20): {10: (105, 1315, 483, 1660)},
+})

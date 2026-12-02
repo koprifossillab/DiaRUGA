@@ -117,6 +117,7 @@ AREA_OF = {
     "2001-winter-bermuda": "global",        # ODP Leg 172 북대서양 버뮤다 라이즈 Hole 1063D (P38)
     "1996-scherer-greenland": "global",     # ODP Leg 151 프램 해협·북동 그린란드 Hole 908A·913B (P38)
     "1984-gombos-cape": "global",           # DSDP Leg 73 남대서양 케이프 분지 Hole 524 (P38)
+    "1974-jouse-timor": "global",           # DSDP Leg 27 티모르 해구 Site 262 (P38)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
     "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)

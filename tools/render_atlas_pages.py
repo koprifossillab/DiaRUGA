@@ -141,6 +141,7 @@ LEFT_PARITY = {
     "2001-winter-bermuda": "odd",           # P38 · 디지털 낱장
     "1996-scherer-greenland": "odd",        # P38 · 디지털 낱장
     "1984-gombos-cape": "odd",              # P38 · 스캔 낱장
+    "1974-jouse-timor": "odd",              # P38 · 스캔 낱장
     "1976-fenner-plankton": "odd",          # P38 · 스캔 낱장
     "1976-hajos-tasman": "odd",             # P38 · 스캔 낱장
     "1975-hajos-cretaceous": "odd",         # P38 · 스캔 낱장
@@ -292,6 +293,8 @@ SOURCES = [
      PAPERS_NAS, "1996_scherer_koc_odp151_norwegian_greenland.pdf"),
     ("1984-gombos-cape", "1984 Gombos 케이프 분지", "main", "본문",
      PAPERS_NAS, "1984_gombos_dsdp73_cape_basin.pdf"),
+    ("1974-jouse-timor", "1974 Jousé 티모르 해구", "main", "본문",
+     PAPERS_NAS, "1974_jouse_kazarina_dsdp27_timor.pdf"),
     ("1976-fenner-plankton", "1976 Fenner 남태평양 플랑크톤", "main", "본문",
      PAPERS_NAS, "1976_fenner_dsdp35_plankton_southpacific.pdf"),
     ("1976-hajos-tasman", "1976 Hajós 태즈먼", "main", "본문",
