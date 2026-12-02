@@ -1,0 +1,4321 @@
+{
+ "atlas": {
+  "key": "1978-jouse-blacksea",
+  "title": "Jousé, A. P. & Mukhina, V. V. (1978) 흑해 후기 신생대 규조대와 고지리 (Init. Rep. DSDP 42B, ch.42 · doi:10.2973/dsdp.proc.42-2.142.1978)",
+  "short": "1978 Jousé·Mukhina 흑해",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "f9f5ada41c52907e3637e6577ed72b6626185ba1b03d775472950f0ee17f32f1",
+  "note": "도판 23장 · 그림 299개 · 종 항목 68개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Actinoptychus undulatus",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus undulatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Actinocyclus ehrenbergii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ehrenbergii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Paralia sulcata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Diploneis elliptica",
+   "genus": "Diploneis",
+   "binomial": "Diploneis elliptica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Cocconeis scutellum",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis scutellum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Cocconeis placentula",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis placentula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Amphora sp.",
+   "genus": "Amphora",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Chaetoceros danicus",
+   "genus": "Chaetoceros",
+   "binomial": "Chaetoceros danicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Rhizosolenia bezrukovii",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia bezrukovii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig12.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 14,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl1_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Stephanodiscus carconensis",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus carconensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig13.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig10.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig11.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Thalassiosira aff. subsalina",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Rhaphoneis maeotica",
+   "genus": "Rhaphoneis",
+   "binomial": "Rhaphoneis maeotica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig08.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig10.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Stephanodiscus sp.",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 16,
+     "pdf_page": 17,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl2_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Cyclotella praekutzingiana",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella praekutzingiana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig09.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig10.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 16,
+     "pdf_page": 18,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl3_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Stephanodiscus niagarae",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus niagarae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Coscinodiscus stokesianus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus stokesianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Stephanodiscus prohantzschii",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus prohantzschii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig10.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Cyclotella proshkinae",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella proshkinae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 19,
+     "pdf_page": 20,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Melosira papilio",
+   "genus": "Melosira",
+   "binomial": "Melosira papilio",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig11.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig12.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Melosira praegranulata",
+   "genus": "Melosira",
+   "binomial": "Melosira praegranulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Melosira praeislandica",
+   "genus": "Melosira",
+   "binomial": "Melosira praeislandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Stephanodiscus speciosus",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus speciosus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig15.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 19,
+     "pdf_page": 21,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl5_fig16.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Stephanodiscus kanitzii",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus kanitzii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig02.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Stephanodiscus matrensis",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus matrensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Stephanodiscus marginatus",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus marginatus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Coscinodiscus aff. gorbunovii",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Stephanodiscus pontica",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus pontica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig11.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig12.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig13.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig02.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig09.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig11.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 22,
+     "pdf_page": 24,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl7_fig12.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig04.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig10.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Thalassiosira makarovae",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira makarovae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Melosira bellicosa",
+   "genus": "Melosira",
+   "binomial": "Melosira bellicosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig15.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig12.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig13.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Melosira hibschii",
+   "genus": "Melosira",
+   "binomial": "Melosira hibschii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 22,
+     "pdf_page": 23,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl6_fig16.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Cyclotella servant-vildary",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella servant-vildary",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig06.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig07.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig08.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig09.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig11.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig12.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig13.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig14.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig15.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig08.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig11.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig04.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig07.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Cyclotella servant-vildary var. elegans",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella servant-vildary",
+   "rank": "infraspecies",
+   "infra": "var. elegans",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig01.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 28,
+     "pdf_page": 29,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl10_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig12.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig01.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Stephanodiscus dubius",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus dubius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 25,
+     "pdf_page": 26,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl8_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig03.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig05.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig06.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig07.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig08.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 31,
+     "pdf_page": 33,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl13_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Thalassiosira sp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Melosira elegans",
+   "genus": "Melosira",
+   "binomial": "Melosira elegans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig05.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Melosira praegranulata f. curvata",
+   "genus": "Melosira",
+   "binomial": "Melosira praegranulata",
+   "rank": "infraspecies",
+   "infra": "f. curvata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig14.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig15.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 25,
+     "pdf_page": 27,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl9_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Cyclotella servant-vildary f. robusta",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella servant-vildary",
+   "rank": "infraspecies",
+   "infra": "f. robusta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 28,
+     "pdf_page": 30,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig09.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Thalassiosira? sp.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Melosira hibschii (spore)",
+   "genus": "Melosira",
+   "binomial": "Melosira hibschii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig06.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 31,
+     "pdf_page": 32,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl12_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Cyclotella comta var. radiosa",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella comta",
+   "rank": "infraspecies",
+   "infra": "var. radiosa",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig05.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Coscinodiscus aff. variabilis",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig12.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 34,
+     "pdf_page": 35,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl14_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Stephanodiscus astraea",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astraea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig04.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig05.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig06.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig08.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig09.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig10.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig12.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig13.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig01.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig02.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig03.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Cyclotella corona",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella corona",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig02.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig03.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig04.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig05.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig06.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig08.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig09.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Stephanodiscus hantzschii",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus hantzschii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig11.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig07.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Rhaphoneis linearis",
+   "genus": "Rhaphoneis",
+   "binomial": "Rhaphoneis linearis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig12.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig13.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 34,
+     "pdf_page": 36,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl15_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Coscinodiscus normannii",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus normannii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig03.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig04.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig09.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig10.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig04.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig06.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig10.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig11.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Coscinodiscus sp.",
+   "genus": "Coscinodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig11.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 37,
+     "pdf_page": 38,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl16_fig12.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig07.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 16
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Stephanodiscus astraea var. intermedia",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astraea",
+   "rank": "infraspecies",
+   "infra": "var. intermedia",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig02.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig03.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Stephanodiscus gravitoides",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus gravitoides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig11.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 37,
+     "pdf_page": 39,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl17_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 17
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Thalassiosira subsalina",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira subsalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 41,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl18_fig09.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig09.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig10.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig11.png"
+    },
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Thalassiosira aff. oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig01.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig02.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig03.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig04.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig05.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig03.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig04.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig05.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Cyclotella caspia",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella caspia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig06.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig07.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig08.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig09.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig09.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig10.png"
+    },
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Cyclotella kutzingiana",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella kutzingiana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig12.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig01.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig02.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig03.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig04.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig05.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig06.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig07.png"
+    },
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 43,
+     "pdf_page": 44,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl20_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Achnanthes lanceolata",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes lanceolata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Rhaphoneis sp.",
+   "genus": "Rhaphoneis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig14.png"
+    },
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 40,
+     "pdf_page": 42,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl19_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Melosira moniliformis v. hispida?",
+   "genus": "Melosira",
+   "binomial": "Melosira moniliformis",
+   "rank": "infraspecies",
+   "infra": "v. hispida?",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 21,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 43,
+     "pdf_page": 45,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl21_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 21
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Asteromphalus robustus",
+   "genus": "Asteromphalus",
+   "binomial": "Asteromphalus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Hyalodiscus scoticus",
+   "genus": "Hyalodiscus",
+   "binomial": "Hyalodiscus scoticus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Bacteriastrum hyalinum",
+   "genus": "Bacteriastrum",
+   "binomial": "Bacteriastrum hyalinum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "Rhizosolenia calcar-avis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia calcar-avis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Rhizosolenia alata",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia alata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "?Rhizosolenia sp.",
+   "genus": "Rhizosolenia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Rhizosolenia setigera",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia setigera",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 22,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 46,
+     "pdf_page": 47,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl22_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 22
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Chaetoceros peruvianus",
+   "genus": "Chaetoceros",
+   "binomial": "Chaetoceros peruvianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig01.png"
+    },
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Chaetoceros sp. (spore)",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Rhopalodia gibberula",
+   "genus": "Rhopalodia",
+   "binomial": "Rhopalodia gibberula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Nitzschia sp.",
+   "genus": "Nitzschia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 23,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 46,
+     "pdf_page": 48,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-jouse-blacksea/crops/pl23_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 23
+  }
+ ]
+}

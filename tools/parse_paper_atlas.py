@@ -464,6 +464,15 @@ PAPER_META = {
         short="1978 Schrader 흑해",
         crop_prefix="1978sch",
     ),
+    # 같은 권 다음 장. 흑해 후기 신생대 규조대와 고지리 — 대부분 SEM 사진이고,
+    # Stephanodiscus pontica · Cyclotella servant-vildary 같은 흑해 고유 화석종이 많다.
+    # Archaeomonas·Hermesinum·Distephanus 그림은 뺐다
+    "1978_jouse_mukhina_dsdp42_black_sea": dict(
+        atlas_key="1978-jouse-blacksea",
+        title="Jousé, A. P. & Mukhina, V. V. (1978) 흑해 후기 신생대 규조대와 고지리 (Init. Rep. DSDP 42B, ch.42 · doi:10.2973/dsdp.proc.42-2.142.1978)",
+        short="1978 Jousé·Mukhina 흑해",
+        crop_prefix="1978jou",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
