@@ -6577,3 +6577,24 @@ PARAMS[(_BU80, 5)] = dict(margin="0.03,0.05,0.03,0.06")
 ASSIGN[(_BU80, 5)] = [1, 4, None, None, None, None, 3, 5, 8, 9, 10, 6, None, None, None,
                       None, None, 7, None, None, None, None, None, None, None]
 MANUAL_BOXES[(_BU80, 5)] = {2: (612, 135, 962, 483)}
+
+# 1984 Fenner (DSDP 75 ch.49, 남대서양·적도 태평양·인도양 에오세 중기~올리고세 부유 규조) —
+# 디지털 낱장, 캡션이 도판 아래 같은 쪽(p.26·27 = Plate 1·2). 저자명·시료·표본 번호는 뺐다.
+# `Trochosira? sp.` 는 원문 자리 그대로(OCR `Trochosiral` 을 렌더해 읽었다)
+_FE84 = "1984_fenner_dsdp75_paleogene_planktonic"
+SOURCE[_FE84] = {1: (26, 26), 2: (27, 27)}
+CAPTIONS[_FE84] = {
+    1: {1: "Cestodiscus pulchellus", 2: "Cestodiscus pulchellus", 3: "Cestodiscus parmula",
+        4: "Cestodiscus aff. trochus", 5: "Trochosira? sp.",
+        **{k: "Cestodiscus stokesianus" for k in (6, 7, 8)}},
+    2: {**{k: "Actinocyclus ehrenbergii var. tenella" for k in (1, 2, 3)},
+        4: "Paralia sp.", 5: "Genus et species indet. 2", 6: "Rutilaria sp.",
+        7: "Triceratium sp. 1", 8: "Genus et species indet. 1"},
+}
+# 캡션이 도판 바로 아래에 붙어 있어 아래 여백을 캡션 첫 줄 위에서 끊는다.
+# Plate 2 의 5(반달꼴)는 상자 안에 그림 4 가 들어온다 — 사각형으로는 못 가른다
+PARAMS.update({(_FE84, pg): dict(margin="0.03,0.06,0.03,0.232") for pg in (26, 27)})
+ASSIGN.update({
+    (_FE84, 26): [1, 2, 4, 3, 5, 6, 7, 8],
+    (_FE84, 27): [1, 2, 5, 4, 6, 3, 8, 7],
+})

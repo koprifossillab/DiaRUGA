@@ -644,6 +644,15 @@ PAPER_META = {
         short="1980 Bukry 북서대서양",
         crop_prefix="1980buk",
     ),
+    # 남대서양·적도 태평양·인도양 에오세 중기~올리고세 부유 규조(P38 C 묶음)
+    "1984_fenner_dsdp75_paleogene_planktonic": dict(
+        atlas_key="1984-fenner-paleogene",
+        title="Fenner, J. (1984) 남대서양·적도 태평양·인도양 DSDP 시추공의 "
+              "에오세 중기~올리고세 부유 규조 층서 "
+              "(Init. Rep. DSDP 75, ch.49 · doi:10.2973/dsdp.proc.75.149.1984)",
+        short="1984 Fenner 고제3기 부유 규조",
+        crop_prefix="1984fen",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

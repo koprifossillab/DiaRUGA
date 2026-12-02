@@ -136,6 +136,7 @@ AREA_OF = {
     "1986-ciesielski-chatham": "antarctic",    # DSDP Leg 90 채텀 라이즈 Site 594 (P38)
     "1985-winsborough-middleamerica": "global",  # DSDP Leg 84 중미 해구 (P38 C 묶음)
     "1980-bukry-northwestatlantic": "global",  # DSDP Leg 51–53 북서대서양 (P38 C 묶음)
+    "1984-fenner-paleogene": "global",         # DSDP Leg 75 남대서양·적도 태평양·인도양 (P38 C)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }
