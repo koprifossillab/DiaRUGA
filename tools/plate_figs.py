@@ -4555,3 +4555,95 @@ MANUAL_BOXES.update({
                  4: (748, 718, 892, 1008), 5: (1108, 668, 1402, 962), 6: (172, 868, 718, 1424),
                  8: (1262, 1078, 1398, 1308)},
 })
+# ─── 2005 Winter, Arney & Wise (P38 · ODP 191 ch.2 · 북서태평양 Site 1179) ───
+# 디지털 권. 캡션은 도판 위에 같이 있고, Plate P5·P6·P9 는 캡션 쪽 다음 쪽에 도판이
+# 있다. Plate P11 은 규질편모조(Distephanus·Dictyocha)라 뺐다. 사진이 회색 판이고
+# 바탕이 흰 종이라 문턱을 240 으로 올려 판째로 상자를 잡는다(캡션 글자는
+# `min_area` 로 걸러진다). 캡션은 텍스트 레이어를 저자명 빼고 옮겼다
+SOURCE["2005_winter_odp191_northwest_pacific"] = {
+    1: (21, 21), 2: (22, 22), 3: (23, 23), 4: (24, 24), 5: (25, 26),
+    6: (27, 28), 7: (29, 29), 8: (30, 30), 9: (31, 32), 10: (33, 33),
+}
+CAPTIONS["2005_winter_odp191_northwest_pacific"] = {
+    1: {1: "Actinocyclus oculatus", 2: "Actinocyclus oculatus",
+        3: "Actinocyclus ehrenbergii",
+        4: "Actinocyclus ellipticus", 5: "Actinocyclus ellipticus",
+        6: "Actinocyclus ellipticus var. elongatus",
+        7: "Actinocyclus tenellus", 8: "Actinoptychus spp."},
+    2: {1: "Asteromphalus arachne", 2: "Asterolampra acutiloba",
+        3: "Asteromphalus oligocenicus", 4: "Asterolampra grevillei",
+        5: "Asteromphalus heptactis"},
+    3: {1: "Asteromphalus symmetricus", 2: "Asteromphalus symmetricus",
+        3: "Asteromphalus hookeri",
+        4: "Asteromphalus parvulus", 5: "Asteromphalus parvulus"},
+    4: {1: "Azpeitia nodulifer", 2: "Azpeitia nodulifer", 3: "Azpeitia tabularis",
+        4: "Azpeitia neocrenulata", 5: "Azpeitia neocrenulata"},
+    5: {1: "Coscinodiscus marginatus", 2: "Coscinodiscus marginatus",
+        3: "Coscinodiscus radiatus", 4: "Coscinodiscus radiatus",
+        5: "Paralia sulcata",
+        6: "Hemidiscus cuneiformis", 7: "Hemidiscus cuneiformis",
+        8: "Roperia tesselata", 9: "Diploneis cf. bombus"},
+    # 18 은 원문이 "Nitzschia sicula var. (Castracane) Hustedt" — 변종 이름이 없다.
+    # 271 의 `Rouxia peragalli variety` 처럼 적는다
+    6: {1: "Denticulopsis lauta", 2: "Denticulopsis lauta",
+        3: "Nitzschia rolandii", 4: "Nitzschia rolandii",
+        5: "Neodenticula kamtschatica", 6: "Neodenticula kamtschatica",
+        **{k: "Neodenticula koizumii" for k in range(7, 11)},
+        **{k: "Neodenticula seminae" for k in range(11, 14)},
+        14: "Nitzschia cf. extincta", 15: "Nitzschia cf. extincta",
+        16: "Nitzschia cf. interruptestriata", 17: "Nitzschia cf. interruptestriata",
+        18: "Nitzschia sicula variety",
+        **{k: "Nitzschia reinholdii" for k in range(19, 22)},
+        22: "Nitzschia marina", 23: "Nitzschia miocenica",
+        24: "Nitzschia jouseae", 25: "Nitzschia jouseae",
+        **{k: "Fragilariopsis doliolus" for k in range(26, 29)},
+        29: "Nitzschia fossilis", 30: "Nitzschia fossilis",
+        31: "Rouxia spp.", 32: "Rouxia californica",
+        33: "Bogorovia lancettula", 34: "Koizumia tatsunokuchiensis",
+        35: "Rossiella elongata"},
+    7: {1: "Hemiaulus sp. 1", 2: "Hemiaulus sp. 1", 3: "Hemiaulus sp. 2",
+        4: "Dactyliosolen spp.",
+        5: "Proboscia curvirostris", 6: "Proboscia curvirostris",
+        7: "Odontella aurita", 8: "Lithodesmium reynoldsii",
+        9: "Lithodesmium reynoldsii?"},
+    8: {1: "Thalassiosira sp. D sensu Akiba 1985", 2: "Thalassiosira sp. D sensu Akiba 1985",
+        3: "Thalassiosira sp. C sensu Akiba 1985", 4: "Thalassiosira sp. C sensu Akiba 1985",
+        5: "Thalassiosira sp. 10", 6: "Thalassiosira sp. 10",
+        7: "Triceratium sp. 1", 8: "Bacteriastrum hyalinum"},
+    9: {1: "Thalassiosira antiqua", 2: "Thalassiosira antiqua",
+        **{k: "Thalassiosira cf. inura" for k in range(3, 6)},
+        6: "Thalassiosira cf. complicata",
+        7: "Thalassiosira eccentrica", 8: "Thalassiosira eccentrica",
+        9: "Thalassiosira nordenskioeldii",
+        10: "Thalassiosira lineata", 11: "Thalassiosira lineata",
+        **{k: "Thalassiosira oestrupii" for k in range(12, 15)},
+        **{k: "Thalassiosira miocenica" for k in range(15, 18)},
+        18: "Trachyneis aspera"},
+    # 4 는 원문이 "aberrant specimen" 을 덧붙였다 — 꼴 표시라 이름에 안 넣었다
+    10: {**{k: "Thalassiosira cf. kolbei" for k in range(1, 4)},
+         4: "Thalassiosira leptopus", 5: "Thalassiosira leptopus",
+         6: "Thalassiosira leptopus"},
+}
+PARAMS.update({("2005_winter_odp191_northwest_pacific", pg):
+               dict(thr=240, grow=3, min_area=20000, min_side=80)
+               for pg in (21, 22, 23, 24, 26, 28, 29, 30, 32, 33)})
+ASSIGN.update({
+    ("2005_winter_odp191_northwest_pacific", 21): [1, 3, 6, 2, 7, 4, 5, 8],
+    ("2005_winter_odp191_northwest_pacific", 22): [1, 2, 3, 5, 4],
+    ("2005_winter_odp191_northwest_pacific", 23): [1, 2, 3, 4, 5],
+    ("2005_winter_odp191_northwest_pacific", 24): [1, 2, 3, 4, 5],
+    ("2005_winter_odp191_northwest_pacific", 26): [1, 2, 3, 4, 5, 7, 6, 8, 9],
+    ("2005_winter_odp191_northwest_pacific", 28): [7, 8, 9, 10, 20, 19, 14, 16, 15, 17, 18, 11, 12, 13,
+                                                   22, 25, 24, 23, 31, 32, 21, 26, 33, 35, 29, 27, 28, 30],
+    ("2005_winter_odp191_northwest_pacific", 29): [1, 3, 5, 2, 6, 4, 9, 8, 7],
+    ("2005_winter_odp191_northwest_pacific", 30): [1, 2, 3, 4, 7, 8, 5, 6],
+    ("2005_winter_odp191_northwest_pacific", 32): [1, 2, 3, 4, 5, 8, 6, 7, 9, 10, 11, 12, 13, 14, 16, 15, 17, 18],
+    ("2005_winter_odp191_northwest_pacific", 33): [1, 4, 2, 3, 6, 5],
+})
+# Plate P6 의 1~6 은 작고 옅은 판이라 문턱 240 에 안 잡히고, 34 도 놓쳤다
+MANUAL_BOXES.update({
+    ("2005_winter_odp191_northwest_pacific", 28): {
+        1: (234, 257, 354, 364), 2: (234, 449, 358, 556), 3: (384, 257, 449, 424),
+        4: (383, 475, 440, 597), 5: (477, 257, 564, 382), 6: (470, 442, 574, 563),
+        34: (436, 1708, 497, 1987)},
+})

@@ -368,6 +368,16 @@ PAPER_META = {
         short="2003 Arney 케르겔렌",
         crop_prefix="2003arn",
     ),
+    # 북서태평양 ODP Site 1179 상부 마이오세~플라이스토세 규조 생층서(P38 · B 묶음).
+    # 디지털 권 — 도판 P1~P10(P11 은 규질편모조라 뺐다)
+    "2005_winter_odp191_northwest_pacific": dict(
+        atlas_key="2005-winter-nwpacific",
+        title="Winter, D., Arney, J. & Wise, S.W., Jr. (2005) 북서태평양 ODP Leg 191 "
+              "상부 마이오세~플라이스토세 규조 생층서 "
+              "(Proc. ODP Sci. Results 191, ch.2 · doi:10.2973/odp.proc.sr.191.009.2005)",
+        short="2005 Winter 북서태평양",
+        crop_prefix="2005win",
+    ),
     # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
     # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
     # 캡션은 짝수 쪽, 도판은 홀수 쪽이다

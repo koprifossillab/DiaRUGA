@@ -103,6 +103,7 @@ AREA_OF = {
     "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
     "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
     "2003-arney-kerguelen": "antarctic",    # ODP Leg 183 케르겔렌 고원 Site 1140 (P38)
+    "2005-winter-nwpacific": "global",      # ODP Leg 191 북서태평양 Site 1179 (P38 · 1985 Akiba 선례)
     "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
     "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
     "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)
