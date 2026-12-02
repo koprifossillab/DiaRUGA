@@ -502,6 +502,13 @@ PAPER_META = {
         short="1974 Schrader 열대 인도양",
         crop_prefix="1974sch",
     ),
+    # 북대서양 서쪽 블레이크 노즈·블레이크-바하마 분지 DSDP Leg 44 Site 389~391 의 에오세·마이오세 규조(P38 C 묶음). 장의 중심은 코콜리스·규질편모조·해면 골편이고 규조 그림은 Plate 9·15~19 에만 있다 — 규조가 아닌 그림은 뺐다
+    "1978_bukry_dsdp44_blake_nose": dict(
+        atlas_key="1978-bukry-blakenose",
+        title="Bukry, D. (1978) 북대서양 블레이크 노즈 DSDP Leg 44 신생대 코콜리스·규질편모조·규조 층서 — 규조 도판 (Init. Rep. DSDP 44, ch.37 · doi:10.2973/dsdp.proc.44.137.1978)",
+        short="1978 Bukry 블레이크 노즈",
+        crop_prefix="1978buk",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

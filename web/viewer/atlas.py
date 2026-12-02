@@ -119,6 +119,7 @@ AREA_OF = {
     "1980-koizumi-emperor": "global",          # 1980 Koizumi 엠퍼러 해산열 (P38 B 묶음)
     "1995-fenner-guyots": "global",            # 1995 Fenner 서태평양 기요 (P38 B 묶음)
     "1974-schrader-indian": "global",          # DSDP Leg 24 Site 238 열대 인도양 (P38 C 묶음)
+    "1978-bukry-blakenose": "global",          # DSDP Leg 44 북대서양 블레이크 노즈 (P38 C 묶음)
     # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
 }

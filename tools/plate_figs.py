@@ -5053,3 +5053,63 @@ MANUAL_BOXES.update({
                  "10a": (289, 740, 520, 1002)},
 })
 UNCROPPED[(_S74, 41, 11)] = "도판에 11 번 표시가 없다 — 캡션은 10-13 을 묶어 적었지만 그림은 10·12·13 셋이다"
+
+# P38 C 묶음. DSDP 44 ch.37 (Bukry 1978 · 북대서양 블레이크 노즈 Site 389~391) — 코콜리스·
+# 규질편모조·해면 골편이 중심인 장이고 규조 그림은 Plate 9·15~19 에만 있다. 캡션은
+# 짝수 쪽, 도판은 다음 홀수 쪽. 규질편모조(9 의 1·2, 17 의 11·12, 19 의 16)·
+# 코콜리스(9 의 10~12)·해면 골편(17 의 8)·여러 개체를 한꺼번에 담은 시야(16 의 11)는
+# 캡션에서 뺐다
+_B78 = "1978_bukry_dsdp44_blake_nose"
+SOURCE[_B78] = {9: (36, 37), 15: (48, 49), 16: (50, 51), 17: (52, 53),
+                18: (54, 55), 19: (56, 57)}
+CAPTIONS[_B78] = {
+    9: {3: "Rocella gelida", 4: "Coscinodiscus sp.", 5: "Coscinodiscus sp.",
+        6: "Actinocyclus sp. aff. A. lanceolatus", 7: "Euodia semicircularis",
+        8: "Triceratium? sp.", 9: "Triceratium? sp."},
+    15: {1: "Actinoptychus sp.", 2: "Arachnoidiscus sp.", 3: "Aulacodiscus sp.",
+         4: "Brightwellia sp.",
+         **{k: "Coscinodiscus oblongus" for k in (5, 6, 7)},
+         8: "Coscinodiscus sp.", 9: "Hemiaulus spp.", 10: "Hemiaulus spp.",
+         **{k: "Melosira spp." for k in (11, 12, 13)},
+         14: "Pyxilla sp.", 15: "Rhaphoneis sp."},
+    16: {1: "Rhaphoneis sp.", 2: "Rhaphoneis sp.",
+         3: "Stephanopyxis sp.", 4: "Stephanopyxis sp.",
+         5: "Stictodiscus? sp.",
+         **{k: "Triceratium spp." for k in (6, 7, 8, 9)},
+         10: "Trinacria sp.", 12: "Gen. et sp. indet. A"},
+    17: {1: "Gen. et sp. indet. A", 2: "Gen. et sp. indet. A",
+         3: "Gen. et sp. indet. B",
+         4: "Gen. et sp. indet. C", 5: "Gen. et sp. indet. C",
+         6: "Gen. et sp. indet. D",
+         7: "Gen. et sp. indet. E", 9: "Gen. et sp. indet. E",
+         10: "Gen. et sp. indet. F"},
+    18: {1: "Actinocyclus ingens", "2a": "Actinocyclus ingens",
+         "2b": "Actinoptychus senarius",
+         3: "Annellus californicus", 4: "Coscinodiscus lewisianus",
+         5: "Coscinodiscus asteromphalus",
+         **{k: "Craspedodiscus coscinodiscus" for k in (6, 7, 8)},
+         9: "Dimerogramma fossile", 10: "Entogonia jeremiana"},
+    19: {1: "Entogonia jeremiana",
+         **{k: "Rhaphoneis sp. A" for k in (2, 3, 4, 5, 6)},
+         7: "Rhaphoneis gemmifera", 8: "Sceptroneis sp.",
+         9: "Stephanogonia sp.", 10: "Stephanopyxis sp.",
+         11: "Thalassionema sp.", 12: "Triceratium cinnamomeum",
+         13: "Gen. et sp. indet. G", 14: "Gen. et sp. indet. G",
+         15: "Macrora stella"},
+}
+# 사진 타일이 가는 흰 줄을 사이에 두고 맞붙어 있다 — 기본값(grow 9)은 쪽 전체를 한
+# 상자로 잡는다. 팽창을 끄고 문턱을 올리면 타일마다 떨어진다
+PARAMS.update({(_B78, pg): dict(grow=1, thr=235, min_area=20000)
+               for pg in (37, 49, 51, 53, 55, 57)})
+ASSIGN.update({
+    (_B78, 37): [5, None, None, 3, 4, 6, 7, 8, 9, None, None, None],
+    (_B78, 49): list(range(1, 16)),
+    (_B78, 51): [1, 2, 3, 4, 5, 6, 7, 9, 8, 10, None, 12],
+    (_B78, 53): [1, 2, 3, 4, None, 5, 6, 7, 9, 10, None, None],
+    # 2 는 한 타일에 두 개체 — 위가 A. ingens, 아래가 Actinoptychus senarius(손 상자)
+    (_B78, 55): [None, 3, 4, 1, 7, 5, 6, 8, 10, 9],
+    (_B78, 57): [1, 2, 3, 4, 5, 6, 11, 7, 9, 10, 12, 8, 13, 14, 15, None],
+})
+MANUAL_BOXES.update({
+    (_B78, 55): {"2a": (440, 248, 792, 500), "2b": (440, 480, 792, 799)},
+})
