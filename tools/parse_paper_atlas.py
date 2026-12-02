@@ -298,6 +298,27 @@ PAPER_META = {
         short="2003 Bohaty 케르겔렌",
         crop_prefix="2003boh",
     ),
+    # DSDP Leg 35 보고서의 부록 III — 남태평양 표층 플랑크톤 규조(P38 아홉째 편).
+    # 274(Schrader 본문)와 같은 권이지만 저자·주제가 달라 도감을 따로 둔다.
+    # 캡션은 짝수 쪽, 도판은 홀수 쪽이다
+    "1976_fenner_dsdp35_plankton_southpacific": dict(
+        atlas_key="1976-fenner-plankton",
+        title="Fenner, J., Schrader, H.-J. & Wienigk, H. (1976) 남태평양 규조 식물플랑크톤 — "
+              "조성과 남극수렴대의 관계, 고생태적 의미 "
+              "(Init. Rep. DSDP 35, appendix III)",
+        short="1976 Fenner 남태평양 플랑크톤",
+        crop_prefix="1976fen",
+    ),
+    # 같은 권의 부록 IV — DSDP Leg 29 태즈먼해·남태즈먼 융기 상부 에오세~하부
+    # 올리고세 규조(P38 열째 편). 새 종(`n. sp.`)이 많다. Plate 18 과 Plate 25 의
+    # 15~19 는 규조가 아니라(archaeomonad·규질편모조류) 안 넣었다
+    "1976_hajos_dsdp35_tasman_eocene": dict(
+        atlas_key="1976-hajos-tasman",
+        title="Hajós, M. (1976) 남서태평양 DSDP Leg 29 상부 에오세~하부 올리고세 규조·"
+              "Archaeomonadaceae·규질편모조류 (Init. Rep. DSDP 35, appendix IV)",
+        short="1976 Hajós 태즈먼",
+        crop_prefix="1976haj",
+    ),
     "1991_baldauf_barron_odp119_kerguelen_prydz": dict(
         atlas_key="1991-baldauf-kerguelen",
         title="Baldauf, J.G. & Barron, J.A. (1991) 케르겔렌 고원·프리즈만 ODP Leg 119 "
