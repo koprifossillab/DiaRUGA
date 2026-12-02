@@ -1,6 +1,6 @@
-# NNN Bukry & Foster 1973 파나마 분지 도판 — P38 DSDP 16 ch.29
+# 305 Bukry & Foster 1973 파나마 분지 도판 — P38 DSDP 16 ch.29
 
-2026-12-02 · sclee · 브랜치 `p38/dsdp16-odp172`
+2026-12-02 · sclee · 브랜치 `work/20261202-sclee` (하위 작업 `p38/dsdp16-odp172` 에서 옮겼다)
 
 P38 C 묶음의 **DSDP 16 ch.29**(Bukry & Foster 1973, 동태평양 파나마 분지 DSDP Site 157·158
 중기 마이오세~상부 플라이스토세 규질편모조·규조 층서). 열대 동태평양 원양 규조 — *Asterolampra*·
