@@ -679,6 +679,13 @@ PAPER_META = {
         short="1995 Hemphill-Haley 산타바버라",
         crop_prefix="1995hem",
     ),
+    # 적도 인도양 ODP Site 758 규조 생층서(P38 C 묶음). 디지털 권 — 캡션이 도판 아래
+    "1991_fourtanier_odp121_equatorial_indian": dict(
+        atlas_key="1991-fourtanier-indian",
+        title="Fourtanier, E. (1991) 적도 인도양 ODP Site 758 규조 생층서 (Proc. ODP Sci. Results 121, ch.7 · doi:10.2973/odp.proc.sr.121.137.1991)",
+        short="1991 Fourtanier 적도 인도양",
+        crop_prefix="1991fou",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)

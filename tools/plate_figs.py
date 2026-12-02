@@ -6789,3 +6789,63 @@ ASSIGN.update({
 MANUAL_BOXES.update({
     (_HH95, 17): {15: (67, 1344, 918, 1442)},
 })
+
+# P38 C 묶음. ODP 121 ch.7 (Fourtanier 1991 · 적도 인도양 Site 758) — 디지털 권.
+# 캡션이 도판 아래 같은 쪽(Plate 1~5 = pdf p.16~20). Plate 1~4 는 올리고세·마이오세,
+# Plate 5 는 백악기(캄파니아절 후기)다. "high and low focus" 로 한 번호에 사진이 둘인
+# 것은 `a`(왼쪽)·`b`(오른쪽)로 갈랐다. 저자 뒤에 붙은 `?`(`Cleve?` · `Greville?` ·
+# `Schrader?`)는 저자를 떼면서 이름 끝으로 붙였다(310 과 같다 — `unreadable` 로 읽힌다).
+# `Rossiella aff. R. symmetrica` 는 되풀이한 속 약자를 떼어 `Rossiella aff. symmetrica`
+# 로 적었다. `Hemiaulus sp 2` 는 마침표를 넣었다
+_F91 = "1991_fourtanier_odp121_equatorial_indian"
+SOURCE[_F91] = {n: (15 + n, 15 + n) for n in range(1, 6)}
+CAPTIONS[_F91] = {
+    1: {1: "Cestodiscus sp. 4", 2: "Cestodiscus sp. 1", 3: "Cestodiscus sp. 3",
+        4: "Cestodiscus trochus", 5: "Cestodiscus sp.", 6: "Cestodiscus kugleri",
+        7: "Cestodiscus japonicus?"},
+    2: {1: "Actinocyclus aff. ellipticus", 2: "Cestodiscus ovalis",
+        3: "Cestodiscus sp.", 4: "Cestodiscus stokesianus?",
+        5: "Coscinodiscus sawamurae", 6: "Raphidodiscus marylandicus",
+        7: "Melosira architecturalis", 8: "Thalassiosira fraga",
+        9: "Thalassiosira spinosa", 10: "Thalassiosira spinosa?",
+        11: "Thalassiosira mediaconvexa", 12: "Thalassiosira spumellaroides"},
+    3: {1: "Baxteriopsis brunii", 2: "Hemiaulus subacutus", 3: "Hemiaulus sp. 1",
+        4: "Hemiaulus longicornis", 5: "Lisitzinia ornata",
+        6: "Craspedodiscus elegans var. asymmetricus n. var.",
+        7: "Craspedodiscus barronii",
+        8: "Craspedodiscus elegans var. asymmetricus n. var."},
+    4: {1: "Rossiella magna n. comb.", 2: "Rossiella aff. symmetrica",
+        3: "Bogorovia veniamini", 4: "Rossiella paleacea",
+        5: "Rossiella symmetrica", 6: "Bogorovia sp. 1",
+        7: "Azpeitia oligocenica", 8: "Rocella vigilans", 9: "Rocella princeps",
+        10: "Rhizosolenia aff. alata", 11: "Nitzschia aff. maleinterpretaria",
+        12: "Rouxia quadrangula"},
+    5: {1: "Eunotogramma polymorphus", 2: "Eunotogramma polymorphus",
+        3: "Eunotogramma sp.",
+        4: "Triceratium sp. 1", 5: "Triceratium sp. 1",
+        6: "Triceratium schuhii", 7: "Trinacria pileolus",
+        8: "Stephanopyxis schuhii",
+        9: "Gladius speciosus", 10: "Gladius speciosus",
+        11: "Stephanopyxis reticulata", 12: "Rhizosolenia cretacea",
+        13: "Coscinodiscus morenoensis",
+        14: "Hemiaulus sp. 1", 15: "Hemiaulus sp. 2"},
+}
+PARAMS.update({(_F91, pg): dict(thr=235, grow=3, min_area=3000, min_side=40,
+                                margin="0.03,0.05,0.03,0.30")
+               for pg in range(16, 21)})
+ASSIGN.update({
+    # 1 은 "high and low focus" 두 장이 맞붙어 한 상자다 — 그대로 둔다
+    (_F91, 16): [1, 2, 4, 3, 7, 6, 5],
+    # 9 · 11 은 두 장이 맞붙어 한 상자, 5 는 떨어져 있어 `a`·`b` 로 갈랐다.
+    # 12 의 상자에는 10 이 귀퉁이에 같이 들어온다 — 가시가 10 을 둘러 사각형으로 못 가른다
+    (_F91, 17): [1, 2, 3, 4, "5a", "5b", 6, 7, 9, 10, 8, 12, 11],
+    # 1(위 넓은 판) · 4(왼쪽 아래 긴 판) · 5(십자)가 한 상자로 붙었다 — 손 상자로 바꿨다
+    (_F91, 18): [None, 2, 3, 7, 6, 8],
+    (_F91, 19): [1, 2, 3, 7, 5, 4, 6, 11, 10, 9, 8, 12],
+    # 12(휜 Rhizosolenia)와 13(큰 조각)은 서로의 상자에 걸친다 — 휜 몸이라 못 피한다
+    (_F91, 20): [7, 1, 4, 5, 6, 3, 8, 9, 2, 10, 11, 12, 15, 13, 14],
+})
+MANUAL_BOXES.update({
+    (_F91, 18): {1: (106, 36, 784, 527), 4: (106, 530, 338, 1429),
+                 5: (380, 1095, 705, 1400)},
+})
