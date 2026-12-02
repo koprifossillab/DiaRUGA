@@ -1,0 +1,4461 @@
+{
+ "atlas": {
+  "key": "1978-schrader-blacksea",
+  "title": "Schrader, H.-J. (1978) 흑해 제4기~신제3기 — 규조·규질편모조·ebridian·황금색조류 고생태 (Init. Rep. DSDP 42B, ch.41 · doi:10.2973/dsdp.proc.42-2.141.1978)",
+  "short": "1978 Schrader 흑해",
+  "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
+  "source_sha256": "4077ae66f62a8467271d13f27115b2a9ff6d7b1f8b673cf32f2baff85a302958",
+  "note": "도판 18장 · 그림 294개 · 종 항목 81개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Stephanodiscus-Cyclotella sp. indet.",
+   "genus": "Stephanodiscus-Cyclotella",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig01.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig02.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "33",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig33.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig02.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Stephanodiscus sp. (spore)",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig02.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig03.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig04.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassiosira subsalina",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira subsalina",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig09.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Stephanodiscus transylvanicus",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus transylvanicus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig02.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig07.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig08.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig02.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig05.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig06.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig07.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig07.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 109,
+     "pdf_page": 111,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl17_fig03.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 109,
+     "pdf_page": 111,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl17_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Stephanodiscus dubius",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus dubius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig08.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 80,
+     "pdf_page": 81,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl1_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig18.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig06.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig16.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig23.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Stephanodiscus astraea var. minutula",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astraea",
+   "rank": "infraspecies",
+   "infra": "var. minutula",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig01.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig02.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig03.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig05.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig06.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig07.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Stephanodiscus hantzschii",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus hantzschii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Stephanodiscus astraea",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astraea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig07.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig11.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig11.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig12.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig15.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig22.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig23.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig13.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig15.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig02.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig05.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Melosira granulata",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Actinocyclus ehrenbergii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus ehrenbergii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig09.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig14.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig01.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig02.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig04.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig06.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Thalassiosira antiqua var. septata",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira antiqua",
+   "rank": "infraspecies",
+   "infra": "var. septata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Stephanodiscus sp. indet.",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig12.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig05.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig13.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig11.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig04.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig07.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig28.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Thalassiosira oestrupii",
+   "genus": "Thalassiosira",
+   "binomial": "Thalassiosira oestrupii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig13.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Stephanodiscus aff. robustus",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Thalassiosira sp. indet.",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig16.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 82,
+     "pdf_page": 83,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl2_fig17.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig14.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig18.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig05.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Stephanodiscus robustus",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus robustus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig01.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig04.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig01.png"
+    },
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Stephanodiscus omarensis",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus omarensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig03.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig07.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 18,
+   "item_no": null,
+   "name": "Stephanodiscus aff. dubius",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 19,
+   "item_no": null,
+   "name": "Melosira granulata var. angustissima f. curvata",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "infraspecies",
+   "infra": "var. angustissima f. curvata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig08.png"
+    },
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 20,
+   "item_no": null,
+   "name": "Melosira aff. ambigua",
+   "genus": "Melosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 3,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 84,
+     "pdf_page": 85,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl3_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 3
+  },
+  {
+   "seq": 21,
+   "item_no": null,
+   "name": "Melosira distans",
+   "genus": "Melosira",
+   "binomial": "Melosira distans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig06.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig03.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig04.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig21.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig22.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig26.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "28",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig28.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig29.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 22,
+   "item_no": null,
+   "name": "Cyclotella aff. comta",
+   "genus": "Cyclotella",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 23,
+   "item_no": null,
+   "name": "Stephanodiscus pantocsekii",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus pantocsekii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 24,
+   "item_no": null,
+   "name": "Stephanodiscus binderianus",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus binderianus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig16.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig19.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig12.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig25.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "26",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig26.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig01.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig02.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig03.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig04.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig05.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig06.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig07.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig11.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig19.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig20.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig21.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig22.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 25,
+   "item_no": null,
+   "name": "Melosira islandica",
+   "genus": "Melosira",
+   "binomial": "Melosira islandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig17.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig18.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig17.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig24.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig02.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig03.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig09.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig11.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig12.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig13.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig14.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig15.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig16.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig17.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig18.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig23.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig24.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "25",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig25.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig27.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig23.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 26,
+   "item_no": null,
+   "name": "Cyclotella caspia",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella caspia",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig20.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig21.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig08.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig02.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig03.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 27,
+   "item_no": null,
+   "name": "Stephanodiscus aff. carconensis var. pusilla",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": "var. pusilla",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "24",
+     "book_page": 86,
+     "pdf_page": 87,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl4_fig24.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 28,
+   "item_no": null,
+   "name": "Stephanodiscus niagarae",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus niagarae",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig01.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig05.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig10.png"
+    },
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig01.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig01.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 109,
+     "pdf_page": 111,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl17_fig1a.png"
+    },
+    {
+     "plate": 17,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 109,
+     "pdf_page": 111,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl17_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 29,
+   "item_no": null,
+   "name": "Cyclotella operculata",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella operculata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig03.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig04.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 30,
+   "item_no": null,
+   "name": "Actinocyclus sp. (aff. Coscinodiscus stokesianus f. minor)",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": "f. minor)",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig05.png"
+    },
+    {
+     "plate": 5,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 88,
+     "pdf_page": 89,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl5_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 5
+  },
+  {
+   "seq": 31,
+   "item_no": null,
+   "name": "Coscinodiscus divisus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus divisus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 32,
+   "item_no": null,
+   "name": "Coscinodiscus obscurus",
+   "genus": "Coscinodiscus",
+   "binomial": "Coscinodiscus obscurus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 33,
+   "item_no": null,
+   "name": "Cyclotella pygmaea",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella pygmaea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig03.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig07.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 34,
+   "item_no": null,
+   "name": "Stephanodiscus aff. carconensis",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig04.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 35,
+   "item_no": null,
+   "name": "Stephanodiscus carconensis",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus carconensis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig08.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig09.png"
+    },
+    {
+     "plate": 6,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 90,
+     "pdf_page": 91,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl6_fig10.png"
+    },
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig06.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig05.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig08.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig11.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig12.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig13.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig14.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig15.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig18.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig19.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig20.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "21",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig21.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "22",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig22.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "23",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig23.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "27",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig27.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig05.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig06.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig07.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig08.png"
+    },
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig10.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig09.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig14.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig15.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "20",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig20.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig14.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 6
+  },
+  {
+   "seq": 36,
+   "item_no": null,
+   "name": "Melosira arenaria",
+   "genus": "Melosira",
+   "binomial": "Melosira arenaria",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 37,
+   "item_no": null,
+   "name": "Thalassiosira aff. lineata",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 38,
+   "item_no": null,
+   "name": "Stephanodiscus sp. indet. C",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 7,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 92,
+     "pdf_page": 93,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl7_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 7
+  },
+  {
+   "seq": 39,
+   "item_no": null,
+   "name": "Stephanodiscus astraea var. intermedia",
+   "genus": "Stephanodiscus",
+   "binomial": "Stephanodiscus astraea",
+   "rank": "infraspecies",
+   "infra": "var. intermedia",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 8,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 94,
+     "pdf_page": 95,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl8_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 8
+  },
+  {
+   "seq": 40,
+   "item_no": null,
+   "name": "Melosira ambigua",
+   "genus": "Melosira",
+   "binomial": "Melosira ambigua",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig09.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig10.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "29",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig29.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig30.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "31",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig31.png"
+    },
+    {
+     "plate": 9,
+     "plate_label": null,
+     "figures": "32",
+     "book_page": 96,
+     "pdf_page": 97,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl9_fig32.png"
+    }
+   ],
+   "extra": {},
+   "line": 9
+  },
+  {
+   "seq": 41,
+   "item_no": null,
+   "name": "Actinocyclus sp. (Coscinodiscus stokesianus)",
+   "genus": "Actinocyclus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 10,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 98,
+     "pdf_page": 99,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl10_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 10
+  },
+  {
+   "seq": 42,
+   "item_no": null,
+   "name": "Cyclotella meneghiniana var. pluripunctata",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella meneghiniana",
+   "rank": "infraspecies",
+   "infra": "var. pluripunctata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 43,
+   "item_no": null,
+   "name": "Thalassiosira sp. indet. b",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig12.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig16.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig17.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig18.png"
+    },
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "19",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig19.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 44,
+   "item_no": null,
+   "name": "Stephanodiscus aff. binderianus",
+   "genus": "Stephanodiscus",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 45,
+   "item_no": null,
+   "name": "Diatoma elongatum",
+   "genus": "Diatoma",
+   "binomial": "Diatoma elongatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 11,
+     "plate_label": null,
+     "figures": "30",
+     "book_page": 100,
+     "pdf_page": 101,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl11_fig30.png"
+    }
+   ],
+   "extra": {},
+   "line": 11
+  },
+  {
+   "seq": 46,
+   "item_no": null,
+   "name": "Cyclotella kützingiana",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella kützingiana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig01.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig04.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig05.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig07.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig08.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig09.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig10.png"
+    },
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 47,
+   "item_no": null,
+   "name": "Melosira roeseana",
+   "genus": "Melosira",
+   "binomial": "Melosira roeseana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 12,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 102,
+     "pdf_page": 103,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl12_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 12
+  },
+  {
+   "seq": 48,
+   "item_no": null,
+   "name": "Actinocyclus normannii",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus normannii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 49,
+   "item_no": null,
+   "name": "Surirella turgida",
+   "genus": "Surirella",
+   "binomial": "Surirella turgida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig06.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 50,
+   "item_no": null,
+   "name": "Navicula sp. indet.",
+   "genus": "Navicula",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 51,
+   "item_no": null,
+   "name": "Navicula scutelloides",
+   "genus": "Navicula",
+   "binomial": "Navicula scutelloides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 52,
+   "item_no": null,
+   "name": "Cocconeis aff. disculoides",
+   "genus": "Cocconeis",
+   "binomial": null,
+   "rank": "unreadable",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 53,
+   "item_no": null,
+   "name": "Diploneis subovalis",
+   "genus": "Diploneis",
+   "binomial": "Diploneis subovalis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig12.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 54,
+   "item_no": null,
+   "name": "Gyrosigma kützingii",
+   "genus": "Gyrosigma",
+   "binomial": "Gyrosigma kützingii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig13.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig06.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig08.png"
+    },
+    {
+     "plate": 16,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 109,
+     "pdf_page": 110,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl16_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 55,
+   "item_no": null,
+   "name": "Cymatopleura solea",
+   "genus": "Cymatopleura",
+   "binomial": "Cymatopleura solea",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 13,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 104,
+     "pdf_page": 105,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl13_fig14.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig02.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 13
+  },
+  {
+   "seq": 56,
+   "item_no": null,
+   "name": "Gyrosigma sp. indet. (1)",
+   "genus": "Gyrosigma",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 57,
+   "item_no": null,
+   "name": "Cyclotella comta",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella comta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig5a.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 58,
+   "item_no": null,
+   "name": "Cyclotella ocellata",
+   "genus": "Cyclotella",
+   "binomial": "Cyclotella ocellata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig07.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 59,
+   "item_no": null,
+   "name": "Grammatophora oceanica",
+   "genus": "Grammatophora",
+   "binomial": "Grammatophora oceanica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 60,
+   "item_no": null,
+   "name": "Opephora martyi",
+   "genus": "Opephora",
+   "binomial": "Opephora martyi",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig10.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 61,
+   "item_no": null,
+   "name": "?Achnanthes sp. indet.",
+   "genus": "Achnanthes",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig12.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 62,
+   "item_no": null,
+   "name": "Epithemia zebra",
+   "genus": "Epithemia",
+   "binomial": "Epithemia zebra",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig13.png"
+    },
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 63,
+   "item_no": null,
+   "name": "Diploneis budayana",
+   "genus": "Diploneis",
+   "binomial": "Diploneis budayana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 14,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 104,
+     "pdf_page": 106,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl14_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 14
+  },
+  {
+   "seq": 64,
+   "item_no": null,
+   "name": "Rhabdonema adriaticum",
+   "genus": "Rhabdonema",
+   "binomial": "Rhabdonema adriaticum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig01.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 65,
+   "item_no": null,
+   "name": "Diploneis smithii",
+   "genus": "Diploneis",
+   "binomial": "Diploneis smithii",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig02.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 66,
+   "item_no": null,
+   "name": "Cocconeis placentula",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis placentula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig03.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 67,
+   "item_no": null,
+   "name": "Navicula palpebralis",
+   "genus": "Navicula",
+   "binomial": "Navicula palpebralis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig04.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 68,
+   "item_no": null,
+   "name": "Caloneis bacillum",
+   "genus": "Caloneis",
+   "binomial": "Caloneis bacillum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig05.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 69,
+   "item_no": null,
+   "name": "Synedra indica",
+   "genus": "Synedra",
+   "binomial": "Synedra indica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig07.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig08.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 70,
+   "item_no": null,
+   "name": "Achnanthes brevipes",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes brevipes",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig09.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 71,
+   "item_no": null,
+   "name": "Grammatophora oceanica var. macilenta",
+   "genus": "Grammatophora",
+   "binomial": "Grammatophora oceanica",
+   "rank": "infraspecies",
+   "infra": "var. macilenta",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 72,
+   "item_no": null,
+   "name": "Rhopalodia gibberula",
+   "genus": "Rhopalodia",
+   "binomial": "Rhopalodia gibberula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 73,
+   "item_no": null,
+   "name": "Rhoicosphenia curvata",
+   "genus": "Rhoicosphenia",
+   "binomial": "Rhoicosphenia curvata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig12.png"
+    },
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 74,
+   "item_no": null,
+   "name": "Mastogloia elliptica",
+   "genus": "Mastogloia",
+   "binomial": "Mastogloia elliptica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig14a.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 75,
+   "item_no": null,
+   "name": "Diploneis ovalis var. oblongella",
+   "genus": "Diploneis",
+   "binomial": "Diploneis ovalis",
+   "rank": "infraspecies",
+   "infra": "var. oblongella",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 76,
+   "item_no": null,
+   "name": "Synedra undulata",
+   "genus": "Synedra",
+   "binomial": "Synedra undulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 77,
+   "item_no": null,
+   "name": "Navicula hasta",
+   "genus": "Navicula",
+   "binomial": "Navicula hasta",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 78,
+   "item_no": null,
+   "name": "Epithemia turgida",
+   "genus": "Epithemia",
+   "binomial": "Epithemia turgida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 15,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 107,
+     "pdf_page": 108,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl15_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 15
+  },
+  {
+   "seq": 79,
+   "item_no": null,
+   "name": "Chaetoceros sp. (spore)",
+   "genus": "Chaetoceros",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig01.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig02.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig03.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig04.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig05.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig06.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig07.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig08.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig09.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig10.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig11.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig12.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig13.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig14.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig15.png"
+    },
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "18",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig18.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 80,
+   "item_no": null,
+   "name": "Rhizosolenia calcaravis",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia calcaravis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig16.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  },
+  {
+   "seq": 81,
+   "item_no": null,
+   "name": "Skeletonema costatum",
+   "genus": "Skeletonema",
+   "binomial": "Skeletonema costatum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 18,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 112,
+     "pdf_page": 113,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1978-schrader-blacksea/crops/pl18_fig17.png"
+    }
+   ],
+   "extra": {},
+   "line": 18
+  }
+ ]
+}

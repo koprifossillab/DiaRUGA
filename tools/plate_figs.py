@@ -4555,3 +4555,165 @@ MANUAL_BOXES.update({
                  4: (748, 718, 892, 1008), 5: (1108, 668, 1402, 962), 6: (172, 868, 718, 1424),
                  8: (1262, 1078, 1398, 1308)},
 })
+
+# 1978 Schrader (DSDP 42 part 2 ch.41 · 흑해) — 캡션 짝수 쪽·도판 다음 홀수 쪽이
+# Plate 12 까지 가고, 그 뒤는 쪽이 어긋난다(p.104 에 13·14 캡션, p.109 에 16·17 캡션).
+# 흑해라 담수·기수 규조가 섞인다 — 그것도 규조라 넣는다. Plate 18 의 19~22·25~28
+# (황금색조류 포낭)·29(규질편모조)·30~33(Hermesinum, ebridian)은 뺐다. 저자명·배율은
+# 빼고 옮겼다. 형태 메모(triangulate·asymmetrical·girdle view·aberrant individual 등)는
+# 이름에서 걷었다. 포자는 `<속> sp. (spore)` 로 적었다(`Stephanodiscus spores`·
+# `Chaetoceros spores — different species`). `aff. Cocconeis disculoides` 는 파서가 속을
+# 못 읽어 `Cocconeis aff. disculoides` 로 옮겼다. Plate 2 의 `oestruppi` 는 Plate 8 의
+# 표기 `oestrupii` 로 맞췄다
+_S78 = "1978_schrader_dsdp42_black_sea"
+SOURCE[_S78] = {**{n: (78 + 2 * n, 79 + 2 * n) for n in range(1, 13)},
+                13: (104, 105), 14: (104, 106), 15: (107, 108), 16: (109, 110),
+                17: (109, 111), 18: (112, 113)}
+_SC = "Stephanodiscus-Cyclotella sp. indet."
+_Sin = "Stephanodiscus sp. indet."
+_Tin = "Thalassiosira sp. indet."
+_SAm = "Stephanodiscus astraea var. minutula"
+_Scar = "Stephanodiscus carconensis"
+_Mis = "Melosira islandica"
+_Sbin = "Stephanodiscus binderianus"
+_Ast = "Actinocyclus sp. (aff. Coscinodiscus stokesianus f. minor)"
+CAPTIONS[_S78] = {
+    1: {1: _SC, 2: "Stephanodiscus sp. (spore)", 3: "Stephanodiscus sp. (spore)",
+        4: "Stephanodiscus sp. (spore)", 5: "Thalassiosira subsalina",
+        6: "Stephanodiscus sp. (spore)", 7: "Stephanodiscus transylvanicus",
+        8: "Stephanodiscus dubius", 9: "Stephanodiscus dubius"},
+    2: {1: _SAm, 2: _SAm, 3: _SAm, 4: "Stephanodiscus transylvanicus", 5: _SAm,
+        6: "Stephanodiscus hantzschii", 7: "Stephanodiscus astraea", 8: "Melosira granulata",
+        9: "Actinocyclus ehrenbergii", 10: "Thalassiosira antiqua var. septata",
+        11: "Stephanodiscus astraea", 12: _Sin, 13: "Thalassiosira oestrupii",
+        14: "Actinocyclus ehrenbergii", 15: "Stephanodiscus aff. robustus",
+        16: _Tin, 17: _Tin, 18: "Stephanodiscus dubius"},
+    3: {1: "Stephanodiscus robustus", 2: "Stephanodiscus dubius",
+        3: "Stephanodiscus omarensis", 4: "Stephanodiscus aff. dubius", 5: _Sin,
+        6: _SAm, 7: _SAm, 8: "Melosira granulata var. angustissima f. curvata",
+        9: "Melosira granulata var. angustissima f. curvata", 10: "Melosira aff. ambigua",
+        11: "Stephanodiscus astraea", 12: "Stephanodiscus astraea"},
+    4: {**{k: "Actinocyclus ehrenbergii" for k in range(1, 6)},
+        6: "Melosira distans", 7: "Stephanodiscus omarensis", 8: "Melosira distans",
+        9: "Stephanodiscus hantzschii", 10: "Cyclotella aff. comta",
+        11: "Stephanodiscus dubius", 12: "Stephanodiscus pantocsekii", 13: _Sin, 14: _Tin,
+        15: "Stephanodiscus astraea", 16: _Sbin, 17: _Mis, 18: _Mis, 19: _Sbin,
+        20: "Cyclotella caspia", 21: "Cyclotella caspia", 22: "Stephanodiscus astraea",
+        23: "Stephanodiscus astraea", 24: "Stephanodiscus aff. carconensis var. pusilla"},
+    5: {1: "Stephanodiscus niagarae", 2: "Stephanodiscus transylvanicus",
+        3: "Cyclotella operculata", 4: "Cyclotella operculata", 5: _Ast,
+        6: "Actinocyclus ehrenbergii", 7: "Stephanodiscus transylvanicus",
+        8: "Cyclotella caspia", 9: "Cyclotella caspia", 10: "Cyclotella operculata",
+        11: _Ast, 12: _Sbin, 13: _Sbin},
+    6: {1: "Coscinodiscus divisus", 2: "Coscinodiscus obscurus", 3: "Cyclotella pygmaea",
+        4: "Stephanodiscus aff. carconensis", 5: "Stephanodiscus niagarae",
+        6: "Stephanodiscus transylvanicus", 7: "Cyclotella pygmaea",
+        8: _Scar, 9: _Scar, 10: _Scar, 11: _Sin},
+    7: {1: "Melosira arenaria", 2: "Thalassiosira aff. lineata", 3: _SAm,
+        4: "Stephanodiscus robustus", 5: "Actinocyclus ehrenbergii", 6: _Scar,
+        7: "Stephanodiscus sp. indet. C", 8: "Stephanodiscus transylvanicus",
+        9: "Stephanodiscus aff. carconensis", 10: "Stephanodiscus niagarae"},
+    8: {1: "Stephanodiscus niagarae", 2: "Stephanodiscus transylvanicus",
+        3: "Thalassiosira oestrupii", 4: _Sin,
+        **{k: "Stephanodiscus transylvanicus" for k in range(5, 8)},
+        8: _Tin, 9: "Thalassiosira subsalina", 10: "Thalassiosira subsalina", 11: _Sin,
+        12: "Stephanodiscus astraea var. intermedia", 13: "Stephanodiscus astraea"},
+    9: {1: _SC, 2: _SC, 3: "Melosira distans", 4: "Melosira distans", 5: _Scar,
+        6: "Stephanodiscus dubius", 7: _Sin, 8: _Scar, 9: "Melosira ambigua",
+        10: "Melosira ambigua", **{k: _Scar for k in range(11, 16)}, 16: _SAm, 17: _Mis,
+        **{k: _Scar for k in range(18, 24)}, 24: _Mis, 25: _Sbin, 26: _Sbin, 27: _Scar,
+        28: _Sin, **{k: "Melosira ambigua" for k in range(29, 33)}, 33: _SC},
+    10: {1: "Actinocyclus sp. (Coscinodiscus stokesianus)", 2: _Mis, 3: _Mis,
+         4: "Melosira distans", **{k: _Scar for k in range(5, 9)}, 9: _Mis, 10: _Scar,
+         **{k: _Mis for k in range(11, 19)}},
+    11: {**{k: _Sbin for k in range(1, 8)},
+         8: "Cyclotella meneghiniana var. pluripunctata", 9: _Scar, 10: _Sbin, 11: _Sbin,
+         12: "Thalassiosira sp. indet. b", 13: "Stephanodiscus aff. binderianus",
+         14: _Scar, 15: _Scar, **{k: "Thalassiosira sp. indet. b" for k in range(16, 20)},
+         20: _Scar, 21: "Melosira distans", 22: "Melosira distans", 23: _Mis, 24: _Mis,
+         25: _Mis, 26: "Melosira distans", 27: _Mis, 28: "Melosira distans",
+         29: "Melosira distans", 30: "Diatoma elongatum"},
+    12: {1: "Cyclotella kützingiana", 2: "Cyclotella caspia", 3: "Cyclotella caspia",
+         4: "Cyclotella kützingiana", 5: "Cyclotella kützingiana", 6: "Cyclotella caspia",
+         **{k: "Cyclotella kützingiana" for k in range(7, 12)},
+         12: "Stephanodiscus omarensis", 13: "Melosira roeseana", 14: _Scar,
+         15: "Stephanodiscus astraea", 16: "Stephanodiscus dubius", 17: _Sin, 18: _Tin,
+         **{k: _Sbin for k in range(19, 23)}, 23: "Stephanodiscus dubius"},
+    13: {1: "Stephanodiscus robustus", 2: "Stephanodiscus astraea",
+         3: "Actinocyclus normannii", 4: "Stephanodiscus robustus", 5: _Tin,
+         6: "Surirella turgida", 7: "Navicula sp. indet.", 8: "Stephanodiscus astraea",
+         9: "Navicula scutelloides", 10: "Cocconeis aff. disculoides", 11: _Tin,
+         12: "Diploneis subovalis", 13: "Gyrosigma kützingii", 14: "Cymatopleura solea"},
+    14: {1: "Gyrosigma sp. indet. (1)", 2: "Cymatopleura solea", 3: "Cymatopleura solea",
+         4: "Stephanodiscus dubius", 5: "Cyclotella comta", 6: "Cyclotella pygmaea",
+         7: "Cyclotella ocellata", 8: "Diploneis subovalis", 9: "Grammatophora oceanica",
+         10: "Opephora martyi", 11: "Opephora martyi", 12: "?Achnanthes sp. indet.",
+         13: "Epithemia zebra", 14: "Epithemia zebra", 15: "Diploneis budayana"},
+    15: {1: "Rhabdonema adriaticum", 2: "Diploneis smithii", 3: "Cocconeis placentula",
+         4: "Navicula palpebralis", 5: "Caloneis bacillum", 6: "Gyrosigma kützingii",
+         7: "Synedra indica", 8: "Synedra indica", 9: "Achnanthes brevipes",
+         10: "Grammatophora oceanica var. macilenta", 11: "Rhopalodia gibberula",
+         12: "Rhoicosphenia curvata", 13: "Rhoicosphenia curvata",
+         14: "Mastogloia elliptica", 15: "Diploneis ovalis var. oblongella",
+         16: "Synedra undulata", 17: "Navicula hasta", 18: "Epithemia turgida"},
+    16: {1: "Stephanodiscus niagarae", 2: _SC, 3: _SC, 4: _Scar,
+         5: "Stephanodiscus astraea", 6: "Stephanodiscus astraea",
+         7: "Stephanodiscus transylvanicus", 8: "Gyrosigma kützingii",
+         9: "Gyrosigma kützingii"},
+    17: {1: "Stephanodiscus niagarae", 2: "Stephanodiscus niagarae",
+         3: "Stephanodiscus transylvanicus", 4: "Stephanodiscus transylvanicus"},
+    18: {**{k: "Chaetoceros sp. (spore)" for k in range(1, 16)},
+         16: "Rhizosolenia calcaravis", 17: "Skeletonema costatum",
+         18: "Chaetoceros sp. (spore)", 23: _Mis, 24: _Mis},
+}
+PARAMS.update({(_S78, pg): dict(grow=9, min_area=3000, min_side=40, margin="0.03,0.06,0.03,0.05")
+               for pg in (*range(81, 104, 2), 105, 106, 108, 110, 111, 113)})
+ASSIGN.update({
+    (_S78, 81): [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    (_S78, 83): [1, None, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 12, None],
+    (_S78, 85): [1, 2, 3, 5, 4, 7, 6, 11, 12, 8, 9, 10],
+    (_S78, 87): [3, 1, None, 4, 5, 8, 11, 10, 12, 9, 17, 13, 15, 14, 16, 18, 22, 23, 20, 19,
+                 24, 21],
+    (_S78, 89): [None, 1, 5, 8, 9, 10, 11, 13, 12],
+    (_S78, 91): [1, 2, 3, 5, 4, 6, 7, 11, None, 10],
+    (_S78, 93): [2, 1, 5, 3, 4, 8, 7, 6, 10, 9],
+    (_S78, 95): [2, 3, 1, 6, 4, 5, 7, 9, 10, 8, 11, 13, 12],
+    (_S78, 97): [3, None, 1, 2, 5, 6, 7, 8, 10, 15, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23,
+                 20, 24, 25, 26, 27, 33, 29, 28, 30, 31, 32],
+    (_S78, 99): [1, 2, 3, 4, 8, 5, 6, 7, 9, 10, 11, 14, 18, None, 15, 16, 17],
+    (_S78, 101): [5, 6, 7, 1, 2, 3, 4, 8, 13, 30, 11, 10, 12, 9, 14, 15, 16, 17, 18, 19, 20, 22,
+                  21, 23, 24, 25, 27, 26, 28, 29],
+    (_S78, 103): [1, 2, 3, 4, 7, 8, 9, 6, 5, 10, 12, 13, 11, 18, 14, 15, 16, 17, 21, 23, 20, 22,
+                  19],
+    (_S78, 105): [1, 2, 14, 3, 4, 13, 6, 7, 5, 8, 9, 10, 12, 11],
+    # Plate 14 의 1 은 인쇄 번호가 1·1a·1b·1c 넷이다. 5 는 같은 개체를 두 초점으로
+    # 실어 번호가 하나다
+    (_S78, 106): [1, None, 2, 3, 4, '5a', '5b', 6, '1b', 8, 15, 7, 9, 10, 12, 13, 14, 11],
+    # Plate 15 의 14 도 두 초점이 번호 하나를 나눠 쓴다
+    (_S78, 108): [1, 2, 4, None, 3, 16, 11, 9, 10, 8, 7, 17, 12, 13, '14a', '14b', 15],
+    # Plate 16 의 9 번 상자는 번호가 없는 원반이라 뺐다(4 의 이웃)
+    (_S78, 110): [8, None, 9, 5, 3, 6, 7, 4, None],
+    (_S78, 111): [2, None, 3, 4],
+    # Plate 18 — 규조는 1~18·23·24 뿐이다(나머지는 포낭·규질편모조·ebridian)
+    (_S78, 113): [5, 1, 2, 3, 4, 6, 7, 9, 12, 14, 15, 8, 10, 11, 13, 17, 16, 18, None, None,
+                  23, None, None, 24, *[None] * 9],
+})
+# 맞닿은 개체 — 둘 셋이 한 상자로 묶였다. 사각형이라 이웃이 조금 들어온다
+MANUAL_BOXES.update({
+    (_S78, 83): {2: (392, 40, 820, 330), 3: (825, 35, 1390, 420),
+                 16: (88, 1195, 495, 1880), 17: (490, 1185, 975, 1885),
+                 18: (980, 1185, 1410, 1885)},
+    (_S78, 87): {2: (598, 55, 1130, 610), 6: (600, 595, 855, 840), 7: (905, 650, 1040, 785)},
+    (_S78, 89): {2: (815, 40, 1395, 640), 3: (660, 515, 860, 725), 4: (690, 745, 835, 870),
+                 6: (660, 885, 840, 1145), 7: (850, 655, 1425, 1525)},
+    (_S78, 91): {8: (105, 1600, 385, 1880), 9: (390, 1625, 640, 1885)},
+    (_S78, 97): {4: (1218, 45, 1355, 395), 9: (1240, 395, 1355, 630)},
+    (_S78, 99): {12: (370, 1440, 580, 1870), 13: (590, 1490, 712, 1870)},
+    (_S78, 106): {'1a': (245, 70, 510, 1055), '1c': (470, 68, 672, 820)},
+    (_S78, 108): {5: (1188, 65, 1345, 740), 6: (1345, 60, 1460, 1325),
+                  18: (1195, 1045, 1415, 1905)},
+    (_S78, 110): {1: (118, 58, 1100, 690), 2: (118, 690, 960, 1180)},
+    (_S78, 111): {'1a': (75, 55, 850, 715), '1b': (78, 575, 850, 1360),
+                  '1c': (78, 1240, 850, 1915)},
+})
+

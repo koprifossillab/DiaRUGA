@@ -455,6 +455,15 @@ PAPER_META = {
         short="1995 Fenner 서태평양 기요",
         crop_prefix="1995fen",
     ),
+    # 흑해 DSDP Leg 42B (Site 379·380·381) 의 제4기~신제3기 규조(P38 C 묶음). 담수·기수
+    # 규조(Stephanodiscus·Melosira·Cyclotella)가 많다. 황금색조류 포낭·규질편모조·
+    # ebridian 그림은 뺐다
+    "1978_schrader_dsdp42_black_sea": dict(
+        atlas_key="1978-schrader-blacksea",
+        title="Schrader, H.-J. (1978) 흑해 제4기~신제3기 — 규조·규질편모조·ebridian·황금색조류 고생태 (Init. Rep. DSDP 42B, ch.41 · doi:10.2973/dsdp.proc.42-2.141.1978)",
+        short="1978 Schrader 흑해",
+        crop_prefix="1978sch",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
