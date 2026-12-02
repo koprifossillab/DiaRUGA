@@ -579,6 +579,16 @@ PAPER_META = {
         short="1986 Ciesielski 채텀 라이즈",
         crop_prefix="1986cie",
     ),
+    # 중미 해구·사면 DSDP Leg 84 신생대 규조 생층서(P38 · C 묶음).
+    # 스캔 권 — 캡션이 도판 아래 같은 쪽
+    "1985_winsborough_abbott_dsdp84_middle_america_trench": dict(
+        atlas_key="1985-winsborough-middleamerica",
+        title="Winsborough, B. & Abbott, W.H. (1985) 중미 해구·사면 DSDP Leg 84 "
+              "신생대 규조 생층서 "
+              "(Init. Rep. DSDP 84, ch.12 · doi:10.2973/dsdp.proc.84.112.1985)",
+        short="1985 Winsborough 중미 해구",
+        crop_prefix="1985win",
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
