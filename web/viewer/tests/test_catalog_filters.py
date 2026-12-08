@@ -225,3 +225,91 @@ class CatalogSizeSortTest(DiaRUGATestCase):
         s = sorted(set(self.lens))
         ctx, _ = self.ctx(lmin=s[-1], lmax=s[0])
         self.assertEqual(len(ctx["rows"]), len(self.lens))
+
+
+class CatalogSpeciesFilterTest(DiaRUGATestCase):
+    """학명으로 거른다 (344 · 사용자 2026-12-08 "개체 찾기가 너무 어렵다").
+
+    - 종 하나는 **온전한 이름**으로 맞춘다 — `var.` 가 딸려 오면 안 된다.
+      공백·대소문자는 접는다
+    - 속은 한정어(`cf.`)를 건너뛴 첫 낱말이다
+    - 목록의 수가 고르면 놓일 카드의 수다(다른 거르개를 건 채로)
+    - 쪽을 넘겨도·다른 칩을 눌러도 학명이 따라간다
+    """
+
+    NAMES = ["Eucampia antarctica", "eucampia  Antarctica",
+             "Eucampia antarctica var. recta", "cf. Eucampia balaustium",
+             "Thalassiosira lentiginosa"]
+
+    @classmethod
+    def setUpTestData(cls):
+        fx.make_classes()
+        cls.w = fx.make_world(slug="rs23", n_viewpoints=3, n_candidates=6)
+        RunBatch.objects.filter(for_review=True).update(code="S1")
+        for _vp in cls.w.viewpoints:
+            fx.review_done(_vp)
+        rows = data.catalog_rows("rs23")
+        assert len(rows) >= len(cls.NAMES) + 1, "카드가 모자라 시험이 헛돈다"
+        for r, name in zip(rows, cls.NAMES):
+            fx.new_review(viewpoint_id=cls.w.viewpoints[r["group_id"]].pk,
+                          image_id=r["image_id"], batch_id=r["batch_id"],
+                          mask_key=r["key"], bind_method="exact",
+                          label="round", species=name)
+
+    def setUp(self):
+        self.url = reverse("catalog", args=["rs23"])
+
+    def ctx(self, **q):
+        r = Client().get(self.url, q)
+        self.assertEqual(r.status_code, 200, r.content[:300])
+        return r.context, r.content.decode()
+
+    def names(self, ctx):
+        return sorted(r["species"] for r in ctx["rows"])
+
+    def test_종_하나는_온전한_이름으로_맞춘다(self):
+        ctx, _ = self.ctx(sp="Eucampia antarctica")
+        self.assertEqual(self.names(ctx),
+                         sorted(["Eucampia antarctica", "eucampia  Antarctica"]),
+                         "var. 가 딸려 왔거나 공백·대소문자가 갈랐다")
+
+    def test_속은_한정어를_건너뛴다(self):
+        ctx, _ = self.ctx(gen="Eucampia")
+        self.assertEqual(len(ctx["rows"]), 4)
+        self.assertIn("cf. Eucampia balaustium", self.names(ctx))
+
+    def test_목록의_수가_놓이는_카드의_수다(self):
+        ctx, html = self.ctx()
+        genera = ctx["f_species"]["genera"]
+        self.assertEqual([g["label"] for g in genera], ["Eucampia", "Thalassiosira"])
+        for g in genera:
+            with self.subTest(genus=g["label"]):
+                got, _ = self.ctx(gen=g["label"])
+                self.assertEqual(got["total"], g["n"])
+            for s in g["species"]:
+                with self.subTest(species=s["label"]):
+                    got, _ = self.ctx(sp=s["label"])
+                    self.assertEqual(got["total"], s["n"])
+        # 같은 이름의 두 꼴은 한 줄이다
+        self.assertEqual(ctx["f_species"]["n_names"], 4)
+        self.assertIn('class="spfilter"', html)
+
+    def test_수는_다른_거르개를_건_채로_센다(self):
+        ctx, _ = self.ctx(q="Thalassiosira")
+        self.assertEqual([g["label"] for g in ctx["f_species"]["genera"]],
+                         ["Thalassiosira"])
+
+    def test_고른_것은_칩으로_남고_다른_칩과_쪽이_따라간다(self):
+        ctx, html = self.ctx(sp="Thalassiosira lentiginosa")
+        self.assertEqual(ctx["f_species"]["picked"], "Thalassiosira lentiginosa")
+        self.assertIn("<i>Thalassiosira lentiginosa</i>", html)
+        for c in ctx["f_whole"] + ctx["f_status"]:
+            self.assertIn("sp=Thalassiosira", c["href"])
+        self.assertIn('name="sp" value="Thalassiosira lentiginosa"', html)
+        self.assertNotIn("sp=", ctx["f_clear"])
+
+    def test_없는_이름을_골라도_목록에_남는다(self):
+        """안 남기면 무엇으로 걸렀는지가 목록에서 사라진다."""
+        ctx, _ = self.ctx(sp="Nitzschia sp.")
+        self.assertEqual(ctx["total"], 0)
+        self.assertEqual(ctx["f_species"]["picked"], "Nitzschia sp.")

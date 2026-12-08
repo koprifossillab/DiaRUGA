@@ -4,6 +4,7 @@ import math
 import os
 import re
 import time
+from collections import Counter, defaultdict
 from datetime import date
 from urllib.parse import urlencode
 
@@ -1518,6 +1519,71 @@ def _catalog_hl(rows, hl):
     return None
 
 
+def species_key(name) -> str:
+    """종명을 비교할 꼴 — 공백을 접고 소문자로. 적을 때 두 칸을 띄운 것과 한
+    칸을 띄운 것이 다른 종으로 갈리면 안 된다."""
+    return " ".join((name or "").split()).lower()
+
+
+# 속명 앞에 붙는 한정어 — `cf. Eucampia antarctica` 의 속은 `Eucampia` 다
+_GENUS_SKIP = {"cf.", "cf", "aff.", "aff", "?", "~"}
+
+
+def species_genus(name: str) -> str:
+    """종명의 속 — 한정어를 건너뛴 첫 낱말. 비교할 꼴(`species_key`)로 받는다."""
+    for w in (name or "").split():
+        if w.lower() not in _GENUS_SKIP:
+            return w.strip("?").lower()
+    return ""
+
+
+def _species_options(rows, sp, gen, href) -> dict:
+    """학명 고르기 목록 (344). 속마다 `<optgroup>` 하나, 그 안의 첫 줄이 속
+    전체다. **수는 고를 때 놓일 카드의 수다** — 학명 말고 다른 거르개를 다
+    건 채로 센다(칩과 같은 약속). 골라 둔 것은 0 이어도 남긴다 — 안 남기면
+    지금 무엇으로 걸렀는지가 목록에서 사라진다.
+
+    적힌 꼴이 여럿이면(대소문자·공백) **가장 많이 쓴 꼴**을 이름으로 보인다.
+    """
+    by_key: dict[str, Counter] = defaultdict(Counter)
+    for r in rows:
+        raw = " ".join((r.get("species") or "").split())
+        if raw:
+            by_key[raw.lower()][raw] += 1
+    if sp and sp.lower() not in by_key:
+        by_key[sp.lower()][sp] += 0
+    genera: dict[str, dict] = {}
+    for key, forms in by_key.items():
+        g = species_genus(key)
+        shown = forms.most_common(1)[0][0]
+        n = sum(forms.values())
+        grp = genera.setdefault(g, {"key": g, "n": 0, "species": [], "label": ""})
+        grp["n"] += n
+        grp["label"] = grp["label"] or next(
+            (w.strip("?") for w in shown.split() if w.lower() not in _GENUS_SKIP),
+            shown)
+        grp["species"].append({"label": shown, "n": n,
+                               "on": bool(sp) and key == sp.lower(),
+                               "href": href(sp=shown, gen="")})
+    if gen and gen.lower() not in genera:
+        genera[gen.lower()] = {"key": gen.lower(), "n": 0, "species": [],
+                               "label": gen}
+    out = []
+    for g in sorted(genera.values(), key=lambda g: g["label"].lower()):
+        g["species"].sort(key=lambda s: s["label"].lower())
+        g["on"] = bool(gen) and g["key"] == gen.lower()
+        g["href"] = href(gen=g["label"], sp="")
+        out.append(g)
+    picked = ""
+    if sp:
+        picked = next((s["label"] for g in out for s in g["species"] if s["on"]), sp)
+    elif gen:
+        picked = next((g["label"] for g in out if g["on"]), gen)
+    return {"genera": out, "picked": picked, "picked_genus": bool(gen) and not sp,
+            "n_names": sum(len(g["species"]) for g in out),
+            "clear": href(sp="", gen="")}
+
+
 def catalog(request, slug):
     """개체 카탈로그 — 검출된 규조 개체마다 카드 하나, 거기에 동정을 적는다.
 
@@ -1646,6 +1712,22 @@ def catalog(request, slug):
                 or low in (r.get("species") or "").lower()
                 or low in (r.get("note") or "").lower())
 
+    # **학명** (344 · 사용자 2026-12-08 "개체 찾기가 너무 어렵다"). 검색칸도
+    # 종명을 찾지만 **무엇이 적혀 있는지를 알아야** 칠 수 있다 — 이 카탈로그에
+    # 적힌 이름을 속별로 늘어놓고 고르게 한다. 속 하나(`gen`)나 종 하나(`sp`).
+    # 맞추는 것은 공백을 접고 대소문자를 안 가린 **온전한 이름**이다 —
+    # 부분 일치면 `Eucampia antarctica` 를 고를 때 `var. recta` 까지 딸려 온다.
+    sp = " ".join((request.GET.get("sp") or "").split())
+    gen = "" if sp else " ".join((request.GET.get("gen") or "").split())
+
+    def sp_ok(r):
+        if not (sp or gen):
+            return True
+        name = species_key(r.get("species"))
+        if sp:
+            return name == sp.lower()
+        return species_genus(name) == gen.lower()
+
     def st_ok(r, key=None):
         key = st if key is None else key
         return not key or bool(CATALOG_STATUS[key][1](r))
@@ -1671,8 +1753,10 @@ def catalog(request, slug):
     # 수가 0 인 유형은 칩을 안 놓는다(이 슬라이드에 없는 속까지 늘어놓던 것이
     # 줄을 길게 만들었다). 지금 골라 둔 것은 0 이어도 놓는다 — 안 놓으면 풀
     # 자리가 없다.
-    pool_t = [r for r in rows if q_ok(r) and st_ok(r) and size_ok(r)]
-    pool_s = [r for r in rows if q_ok(r) and cls_ok(r) and size_ok(r)]
+    pool_t = [r for r in rows if q_ok(r) and st_ok(r) and size_ok(r) and sp_ok(r)]
+    pool_s = [r for r in rows if q_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)]
+    # 학명 목록의 수는 학명 말고 다른 것을 다 건 채로 센다
+    pool_n = [r for r in rows if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r)]
 
     def n_cls(key):
         return sum(1 for r in pool_t if cls_ok(r, key))
@@ -1688,7 +1772,8 @@ def catalog(request, slug):
         """지금 건 것에서 하나만 바꾼 주소. 쪽은 처음으로 돌아간다."""
         cur = {"cls": cls, "st": st, "q": q,
                "frag": "1" if frag_req else "", "gone": "1" if show_gone else "",
-               "sort": sort, "lmin": um_str(lmin), "lmax": um_str(lmax)}
+               "sort": sort, "lmin": um_str(lmin), "lmax": um_str(lmax),
+               "sp": sp, "gen": gen}
         cur.update(over)
         qd = {k: v for k, v in cur.items() if v}
         return "?" + urlencode(qd, safe=":")
@@ -1714,11 +1799,14 @@ def catalog(request, slug):
                "href": href(st="" if st == k else k)}
               for k, v in CATALOG_STATUS.items()]
 
+    f_species = _species_options(pool_n, sp, gen, href)
+
     # 범위 밖이라 빠진 카드의 수 — "없다" 와 "걸렀다" 는 다르다
     n_size_out = sum(1 for r in rows
-                     if q_ok(r) and st_ok(r) and cls_ok(r) and not size_ok(r))
+                     if q_ok(r) and st_ok(r) and cls_ok(r) and sp_ok(r)
+                     and not size_ok(r))
     rows = [r for r in rows
-            if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r)]
+            if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)]
     if sort:
         # 안정 정렬이라 길이가 같으면 번호 차례가 남는다. **모르는 것은 끝이다** —
         # 0 으로 치면 「짧은 것부터」 에서 맨 앞을 차지한다
@@ -1777,6 +1865,10 @@ def catalog(request, slug):
             qd["lmin"] = um_str(lmin)
         if lmax is not None:
             qd["lmax"] = um_str(lmax)
+        if sp:
+            qd["sp"] = sp
+        if gen:
+            qd["gen"] = gen
         # 다음 쪽으로 넘어가면서 파편이 도로 감춰지면 안 된다 — 사람은 켠 것이
         # 꺼진 줄 모르고 개체가 사라졌다고 읽는다.
         if show_frag:
@@ -1849,8 +1941,13 @@ def catalog(request, slug):
         "f_cleanup": cleanup,
         "f_cleanup_open": cls in CATALOG_FILTERS,
         "f_all": {"n": n_cls(""), "href": href(cls="")},
-        "f_any": bool(cls or st or q or lmin is not None or lmax is not None),
-        "f_clear": href(cls="", st="", q="", lmin="", lmax=""),
+        "f_any": bool(cls or st or q or sp or gen
+                      or lmin is not None or lmax is not None),
+        "f_clear": href(cls="", st="", q="", lmin="", lmax="", sp="", gen=""),
+        # 학명 (344)
+        "f_species": f_species,
+        "sp": sp,
+        "gen": gen,
         # 차례·크기 범위 (265)
         "sort": sort,
         "f_sorts": ([{"label": "번호 차례", "on": not sort, "href": href(sort="")}]

@@ -161,6 +161,9 @@
   .catfilters .fclear { font-size: 11.5px; margin-left: 4px; }
   .catfilters button.chip { font: inherit; font-size: 12px; background: transparent; cursor: pointer; }
   .catfilters .fmore { margin-top: 2px; }
+  /* 학명 고르기 (344) — `.sppick` 은 종명 목록(254)이 쓰는 이름이라 피한다 */
+  .catfilters select.spfilter { font: inherit; font-size: 12px; max-width: 28em;
+    border: 1px solid var(--line); border-radius: 4px; padding: 2px 4px; }
   .catfilters .fmore > summary {
     cursor: pointer; color: var(--dim); font-size: 11.5px; width: fit-content;
     user-select: none;
@@ -346,6 +349,8 @@
     {% if sort %}<input type="hidden" name="sort" value="{{ sort }}">{% endif %}
     {% if size.lmin %}<input type="hidden" name="lmin" value="{{ size.lmin }}">{% endif %}
     {% if size.lmax %}<input type="hidden" name="lmax" value="{{ size.lmax }}">{% endif %}
+    {% if sp %}<input type="hidden" name="sp" value="{{ sp }}">{% endif %}
+    {% if gen %}<input type="hidden" name="gen" value="{{ gen }}">{% endif %}
     <input type="search" name="q" value="{{ q }}" placeholder="번호 · 종명 · 코멘트">
     {% if q %}<a class="chip" href="{{ q_clear }}">지우기</a>{% endif %}
   </form>
@@ -450,6 +455,32 @@
       {% else %}그림이나 g번호를 누르면 그 시야로 간다{% endif %}
     </span>
   </div>
+  {% comment %}
+    **학명** (344 · 사용자 2026-12-08). 이 카탈로그에 적힌 종명을 속마다 묶어
+    고르기 목록에 넣는다 — 각 묶음의 첫 줄이 속 전체다. 고르면 뷰가 만든 주소로
+    간다. **고른 것은 칩으로도 남는다** — 목록 안에 숨으면 무엇으로 걸렀는지가
+    안 보인다(343 도감 고르기와 같다). 수는 다른 거르개를 건 채로 센다.
+  {% endcomment %}
+  {% if f_species.genera %}
+  <div class="frow fspecies">
+    <span class="fl" title="카드에 적힌 종명으로 거릅니다 — 속 전체나 종 하나">학명</span>
+    <select class="spfilter" aria-label="학명으로 거르기"
+            onchange="if (this.value) location.href = this.value;">
+      <option value="{{ f_species.clear }}">{% if sp or gen %}— 학명 거르개 풀기 —{% else %}속 · 종 고르기 ({{ f_species.n_names }}){% endif %}</option>
+      {% for g in f_species.genera %}
+        <optgroup label="{{ g.label }}">
+          <option value="{{ g.href }}"{% if g.on %} selected{% endif %}>{{ g.label }} 전체 ({{ g.n }})</option>
+          {% for s in g.species %}
+            <option value="{{ s.href }}"{% if s.on %} selected{% endif %}>{{ s.label }} ({{ s.n }})</option>
+          {% endfor %}
+        </optgroup>
+      {% endfor %}
+    </select>
+    {% if f_species.picked %}
+      <a class="chip on" href="{{ f_species.clear }}" title="눌러서 풉니다"><i>{{ f_species.picked }}</i>{% if f_species.picked_genus %} 속 전체{% endif %} ✕</a>
+    {% endif %}
+  </div>
+  {% endif %}
   {% comment %}
     **크기 범위와 차례** (265 · 사용자 2026-11-20). 길이는 카드의 「크기」 줄에
     적힌 장축이다 — 개체가 가장 크게 잡힌 판에서 잰 값(222).
