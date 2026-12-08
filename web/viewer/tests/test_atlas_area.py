@@ -1,4 +1,4 @@
-"""도감 화면의 권역 구분 (196) — 한국 · 남극 · 전역.
+"""도감 화면의 권역 구분 (196 · 343) — 해역 아홉(196 에서는 한국 · 남극 · 전역 셋).
 
 권역은 파일에도 DB 에도 없는 **사람의 판단**이라 `viewer/atlas.py` 의
 `AREA_OF` 에 못 박혀 있고, 세 자리(도감 카드 · 검색 거르개 · 오프라인
@@ -104,7 +104,8 @@ class AtlasAreaTests(DiaRUGATestCase):
                     ["korean", "schmidt", "east-antarctic", "zz-newatlas"])
         html = self.get()
         heads = [ln for ln in html.splitlines() if 'class="areahead"' in ln]
-        labels = [h.split(">", 1)[1].split("\n")[0].strip() for h in heads]
+        labels = [h.split('class="areahead">', 1)[1].split("\n")[0].strip()
+                  for h in heads]
         self.assertEqual(labels[:3], ["한국", "남극", "전역"])
         self.assertIn("권역 미정", html)
         self.assertEqual(atlas_mod.area_of("zz-newatlas"), "",
@@ -162,3 +163,82 @@ class AtlasAreaTests(DiaRUGATestCase):
         missing = sorted(keys - set(atlas_mod.AREA_OF))
         self.assertEqual(missing, [],
                          f"권역이 안 정해진 도감: {missing} — atlas.AREA_OF 에 적는다")
+
+
+class AtlasAreaPaperTests(DiaRUGATestCase):
+    """해역 권역 · 논문 고르기 목록 · 시대 묶음 (343).
+
+    ## 되살려서 잡히는가
+
+    - 8번 — `_atlas_chips` 가 권역 없이도 논문을 칩으로 펴면 실패한다.
+      아흔 넘는 칩이 한 줄에 선다. 권역을 고르면 칩이어야 한다
+    - 9번 — `_atlas_area_groups` 가 `periods` 를 안 만들거나 카드가 시추·
+      시대 줄을 안 내면 실패한다. 백악기 논문과 고제3기 논문이 한 격자에 선다
+    - 10번 — `PROFILE` 에 모르는 권역·시대 코드를 적으면 실패한다. 그 도감은
+      화면에서 "시대 미정" 이나 "권역 미정" 으로 조용히 밀려난다
+    """
+
+    PAPERS = (("1975-mccollum-southernocean", "McCollum 1975"),
+              ("1990-gersonde-cretaceous", "Gersonde 1990 백악기"),
+              ("1999-koc-gardar", "Koç 1999"))
+
+    def setUp(self):
+        super().setUp()
+        self.c = Client()
+        Atlas.objects.create(key="korean", title="한국동식물도감 제9권",
+                             short="한국 도감", sort_order=0)
+        for i, (key, short) in enumerate(self.PAPERS, start=1):
+            a = Atlas.objects.create(key=key, title=short, short=short, sort_order=i)
+            en = AtlasEntry.objects.create(atlas=a, seq=1, name="Navicula sp.",
+                                           genus="Navicula", binomial="",
+                                           rank="species")
+            AtlasPlacement.objects.create(entry=en, seq=0, plate=1, pdf_page=1)
+        seed_plates(Path(settings.DATA_ROOT),
+                    ["korean"] + [k for k, _ in self.PAPERS])
+
+    def get(self, **q):
+        return self.c.get(reverse("atlas"), q).content.decode()
+
+    # 8) 권역 없이는 논문이 고르기 목록에, 권역을 고르면 칩에
+    def test_papers_in_picker_without_area_and_chips_with_area(self):
+        html = self.get()
+        chip = 'class="chip" href="/atlas/?atlas=1999-koc-gardar"'
+        self.assertNotIn(chip, html)
+        self.assertIn('<option value="/atlas/?atlas=1999-koc-gardar">', html)
+        self.assertIn('<optgroup label="북대서양·북극해">', html)
+        # 다권 도감은 계속 칩이다
+        self.assertIn('href="/atlas/?atlas=korean"', html)
+
+        html = self.get(area="natlantic")
+        self.assertIn('href="/atlas/?atlas=1999-koc-gardar&amp;area=natlantic"', html)
+        self.assertNotIn('class="bookpick"', html)
+        # 권역 칩이 도감 수를 말한다
+        self.assertRegex(html, r'area=natlantic">북대서양·북극해 <span class="dim">14</span>')
+
+        # 목록에서 고른 것은 칩으로도 남는다
+        html = self.get(atlas="1999-koc-gardar")
+        self.assertIn('class="chip on" href="/atlas/?atlas=1999-koc-gardar"', html)
+        self.assertIn('<option value="/atlas/?atlas=1999-koc-gardar" selected>', html)
+
+    # 9) 논문은 권역 안에서 시대로 묶이고, 카드가 시추·시대를 말한다
+    def test_papers_grouped_by_period_with_profile_line(self):
+        html = self.get(area="antarctic")
+        k = html.index('<h3 class="periodhead">백악기')
+        pg = html.index('<h3 class="periodhead">고제3기')
+        self.assertLess(k, pg)
+        # 백악기 묶음에는 Gersonde 가, 고제3기 묶음에는 McCollum 이 (카드 이름은
+        # 굽는 목록의 것 — `seed_plates` 가 "<코드> 도감" 으로 적는다)
+        ger = html.index("1990-gersonde-cretaceous 도감")
+        mcc = html.index("1975-mccollum-southernocean 도감")
+        self.assertTrue(k < ger < pg < mcc, (k, ger, pg, mcc))
+        self.assertIn('<div class="prof">ODP 113 · 전기 백악기</div>', html)
+        self.assertIn('<div class="prof">DSDP 28 · 올리고세~제4기</div>', html)
+
+    # 10) 표의 권역·시대 코드가 다 아는 것이다
+    def test_profile_codes_are_known(self):
+        for code, (area, drill, period, age) in atlas_mod.PROFILE.items():
+            self.assertIn(area, atlas_mod.AREA_LABEL, f"{code}: 모르는 권역 {area}")
+            if code in ("schmidt",):
+                continue
+            self.assertIn(period, atlas_mod.PERIOD_LABEL, f"{code}: 모르는 시대 {period}")
+            self.assertTrue(age, f"{code}: 시대 범위가 비었다")

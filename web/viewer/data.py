@@ -6219,10 +6219,13 @@ ATLAS_PER_PAGE = 50
 def atlas_list() -> list[dict]:
     """도감 셋. **차례는 `sort_order` 다** — 코드 정렬(`east-antarctic` 이 먼저)은
     사람이 아는 차례가 아니다."""
+    from django.db.models import Count
     from .models import Atlas
+    # 항목 수는 한 번에 센다 — 도감마다 되물으면 도감 수만큼 질의가 난다(105)
     return [{"key": a.key, "title": a.title, "short": a.short,
-             "note": a.note, "count": a.entries.count()}
-            for a in Atlas.objects.order_by("sort_order", "key")]
+             "note": a.note, "count": a.n}
+            for a in Atlas.objects.annotate(n=Count("entries"))
+                                  .order_by("sort_order", "key")]
 
 
 def _atlas_scope(qs, atlas_key: str = "", area: str = ""):

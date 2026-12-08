@@ -2341,12 +2341,18 @@ def atlas_compare(request):
 
 
 def _atlas_area_groups(plates, area=""):
-    """도감 카드를 권역별로 (196). `[{code, label, books, papers}]` — 권역
-    차례는 `atlas.AREAS` 다. **권역을 모르는 도감은 "권역 미정" 으로 따로
+    """도감 카드를 권역별로 (196). `[{code, label, books, papers, periods}]` —
+    권역 차례는 `atlas.AREAS` 다. **권역을 모르는 도감은 "권역 미정" 으로 따로
     선다** — `global` 에 뭉개면 새 도감이 조용히 "전역" 에 앉는다(`area_of`
     머리말). 안에서는 다권 도감과 논문 도판집을 계속 가른다(08-31,
     `_BOOK_ATLAS_CODES`). 빈 권역은 안 낸다 — 빈 제목이 서면 "도감이 없다"
     로 읽힌다.
+
+    **논문은 시대로 한 번 더 묶는다** (343). 한 권역에 스물일곱 편이 연도순
+    한 격자로 서면 백악기 논문과 표층 플랑크톤이 이웃한다. 묶음은 그 논문이
+    다루는 범위의 가장 오래된 쪽이고(`atlas.PERIODS`), 시대를 모르는 것은
+    "시대 미정" 으로 끝에 선다 — 안 내면 카드가 조용히 사라진다. 묶음
+    안에서는 연도순이다(코드가 연도로 시작한다).
     """
     want = [(code, label) for code, label in atlas_mod.AREAS
             if not area or code == area]
@@ -2357,10 +2363,17 @@ def _atlas_area_groups(plates, area=""):
         mine = [a for a in plates if a["area"] == code]
         if not mine:
             continue
+        papers = [a for a in mine if a["code"] not in _BOOK_ATLAS_CODES]
+        periods = []
+        for pc, pl in (*atlas_mod.PERIODS, ("", "시대 미정")):
+            got = [a for a in papers if a.get("period", "") == pc]
+            if got:
+                periods.append({"code": pc, "label": pl, "papers": got})
         out.append({
             "code": code, "label": label,
             "books": [a for a in mine if a["code"] in _BOOK_ATLAS_CODES],
-            "papers": [a for a in mine if a["code"] not in _BOOK_ATLAS_CODES],
+            "papers": papers,
+            "periods": periods,
         })
     return out
 
@@ -2485,14 +2498,37 @@ def _atlas_chips(q, atlas_key, genus, area, books):
         keep = {k: v for k, v in keep.items() if v}
         return f"{base}?{urlencode(keep)}" if keep else base
 
+    # 권역마다 도감이 몇인지 칩에 적는다 — 고르기 전에 크기가 보인다.
+    # `books` 는 권역으로 이미 좁혀져 왔을 수 있어 전부를 다시 센다
+    per_area = {}
+    for k in atlas_mod.AREA_OF:
+        per_area[atlas_mod.area_of(k)] = per_area.get(atlas_mod.area_of(k), 0) + 1
+    chips = [{**b, "url": url(atlas=b["key"]), "on": atlas_key == b["key"],
+              "area": atlas_mod.area_of(b["key"])} for b in books]
+    # **권역을 안 골랐으면 도감을 칩으로 안 편다** (343). 아흔넷이 칩 한 줄에
+    # 서면 고르는 줄이 아니라 벽이다. 다권 도감 둘만 칩으로 두고 나머지는
+    # 권역별로 묶은 고르기 목록(`<optgroup>`)에 싣는다. 권역을 고르면 그
+    # 권역의 것만 남으니(많아야 스물일곱) 그때는 칩이다.
+    if area:
+        book_chips, book_groups = chips, []
+    else:
+        book_chips = [c for c in chips if c["key"] in _BOOK_ATLAS_CODES]
+        book_groups = []
+        for code, label in (*atlas_mod.AREAS, ("", "권역 미정")):
+            got = [c for c in chips
+                   if c["area"] == code and c["key"] not in _BOOK_ATLAS_CODES]
+            if got:
+                book_groups.append({"label": label, "books": got})
     return {
         "atlas_all_url": url(atlas=""),
         "area_all_url": url(area="", atlas=""),
-        "area_chips": [{"code": code, "label": label,
+        "area_chips": [{"code": code, "label": label, "n": per_area.get(code, 0),
                         "url": url(area=code, atlas=""), "on": area == code}
                        for code, label in atlas_mod.AREAS],
-        "book_chips": [{**b, "url": url(atlas=b["key"]),
-                        "on": atlas_key == b["key"]} for b in books],
+        "book_chips": book_chips,
+        "book_groups": book_groups,
+        "book_picked": next((c for c in chips if c["on"]
+                             and c["key"] not in _BOOK_ATLAS_CODES), None),
     }
 
 

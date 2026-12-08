@@ -80,6 +80,19 @@
               align-items: baseline; border-bottom: 1px solid var(--line);
               padding-bottom: 6px; }
   .areahead .dim { font-size: .82rem; font-weight: normal; }
+  /* 권역 묶음을 접는다 (343) — 제목 줄을 누르면 접힌다. 기본은 펼침 */
+  details.areagrp > summary { list-style: none; cursor: pointer; }
+  details.areagrp > summary::-webkit-details-marker { display: none; }
+  details.areagrp > summary .areahead::before { content: "▾"; color: var(--dim-fg, #888); }
+  details.areagrp:not([open]) > summary .areahead::before { content: "▸"; }
+  /* 권역 안의 시대 묶음 (343) */
+  .periodhead { margin: 14px 0 0; font-size: .9rem; font-weight: 600;
+                color: var(--dim-fg, #888); }
+  .periodhead .dim { font-weight: normal; }
+  /* 카드의 시추·시대 줄 (343) */
+  .papercard .prof { font-size: .74rem; color: var(--dim-fg, #888); margin-top: 2px; }
+  /* 권역을 안 골랐을 때 논문 도판집 고르기 (343) */
+  .atlaschips select.bookpick { padding: 3px 6px; font-size: .85rem; max-width: 22em; }
   /* 속 고르는 목록 (196) — 입력칸과 같은 높이·테두리 */
   .atlasq select { padding: 8px 10px; font-size: .95rem; max-width: 14em;
                    border: 1px solid var(--line); border-radius: 6px;
@@ -208,7 +221,7 @@
   <span class="dim" data-en="Area">권역</span>
   <a class="chip{% if not area %} on{% endif %}" href="{{ area_all_url }}" data-en="All areas">모든 권역</a>
   {% for c in area_chips %}
-    <a class="chip{% if c.on %} on{% endif %}" href="{{ c.url }}">{{ c.label }}</a>
+    <a class="chip{% if c.on %} on{% endif %}" href="{{ c.url }}">{{ c.label }} <span class="dim">{{ c.n }}</span></a>
   {% endfor %}
 </div>
 {% if area_unknown %}
@@ -222,6 +235,29 @@
     <a class="chip{% if b.on %} on{% endif %}" href="{{ b.url }}"
        title="{{ b.title }}">{{ b.short }} <span class="dim">{{ b.count }}</span></a>
   {% endfor %}
+  {% if book_groups %}
+    {% comment %}
+      **권역을 안 골랐으면 논문 도판집은 고르기 목록이다** (343) — 아흔 넘는
+      칩이 한 줄에 서면 고를 수가 없다. 권역별 `<optgroup>` 이고, 고르면 그
+      주소로 간다(값이 곧 뷰가 만든 주소다). 고른 것은 칩으로도 남는다 —
+      무엇으로 걸렀는지가 목록 안에 숨으면 안 보인다.
+    {% endcomment %}
+    {% if book_picked %}
+      <a class="chip on" href="{{ book_picked.url }}" title="{{ book_picked.title }}">{{ book_picked.short }}
+        <span class="dim">{{ book_picked.count }}</span></a>
+    {% endif %}
+    <select class="bookpick" aria-label="논문 도판집을 고른다" data-en-aria-label="Pick a paper atlas"
+            onchange="if (this.value) location.href = this.value;">
+      <option value="" data-en="Paper atlases…">논문 도판집…</option>
+      {% for g in book_groups %}
+        <optgroup label="{{ g.label }}">
+          {% for b in g.books %}
+            <option value="{{ b.url }}"{% if b.on %} selected{% endif %}>{{ b.short }} ({{ b.count }})</option>
+          {% endfor %}
+        </optgroup>
+      {% endfor %}
+    </select>
+  {% endif %}
 </div>
 
 {% if searched %}
@@ -692,9 +728,15 @@
     (`atlas.AREA_OF` · `views._BOOK_ATLAS_CODES`) — 여기서는 갈라 받은
     것을 그대로 편다. 권역을 골랐으면 그 묶음 하나만 온다.
   {% endcomment %}
+  {% comment %}
+    **권역 묶음은 접을 수 있고, 논문은 시대로 한 번 더 묶는다** (343). 묶음은
+    그 논문이 다루는 범위의 가장 오래된 쪽이다(`atlas.PERIODS`) — 카드의
+    시추·시대 줄이 실제 범위를 말한다.
+  {% endcomment %}
   {% for grp in area_groups %}
-    <h2 class="areahead">{{ grp.label }}
-      <span class="dim">{% if grp.books %}{{ grp.books|length }}권{% endif %}{% if grp.books and grp.papers %} · {% endif %}{% if grp.papers %}논문 {{ grp.papers|length }}편{% endif %}</span></h2>
+   <details class="areagrp" open>
+    <summary><h2 class="areahead">{{ grp.label }}
+      <span class="dim">{% if grp.books %}{{ grp.books|length }}권{% endif %}{% if grp.books and grp.papers %} · {% endif %}{% if grp.papers %}논문 {{ grp.papers|length }}편{% endif %}</span></h2></summary>
     {% for a in grp.books %}
       <div class="atlasrow">
         <div class="cover">
@@ -716,9 +758,10 @@
         </div>
       </div>
     {% endfor %}
-    {% if grp.papers %}
+    {% for per in grp.periods %}
+      <h3 class="periodhead">{{ per.label }} <span class="dim">{{ per.papers|length }}편</span></h3>
       <div class="papergrid">
-        {% for a in grp.papers %}
+        {% for a in per.papers %}
           <a class="papercard" href="{% url 'atlas_volume' a.code a.volumes.0.code %}">
             <div class="cover">
               {% if a.cover_rel %}
@@ -726,11 +769,13 @@
               {% else %}<div class="nocover" data-en="Not rendered yet">아직 안 떴다</div>{% endif %}
             </div>
             <div class="label">{{ a.label }}</div>
+            {% if a.drill or a.age %}<div class="prof">{{ a.drill }}{% if a.drill and a.age %} · {% endif %}{{ a.age }}</div>{% endif %}
             <div class="dim">{{ a.rendered }}쪽{% if a.partial %} / 원본 {{ a.pages }}쪽{% endif %}</div>
           </a>
         {% endfor %}
       </div>
-    {% endif %}
+    {% endfor %}
+   </details>
   {% empty %}
     {% comment %}
       **"없다" 와 "아직 안 구웠다" 는 다른 말이다** (P15 §8.4 와 같은 줄).

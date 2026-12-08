@@ -46,7 +46,7 @@ EXT = ".png"
 # 격자 한 판. 카탈로그(`CATALOG_PER_PAGE`)와 같은 성격이다.
 PER_PAGE = 60
 
-# ── 권역 (196) ───────────────────────────────────────────────────
+# ── 권역·시추·시대 (196 · 343) ──────────────────────────────────────
 #
 # 도감 열다섯이 한 줄로 서면 어느 것이 남극이고 어느 것이 한국인지 이름을
 # 읽어야 안다. **권역은 자료가 아니라 사람의 판단이라** 파일(`atlases.json`)
@@ -55,115 +55,149 @@ PER_PAGE = 60
 # `data.atlas_search` 의 거르개 · 오프라인 꾸러미 `tools/build_offline_atlas.py`)
 # 라 뷰가 아니라 이 모듈에 둔다 — `vol_code` 를 한 자리에 모은 것과 같은 이유.
 #
-# 값은 `Site.area` 의 말(한국 · 남극)을 그대로 쓴다. 한국 도감(담수조류)과
-# 노두 논문(연일층군·갈말)이 들어 있어 "근해" 라고는 못 부른다.
-# **`global` 은 어느 권역에도 안 매인 것**이다 — Schmidt(세계 도감) ·
-# Akiba & Yanagisawa(북태평양 DSDP 대비 기준종).
+# **권역은 해역이다** (343). 196 에서는 한국 · 남극 · 전역 셋이었는데 P38 이
+# 북대서양·흑해·인도양 논문 쉰셋을 들여 「전역」 한 칸에 앉았다 — 지중해와
+# 베링해가 한 격자에 섰다. 「남극」 은 `Site.area` 의 말 그대로이고, 남위 약
+# 45° 남쪽(남극해 대비를 쓰는 곳 · 315 채텀 라이즈)까지 든다. 「한국」 은
+# 한국 도감(담수조류) · 노두 논문 · 동해 시료만 실린 DSDP 31 이다.
+# **`global` 은 어느 해역에도 안 매인 것**이다 — Schmidt(세계 도감) ·
+# 세 대양을 함께 다룬 Fenner 1984.
+#
+# 시추는 `DSDP <Leg>`·`ODP <Leg>` 이고 시추가 아니면 비운다. 시대는 그 논문이
+# 다루는 **층준의 범위**이고, 묶음(`PERIODS`)은 **그 범위의 가장 오래된 쪽**
+# 으로 잡는다 — 「에오세~홀로세」 는 고제3기에 놓인다. 원문 제목이 시대를
+# 말하지 않는 스무 편은 원문 앞 세 쪽에서 시대 낱말을 세어 잡았다(343).
 AREAS = (
     ("korea", "한국"),
+    ("npacific", "북태평양"),
+    ("tpacific", "적도·열대 태평양"),
     ("antarctic", "남극"),
+    ("natlantic", "북대서양·북극해"),
+    ("satlantic", "적도·남대서양"),
+    ("indian", "인도양"),
+    ("medblack", "지중해·흑해"),
     ("global", "전역"),
 )
 AREA_LABEL = dict(AREAS)
-AREA_OF = {
-    "korean": "korea",
-    "schmidt": "global",
-    "east-antarctic": "antarctic",
-    "1936-skvortzov": "korea",          # 함남 안변 (신제3기)
-    "1975-lee-pohang": "korea",
-    "1985-akiba-yanagisawa": "global",  # DSDP Leg 87 · 북서태평양 기준종
-    "1986-lee-sekorea": "korea",
-    "1991-lee-yeonil": "korea",
-    "1992-lee-galmal": "korea",
-    "1993-bae-southsea": "korea",
-    "1993-lee-chaetoceros": "korea",    # 연일층군
-    "1994-lee-namyangman": "korea",
-    "1996-lee-bransfield": "antarctic",
-    "2001-park-bransfield": "antarctic",
-    "2002-censarek-miocene": "antarctic",   # ODP 689·690·1088·1092 마이오세 (207)
-    "2002-zielinski-rouxia": "antarctic",   # ODP Leg 177 (207)
-    "1990-gersonde-weddell": "antarctic",   # ODP Leg 113 웨델해 (209)
-    "2002-iwai-peninsula": "antarctic",     # ODP Leg 178 남극반도 (P38)
-    "1992-harwood-kerguelen": "antarctic",  # ODP Leg 120 케르겔렌 고원 (P38)
-    "1991-baldauf-kerguelen": "antarctic",  # ODP Leg 119 케르겔렌·프리즈만 (P38)
-    "1990-gersonde-taxonomy": "antarctic",  # ODP Leg 113 웨델해 분류편 (P38)
-    "1991-fenner-atlantic": "antarctic",    # ODP Leg 114 남극해 대서양 쪽 (P38)
-    "1975-mccollum-southernocean": "antarctic",  # DSDP Leg 28 남극해 로스해·인도양 쪽 (P38)
-    "1990-gersonde-cretaceous": "antarctic",  # ODP Leg 113 웨델해 백악기 영양세포 (P38)
-    "1990-harwood-cretaceous": "antarctic",   # ODP Leg 113 웨델해 백악기 휴면포자 (P38)
-    "1976-schrader-southpacific": "antarctic",  # DSDP Leg 35 남태평양 벨링스하우젠해 (P38)
-    "1983-ciesielski-subantarctic": "antarctic",  # DSDP Leg 71 아남극 포클랜드 고원 (P38)
-    "1983-gombos-eocene": "antarctic",      # DSDP Leg 71 남대서양 포클랜드 고원 (P38)
-    "1983-gombos-oligocene": "antarctic",   # DSDP Leg 71 남서대서양 포클랜드 고원 (P38)
-    "1986-akiba-northpacific": "global",    # DSDP Leg 87 난카이 해곡·일본 해구 · 북태평양 규조대 (P38)
-    "1977-gombos-falkland": "antarctic",    # DSDP Leg 36 포클랜드 고원·말비나스 외분지 (P38)
-    "1973-koizumi-northpacific": "global",  # DSDP Leg 19 북태평양·베링해 (P38 B · Akiba & Yanagisawa 처럼 global)
-    "1973-schrader-northeastpacific": "global",  # DSDP Leg 18 북동태평양 (P38 B)
-    "1978-dzinoridze-norwegian": "global",  # DSDP Leg 38 노르웨이·그린란드 해 (P38 C)
-    "1977-fenner-atlantic": "global",       # DSDP Leg 39 적도·남대서양(남위 37° 북쪽) (P38 C)
-    "1976-schrader-norwegiansea": "global",  # DSDP Leg 38 노르웨이해 (P38 C)
-    "1984-baldauf-rockall": "global",       # DSDP Leg 81 북대서양 로콜 고원 (P38 C)
-    "1985-barron-equatorial": "global",     # DSDP Leg 85 중앙 적도 태평양 (P38 C)
-    "1980-barron-eastpacific-tropical": "global",  # DSDP Leg 54 열대 동태평양 (P38 C)
-    "2003-bohaty-kerguelen": "antarctic",   # ODP Leg 183 케르겔렌 고원 (P38)
-    "1991-fryxell-eucampia": "antarctic",   # ODP Leg 119 케르겔렌 고원·프리즈만 (P38)
-    "1991-fenner-paleocene": "antarctic",   # ODP Leg 114 남대서양 팔레오세 (P38)
-    "2003-arney-kerguelen": "antarctic",    # ODP Leg 183 케르겔렌 고원 Site 1140 (P38)
-    "2005-winter-nwpacific": "global",      # ODP Leg 191 북서태평양 Site 1179 (P38 · 1985 Akiba 선례)
-    "2002-olschesky-nwpacific": "global",   # ODP Leg 185 북서태평양 Hole 1149A (P38)
-    "2003-maruyama-sanriku": "global",      # ODP Leg 186 산리쿠 앞바다 Site 1150·1151 — 태평양 쪽 (P38)
-    "1995-gladenkov-detroit": "global",     # ODP Leg 145 디트로이트 해산 Hole 884B (P38)
-    "1973-bukry-panama": "global",          # DSDP Leg 16 동태평양 파나마 분지 Site 157·158 (P38)
-    "2001-winter-bermuda": "global",        # ODP Leg 172 북대서양 버뮤다 라이즈 Hole 1063D (P38)
-    "1996-scherer-greenland": "global",     # ODP Leg 151 프램 해협·북동 그린란드 Hole 908A·913B (P38)
-    "1984-gombos-cape": "global",           # DSDP Leg 73 남대서양 케이프 분지 Hole 524 (P38)
-    "1974-jouse-timor": "global",           # DSDP Leg 27 티모르 해구 Site 262 (P38)
-    "1973-hajos-mediterranean": "global",   # DSDP Leg 13 지중해 (P38)
-    "1976-fenner-plankton": "antarctic",    # DSDP Leg 35 남태평양 표층 플랑크톤 (P38)
-    "1976-hajos-tasman": "antarctic",       # DSDP Leg 29 태즈먼해·남태즈먼 융기 (P38)
-    "1975-hajos-cretaceous": "antarctic",   # DSDP Leg 29 Site 275 캠벨 고원 남쪽 (P38)
-    "2017-yun-ulleung": "korea",
-    "1981-barron-eastpacific": "global",       # 1981 Barron 동북태평양 (P38 B 묶음)
-    "1985-koizumi-westpacific": "global",      # 1985 Koizumi 북서태평양 (P38 B 묶음)
-    "1980-barron-japantrench": "global",       # 1980 Barron 일본 동북 앞바다 (P38 B 묶음)
-    "1975-koizumi-westmargin": "korea",       # DSDP Leg 31 · 도판 시료가 전부 동해 Site 299·301·302 (P38 B 묶음)
-    "1975-koizumi-nwpacific": "global",        # 1975 Koizumi 북서태평양 (P38 B 묶음)
-    "1980-koizumi-emperor": "global",          # 1980 Koizumi 엠퍼러 해산열 (P38 B 묶음)
-    "1995-fenner-guyots": "global",            # 1995 Fenner 서태평양 기요 (P38 B 묶음)
-    "1978-schrader-blacksea": "global",        # 1978 Schrader 흑해 (P38 C 묶음)
-    "1978-jouse-blacksea": "global",           # 1978 Jousé·Mukhina 흑해 (P38 C 묶음)
-    "1974-schrader-indian": "global",          # DSDP Leg 24 Site 238 열대 인도양 (P38 C 묶음)
-    "1978-bukry-blakenose": "global",          # DSDP Leg 44 북대서양 블레이크 노즈 (P38 C 묶음)
-    "1987-baldauf-northatlantic": "global",    # DSDP Leg 94 북대서양 중·고위도 (P38 C 묶음)
-    # Site 594 는 남위 45°31′ — 지침의 "남위 약 45° 남쪽" 에 들고 남극해 대비(NSD)를
-    # 쓴다. 1976 Hajós 태즈먼해와 같이 남극으로 둔다(C 묶음이지만)
-    "1986-ciesielski-chatham": "antarctic",    # DSDP Leg 90 채텀 라이즈 Site 594 (P38)
-    "1985-winsborough-middleamerica": "global",  # DSDP Leg 84 중미 해구 (P38 C 묶음)
-    "1995-hemphill-santabarbara": "global",  # ODP Leg 146 산타바버라 분지 Site 893 (P38 C 묶음)
-    "1991-fourtanier-indian": "global",  # ODP Leg 121 적도 인도양 Site 758 (P38 C 묶음)
-    "1990-fenner-westindian": "global",  # ODP Leg 115 서인도양 마스카렌 고원·차고스 해령 (P38 C 묶음)
-    "1982-jouse-guatemala": "global",  # DSDP Leg 67 과테말라 앞바다 중미 해구 (P38 C 묶음)
-    "1980-bukry-northwestatlantic": "global",  # DSDP Leg 51–53 북서대서양 (P38 C 묶음)
-    "1984-fenner-paleogene": "global",         # DSDP Leg 75 남대서양·적도 태평양·인도양 (P38 C)
-    "1990-kaczmarska-bengalfan": "global",     # ODP Leg 116 벵골 선상지 (P38 C 묶음)
-    "1996-burckle-newjersey": "global",        # ODP Leg 150 뉴저지 대륙 주변부 (P38 C 묶음)
-    "1996-koc-iceland": "global",              # ODP Leg 151 아이슬란드해 Site 907 (P38 C 묶음)
-    "1993-lange-ontongjava": "global",         # ODP Leg 130 서적도 태평양 Hole 806B (P38 C 묶음)
-    "1989-baldauf-labrador": "global",         # ODP Leg 105 래브라도해 Hole 647A (P38 C 묶음)
-    "1989-monjanel-baffin": "global",          # ODP Leg 105 배핀만·래브라도해 (P38 C 묶음)
-    "1984-sancetta-benguela": "global",        # DSDP Leg 75 벵겔라 해류 (P38 C 묶음)
-    "1984-gombos-southatlantic": "global",     # DSDP Leg 73 남대서양 중앙 Hole 520 (P38 C 묶음)
-    "1982-martini-philippine": "global",       # DSDP Leg 59·60 필리핀해 (P38 C 묶음)
-    "1978-schrader-messinian": "global",       # DSDP Leg 42A 지중해 메시니안 (P38 C 묶음)
-    "1999-koc-gardar": "global",               # ODP Leg 162 가더 드리프트 Site 983 (P38 C 묶음)
-    # `working-names`(186) 는 여기 없다 — 도감이 아니라 사람이 적는 작업 이름이고
+
+# 오래된 것부터. 「현생」 은 표층·조간대·담수 — 화석이 아닌 것.
+PERIODS = (
+    ("K", "백악기"),
+    ("Pg", "고제3기"),
+    ("N", "신제3기"),
+    ("Q", "제4기"),
+    ("R", "현생"),
+)
+PERIOD_LABEL = dict(PERIODS)
+
+# 도감 코드 → (권역, 시추, 묶음 시대, 시대 범위)
+PROFILE = {
+    # ── 한국
+    "korean": ("korea", "", "R", "현생 담수"),
+    "1936-skvortzov": ("korea", "", "N", "신제3기"),           # 함남 안변
+    "1975-lee-pohang": ("korea", "", "N", "신제3기"),
+    "1975-koizumi-westmargin": ("korea", "DSDP 31", "N", "신제3기"),  # 도판 시료가 전부 동해 Site 299·301·302
+    "1986-lee-sekorea": ("korea", "", "N", "신제3기"),
+    "1991-lee-yeonil": ("korea", "", "N", "마이오세"),          # 연일층군
+    "1992-lee-galmal": ("korea", "", "Q", "제4기"),
+    "1993-bae-southsea": ("korea", "", "R", "현생 표층"),
+    "1993-lee-chaetoceros": ("korea", "", "N", "마이오세"),     # 연일층군
+    "1994-lee-namyangman": ("korea", "", "R", "현생 조간대"),
+    "2017-yun-ulleung": ("korea", "", "Q", "제4기"),            # 울릉분지 코어
+    # ── 북태평양 (베링해 · 일본 앞바다 · 북동태평양 · 북서태평양 기요)
+    "1973-koizumi-northpacific": ("npacific", "DSDP 19", "N", "후기 신생대"),
+    "1973-schrader-northeastpacific": ("npacific", "DSDP 18", "N", "마이오세~홀로세"),
+    "1975-koizumi-nwpacific": ("npacific", "DSDP 32", "N", "신제3기"),
+    "1980-barron-japantrench": ("npacific", "DSDP 57", "N", "전기 마이오세~제4기"),
+    "1980-koizumi-emperor": ("npacific", "DSDP 55", "N", "신제3기"),
+    "1981-barron-eastpacific": ("npacific", "DSDP 63", "N", "마이오세~제4기"),
+    "1985-akiba-yanagisawa": ("npacific", "DSDP 87", "N", "신제3기"),   # 북태평양 분대 표준종
+    "1985-koizumi-westpacific": ("npacific", "DSDP 86", "N", "신제3기"),
+    "1986-akiba-northpacific": ("npacific", "DSDP 87", "N", "중기 마이오세~제4기"),
+    "1995-fenner-guyots": ("npacific", "ODP 144", "N", "후기 신제3기"),
+    "1995-gladenkov-detroit": ("npacific", "ODP 145", "Pg", "올리고세~중기 마이오세"),
+    "1995-hemphill-santabarbara": ("npacific", "ODP 146", "Q", "후기 플라이스토세~홀로세"),
+    "2002-olschesky-nwpacific": ("npacific", "ODP 185", "N", "플라이오세~후기 플라이스토세"),
+    "2003-maruyama-sanriku": ("npacific", "ODP 186", "N", "중기 마이오세~플라이스토세"),
+    "2005-winter-nwpacific": ("npacific", "ODP 191", "N", "후기 마이오세~플라이스토세"),
+    # ── 적도·열대 태평양 (중미 앞바다 · 필리핀해 포함)
+    "1973-bukry-panama": ("tpacific", "DSDP 16", "N", "마이오세~플라이스토세"),
+    "1980-barron-eastpacific-tropical": ("tpacific", "DSDP 54", "N", "후기 플라이오세~제4기"),
+    "1982-jouse-guatemala": ("tpacific", "DSDP 67", "N", "플라이오세~플라이스토세"),
+    "1982-martini-philippine": ("tpacific", "DSDP 59·60", "N", "플라이오세~제4기"),
+    "1985-barron-equatorial": ("tpacific", "DSDP 85", "Pg", "후기 에오세~홀로세"),
+    "1985-winsborough-middleamerica": ("tpacific", "DSDP 84", "Pg", "에오세~플라이스토세"),
+    "1993-lange-ontongjava": ("tpacific", "ODP 130", "Q", "제4기"),
+    "2004-barron-eqpacific": ("tpacific", "ODP 199", "Pg", "올리고세"),
+    # ── 남극 (남극해 · 아남극 · 남위 약 45° 남쪽)
+    "east-antarctic": ("antarctic", "", "Q", "중기 플라이스토세 이후"),
+    "1975-hajos-cretaceous": ("antarctic", "DSDP 29", "K", "후기 백악기"),
+    "1975-mccollum-southernocean": ("antarctic", "DSDP 28", "Pg", "올리고세~제4기"),
+    "1976-fenner-plankton": ("antarctic", "DSDP 35", "R", "현생 표층"),
+    "1976-hajos-tasman": ("antarctic", "DSDP 29", "Pg", "후기 에오세~전기 올리고세"),
+    "1976-schrader-southpacific": ("antarctic", "DSDP 35", "Pg", "올리고세~제4기"),
+    "1977-gombos-falkland": ("antarctic", "DSDP 36", "Pg", "고제3기·신제3기"),
+    "1983-ciesielski-subantarctic": ("antarctic", "DSDP 71", "N", "신제3기·제4기"),
+    "1983-gombos-eocene": ("antarctic", "DSDP 71", "Pg", "중기 에오세"),
+    "1983-gombos-oligocene": ("antarctic", "DSDP 71", "Pg", "후기 에오세~전기 마이오세"),
+    "1986-ciesielski-chatham": ("antarctic", "DSDP 90", "N", "중기 마이오세~제4기"),  # 남위 45°31′ · 남극해 대비
+    "1990-gersonde-cretaceous": ("antarctic", "ODP 113", "K", "전기 백악기"),
+    "1990-gersonde-taxonomy": ("antarctic", "ODP 113", "N", "신제3기"),
+    "1990-gersonde-weddell": ("antarctic", "ODP 113", "N", "신제3기"),
+    "1990-harwood-cretaceous": ("antarctic", "ODP 113", "K", "전기 백악기"),
+    "1991-baldauf-kerguelen": ("antarctic", "ODP 119", "Pg", "올리고세~제4기"),
+    "1991-fenner-atlantic": ("antarctic", "ODP 114", "N", "후기 플라이오세~제4기"),
+    "1991-fenner-paleocene": ("antarctic", "ODP 114", "Pg", "팔레오세"),
+    "1991-fryxell-eucampia": ("antarctic", "ODP 119", "N", "플라이오세~제4기"),
+    "1992-harwood-kerguelen": ("antarctic", "ODP 120", "Pg", "중기 에오세~플라이스토세"),
+    "1996-lee-bransfield": ("antarctic", "", "Q", "제4기"),
+    "2001-park-bransfield": ("antarctic", "", "Q", "제4기"),
+    "2002-censarek-miocene": ("antarctic", "ODP 113·177", "N", "중·후기 마이오세"),
+    "2002-iwai-peninsula": ("antarctic", "ODP 178", "N", "신제3기"),
+    "2002-zielinski-rouxia": ("antarctic", "ODP 177", "Q", "플라이스토세"),
+    "2003-arney-kerguelen": ("antarctic", "ODP 183", "Pg", "전기 올리고세~중기 마이오세"),
+    "2003-bohaty-kerguelen": ("antarctic", "ODP 183", "N", "신제3기"),
+    # ── 북대서양·북극해 (노르웨이-그린란드해 · 래브라도해 · 배핀만 포함)
+    "1976-schrader-norwegiansea": ("natlantic", "DSDP 38", "Pg", "에오세~제4기"),
+    "1978-bukry-blakenose": ("natlantic", "DSDP 44", "Pg", "에오세·마이오세"),
+    "1978-dzinoridze-norwegian": ("natlantic", "DSDP 38", "Pg", "팔레오세~플라이스토세"),
+    "1980-bukry-northwestatlantic": ("natlantic", "DSDP 51–53", "Pg", "에오세"),
+    "1984-baldauf-rockall": ("natlantic", "DSDP 81", "Pg", "에오세~홀로세"),
+    "1987-baldauf-northatlantic": ("natlantic", "DSDP 94", "N", "마이오세~제4기"),
+    "1989-baldauf-labrador": ("natlantic", "ODP 105", "Pg", "올리고세"),
+    "1989-monjanel-baffin": ("natlantic", "ODP 105", "N", "마이오세~홀로세"),
+    "1996-burckle-newjersey": ("natlantic", "ODP 150", "Pg", "에오세~플라이스토세"),
+    "1996-koc-iceland": ("natlantic", "ODP 151", "N", "신제3기"),
+    "1996-scherer-greenland": ("natlantic", "ODP 151", "Pg", "후기 고제3기"),
+    "1996-stabell-iceland": ("natlantic", "ODP 151", "N", "중기 마이오세~현생"),
+    "1999-koc-gardar": ("natlantic", "ODP 162", "Q", "플라이스토세"),
+    "2001-winter-bermuda": ("natlantic", "ODP 172", "Q", "후기 플라이스토세"),
+    # ── 적도·남대서양 (남위 약 45° 북쪽)
+    "1977-fenner-atlantic": ("satlantic", "DSDP 39", "Pg", "에오세~플라이스토세"),
+    "1983-gombos-riogrande": ("satlantic", "DSDP 72", "Pg", "후기 올리고세~전기 마이오세"),
+    "1984-gombos-cape": ("satlantic", "DSDP 73", "Pg", "후기 팔레오세"),
+    "1984-gombos-southatlantic": ("satlantic", "DSDP 73", "N", "후기 신제3기"),
+    "1984-sancetta-benguela": ("satlantic", "DSDP 75", "N", "마이오세~플라이스토세"),
+    # ── 인도양 (티모르 해구 · 오스트레일리아 남쪽 바이트 포함)
+    "1974-jouse-timor": ("indian", "DSDP 27", "Q", "플라이스토세"),
+    "1974-schrader-indian": ("indian", "DSDP 24", "N", "마이오세~플라이스토세"),
+    "1990-fenner-westindian": ("indian", "ODP 115", "Pg", "에오세·올리고세"),
+    "1990-kaczmarska-bengalfan": ("indian", "ODP 116", "N", "후기 신생대"),
+    "1991-fourtanier-eastindian": ("indian", "ODP 121", "Pg", "팔레오세·에오세"),
+    "1991-fourtanier-indian": ("indian", "ODP 121", "Pg", "올리고세~제4기"),
+    "2003-sanfilippo-australianbight": ("indian", "ODP 182", "Pg", "올리고세"),
+    # ── 지중해·흑해
+    "1973-hajos-mediterranean": ("medblack", "DSDP 13", "N", "마이오세~플라이스토세"),
+    "1978-jouse-blacksea": ("medblack", "DSDP 42B", "N", "후기 신생대"),
+    "1978-schrader-blacksea": ("medblack", "DSDP 42B", "N", "신제3기~제4기"),
+    "1978-schrader-messinian": ("medblack", "DSDP 42A", "N", "메시니안(후기 마이오세)"),
+    # ── 전역
+    "schmidt": ("global", "", "", "현생·화석"),
+    "1984-fenner-paleogene": ("global", "DSDP 75 외", "Pg", "중기 에오세~올리고세"),
+    # `working-names`(작업 이름)는 도감이 아니라 쪽도 카드도 없다 —
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다
-    "2003-sanfilippo-australianbight": "global",  # ODP Leg 182 그레이트 오스트레일리안 바이트 Site 1128 (P38)
-    "1996-stabell-iceland": "global",       # ODP Leg 151 아이슬란드 고원 Site 907 (P38)
-    "1991-fourtanier-eastindian": "global",  # ODP Leg 121 동인도양 브로큰 리지 Site 752 (P38)
-    "1983-gombos-riogrande": "global",      # DSDP Leg 72 남대서양 브라질 분지·리우그란데 융기 (P38)
-    "2004-barron-eqpacific": "global",      # ODP Leg 199 적도 태평양 (P38)
 }
+AREA_OF = {k: v[0] for k, v in PROFILE.items()}
 
 
 def area_of(code: str) -> str:
@@ -171,6 +205,14 @@ def area_of(code: str) -> str:
     새 도감이 조용히 "전역" 에 앉는다. 화면은 빈 것을 "권역 미정" 으로 따로
     세워 눈에 띄게 한다."""
     return AREA_OF.get(code or "", "")
+
+
+def profile_of(code: str) -> dict:
+    """도감 코드 → `{drill, period, period_label, age}` (343). 모르면 다 빈
+    값이다 — 카드가 그 줄을 안 낸다."""
+    _, drill, period, age = PROFILE.get(code or "", ("", "", "", ""))
+    return {"drill": drill, "period": period,
+            "period_label": PERIOD_LABEL.get(period, ""), "age": age}
 
 
 def area_keys(area: str) -> list[str]:
@@ -306,6 +348,7 @@ def atlases() -> list[dict]:
             "code": code,
             "label": entry.get("label") or code,
             "area": area_of(code),
+            **profile_of(code),
             "volumes": vlist,
             "pages": total,
             "rendered": have,
