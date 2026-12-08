@@ -23,6 +23,15 @@
 
 ## 뷰어
 
+### `v0.44.3` — 12-08 (마이그레이션 없음 · 파이프라인은 안 굽는다 · **배포 뒤 `dbrun.sh import_atlas.py`** · 배포 대기)
+
+**ODP·DSDP 논문 도판 예순여섯 편을 도감에** ([P38](devlog/20261130_P38_odp-dsdp-diatom-plates.md) 3단계 · [277](devlog/20261202_277_mccollum-1975-dsdp28-southern-ocean-plates.md)~[342](devlog/20261202_342_koc-1999-odp162-gardar-drift-plates.md) · 사용자 12-08)
+
+- 도감 27 → **94**, 항목 3,259 → **7,218**. 282 Fenner 외·Hajós 1976 DSDP 35 부록이 도감 둘이라 편 66 · 도감 67
+- 권역 — 남극해 묶음(277~287)과 남위 약 45° 남쪽(315 채텀 라이즈)은 「남극」 13 · 동해 시료만 실린 294 Koizumi 1975 DSDP 31 은 「한국」 1 · 북태평양(288~301)과 그 밖의 바다(302~342)는 「전역」 53
+- 크롭·쪽 이미지는 `/data3/DiaRUGA/atlas/<도감>/` 에 미리 놓았다 — 반입하면 바로 열린다
+- 파서 고침 — `v.`·`n.f.`·`Genus and species uncertain`(278·279) · `?속` 은 읽지 못함으로(280) · 속명 뒤 `?`(`Hemiaulus?`)를 속 칸에서 뗀다(286). **286 때문에 운영에 있는 Iwai 2002 10곳의 속 칸이 반입 때 바뀐다**(계급·학명 칸은 그대로)
+
 ### `v0.44.2` — 12-02 (마이그레이션 없음 · 파이프라인은 안 굽는다 · **배포 뒤 `dbrun.sh import_atlas.py`**)
 
 **ODP·DSDP 남극해 논문 도판 여덟을 도감에** ([P38](devlog/20261130_P38_odp-dsdp-diatom-plates.md) 3단계 · [269](devlog/20261202_269_iwai-winter-2002-peninsula-plates.md)·[270](devlog/20261202_270_harwood-maruyama-1992-kerguelen-plates.md)·[271](devlog/20261202_271_baldauf-barron-1991-kerguelen-prydz-plates.md)·[272](devlog/20261202_272_gersonde-1990-odp113-taxonomy-plates.md)·[273](devlog/20261202_273_fenner-1991-odp114-atlantic-plates.md)·[274](devlog/20261202_274_schrader-1976-dsdp35-southpacific-plates.md)·[275](devlog/20261202_275_ciesielski-1983-dsdp71-subantarctic-plates.md)·[276](devlog/20261202_276_bohaty-2003-odp183-kerguelen-plates.md) · 사용자 12-02)
