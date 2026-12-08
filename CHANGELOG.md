@@ -23,7 +23,7 @@
 
 ## 뷰어
 
-### `v0.44.3` — 12-08 (마이그레이션 없음 · 파이프라인은 안 굽는다 · **배포 뒤 `dbrun.sh import_atlas.py`** · 배포 대기)
+### `v0.44.3` — 12-08 (마이그레이션 없음 · 파이프라인은 안 굽는다 · **배포 뒤 `dbrun.sh import_atlas.py`** · 12-08 12:46 배포)
 
 **ODP·DSDP 논문 도판 예순여섯 편을 도감에** ([P38](devlog/20261130_P38_odp-dsdp-diatom-plates.md) 3단계 · [277](devlog/20261202_277_mccollum-1975-dsdp28-southern-ocean-plates.md)~[342](devlog/20261202_342_koc-1999-odp162-gardar-drift-plates.md) · 사용자 12-08)
 
