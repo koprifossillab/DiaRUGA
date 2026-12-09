@@ -165,6 +165,22 @@ class AtlasAreaTests(DiaRUGATestCase):
                          f"권역이 안 정해진 도감: {missing} — atlas.AREA_OF 에 적는다")
 
 
+def seed_paper_world(tc):
+    """한국 도감 하나와 논문 셋(남극 백악기 · 남극 고제3기 · 북대서양 제4기).
+    8~14번이 같이 쓴다."""
+    tc.c = Client()
+    Atlas.objects.create(key="korean", title="한국동식물도감 제9권",
+                         short="한국 도감", sort_order=0)
+    for i, (key, short) in enumerate(AtlasAreaPaperTests.PAPERS, start=1):
+        a = Atlas.objects.create(key=key, title=short, short=short, sort_order=i)
+        en = AtlasEntry.objects.create(atlas=a, seq=1, name="Navicula sp.",
+                                       genus="Navicula", binomial="",
+                                       rank="species")
+        AtlasPlacement.objects.create(entry=en, seq=0, plate=1, pdf_page=1)
+    seed_plates(Path(settings.DATA_ROOT),
+                ["korean"] + [k for k, _ in AtlasAreaPaperTests.PAPERS])
+
+
 class AtlasAreaPaperTests(DiaRUGATestCase):
     """해역 권역 · 논문 고르기 목록 · 시대 묶음 (343).
 
@@ -184,17 +200,7 @@ class AtlasAreaPaperTests(DiaRUGATestCase):
 
     def setUp(self):
         super().setUp()
-        self.c = Client()
-        Atlas.objects.create(key="korean", title="한국동식물도감 제9권",
-                             short="한국 도감", sort_order=0)
-        for i, (key, short) in enumerate(self.PAPERS, start=1):
-            a = Atlas.objects.create(key=key, title=short, short=short, sort_order=i)
-            en = AtlasEntry.objects.create(atlas=a, seq=1, name="Navicula sp.",
-                                           genus="Navicula", binomial="",
-                                           rank="species")
-            AtlasPlacement.objects.create(entry=en, seq=0, plate=1, pdf_page=1)
-        seed_plates(Path(settings.DATA_ROOT),
-                    ["korean"] + [k for k, _ in self.PAPERS])
+        seed_paper_world(self)
 
     def get(self, **q):
         return self.c.get(reverse("atlas"), q).content.decode()
@@ -242,3 +248,75 @@ class AtlasAreaPaperTests(DiaRUGATestCase):
                 continue
             self.assertIn(period, atlas_mod.PERIOD_LABEL, f"{code}: 모르는 시대 {period}")
             self.assertTrue(age, f"{code}: 시대 범위가 비었다")
+
+
+class AtlasEraTests(DiaRUGATestCase):
+    """시대 거르개 (344 · 사용자 2026-12-09). 권역과 같은 자리의 거르개다.
+
+    ## 되살려서 잡히는가
+
+    - 11번 — `data._atlas_scope` 가 `era` 를 안 보면 실패한다. 백악기를 골라
+      찾는데 제4기 논문의 종이 나온다
+    - 12번 — `_atlas_area_groups` 가 시대로 안 거르면 실패한다. 칩은 백악기인데
+      카드는 다 선다
+    - 13번 — 권역 칩이 시대를, 시대 칩이 권역을 안 들고 가면 실패한다. 하나를
+      누르면 다른 하나가 조용히 풀린다. 칩의 수도 그 둘을 건 채로 센다
+    - 14번 — 모르는 시대를 받으면 그렇다고 말한다
+    """
+
+    PAPERS = AtlasAreaPaperTests.PAPERS
+
+    def setUp(self):
+        super().setUp()
+        seed_paper_world(self)
+
+    def get(self, **q):
+        return self.c.get(reverse("atlas"), q)
+
+    # 11) 시대로 거르면 그 시대의 도감만 찾는다
+    def test_era_filters_search(self):
+        def total(**q):
+            return self.get(q="Navicula", **q).context["total"]
+        self.assertEqual(total(), 3)
+        self.assertEqual(total(era="K"), 1)              # Gersonde 1990
+        self.assertEqual(total(era="K", area="antarctic"), 1)
+        self.assertEqual(total(era="K", area="natlantic"), 0)
+        self.assertEqual(total(era="Pg", area="antarctic"), 1)  # McCollum 1975
+        # 속 목록도 같은 거르개다
+        genera = self.get(era="Q").context["genera"]
+        self.assertEqual([(g["genus"], g["n"]) for g in genera], [("Navicula", 1)])
+
+    # 12) 카드도 시대로 걸린다
+    def test_era_filters_cards(self):
+        html = self.get(era="K").content.decode()
+        self.assertIn("1990-gersonde-cretaceous 도감", html)
+        self.assertNotIn("1975-mccollum-southernocean 도감", html)
+        self.assertNotIn("1999-koc-gardar 도감", html)
+        self.assertNotIn("korean 도감", html)
+        # 시대를 걸면 논문도 칩이다(많아야 몇십)
+        self.assertNotIn('class="bookpick"', html)
+
+    # 13) 권역·시대 칩이 서로를 들고 가고, 수는 둘을 건 채로 센다
+    def test_area_and_era_chips_keep_each_other(self):
+        ctx = self.get(area="antarctic").context
+        for c in ctx["era_chips"]:
+            self.assertIn("area=antarctic", c["url"])
+            self.assertEqual(c["n"], len(atlas_mod.scope_keys("antarctic", c["code"])),
+                             c["code"])
+        ctx = self.get(era="K").context
+        for c in ctx["area_chips"]:
+            self.assertIn("era=K", c["url"])
+            self.assertEqual(c["n"], len(atlas_mod.scope_keys(c["code"], "K")),
+                             c["code"])
+        # 「모든 권역」 은 시대를 남기고, 「지운다」 는 찾은 것만 지운다
+        self.assertIn("era=K", ctx["area_all_url"])
+        ctx = self.get(q="Navicula", era="K", area="antarctic").context
+        self.assertIn("era=K", ctx["clear_url"])
+        self.assertIn("area=antarctic", ctx["clear_url"])
+        self.assertNotIn("q=", ctx["clear_url"])
+
+    # 14) 모르는 시대는 그렇다고 말한다
+    def test_unknown_era_says_so(self):
+        html = self.get(era="X").content.decode()
+        self.assertIn("모르는 시대입니다", html)
+        self.assertIn("이 권역·시대에 도감이 없습니다", html)

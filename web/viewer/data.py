@@ -6228,7 +6228,7 @@ def atlas_list() -> list[dict]:
                                   .order_by("sort_order", "key")]
 
 
-def _atlas_scope(qs, atlas_key: str = "", area: str = ""):
+def _atlas_scope(qs, atlas_key: str = "", area: str = "", era: str = ""):
     """도감·권역 거르개 — `atlas_search`·`atlas_genera`·`atlas_suggest` 가 같은
     것을 쓴다 (196). **도감이 권역보다 좁다** — 도감을 골랐으면 권역은 그
     도감이 이미 말하는 것이라 안 본다. 권역만 골랐으면 그 권역의 도감
@@ -6238,12 +6238,13 @@ def _atlas_scope(qs, atlas_key: str = "", area: str = ""):
     from . import atlas as atlas_mod
     if atlas_key:
         return qs.filter(atlas__key=atlas_key)
-    if area:
-        return qs.filter(atlas__key__in=atlas_mod.area_keys(area))
+    # 시대(344)는 권역과 같은 자리에서 걸린다 — 둘 다 도감 코드로 좁힌다
+    if area or era:
+        return qs.filter(atlas__key__in=atlas_mod.scope_keys(area, era))
     return qs
 
 
-def atlas_genera(atlas_key: str = "", area: str = "") -> list[dict]:
+def atlas_genera(atlas_key: str = "", area: str = "", era: str = "") -> list[dict]:
     """속 목록 — **이름순, 전부.** 고르는 목록(`<select>`)으로 쓴다 (196).
 
     칩으로 늘어놓을 때는 많은 순 예순 개였다 — 목록으로 바뀌면서 찾는 법이
@@ -6253,7 +6254,7 @@ def atlas_genera(atlas_key: str = "", area: str = "") -> list[dict]:
     """
     from django.db.models import Count
     from .models import AtlasEntry
-    qs = _atlas_scope(AtlasEntry.objects.exclude(genus=""), atlas_key, area)
+    qs = _atlas_scope(AtlasEntry.objects.exclude(genus=""), atlas_key, area, era)
     rows = list(qs.values("genus").annotate(n=Count("id")).order_by("genus"))
     # 기준면이 있는 속은 그렇게 표시한다 (P28 §4.3) — 도감의 속과 기준면의
     # 속은 문자열로 이어져 있어 여기서 맞춘다. 한 번만 묻는다
@@ -6620,7 +6621,7 @@ def _synonym_binomials(q: str) -> set[str]:
 
 
 def atlas_search(q: str = "", atlas_key: str = "", genus: str = "",
-                 offset: int = 0, area: str = "") -> dict:
+                 offset: int = 0, area: str = "", era: str = "") -> dict:
     """도감 항목 검색.
 
     **찾는 것은 셋이다** — 표제어(`name`, 저자까지 붙어 있다) · 이명법
@@ -6650,7 +6651,7 @@ def atlas_search(q: str = "", atlas_key: str = "", genus: str = "",
         if syn:
             cond |= Q(binomial__in=syn)
         qs = qs.filter(cond)
-    qs = _atlas_scope(qs, atlas_key, area)
+    qs = _atlas_scope(qs, atlas_key, area, era)
     if genus:
         qs = qs.filter(genus__iexact=genus)
 
@@ -6828,7 +6829,7 @@ def _atlas_name_rows(entries) -> list[dict]:
 
 
 def atlas_suggest(q: str = "", limit: int = 20, atlas_key: str = "",
-                  area: str = "") -> list[dict]:
+                  area: str = "", era: str = "") -> list[dict]:
     """종명 칸의 자동완성 — **도감에 실린 이름**을 준다 (149).
 
     `species_seen()` 과 짝이다. 그쪽은 이미 적은 종명을 주므로 **처음 적는
@@ -6851,7 +6852,7 @@ def atlas_suggest(q: str = "", limit: int = 20, atlas_key: str = "",
     q = (q or "").strip()
     if len(q) < 2:
         return []
-    qs = (_atlas_scope(_atlas_entry_qs(), atlas_key, area)
+    qs = (_atlas_scope(_atlas_entry_qs(), atlas_key, area, era)
           .exclude(binomial="")
           .filter(Q(binomial__icontains=q) | Q(name__icontains=q))
           .order_by("binomial", "atlas__sort_order", "seq"))

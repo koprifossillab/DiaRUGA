@@ -221,6 +221,15 @@ def area_keys(area: str) -> list[str]:
     return [k for k, a in AREA_OF.items() if a == area]
 
 
+def scope_keys(area: str = "", era: str = "") -> list[str]:
+    """권역·시대로 좁힌 도감 코드 (344). 둘 다 걸면 둘 다 맞는 것이다. 모르는
+    값이면 빈 목록 — `area_keys` 와 같은 약속이다(없는 값으로 걸렀다는 것이
+    화면에 드러난다). 시대는 그 논문이 다루는 범위의 가장 오래된 쪽이라
+    (`PERIODS`) 시대가 빈 Schmidt 는 시대를 걸면 빠진다."""
+    return [k for k, (a, _d, p, _age) in PROFILE.items()
+            if (not area or a == area) and (not era or p == era)]
+
+
 def _root() -> Path:
     """PNG 가 놓인 자리. **`DATA_ROOT` 아래여야 한다** — `/img` 가 거기만 연다."""
     return Path(settings.DATA_ROOT) / "atlas"

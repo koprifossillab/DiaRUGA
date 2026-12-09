@@ -92,6 +92,9 @@
   /* 카드의 시추·시대 줄 (343) */
   .papercard .prof { font-size: .74rem; color: var(--dim-fg, #888); margin-top: 2px; }
   /* 권역을 안 골랐을 때 논문 도판집 고르기 (343) */
+  /* 누르면 0 이 되는 칩 (344) — 감추지 않고 흐리게. 감추면 시대·권역을 바꿀
+     때마다 칩 자리가 바뀐다 */
+  .atlaschips .chip.zero { opacity: .5; }
   .atlaschips select.bookpick { padding: 3px 6px; font-size: .85rem; max-width: 22em; }
   /* 속 고르는 목록 (196) — 입력칸과 같은 높이·테두리 */
   .atlasq select { padding: 8px 10px; font-size: .95rem; max-width: 14em;
@@ -156,6 +159,7 @@
   <datalist id="atlas-suggest"></datalist>
   {% if atlas_key %}<input type="hidden" name="atlas" value="{{ atlas_key }}">{% endif %}
   {% if area %}<input type="hidden" name="area" value="{{ area }}">{% endif %}
+  {% if era %}<input type="hidden" name="era" value="{{ era }}">{% endif %}
   <select name="genus" aria-label="속으로 거른다" data-en-aria-label="Filter by genus"
           title="속으로 거른다 — 고르면 바로 찾는다" data-en-title="Filter by genus — applies on change"
           onchange="this.form.submit()">
@@ -165,13 +169,14 @@
     {% endfor %}
   </select>
   <button type="submit" data-en="Search">찾는다</button>
-  {% if searched %}<a class="chip" href="{% url 'atlas' %}{% if area %}?area={{ area }}{% endif %}" data-en="Clear">지운다</a>{% endif %}
+  {% if searched %}<a class="chip" href="{{ clear_url }}" data-en="Clear">지운다</a>{% endif %}
 </form>
 <script>
 (function () {
   // 자동완성 (196). `catalog.html` 의 `suggest()` 와 같은 문·같은 문턱이다.
   var SUGGEST = "{% url 'atlas_suggest' %}";
-  var SCOPE = {atlas: "{{ atlas_key|escapejs }}", area: "{{ area|escapejs }}"};
+  var SCOPE = {atlas: "{{ atlas_key|escapejs }}", area: "{{ area|escapejs }}",
+               era: "{{ era|escapejs }}"};
   var inp = document.getElementById('atlas-q');
   var dl = document.getElementById('atlas-suggest');
   if (!inp || !dl) return;
@@ -183,7 +188,8 @@
     last = q;
     var url = SUGGEST + '?q=' + encodeURIComponent(q)
             + (SCOPE.atlas ? '&atlas=' + encodeURIComponent(SCOPE.atlas) : '')
-            + (SCOPE.area ? '&area=' + encodeURIComponent(SCOPE.area) : '');
+            + (SCOPE.area ? '&area=' + encodeURIComponent(SCOPE.area) : '')
+            + (SCOPE.era ? '&era=' + encodeURIComponent(SCOPE.era) : '');
     fetch(url, {credentials: 'same-origin'})
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -221,9 +227,28 @@
   <span class="dim" data-en="Area">권역</span>
   <a class="chip{% if not area %} on{% endif %}" href="{{ area_all_url }}" data-en="All areas">모든 권역</a>
   {% for c in area_chips %}
-    <a class="chip{% if c.on %} on{% endif %}" href="{{ c.url }}">{{ c.label }} <span class="dim">{{ c.n }}</span></a>
+    <a class="chip{% if c.on %} on{% endif %}{% if not c.n and not c.on %} zero{% endif %}" href="{{ c.url }}">{{ c.label }} <span class="dim">{{ c.n }}</span></a>
   {% endfor %}
 </div>
+{% comment %}
+  **시대** (344 · 사용자 2026-12-09). 권역과 같은 자리의 거르개라 둘이 함께
+  걸린다 — 권역 칩은 시대를, 시대 칩은 권역을 들고 간다. 수는 누르면 남을
+  도감 수다(시대 칩은 지금 권역 안에서 센다). 시대는 그 논문이 다루는 범위의
+  가장 오래된 쪽이라 카드의 시대 줄이 실제 범위를 말한다. 시대가 없는
+  Schmidt 는 시대를 걸면 빠진다.
+{% endcomment %}
+<div class="atlaschips">
+  <span class="dim" data-en="Period">시대</span>
+  <a class="chip{% if not era %} on{% endif %}" href="{{ era_all_url }}" data-en="All periods">모든 시대</a>
+  {% for c in era_chips %}
+    <a class="chip{% if c.on %} on{% endif %}{% if not c.n and not c.on %} zero{% endif %}" href="{{ c.url }}"
+       title="그 시대부터 다루는 논문 — 범위의 가장 오래된 쪽으로 묶었다">{{ c.label }} <span class="dim">{{ c.n }}</span></a>
+  {% endfor %}
+</div>
+{% if era_unknown %}
+  <p class="warn"><span data-en="Unknown period code: ">모르는 시대입니다: </span><code>{{ era }}</code>
+    <span data-en=" — nothing is filtered. Pick one above.">— 아무것도 안 걸립니다. 위에서 고르세요.</span></p>
+{% endif %}
 {% if area_unknown %}
   <p class="warn"><span data-en="Unknown area code: ">모르는 권역입니다: </span><code>{{ area }}</code>
     <span data-en=" — nothing is filtered. Pick one above.">— 아무것도 안 걸립니다. 위에서 고르세요.</span></p>
@@ -782,8 +807,8 @@
       빈 화면을 내면 사람이 도감이 없다고 읽는다. 권역을 골라서 빈 것이면
       그렇게 말한다.
     {% endcomment %}
-    {% if area %}
-      <p class="warn"><span data-en="No atlas in this area.">이 권역에 도감이 없습니다.</span></p>
+    {% if area or era %}
+      <p class="warn"><span data-en="No atlas matches this area and period.">이 권역·시대에 도감이 없습니다.</span></p>
     {% else %}
     <p class="warn"><span data-en="No plates have been rendered yet.">도판이 아직 하나도 안 떠 있습니다.</span>
       <span data-en="Run ">호스트에서 </span><code>python tools/render_atlas_pages.py</code><span
