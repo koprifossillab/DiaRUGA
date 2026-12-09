@@ -6303,6 +6303,13 @@ def _placement_dict(p) -> dict:
         # `DATA_ROOT` 기준 상대경로다** — `text_rel`·`plate_rel` 과 달리
         # 여기서 새로 조립하지 않는다(`import_atlas.py` 가 그대로 옮긴 값).
         "crop_rel": p.crop_image,
+        # 크롭이 나온 쪽 (347). **논문 도판은 도판 쪽이 `pdf_page` 에 있다** —
+        # 해설면이 따로 없어 `pdf_plate_page` 가 비고, 크롭을 `plate_url` 로만
+        # 걸면 바둑판 그림·「그림 보기」 가 아무 데도 안 갔다(논문 크롭
+        # 12,915 중 대부분). 도판면이 있으면 그쪽, 없으면 그 쪽이다.
+        "crop_url": (atlas_mod.page_url(key, p.volume, p.pdf_plate_page)
+                     or atlas_mod.page_url(key, p.volume, p.pdf_page))
+                    if p.crop_image else "",
     }
 
 
@@ -6728,7 +6735,7 @@ def _row_figure(places) -> dict | None:
     """
     for p in places:
         if p["crop_rel"]:
-            return {"rel": p["crop_rel"], "url": p["plate_url"], "crop": True,
+            return {"rel": p["crop_rel"], "url": p["crop_url"], "crop": True,
                     "label": f"fig. {p['figures']}" if p["figures"] else ""}
     for p in places:
         # **주석이 달린 자리는 도판이 아니다** — 실측 21건 전부가 `Tafel 아님 ·

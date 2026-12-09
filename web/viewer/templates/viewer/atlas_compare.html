@@ -94,7 +94,7 @@
       <tr>{% for r in rows %}<td>
         {% for pl in r.places %}
           {% if pl.crop_rel or pl.plate_rel and not pl.note %}
-            <a class="cfig" {% if pl.plate_url %}href="{{ pl.plate_url }}"{% endif %}>
+            <a class="cfig" {% if pl.crop_rel and pl.crop_url %}href="{{ pl.crop_url }}"{% elif pl.plate_url %}href="{{ pl.plate_url }}"{% endif %}>
               <img loading="lazy" alt="{{ r.name }}"
                    src="{% url 'image' %}?p={% if pl.crop_rel %}{{ pl.crop_rel|urlencode }}{% else %}{{ pl.plate_rel|urlencode }}{% endif %}&amp;w=600">
               <div class="cap">{% if pl.volume %}{{ pl.volume }} {% endif %}{{ pl.where }}{% if pl.figures %} fig. {{ pl.figures }}{% endif %}{% if pl.pdf_plate_page %} · p.{{ pl.pdf_plate_page }}{% endif %}</div>

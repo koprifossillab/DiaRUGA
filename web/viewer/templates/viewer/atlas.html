@@ -392,7 +392,7 @@
               이 그림 하나만 미리 보여준다 — `data-prev` 가 이미 범용이라
               JS 는 그대로다. 누르면 도판 쪽으로 간다(크롭 자체는 쪽이 아니다).
             {% endcomment %}
-            {% if pl.crop_rel %}<a class="chip" href="{{ pl.plate_url }}"
+            {% if pl.crop_rel %}<a class="chip"{% if pl.crop_url %} href="{{ pl.crop_url }}"{% else %} tabindex="0"{% endif %}
                data-prev="{{ pl.crop_rel }}" data-prevlabel="fig.{{ pl.figures }}"
                data-en="View figure">그림 보기</a>{% endif %}
             {% if pl.note %}

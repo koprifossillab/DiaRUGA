@@ -16,6 +16,9 @@
 - 8번 — `_row_figure`·비교 그림이 주석 달린 자리(`Tafel 아님`)의 쪽을
   띄우면 실패한다. 그 쪽은 권 뒤 색인이라 글자뿐이다(운영 사본에서 봤다)
 - 7번 — 열쇠를 `id`·`seq` 로 바꾸면 실패한다. 이 행은 반입마다 다시 생긴다
+- 9번 (347) — 크롭 링크를 `plate_url` 로만 걸면 실패한다. 논문 도판은 도판
+  쪽이 `pdf_page` 에 있고 `pdf_plate_page` 가 비어, 바둑판 그림을 눌러도
+  아무 데도 안 갔다. 목록의 「그림 보기」 와 비교 그림도 같은 문이다
 """
 import re
 import shutil
@@ -201,3 +204,37 @@ class AtlasCompareTests(DiaRUGATestCase):
         self.assertNotIn("p0205.png", r.content.decode())
         # 자리 줄에는 남는다 — 주석과 함께 사람이 읽는다
         self.assertContains(r, "Tafel 아님")
+
+
+class PaperCropLinkTests(DiaRUGATestCase):
+    """9번 — 논문 크롭은 그것이 나온 쪽으로 간다 (347)."""
+
+    def setUp(self):
+        super().setUp()
+        from pathlib import Path
+        from django.conf import settings
+        from .test_atlas_area import seed_plates
+        self.c = Client()
+        p = Atlas.objects.create(key="1992-harwood-kerguelen", title="Harwood 1992",
+                                 short="Harwood 1992", sort_order=1)
+        self.e = AtlasEntry.objects.create(
+            atlas=p, seq=1, name="Actinocyclus ingens", genus="Actinocyclus",
+            binomial="Actinocyclus ingens", rank="species")
+        # 논문 도판은 해설면이 따로 없다 — 도판 쪽이 `pdf_page` 다
+        AtlasPlacement.objects.create(
+            entry=self.e, seq=0, plate=1, figures="1", pdf_page=1,
+            crop_image="atlas/1992-harwood-kerguelen/crops/pl1_fig01.png")
+        seed_plates(Path(settings.DATA_ROOT), ["1992-harwood-kerguelen"])
+        self.page = reverse("atlas_page", args=["1992-harwood-kerguelen", "main", 1])
+
+    def test_바둑판_그림을_누르면_그_쪽으로_간다(self):
+        html = self.c.get(reverse("atlas"), {"q": "Actinocyclus"}).content.decode()
+        self.assertIn(f'<a class="afig" href="{self.page}">', html)
+        # 목록의 「그림 보기」 도 같은 쪽이다
+        self.assertRegex(html, r'<a class="chip" href="%s"\s+data-prev="atlas/1992-harwood'
+                         % re.escape(self.page))
+
+    def test_비교_그림도_그_쪽으로_간다(self):
+        r = self.c.get(reverse("atlas_compare"),
+                       {"e": ["1992-harwood-kerguelen:Actinocyclus ingens"]})
+        self.assertContains(r, f'<a class="cfig" href="{self.page}">')
