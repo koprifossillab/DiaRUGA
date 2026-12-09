@@ -31,6 +31,9 @@ AREA_OF_REF = {
     "gersonde_barcena1998": "antarctic", "zielinski_gersonde2002": "antarctic",
     "kato2024": "antarctic", "winter2012": "antarctic",
     "gersonde1990": "antarctic",    # ODP Leg 113 웨델해 (209)
+    # ODP 남극 논문 다섯 (348) — 케르겔렌(Leg 119·120·183)·남대서양(Leg 114)
+    "harwood_maruyama1992": "antarctic", "baldauf_barron1991": "antarctic",
+    "fenner1991": "antarctic", "arney2003": "antarctic", "bohaty2003": "antarctic",
     # winter_iwai2002 는 위에 있다 — 210 에서 원문 표로 갈아 끼웠다(시추공별 43행)
     "yanagisawa1998": "npacific", "iodp346": "npacific", "fujiwara2008": "npacific",
 }
@@ -39,6 +42,7 @@ AREA_OF_SCHEME = {
     "warnock2025": "antarctic", "censarek-ssodz": "antarctic",
     "censarek-nsodz": "antarctic", "gersonde1990": "antarctic",
     "winter2002": "antarctic",      # ODP Leg 178 남극반도 (210)
+    "arney2003": "antarctic", "bohaty2003": "antarctic",   # ODP Leg 183 (348)
     "npd": "npacific",
 }
 SCHEME_LABEL = {
@@ -47,6 +51,8 @@ SCHEME_LABEL = {
     "censarek-nsodz": "NSODZ (Censarek 2002)",
     "gersonde1990": "Gersonde & Burckle 1990",
     "winter2002": "Winter & Iwai 2002",
+    "arney2003": "Arney et al. 2003",
+    "bohaty2003": "Bohaty et al. 2003",
     "npd": "NPD (Yanagisawa & Akiba 1998)",
 }
 # 출처 → 도감 키. 같은 논문의 도판이 도감 표에 있다(207). FK 가 아니다 —
@@ -55,6 +61,12 @@ ATLAS_OF_REF = {
     "censarek2002": "2002-censarek-miocene",
     "zielinski2002b": "2002-zielinski-rouxia",
     "gersonde1990": "1990-gersonde-weddell",
+    # P38 도판과 같은 논문 (348)
+    "harwood_maruyama1992": "1992-harwood-kerguelen",
+    "baldauf_barron1991": "1991-baldauf-kerguelen",
+    "fenner1991": "1991-fenner-atlantic",
+    "arney2003": "2003-arney-kerguelen",
+    "bohaty2003": "2003-bohaty-kerguelen",
 }
 # Cody (2008) 두 모델 중 기본은 평균 — Warnock Table 2 가 그것을 인용한다
 MODELS = (("average", "평균범위"), ("total", "전범위"), ("both", "둘 다"))

@@ -66,7 +66,11 @@ SRC_DIR = DIADICTION / "datums"
 SRC_JSON = SRC_DIR / "diatom_datums_1.json"
 # 출처 파일 — 앞엣것이 14편 표, 뒤가 논문 한 편씩. 순서가 `seq`·출력 순서다
 SRC_JSONS = (SRC_JSON, SRC_DIR / "gersonde_burckle1990.json",
-             SRC_DIR / "winter_iwai2002.json")
+             SRC_DIR / "winter_iwai2002.json",
+             # ODP 남극 논문 다섯 (348 · 2026-12-09) — P38 도판과 같은 논문
+             SRC_DIR / "harwood_maruyama1992.json", SRC_DIR / "baldauf_barron1991.json",
+             SRC_DIR / "fenner1991.json", SRC_DIR / "arney2003.json",
+             SRC_DIR / "bohaty2003.json")
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "atlas" / "biodatum" / "datums.json"
 TAXON_NAMES = REPO / "taxon_names.json"
@@ -81,7 +85,9 @@ VARIANT_OF = {
     "Composite mid-age": "composite",
 }
 # Winter & Iwai (2002) 는 시추공마다 행이 따로다 — Site 가 variant 다 (210)
-CODE_VARIANT = {"SSODZ", "NSODZ", "Site 1095", "Site 1096", "Site 1101"}
+CODE_VARIANT = {"SSODZ", "NSODZ", "Site 1095", "Site 1096", "Site 1101",
+                # Fenner (1991) 도 시추공마다 행이 따로다 (348)
+                "Site 699", "Site 701", "Site 704"}
 
 # 재인용 경유 — 표 전체에서 경유 문헌은 Warnock 하나뿐이다. 다른 문구가
 # `경유`·`재인용` 을 달고 나오면 멈춘다
@@ -122,7 +128,8 @@ ZONE_SCHEME = {
 }
 # JSON 의 `zones` 가 코드를 직접 든다 — 여기 없는 코드면 멈춘다
 # (`web/viewer/biodatum.AREA_OF_SCHEME` 이 같은 목록을 권역에 맨다)
-ZONE_CODES = set(ZONE_SCHEME.values()) | {"gersonde1990", "winter2002"}
+ZONE_CODES = set(ZONE_SCHEME.values()) | {"gersonde1990", "winter2002",
+                                         "arney2003", "bohaty2003"}
 
 EPITHET = re.compile(r"^[a-zöäüéë\-]+$")
 
@@ -254,6 +261,8 @@ def convert(doc: dict, seq: dict[str, int] | None = None,
             "scheme": s.get("scheme") or "", "timescale": s.get("timescale") or "",
             "licence": s.get("licence") or "", "url": s.get("url") or "",
             "basis": s.get("basis") or "",
+            # 반입할 때 정한 것(348) — 화면의 참고문헌 줄에 그대로 뜬다
+            "memo": s.get("memo") or "",
         })
     keys = {r["key"] for r in refs}
 

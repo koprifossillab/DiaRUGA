@@ -56,6 +56,9 @@ REF_KEYS = {
     "gersonde_barcena1998", "zielinski_gersonde2002", "kato2024", "winter2012",
     "fujiwara2008",
     "gersonde1990",     # Gersonde & Burckle (1990) ODP Leg 113 — 209
+    # ODP 남극 논문 다섯 — 348
+    "harwood_maruyama1992", "baldauf_barron1991", "fenner1991", "arney2003",
+    "bohaty2003",
 }
 
 KINDS = {k for k, _ in BIODATUM_KINDS}
@@ -78,7 +81,10 @@ def put(doc: dict) -> tuple[int, int, int]:
             raise SystemExit(
                 f"REF_KEYS 에 없는 출처다: {key!r} — tools/parse_biodatums.py 가 못 보던 "
                 f"출처를 냈다. 열쇠를 정해 이 스크립트의 REF_KEYS 에 추가한다.")
+        # 반입 판단(`memo` · 348)이 맨 앞이다 — 화면의 참고문헌 줄이 이 칸을
+        # 그대로 낸다. 옛 JSON 에는 없어 `get` 으로 읽는다
         note = " · ".join(x for x in (
+            r.get("memo") or "",
             f"확보 경로: {r['basis']}" if r.get("basis") else "",
             f"이용 조건: {r['licence']}" if r.get("licence") else "") if x)
         ref, _ = Reference.objects.update_or_create(
