@@ -221,13 +221,30 @@ def area_keys(area: str) -> list[str]:
     return [k for k, a in AREA_OF.items() if a == area]
 
 
-def scope_keys(area: str = "", era: str = "") -> list[str]:
-    """권역·시대로 좁힌 도감 코드 (344). 둘 다 걸면 둘 다 맞는 것이다. 모르는
-    값이면 빈 목록 — `area_keys` 와 같은 약속이다(없는 값으로 걸렀다는 것이
-    화면에 드러난다). 시대는 그 논문이 다루는 범위의 가장 오래된 쪽이라
+def codes(v) -> list[str]:
+    """거르개 값 → 코드 목록 (346). 하나(문자열)도 여럿(목록)도 받는다 — 주소의
+    `area`·`era`·`atlas` 가 반복 칸이 되면서 부르는 자리마다 모양이 갈렸다.
+    빈 값은 버리고 겹친 것은 하나로, 차례는 들어온 대로다."""
+    if isinstance(v, str):
+        v = [v]
+    out = []
+    for x in v or ():
+        x = (x or "").strip()
+        if x and x not in out:
+            out.append(x)
+    return out
+
+
+def scope_keys(area=(), era=()) -> list[str]:
+    """권역·시대로 좁힌 도감 코드 (345 · 여럿은 346). **같은 칸 안에서는 어느
+    하나라도, 칸끼리는 둘 다** 맞는 것이다 — 남극·북대서양을 고르고 제4기를
+    걸면 두 권역의 제4기 도감이다. 모르는 값이면 그 값으로는 아무것도 안
+    걸린다 — `area_keys` 와 같은 약속이다(없는 값으로 걸렀다는 것이 화면에
+    드러난다). 시대는 그 논문이 다루는 범위의 가장 오래된 쪽이라
     (`PERIODS`) 시대가 빈 Schmidt 는 시대를 걸면 빠진다."""
+    areas, eras = set(codes(area)), set(codes(era))
     return [k for k, (a, _d, p, _age) in PROFILE.items()
-            if (not area or a == area) and (not era or p == era)]
+            if (not areas or a in areas) and (not eras or p in eras)]
 
 
 def _root() -> Path:

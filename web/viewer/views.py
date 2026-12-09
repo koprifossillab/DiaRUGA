@@ -2343,13 +2343,12 @@ def atlas_index(request):
     도판을 안 구웠으면 카드만 빈다 — 한쪽이 없다고 다른 쪽이 안 뜨지 않는다.
     """
     q = (request.GET.get("q") or "").strip()
-    atlas_key = (request.GET.get("atlas") or "").strip()
     genus = (request.GET.get("genus") or "").strip()
-    area = (request.GET.get("area") or "").strip()
-    # **시대** (344 · 사용자 2026-12-09). 권역과 같은 자리의 거르개다 — 도감
-    # 코드로 좁히고, 둘 다 걸면 둘 다 맞는 것만 남는다. 시대는 그 논문이 다루는
-    # 범위의 가장 오래된 쪽이다(`atlas.PERIODS` · 343).
-    era = (request.GET.get("era") or "").strip()
+    # **도감·권역·시대는 여럿을 고른다** (346 · 사용자 2026-12-09). 주소에서
+    # 반복 칸이다(`area=antarctic&area=natlantic`). 같은 칸 안에서는 어느
+    # 하나라도, 칸끼리는 둘 다 맞는 것이다(`atlas.scope_keys`). 시대는 그
+    # 논문이 다루는 범위의 가장 오래된 쪽이다(`atlas.PERIODS` · 343·345).
+    atlas_keys, areas, eras = _atlas_picks(request.GET)
     try:
         offset = max(0, int(request.GET.get("offset", 0)))
     except ValueError:
@@ -2359,56 +2358,73 @@ def atlas_index(request):
     # **권역은 검색이 아니라 보는 자리다** (196). 권역만 고른 채로는 카드
     # 목록이 그 권역으로 좁혀질 뿐 결과 화면으로 안 넘어간다 — 사람이 청한
     # 것이 "한국·남극·전역으로 구분해서 보는 것" 이다.
-    searched = bool(q or atlas_key or genus)
+    searched = bool(q or atlas_keys or genus)
     books = data.atlas_list()
-    if (area or era) and not atlas_key:
-        # 도감 칩도 그 권역·시대 것만. 권역 밖의 도감을 고르면 권역이 조용히
-        # 풀리는데, 애초에 안 보이면 그 갈래가 없다.
-        keys = set(atlas_mod.scope_keys(area, era))
+    if areas or eras:
+        # 도감 칩도 그 권역·시대 것만 — 범위 밖의 도감을 고를 문이 애초에
+        # 없게. 주소로 들고 온 것은 남긴다(고른 것이 칩에서 사라지면 무엇으로
+        # 걸렀는지가 안 보인다).
+        keys = set(atlas_mod.scope_keys(areas, eras)) | set(atlas_keys)
         books = [b for b in books if b["key"] in keys]
     ctx = {
         "atlases": plates,
-        "area": area,
-        "area_label": atlas_mod.AREA_LABEL.get(area, ""),
-        # 모르는 권역이면 아무것도 안 걸린다. 조용히 전체를 내면 거르개가
+        "atlas_keys": atlas_keys, "areas": areas, "eras": eras,
+        # 모르는 값이면 그 값으로는 아무것도 안 걸린다. 조용히 넘기면 거르개가
         # 죽은 것을 모른다 — 화면이 말한다.
-        "area_unknown": bool(area) and area not in atlas_mod.AREA_LABEL,
-        "era": era,
-        "era_label": atlas_mod.PERIOD_LABEL.get(era, ""),
-        "era_unknown": bool(era) and era not in atlas_mod.PERIOD_LABEL,
-        "area_groups": _atlas_area_groups(plates, area, era),
+        "area_unknown": [a for a in areas if a not in atlas_mod.AREA_LABEL],
+        "era_unknown": [e for e in eras if e not in atlas_mod.PERIOD_LABEL],
+        "area_groups": _atlas_area_groups(plates, areas, eras),
         # 굽는 중일 수 있다. **몇 쪽 중 몇 쪽인지 화면이 말한다** — 안 말하면
         # 덜 구운 상태를 "원본이 그만큼" 으로 읽는다.
         "partial": [a for a in plates if a["partial"]],
         "books": books,
         "searched": searched,
-        "genera": data.atlas_genera(atlas_key, area, era),
+        "genera": data.atlas_genera(atlas_keys, areas, eras),
+        "q": q, "genus": genus,
     }
     if searched:
-        ctx.update(data.atlas_search(q, atlas_key, genus, offset, area=area,
-                                     era=era))
+        ctx.update(data.atlas_search(q, atlas_keys, genus, offset, area=areas,
+                                     era=eras))
         base = reverse("atlas")
-        keep = {k: v for k, v in (("q", q), ("atlas", atlas_key),
-                                  ("genus", genus), ("area", area),
-                                  ("era", era)) if v}
+        keep = _atlas_qs(q, atlas_keys, genus, areas, eras)
         for name, off in (("prev_url", ctx["prev_offset"]),
                           ("next_url", ctx["next_offset"])):
-            ctx[name] = (f"{base}?{urlencode({**keep, 'offset': off})}"
+            ctx[name] = (f"{base}?{urlencode(keep + [('offset', off)])}"
                          if off is not None else None)
         # 칩 주소는 `offset` 을 안 들고 간다 — 거르는 것을 바꾸면 결과가
         # 달라지는데 옛 페이지 번호를 그대로 쓰면 빈 화면이 나온다.
         ctx["chip_base"] = base
         ctx["keep_q"] = q
-    else:
-        ctx["q"] = q
-        ctx["atlas_key"] = atlas_key
-        ctx["genus"] = genus
-    # **거르개 주소는 화면이 아니라 여기서 만든다** (141). 넷(`q`·`atlas`·
-    # `genus`·`area`)이 서로 살아남아야 하는데 템플릿에서 이어 붙이면 자리마다
-    # 빠뜨리는 것이 달라진다 — 실제로 도감 칩이 `genus` 를 떨어뜨리고 있었다.
-    # 거른 것을 **하나씩 지울 수 있어야** 한다.
-    ctx.update(_atlas_chips(q, atlas_key, genus, area, ctx["books"], era))
+    # **거르개 주소는 화면이 아니라 여기서 만든다** (141). 다섯(`q`·`atlas`·
+    # `genus`·`area`·`era`)이 서로 살아남아야 하는데 템플릿에서 이어 붙이면
+    # 자리마다 빠뜨리는 것이 달라진다 — 실제로 도감 칩이 `genus` 를 떨어뜨리고
+    # 있었다. 거른 것을 **하나씩 지울 수 있어야** 한다.
+    ctx.update(_atlas_chips(q, atlas_keys, genus, areas, ctx["books"], eras))
     return render(request, "viewer/atlas.html", ctx)
+
+
+def _atlas_picks(get):
+    """주소의 `atlas`·`area`·`era` → 코드 목록 셋 (346). 반복 칸이다.
+
+    권역·시대는 **정해 둔 차례로** 세운다(`AREAS`·`PERIODS` · 모르는 것은 끝에)
+    — 누른 차례가 주소에 남으면 같은 거르개가 주소 둘이 된다. 도감은 들어온
+    차례다(차례를 정할 표가 따로 없다)."""
+    def ordered(vals, table):
+        rank = {c: i for i, (c, _) in enumerate(table)}
+        return sorted(vals, key=lambda c: rank.get(c, len(rank)))
+    return (atlas_mod.codes(get.getlist("atlas")),
+            ordered(atlas_mod.codes(get.getlist("area")), atlas_mod.AREAS),
+            ordered(atlas_mod.codes(get.getlist("era")), atlas_mod.PERIODS))
+
+
+def _atlas_qs(q, atlas_keys, genus, areas, eras) -> list:
+    """거르개 → 주소의 `(이름, 값)` 쌍. 반복 칸이라 사전이 아니라 쌍이다."""
+    out = [("q", q)] if q else []
+    out += [("atlas", k) for k in atlas_keys]
+    out += [("genus", genus)] if genus else []
+    out += [("area", a) for a in areas]
+    out += [("era", e) for e in eras]
+    return out
 
 
 def atlas_compare(request):
@@ -2446,7 +2462,7 @@ def atlas_compare(request):
     })
 
 
-def _atlas_area_groups(plates, area="", era=""):
+def _atlas_area_groups(plates, areas=(), eras=()):
     """도감 카드를 권역별로 (196). `[{code, label, books, papers, periods}]` —
     권역 차례는 `atlas.AREAS` 다. **권역을 모르는 도감은 "권역 미정" 으로 따로
     선다** — `global` 에 뭉개면 새 도감이 조용히 "전역" 에 앉는다(`area_of`
@@ -2460,13 +2476,13 @@ def _atlas_area_groups(plates, area="", era=""):
     "시대 미정" 으로 끝에 선다 — 안 내면 카드가 조용히 사라진다. 묶음
     안에서는 연도순이다(코드가 연도로 시작한다).
     """
-    if era:
+    if eras:
         # **시대를 걸면 시대가 없는 것(다권 도감 Schmidt · 시대 미정)은
-        # 빠진다** (344) — 거르개 칩의 수(`scope_keys`)와 같은 식이어야 한다
-        plates = [a for a in plates if a.get("period", "") == era]
+        # 빠진다** (345) — 거르개 칩의 수(`scope_keys`)와 같은 식이어야 한다
+        plates = [a for a in plates if a.get("period", "") in eras]
     want = [(code, label) for code, label in atlas_mod.AREAS
-            if not area or code == area]
-    if not area:
+            if not areas or code in areas]
+    if not areas:
         want.append(("", "권역 미정"))
     out = []
     for code, label in want:
@@ -2582,52 +2598,58 @@ def atlas_suggest(request):
     """
     # 도감 화면의 검색창은 거르개(도감·권역) 안의 이름만 받는다 (196) —
     # 거르개 밖의 이름을 권하면 골라도 결과가 빈다
+    atlas_keys, areas, eras = _atlas_picks(request.GET)
     rows = data.atlas_suggest(request.GET.get("q") or "", limit=20,
-                              atlas_key=(request.GET.get("atlas") or "").strip(),
-                              area=(request.GET.get("area") or "").strip(),
-                              era=(request.GET.get("era") or "").strip())
+                              atlas_key=atlas_keys, area=areas, era=eras)
     return JsonResponse({"rows": rows})
 
 
-def _atlas_chips(q, atlas_key, genus, area, books, era=""):
-    """도감·권역 칩의 주소. **`offset` 은 안 들고 간다** — 거르개가 바뀌면
+def _atlas_chips(q, atlas_keys, genus, areas, books, eras=()):
+    """도감·권역·시대 칩의 주소. **`offset` 은 안 들고 간다** — 거르개가 바뀌면
     결과 수가 달라져 옛 페이지 번호가 빈 화면이 된다.
 
-    **권역 칩은 도감을 뗀다.** 도감이 권역보다 좁아 둘을 함께 들고 가면
-    한국 도감을 고른 채 남극을 누르는 갈래가 생기는데, 그때 화면은 남극이
-    켜져 있고 결과는 한국 도감이다. 도감 칩은 권역을 들고 간다 — 그 권역
-    안의 도감만 칩으로 보이니 어긋날 일이 없다(`atlas_index`).
+    **칩은 넣었다 빼는 단추다** (346 · 사용자 2026-12-09). 누르면 그 값이
+    고른 목록에 들어가고, 이미 들어 있으면 빠진다. 「모든 …」 이 그 칸을
+    비운다.
+
+    **권역·시대를 바꾸면 범위 밖으로 나간 도감은 뗀다.** 도감이 권역보다 좁아
+    (`data._atlas_scope`) 둘을 그대로 들고 가면 한국 도감을 고른 채 남극만
+    남기는 갈래가 생기는데, 그때 화면은 남극이 켜져 있고 결과는 한국 도감이다.
+    범위 안에 남는 도감은 그대로 둔다 — 권역을 하나 더 켠다고 고른 도감이
+    풀리면 다시 골라야 한다.
 
     속은 칩이 아니라 폼의 고르는 목록이라(196) 여기 주소가 없다 — 폼이 `q`·
-    `atlas`·`area` 를 숨은 칸으로 들고 가서 같은 것이 살아남는다.
+    `atlas`·`area`·`era` 를 숨은 칸으로 들고 가서 같은 것이 살아남는다.
     """
     base = reverse("atlas")
 
-    def url(**over):
-        keep = {"q": q, "atlas": atlas_key, "genus": genus, "area": area,
-                "era": era}
-        keep.update(over)
-        keep = {k: v for k, v in keep.items() if v}
-        return f"{base}?{urlencode(keep)}" if keep else base
+    def url(atlas=None, area=None, era=None, **over):
+        a = areas if area is None else area
+        e = eras if era is None else era
+        k = atlas_keys if atlas is None else atlas
+        if area is not None or era is not None:
+            inside = set(atlas_mod.scope_keys(a, e))
+            k = [x for x in k if x in inside]
+        keep = {"q": q, "genus": genus, **over}
+        pairs = _atlas_qs(keep["q"], k, keep["genus"], a, e)
+        return f"{base}?{urlencode(pairs)}" if pairs else base
 
-    # 권역마다 도감이 몇인지 칩에 적는다 — 고르기 전에 크기가 보인다.
-    # `books` 는 권역으로 이미 좁혀져 왔을 수 있어 전부를 다시 센다
-    # 시대를 걸었으면 그 시대 안에서 센다 — 칩의 수는 누르면 남을 도감 수다.
-    # 시대 칩은 거꾸로 지금 권역 안에서 센다 (344)
-    per_area = {}
-    for k in atlas_mod.scope_keys("", era):
-        per_area[atlas_mod.area_of(k)] = per_area.get(atlas_mod.area_of(k), 0) + 1
-    per_era = {}
-    for k in atlas_mod.scope_keys(area, ""):
-        p = atlas_mod.PROFILE[k][2]
-        per_era[p] = per_era.get(p, 0) + 1
-    chips = [{**b, "url": url(atlas=b["key"]), "on": atlas_key == b["key"],
+    def flip(lst, code, table):
+        got = [x for x in lst if x != code] if code in lst else [*lst, code]
+        rank = {c: i for i, (c, _) in enumerate(table)} if table else {}
+        return sorted(got, key=lambda c: rank.get(c, len(rank))) if table else got
+
+    # 칩마다 도감이 몇인지 적는다 — 고르기 전에 크기가 보인다. 권역 칩은 지금
+    # 시대 안에서, 시대 칩은 지금 권역 안에서 센다 — **그 값 하나의 크기**다
+    # (켜면 늘어나는 양이 아니다)
+    chips = [{**b, "url": url(atlas=flip(atlas_keys, b["key"], None)),
+              "on": b["key"] in atlas_keys,
               "area": atlas_mod.area_of(b["key"])} for b in books]
-    # **권역을 안 골랐으면 도감을 칩으로 안 편다** (343). 아흔넷이 칩 한 줄에
-    # 서면 고르는 줄이 아니라 벽이다. 다권 도감 둘만 칩으로 두고 나머지는
+    # **권역·시대를 안 골랐으면 도감을 칩으로 안 편다** (343). 아흔넷이 칩 한
+    # 줄에 서면 고르는 줄이 아니라 벽이다. 다권 도감 둘만 칩으로 두고 나머지는
     # 권역별로 묶은 고르기 목록(`<optgroup>`)에 싣는다. 권역을 고르면 그
     # 권역의 것만 남으니(많아야 스물일곱) 그때는 칩이다.
-    if area or era:
+    if areas or eras:
         book_chips, book_groups = chips, []
     else:
         book_chips = [c for c in chips if c["key"] in _BOOK_ATLAS_CODES]
@@ -2639,20 +2661,26 @@ def _atlas_chips(q, atlas_key, genus, area, books, era=""):
                 book_groups.append({"label": label, "books": got})
     return {
         # 「지운다」 — 찾은 것(검색어·도감·속)만 지우고 권역·시대는 남긴다
-        "clear_url": url(q="", atlas="", genus=""),
-        "atlas_all_url": url(atlas=""),
-        "area_all_url": url(area="", atlas=""),
-        "area_chips": [{"code": code, "label": label, "n": per_area.get(code, 0),
-                        "url": url(area=code, atlas=""), "on": area == code}
+        "clear_url": url(atlas=[], q="", genus=""),
+        "atlas_all_url": url(atlas=[]),
+        "area_all_url": url(area=[]),
+        "area_chips": [{"code": code, "label": label,
+                        "n": len(atlas_mod.scope_keys([code], eras)),
+                        "url": url(area=flip(areas, code, atlas_mod.AREAS)),
+                        "on": code in areas}
                        for code, label in atlas_mod.AREAS],
-        "era_all_url": url(era="", atlas=""),
-        "era_chips": [{"code": code, "label": label, "n": per_era.get(code, 0),
-                       "url": url(era=code, atlas=""), "on": era == code}
+        "era_all_url": url(era=[]),
+        "era_chips": [{"code": code, "label": label,
+                       "n": len(atlas_mod.scope_keys(areas, [code])),
+                       "url": url(era=flip(eras, code, atlas_mod.PERIODS)),
+                       "on": code in eras}
                       for code, label in atlas_mod.PERIODS],
         "book_chips": book_chips,
         "book_groups": book_groups,
-        "book_picked": next((c for c in chips if c["on"]
-                             and c["key"] not in _BOOK_ATLAS_CODES), None),
+        # 목록에서 고른 논문은 칩으로도 남는다 — 무엇으로 걸렀는지가 목록
+        # 안에 숨으면 안 보인다. 누르면 빠진다
+        "book_picked": [c for c in chips if c["on"]
+                        and c["key"] not in _BOOK_ATLAS_CODES] if book_groups else [],
     }
 
 

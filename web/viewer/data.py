@@ -6228,23 +6228,28 @@ def atlas_list() -> list[dict]:
                                   .order_by("sort_order", "key")]
 
 
-def _atlas_scope(qs, atlas_key: str = "", area: str = "", era: str = ""):
-    """도감·권역 거르개 — `atlas_search`·`atlas_genera`·`atlas_suggest` 가 같은
-    것을 쓴다 (196). **도감이 권역보다 좁다** — 도감을 골랐으면 권역은 그
-    도감이 이미 말하는 것이라 안 본다. 권역만 골랐으면 그 권역의 도감
-    코드로 거른다(`atlas.area_keys`). 모르는 권역이면 코드가 하나도 없어
-    결과가 빈다 — 조용히 전체를 내면 거르개가 죽은 것을 아무도 모른다.
+def _atlas_scope(qs, atlas_key=(), area=(), era=()):
+    """도감·권역·시대 거르개 — `atlas_search`·`atlas_genera`·`atlas_suggest` 가
+    같은 것을 쓴다 (196 · 345). 셋 다 **여럿을 받는다** (346) — 문자열 하나도
+    된다(`atlas.codes`).
+
+    **도감이 권역보다 좁다** — 도감을 골랐으면 권역·시대는 그 도감이 이미
+    말하는 것이라 안 본다(칩 주소가 범위 밖의 도감을 떼어 둘이 어긋날 일이
+    없다 — `views._atlas_chips`). 권역·시대만 골랐으면 그 도감 코드로
+    거른다(`atlas.scope_keys`). 모르는 권역이면 코드가 하나도 없어 결과가
+    빈다 — 조용히 전체를 내면 거르개가 죽은 것을 아무도 모른다.
     """
     from . import atlas as atlas_mod
-    if atlas_key:
-        return qs.filter(atlas__key=atlas_key)
-    # 시대(344)는 권역과 같은 자리에서 걸린다 — 둘 다 도감 코드로 좁힌다
-    if area or era:
-        return qs.filter(atlas__key__in=atlas_mod.scope_keys(area, era))
+    keys = atlas_mod.codes(atlas_key)
+    if keys:
+        return qs.filter(atlas__key__in=keys)
+    areas, eras = atlas_mod.codes(area), atlas_mod.codes(era)
+    if areas or eras:
+        return qs.filter(atlas__key__in=atlas_mod.scope_keys(areas, eras))
     return qs
 
 
-def atlas_genera(atlas_key: str = "", area: str = "", era: str = "") -> list[dict]:
+def atlas_genera(atlas_key=(), area=(), era=()) -> list[dict]:
     """속 목록 — **이름순, 전부.** 고르는 목록(`<select>`)으로 쓴다 (196).
 
     칩으로 늘어놓을 때는 많은 순 예순 개였다 — 목록으로 바뀌면서 찾는 법이
@@ -6620,8 +6625,8 @@ def _synonym_binomials(q: str) -> set[str]:
         status="synonym", valid_name__iexact=q).values_list("binomial", flat=True))
 
 
-def atlas_search(q: str = "", atlas_key: str = "", genus: str = "",
-                 offset: int = 0, area: str = "", era: str = "") -> dict:
+def atlas_search(q: str = "", atlas_key=(), genus: str = "",
+                 offset: int = 0, area=(), era=()) -> dict:
     """도감 항목 검색.
 
     **찾는 것은 셋이다** — 표제어(`name`, 저자까지 붙어 있다) · 이명법
@@ -6660,7 +6665,7 @@ def atlas_search(q: str = "", atlas_key: str = "", genus: str = "",
     page = list(qs[offset:offset + ATLAS_PER_PAGE])
     rows = _atlas_rows(page)
     return {
-        "q": q, "atlas_key": atlas_key, "genus": genus, "area": area,
+        "q": q, "genus": genus,
         "total": total, "offset": offset, "per_page": ATLAS_PER_PAGE,
         "rows": rows,
         "shown_from": offset + 1 if rows else 0,
@@ -6828,8 +6833,8 @@ def _atlas_name_rows(entries) -> list[dict]:
     return out
 
 
-def atlas_suggest(q: str = "", limit: int = 20, atlas_key: str = "",
-                  area: str = "", era: str = "") -> list[dict]:
+def atlas_suggest(q: str = "", limit: int = 20, atlas_key=(),
+                  area=(), era=()) -> list[dict]:
     """종명 칸의 자동완성 — **도감에 실린 이름**을 준다 (149).
 
     `species_seen()` 과 짝이다. 그쪽은 이미 적은 종명을 주므로 **처음 적는

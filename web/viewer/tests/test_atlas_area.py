@@ -219,12 +219,16 @@ class AtlasAreaPaperTests(DiaRUGATestCase):
         self.assertIn('href="/atlas/?atlas=1999-koc-gardar&amp;area=natlantic"', html)
         self.assertNotIn('class="bookpick"', html)
         # 권역 칩이 도감 수를 말한다
-        self.assertRegex(html, r'area=natlantic">북대서양·북극해 <span class="dim">14</span>')
+        # 켜진 권역 칩을 다시 누르면 빠진다(346)
+        self.assertIn('<a class="chip on" href="/atlas/">북대서양·북극해 <span class="dim">14</span>', html)
 
-        # 목록에서 고른 것은 칩으로도 남는다
+        # 목록에서 고른 것은 칩으로도 남고, 누르면 빠진다(346 — 여럿을 고른다)
         html = self.get(atlas="1999-koc-gardar")
-        self.assertIn('class="chip on" href="/atlas/?atlas=1999-koc-gardar"', html)
-        self.assertIn('<option value="/atlas/?atlas=1999-koc-gardar" selected>', html)
+        self.assertIn('class="chip on" href="/atlas/" title="Koç 1999', html)
+        self.assertIn('<option value="/atlas/">✓ Koç 1999', html)
+        # 다른 것을 고르면 더해진다
+        self.assertIn('<option value="/atlas/?atlas=1999-koc-gardar&amp;'
+                      'atlas=1975-mccollum-southernocean">McCollum 1975', html)
 
     # 9) 논문은 권역 안에서 시대로 묶이고, 카드가 시추·시대를 말한다
     def test_papers_grouped_by_period_with_profile_line(self):
@@ -320,3 +324,101 @@ class AtlasEraTests(DiaRUGATestCase):
         html = self.get(era="X").content.decode()
         self.assertIn("모르는 시대입니다", html)
         self.assertIn("이 권역·시대에 도감이 없습니다", html)
+
+
+class AtlasMultiPickTests(DiaRUGATestCase):
+    """도감·권역·시대를 여럿 고른다 (346 · 사용자 2026-12-09).
+
+    ## 되살려서 잡히는가
+
+    - 15번 — `atlas.scope_keys` 가 값 하나만 보면 실패한다. 남극·북대서양을
+      골랐는데 한쪽만 나온다. 칸끼리는 둘 다 맞아야 한다(권역 × 시대)
+    - 16번 — 칩이 값을 넣었다 빼지 않고 갈아 끼우면 실패한다. 두 번째 권역을
+      누르면 첫 번째가 풀린다
+    - 17번 — `_atlas_scope` 가 도감 하나만 보면 실패한다
+    - 18번 — 권역·시대 칩이 범위 밖의 도감을 안 떼면 실패한다(한국 도감을
+      고른 채 남극만 켜면 화면과 결과가 어긋난다). 범위 안의 것까지 떼도
+      실패한다 — 권역을 하나 더 켤 때마다 도감을 다시 골라야 한다
+    """
+
+    PAPERS = AtlasAreaPaperTests.PAPERS
+
+    def setUp(self):
+        super().setUp()
+        seed_paper_world(self)
+
+    def get(self, **q):
+        return self.c.get(reverse("atlas"), q)
+
+    # 15) 권역 둘 · 시대 둘 — 칸 안은 어느 하나, 칸끼리는 둘 다
+    def test_many_areas_and_eras(self):
+        def total(**q):
+            return self.get(q="Navicula", **q).context["total"]
+        self.assertEqual(total(area=["antarctic", "natlantic"]), 3)
+        self.assertEqual(total(area=["antarctic", "natlantic"], era=["K", "Q"]), 2)
+        self.assertEqual(total(era=["Pg", "Q"]), 2)
+        got = set(atlas_mod.scope_keys(["antarctic"], ["K", "Pg"]))
+        self.assertEqual(got, set(atlas_mod.scope_keys("antarctic", "K"))
+                         | set(atlas_mod.scope_keys("antarctic", "Pg")))
+        self.assertIn("1975-mccollum-southernocean", got)
+        self.assertNotIn("1999-koc-gardar", got)
+        # 카드도 두 권역이 다 선다
+        html = self.get(area=["korea", "natlantic"]).content.decode()
+        self.assertIn("korean 도감", html)
+        self.assertIn("1999-koc-gardar 도감", html)
+        self.assertNotIn("1990-gersonde-cretaceous 도감", html)
+        # 자동완성도 같은 거르개다
+        rows = self.c.get(reverse("atlas_suggest"),
+                          {"q": "Navi", "area": ["korea", "natlantic"]}).json()["rows"]
+        self.assertEqual(rows, [])     # 논문 쪽은 binomial 이 비어 자동완성에 없다
+
+    # 16) 칩은 넣었다 뺀다
+    def test_chips_toggle(self):
+        ctx = self.get(area="antarctic", era="K").context
+        chips = {c["code"]: c for c in ctx["area_chips"]}
+        self.assertTrue(chips["antarctic"]["on"])
+        self.assertFalse(chips["natlantic"]["on"])
+        self.assertEqual(chips["natlantic"]["url"],
+                         "/atlas/?area=antarctic&area=natlantic&era=K")
+        self.assertEqual(chips["antarctic"]["url"], "/atlas/?era=K")
+        eras = {c["code"]: c for c in ctx["era_chips"]}
+        self.assertEqual(eras["K"]["url"], "/atlas/?area=antarctic")
+        self.assertEqual(eras["Pg"]["url"], "/atlas/?area=antarctic&era=Pg&era=K"
+                         if [p for p, _ in atlas_mod.PERIODS].index("Pg")
+                         < [p for p, _ in atlas_mod.PERIODS].index("K")
+                         else "/atlas/?area=antarctic&era=K&era=Pg")
+        # 차례는 표의 차례다 — 누른 차례가 주소를 가르지 않는다
+        a = self.get(area=["natlantic", "antarctic"]).context["areas"]
+        self.assertEqual(a, ["antarctic", "natlantic"]
+                         if [c for c, _ in atlas_mod.AREAS].index("antarctic")
+                         < [c for c, _ in atlas_mod.AREAS].index("natlantic")
+                         else ["natlantic", "antarctic"])
+
+    # 17) 도감도 여럿
+    def test_many_atlases(self):
+        r = self.get(q="Navicula", atlas=["1990-gersonde-cretaceous", "1999-koc-gardar"])
+        self.assertEqual(r.context["total"], 2)
+        picked = {c["key"]: c for c in r.context["book_picked"]}
+        self.assertEqual(sorted(picked), ["1990-gersonde-cretaceous", "1999-koc-gardar"])
+        self.assertEqual(picked["1990-gersonde-cretaceous"]["url"],
+                         "/atlas/?q=Navicula&atlas=1999-koc-gardar")
+        # 다권 도감 칩을 누르면 더해진다
+        chips = {c["key"]: c for c in r.context["book_chips"]}
+        self.assertFalse(chips["korean"]["on"])
+        self.assertEqual(chips["korean"]["url"], "/atlas/?q=Navicula&atlas=1990-gersonde-cretaceous"
+                         "&atlas=1999-koc-gardar&atlas=korean")
+        html = r.content.decode()
+        self.assertIn('<input type="hidden" name="atlas" value="1990-gersonde-cretaceous">', html)
+        self.assertIn('<input type="hidden" name="atlas" value="1999-koc-gardar">', html)
+
+    # 18) 권역·시대를 바꾸면 범위 밖의 도감만 뗀다
+    def test_scope_change_drops_only_outside_atlases(self):
+        ctx = self.get(atlas=["korean", "1999-koc-gardar"]).context
+        chips = {c["code"]: c for c in ctx["area_chips"]}
+        self.assertEqual(chips["natlantic"]["url"],
+                         "/atlas/?atlas=1999-koc-gardar&area=natlantic")
+        self.assertEqual(chips["antarctic"]["url"], "/atlas/?area=antarctic")
+        ctx = self.get(atlas="1999-koc-gardar", area="natlantic").context
+        chips = {c["code"]: c for c in ctx["area_chips"]}
+        self.assertIn("atlas=1999-koc-gardar", chips["antarctic"]["url"])
+        self.assertIn("atlas=1999-koc-gardar", ctx["area_all_url"])
