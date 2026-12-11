@@ -54,6 +54,16 @@
   *praecurta*·*cylindrica*·*pusilla*)은 *Fragilariopsis* 조합이 AlgaeBase 에
   없어 *Nitzschia* 쪽이 유효다. 2절의 원문 확인 셋은 그대로 남아 있다
 
+- `Diadiction/names/algaebase/p38_filled_20261211.json` — P38 ODP·DSDP
+  논문 도판(277~342)의 판정 없는 883종 가운데 **먼저 조회한 300종**
+  (2026-12-11 · batch01~06 · 350). `paper_plates_filled` 와 같은 네 칸
+  JSON 이라 `from_paper_plates()` 로 읽는다. 같은 답의 표
+  (`p38_answered_20261211.md`, 체크한 300행)와 묶음 여섯(`p38_batches_
+  20261211/`)이 옆에 있다. 나머지 583종은 아직 조회 전이다. 300 열쇠 모두
+  도감 항목의 `binomial` 에 있고 기존 판정과 겹치는 것이 없다. 속이 바뀌는
+  이명 87건 가운데 중심규조 ↔ 깃돌말 같은 오연결은 보이지 않아 `HOLD` 에
+  더한 것이 없다
+
 열쇠는 `tools/harvest_worms.binomial()` 로 정규화한다 — `var.`·`sp.`
 꼬리는 종 단위로 뭉뚱그려진다(예: `Actinocyclus ehrenbergii var.
 tenella` → `Actinocyclus ehrenbergii`). **두 소스가 같은 binomial 을
@@ -84,6 +94,7 @@ PAPER_FILLED = DIADICTION / "names/algaebase/paper_plates_filled_20260831.json"
 PAPER_FILLED_2002 = DIADICTION / "names/algaebase/antarctic2002_filled_20260918.json"
 BIODATUM_ANSWERED = DIADICTION / "names/algaebase/biodatum_answered_20260918.md"
 WEDDELL_ANSWERED = DIADICTION / "names/algaebase/weddell1990_answered_20260920.md"
+P38_FILLED = DIADICTION / "names/algaebase/p38_filled_20261211.json"
 
 # **판정을 그대로 반영하지 않는 이름** — 조회한 사람이 정리 노트에서 짚었다.
 # `Nitzschia denticuloides`: AlgaeBase 가 `N. amphibia f. frauenfeldii`(담수종의
@@ -325,6 +336,9 @@ def main() -> int:
     # 웨델해 1990 의 18종(09-20) — 같은 규칙
     paper4 = from_answered_md(WEDDELL_ANSWERED, "weddell1990-answered-20260920")
     merged = merge(merged, paper4)
+    # P38 ODP·DSDP 논문 도판 300종(12-11 · 350) — 같은 규칙
+    paper5 = from_paper_plates(P38_FILLED, "p38-filled-20261211")
+    merged = merge(merged, paper5)
     for b, why in {**HOLD, **REMARK}.items():
         if b in merged and why not in merged[b]["note"]:
             merged[b]["note"] = (merged[b]["note"] + " · " + why).strip(" ·")
@@ -336,7 +350,7 @@ def main() -> int:
     overlap = set(worms) & set(paper)
     print(f"worms_master {len(worms)} · paper_plates {len(paper)} "
           f"· 겹침 {len(overlap)} · 남극2002 {len(paper2)} · 기준면 {len(paper3)} "
-          f"· 웨델해 {len(paper4)} "
+          f"· 웨델해 {len(paper4)} · P38 {len(paper5)} "
           f"· 덤 {len(EXTRA)} · 합계 {len(merged)}")
     print("  " + " · ".join(f"{k} {v}" for k, v in c.most_common()))
 
