@@ -267,3 +267,13 @@ class AtlasSearchTests(DiaRUGATestCase):
         html = self.get(q="Navicula abrupta")
         self.assertNotIn("현재 통용 학명", html)
         self.assertNotIn('class="entryextra taxon"', html)
+
+    # 18-1) 바둑판 카드에도 현재 통용 학명이 뜬다. 16번은 페이지 전체를 보아
+    # 목록 쪽 줄만으로 통과하므로, 바둑판 칸만 잘라서 본다
+    def test_grid_card_shows_current_name(self):
+        html = self.get(q="Actinocyclus Ehrenbergii")
+        grid = html.split('<div class="agrid">', 1)[1]
+        self.assertIn('class="ataxon"', grid)
+        self.assertIn("Actinocyclus octonarius", grid)
+        html = self.get(q="Navicula abrupta")
+        self.assertNotIn('class="ataxon"', html)

@@ -121,6 +121,8 @@
   .afig.failed img { display: none; }
   .acard .aname { font-size: .88rem; line-height: 1.3; overflow-wrap: anywhere; }
   .acard .dim { font-size: .78rem; }
+  .acard .ataxon { font-size: .8rem; line-height: 1.3; overflow-wrap: anywhere; }
+  .acard .ataxon .chip { font-size: .72rem; padding: 0 5px; }
   .apick { font-size: .82rem; display: flex; gap: 5px; align-items: center;
            margin-top: auto; cursor: pointer; }
   .apick input:disabled + span { color: var(--dim); }
@@ -504,6 +506,19 @@
         <div class="afig nofig" data-en="No figure">그림 없음</div>
       {% endif %}
       <div class="aname"><i>{{ r.name }}</i></div>
+      {% if r.taxon %}
+        {% comment %}
+          학명 유효성 (P24) — 목록 보기의 「이명 · 현재 통용 학명」 줄과 같은
+          값이다. 칸이 좁아 머리말 대신 화살표로 잇고, 메모는 `title` 로 든다.
+          바둑판에 이 줄이 없으면 옛 표기를 유효명으로 읽고 비교에 담는다.
+        {% endcomment %}
+        <div class="ataxon" {% if r.taxon.note %}title="{{ r.taxon.note }}"{% endif %}>
+          <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다"
+                data-en-title="AlgaeBase-verified — this name is a synonym"
+                data-en="Synonym">이명</span>
+          → <i>{{ r.taxon.valid_name }}</i>
+        </div>
+      {% endif %}
       <div class="dim">{{ r.atlas.short }}{% if r.figure.label %} · {{ r.figure.label }}{% endif %}{% if r.genus_guess %} · 속명 추정{% endif %}</div>
       <label class="apick"><input type="checkbox" class="apick-cb" value="{{ r.key }}"
              data-name="{{ r.name }}"><span data-en="Add to compare">비교에 담기</span></label>
