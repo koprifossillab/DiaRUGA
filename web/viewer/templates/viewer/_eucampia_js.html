@@ -1,0 +1,27 @@
+{% comment %}
+  **Eucampia 변종 셀렉트의 규칙** — 카탈로그와 검토 화면이 함께 쓴다.
+
+  변종은 칸이 따로 없고 **종명에 적힌다**(`data.eucampia_variety`). 셀렉트는 종명을
+  읽어 보여 주고, 고르면 종명을 고쳐 쓴다. 칸을 따로 두면 종명과 어긋난다.
+  다른 종이 적혀 있으면 덮기 전에 묻는다 — 종명은 재생성 불가다.
+{% endcomment %}
+<script>
+window.EucVariety = window.EucVariety || (function () {
+  var RE = /^eucampia antarctica(?: var\. ?(antarctica|recta))?$/;
+  function norm(s) { return (s || '').trim().split(/\s+/).join(' ').toLowerCase(); }
+  return {
+    of: function (species) {
+      var m = RE.exec(norm(species));
+      return (m && m[1]) || '';
+    },
+    // 고친 종명을 돌려준다. 사람이 그만두면 null
+    apply: function (species, key) {
+      var name = 'Eucampia antarctica' + (key ? ' var. ' + key : '');
+      if (norm(species) && !RE.test(norm(species)) &&
+          !window.confirm('종명이 「' + species.trim() + '」 입니다.\n「' +
+                          name + '」 로 바꿀까요?')) return null;
+      return name;
+    }
+  };
+})();
+</script>

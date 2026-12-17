@@ -1,0 +1,3 @@
+{% comment %}거르개 한 축의 칩들 — 수가 0 이면 흐리게 놓는다. 다시 누르면 풀린다.{% endcomment %}
+{% for c in a.chips %}<a class="chip{% if c.on %} on{% endif %}{% if not c.n %} zero{% endif %}" href="{{ c.href }}">{{ c.label }} <span class="n">{{ c.n }}</span></a>
+{% endfor %}

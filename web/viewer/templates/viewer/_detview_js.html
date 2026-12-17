@@ -2067,6 +2067,15 @@ window.initDetView = function (uid) {
       catSay('이 판에는 검출이 없어 저장할 곳이 없습니다', true);
       return Promise.resolve();
     }
+    // **유형이 먼저 닿아야 한다.** 유형을 Eucampia 로 바꾸고 곧바로 위치를
+    // 매기면, 유형(`/review`)이 아직 안 나가 서버가 옛 유형을 보고 거절한다
+    if (!keepalive && savePending && q.fields.valve_pos) {
+      return flushSave().then(function () { return sendCat(q, false); });
+    }
+    return sendCat(q, keepalive);
+  }
+
+  function sendCat(q, keepalive) {
     return env.send('catalog', CAT_SAVE_URL, {
       method: 'POST',
       // 본문이 칸 넷이라 64 KiB 문턱과 무관하다 (`flushSave` 머리말).
@@ -2081,6 +2090,7 @@ window.initDetView = function (uid) {
         grade: q.fields.grade,
         pose: q.fields.pose,
         note: q.fields.note,
+        valve_pos: q.fields.valve_pos,
         // 얼린 시야의 유형만 이 문으로 온다(`catTouched`). 안 실으면 서버가 안 건드린다
         cls: q.fields.cls
       })
@@ -2128,6 +2138,7 @@ window.initDetView = function (uid) {
       c.note = j.note || '';
       c.grade = j.grade || '';
       c.pose = j.pose || '';
+      c.valve_pos = j.valve_pos || '';
       if (j.kept === false) {
         // 표시가 안 남아 판정 줄이 지워졌다 — 개체도 카드도 없다.
         c.obj_id = null;
@@ -2620,6 +2631,10 @@ window.initDetView = function (uid) {
   var catGradeEl = document.getElementById('catgrade-' + uid);
   var catPoseEl = document.getElementById('catpose-' + uid);
   var catNoteEl = document.getElementById('catnote-' + uid);
+  // Eucampia 줄 (P35 4절). 오프라인 파일에는 없다 — 전부 null 일 수 있다
+  var catEucEl = document.getElementById('cateuc-' + uid);
+  var catVposEl = document.getElementById('catvpos-' + uid);
+  var catVarEl = document.getElementById('catvar-' + uid);
   var catMetaEl = document.getElementById('catmeta-' + uid);
   var catStateEl = document.getElementById('catstate-' + uid);
   // 지금 칸이 그린 개체의 키. **적는 중에 다시 그리면 방금 친 글자가 사라진다**
@@ -2662,7 +2677,10 @@ window.initDetView = function (uid) {
       species: catSpEl ? catSpEl.value.trim() : '',
       grade: catGradeEl && !catGpEl.hidden ? catGradeEl.value : '',
       pose: catPoseEl && !catGpEl.hidden ? catPoseEl.value : '',
-      note: catNoteEl ? catNoteEl.value.trim() : ''
+      note: catNoteEl ? catNoteEl.value.trim() : '',
+      // **줄이 감춰져 있으면 안 보낸다**(비우는 것과 다르다) — 유형을 바꿔도
+      // 매긴 값은 남기기로 했다
+      valve_pos: catVposEl && !catEucEl.hidden ? catVposEl.value : undefined
     };
   }
 
@@ -2862,6 +2880,9 @@ window.initDetView = function (uid) {
     catSet(catGradeEl, c.grade || '');
     catSet(catPoseEl, c.pose || '');
     catSet(catNoteEl, c.note || '');
+    catSet(catVposEl, c.valve_pos || '');
+    if (catVarEl) catSet(catVarEl, EucVariety.of(c.species));
+    if (catEucEl) catEucEl.hidden = c.cls !== 'eucampia';
     // **등급·자세는 완형에만 매긴다** — 파편이면 두 칸이 아예 없다.
     var def = catDef(c.cls);
     if (catGpEl) catGpEl.hidden = !!(c.cls && def && !def.counted);
@@ -2869,7 +2890,8 @@ window.initDetView = function (uid) {
 
     // 지운 개체는 읽기만 한다 — 되살리기 전에 동정하는 것은 순서가 뒤집힌 일이다.
     var lock = (readOnly && !frozen) || removed.has(key);
-    [catSpEl, catClsEl, catGradeEl, catPoseEl, catNoteEl].forEach(function (el) {
+    [catSpEl, catClsEl, catGradeEl, catPoseEl, catNoteEl,
+     catVposEl, catVarEl].forEach(function (el) {
       if (el) el.disabled = lock;
     });
     if (readOnly && !frozen) catSay('읽기 전용입니다 — 동정은 현재 검출에서 적습니다');
@@ -2908,8 +2930,18 @@ window.initDetView = function (uid) {
     [catSpEl, catNoteEl].forEach(function (el) {
       if (el) el.addEventListener('input', function () { catTouched(false); });
     });
-    [catGradeEl, catPoseEl].forEach(function (el) {
+    [catGradeEl, catPoseEl, catVposEl].forEach(function (el) {
       if (el) el.addEventListener('change', function () { catTouched(false); });
+    });
+    if (catVarEl) catVarEl.addEventListener('change', function () {
+      // 변종은 종명에 적는다 (`_eucampia_js.html`)
+      var name = EucVariety.apply(catSpEl.value, catVarEl.value);
+      if (name === null) { catVarEl.value = EucVariety.of(catSpEl.value); return; }
+      catSpEl.value = name;
+      catTouched(false);
+    });
+    if (catSpEl && catVarEl) catSpEl.addEventListener('input', function () {
+      catVarEl.value = EucVariety.of(catSpEl.value);
     });
     if (catClsEl) catClsEl.addEventListener('change', function () { catTouched(true); });
     if (catNoteEl) {

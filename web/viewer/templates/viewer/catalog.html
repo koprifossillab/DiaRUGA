@@ -149,6 +149,9 @@
     padding: 3px 0;
   }
   .catfilters .fl { flex: none; width: 2.6em; color: var(--dim); font-size: 12px; }
+  .catfilters .fl2 { flex: none; margin-left: 12px; color: var(--dim); font-size: 12px; }
+  .catfilters .feuc { padding-left: 8px; border-left: 2px solid var(--line); }
+  .catfilters .feuc .fl { width: auto; }
   .catfilters .chip .n, .catfilters .n { color: var(--dim); font-weight: 400; font-size: 11px; }
   .catfilters .chip.on .n { color: inherit; }
   /* 묶음에 든 분류는 묶음 칩 뒤에 붙여 놓는다 — 작게, 테두리 없이 */
@@ -351,6 +354,7 @@
     {% if size.lmax %}<input type="hidden" name="lmax" value="{{ size.lmax }}">{% endif %}
     {% if sp %}<input type="hidden" name="sp" value="{{ sp }}">{% endif %}
     {% if gen %}<input type="hidden" name="gen" value="{{ gen }}">{% endif %}
+    {% for k, v in ax_on %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
     <input type="search" name="q" value="{{ q }}" placeholder="번호 · 종명 · 코멘트">
     {% if q %}<a class="chip" href="{{ q_clear }}">지우기</a>{% endif %}
   </form>
@@ -444,6 +448,34 @@
     {% endfor %}
   </div>
   {% endif %}
+  {% comment %}
+    **Eucampia 를 골랐을 때만 펴는 두 줄** (P35 4절) — 판 위치와 변종. 말단판은
+    변종을 못 가르므로 「변종 미정」 이 남는 것이 정상이다.
+  {% endcomment %}
+  {% if f_axes.vpos or f_axes.var %}
+  <div class="frow feuc">
+    {% if f_axes.vpos %}<span class="fl" title="사슬의 끝(말단판)인가 안쪽(중간판)인가 — Eucampia 완형에만 매깁니다">판 위치</span>
+      {% include "viewer/_axis_chips.html" with a=f_axes.vpos %}{% endif %}
+    {% if f_axes.var %}<span class="fl2" title="종명에 적힌 변종입니다. 말단판은 변종을 가를 수 없어 미정이 정상입니다 (Fryxell 1991)">변종</span>
+      {% include "viewer/_axis_chips.html" with a=f_axes.var %}{% endif %}
+  </div>
+  {% endif %}
+  {% if f_axes.scope %}
+  <div class="frow">
+    <span class="fl" title="지점 설정의 목표(200·400)로 끊은 산출표가 세는가 — 산출 대상: 산출표가 세는 개체 · 보충: 목표에 닿은 뒤의 개체 · 산출 밖: 합성본에 없는 것처럼 산출표가 아예 안 보는 개체">산출</span>
+    {% include "viewer/_axis_chips.html" with a=f_axes.scope %}
+  </div>
+  {% endif %}
+  <div class="frow">
+    <span class="fl" title="종명이 어디까지 적혔는가 — sp. · spp. · group 은 속까지, indet. 는 동정불가로 판정한 것입니다">이름</span>
+    {% include "viewer/_axis_chips.html" with a=f_axes.lv %}
+  </div>
+  <div class="frow">
+    <span class="fl">등급</span>
+    {% include "viewer/_axis_chips.html" with a=f_axes.grade %}
+    <span class="fl2">자세</span>
+    {% include "viewer/_axis_chips.html" with a=f_axes.pose %}
+  </div>
   <div class="frow">
     <span class="fl">동정</span>
     {% for c in f_status %}
@@ -576,6 +608,11 @@
     <option value="">— 안 고친다</option>
     {% for k, text in poses %}<option value="{{ k }}">{{ text }}</option>{% endfor %}
   </select>
+  <label title="Eucampia 완형에만 앉습니다">판 위치</label>
+  <select class="valve_pos">
+    <option value="">— 안 고친다</option>
+    {% for k, text in valve_positions %}<option value="{{ k }}">{{ text }}</option>{% endfor %}
+  </select>
   <button type="button" class="go">고른 것에 적용</button>
   <button type="button" class="clear badgelink">고르기 해제</button>
   {# **잠근 것을 글자로 적는다** (188) — 눌러도 안 열리는 화면은 고장으로 읽힌다. #}
@@ -587,6 +624,7 @@
 {{ counted_keys|json_script:"counted-keys" }}
 {# 종명 글자를 누르면 뜨는 속별 목록 (254) — 검토 화면과 같은 것이다. #}
 {% include "viewer/_species_picker.html" %}
+{% include "viewer/_eucampia_js.html" %}
 <datalist id="species-seen">
   {% for s in species_seen %}<option value="{{ s }}">{% endfor %}
 </datalist>
@@ -697,6 +735,24 @@
           <option value="">—</option>
           {% for k, text in poses %}
             <option value="{{ k }}"{% if r.pose == k %} selected{% endif %}>{{ text }}</option>
+          {% endfor %}
+        </select></div>
+      {# **Eucampia 완형에만 뜬다** (P35 4절). 변종은 칸이 아니라 종명에 적힌다. #}
+      <div class="row gp euc"{% if r.cls != 'eucampia' %} hidden{% endif %}>
+        <label>위치</label>
+        <select class="valve_pos" title="말단판: 사슬의 끝 · 뿔 끝이 뾰족하다 / 중간판: 사슬의 안쪽 · 이웃 판과 맞닿는 면이 있다 / 모름: 봤는데 가를 수 없다"
+                {% if readonly %}disabled{% endif %}>
+          <option value="">—</option>
+          {% for k, text in valve_positions %}
+            <option value="{{ k }}"{% if r.valve_pos == k %} selected{% endif %}>{{ text }}</option>
+          {% endfor %}
+        </select>
+        <label class="l2">변종</label>
+        <select class="variety" title="고르면 종명에 적습니다. var. antarctica: 두 뿔의 높이가 다르다 · var. recta: 두 뿔의 높이가 비슷하다. 말단판은 변종을 가를 수 없습니다 (Fryxell 1991)"
+                {% if readonly %}disabled{% endif %}>
+          <option value="">미정</option>
+          {% for k, text in varieties %}
+            <option value="{{ k }}"{% if r.variety == k %} selected{% endif %}>{{ text }}</option>
           {% endfor %}
         </select></div>
       {% comment %}
@@ -1071,8 +1127,17 @@
       note: card.querySelector(".note"),
       grade: card.querySelector(".grade"),
       pose: card.querySelector(".pose"),
+      valve_pos: card.querySelector(".valve_pos"),
     };
     var gprow = card.querySelector(".row.gp");
+    // Eucampia 줄. **변종은 `fields` 에 안 넣는다** — 저장하는 칸이 아니라
+    // 종명을 읽고 고쳐 쓰는 셀렉트다(`_eucampia_js.html`)
+    var eucrow = card.querySelector(".row.euc");
+    var variety = card.querySelector(".variety");
+    function syncEuc() {
+      eucrow.hidden = fields.cls.value !== "eucampia";
+      variety.value = EucVariety.of(fields.species.value);
+    }
     // **잠그는 까닭이 둘이다** (188) — 지워서(`lock`)와 고르는 중이라서
     // (`pickLock`). 한 칸에 담으면 고르기를 푸는 순간 **지운 카드의 칸이 다시
     // 쳐지는 상태**가 된다 — 거기 적은 것은 아무 데도 안 남는다(051 과 같은 줄).
@@ -1081,6 +1146,7 @@
     function applyLock() {
       var off = goneOff || pickOff;
       Object.keys(fields).forEach(function (k) { fields[k].disabled = off; });
+      variety.disabled = off;
     }
     // 마지막으로 **서버가 안다고 확인된** 값. 200 이 곧 "그렇게 저장됐다" 는
     // 뜻은 아니라서, 보낸 것이 아니라 돌아온 것을 여기 적는다.
@@ -1150,13 +1216,15 @@
           // 빠뜨리면 그 칸은 `undefined` 와 비교되어 저장할 것이 없는데도 매번
           // 요청이 나간다.
           known = {species: p[1].species, cls: p[1].cls, note: p[1].note,
-                   grade: p[1].grade, pose: p[1].pose};
+                   grade: p[1].grade, pose: p[1].pose,
+                   valve_pos: p[1].valve_pos};
           Object.keys(fields).forEach(function (k) {
             // **보낸 뒤로 사람이 더 친 칸은 안 건드린다.** 덮으면 방금 친 글자가
             // 사라지고, 화면에는 "저장됨" 이 적혀 있다. 그 칸은 `done()` 이
             // 다시 보낸다.
             if (fields[k].value === sent[k]) { fields[k].value = known[k]; }
           });
+          syncEuc();
           card.classList.remove("dirty");
           card.classList.add("saved");
           // **묶음에 번진 것을 말한다.** 유형은 묶인 다른 판에도 함께 앉는데
@@ -1201,7 +1269,18 @@
         fields.pose.value = "";
       }
       gprow.hidden = frag;
+      syncEuc();
     });
+    variety.addEventListener("change", function () {
+      var name = EucVariety.apply(fields.species.value, variety.value);
+      if (name !== null) {
+        fields.species.value = name;
+        // 저장·도판 단추가 종명 칸의 `change` 에 걸려 있다 — 같은 길로 보낸다
+        fields.species.dispatchEvent(new Event("change"));
+      }
+      syncEuc();
+    });
+    fields.species.addEventListener("change", syncEuc);
 
     Object.keys(fields).forEach(function (k) {
       var el = fields[k];
@@ -1237,9 +1316,10 @@
       // 서버가 돌려준 것을 카드에 앉힌다 — 카드 하나짜리 저장이 하는 것과 같다.
       accept: function (j) {
         known = {species: j.species, cls: j.cls, note: j.note,
-                 grade: j.grade, pose: j.pose};
+                 grade: j.grade, pose: j.pose, valve_pos: j.valve_pos};
         Object.keys(fields).forEach(function (k) { fields[k].value = known[k]; });
         gprow.hidden = isFrag(known.cls);
+        syncEuc();
         // **단추도 따라 간다** (149). 일괄로 종명을 앉혀 놓고 도판 단추가 옛
         // 이름의 것으로 남으면, 눌러서 뜨는 도판이 이 개체의 것이 아니다.
         updatePlate(card);
@@ -1371,7 +1451,8 @@
     var bfields = {species: bar.querySelector(".species"),
                    cls: bar.querySelector(".cls"),
                    grade: bar.querySelector(".grade"),
-                   pose: bar.querySelector(".pose")};
+                   pose: bar.querySelector(".pose"),
+                   valve_pos: bar.querySelector(".valve_pos")};
     var go = bar.querySelector(".go");
     var bsay = bar.querySelector(".say");
     var bn = bar.querySelector(".n");

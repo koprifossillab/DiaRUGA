@@ -60,6 +60,8 @@
   table.st .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px;
                  vertical-align: -1px; }
   table.st tr.frag td { color: var(--dim); }
+  table.st tr.vary td { color: var(--dim); }
+  table.st tr.vary td.l:first-child { padding-left: 22px; }
   table.st tbody.foot td { color: var(--dim); border-bottom: 0; }
   table.st tbody.foot tr:first-child td { border-top: 2px solid var(--line); }
   .stempty { padding: 18px; color: var(--dim); font-size: 13px; }
@@ -129,6 +131,13 @@
           <td class="n">{{ r.share_cnt|default_if_none:"" }}</td>
           <td class="bar"><i style="width:{{ r.bar }}%"></i></td>
         </tr>
+        {% for v in r.varieties %}
+        <tr class="vary">
+          <td class="l" title="위 줄의 수를 나눈 것입니다">{% if v.key %}<i>{{ v.label }}</i>{% else %}{{ v.label }}{% endif %}</td><td></td>
+          <td class="n">{{ v.n }}</td><td class="n">{{ v.share_id|default_if_none:"" }}</td>
+          <td class="n">{{ v.share_cnt|default_if_none:"" }}</td><td></td>
+        </tr>
+        {% endfor %}
         {% endfor %}
       </tbody>
       <tbody class="foot">

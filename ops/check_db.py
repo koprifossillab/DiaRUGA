@@ -742,6 +742,15 @@ def check_grade_pose(slug=None):
     # 문헌을 찾아 나중에 적는 것이 실제 순서라, 저장을 막으면 그 순서를 막는다
     # (2026-08-11 사용자). 그래서 **세되 문제로 올리지 않는다** — 매기는 사람이
     # 지키는 기준이지 제약이 아니다.
+    # 판 위치(0059)는 **Eucampia 가 아닌 동안 감춰져 남는다** — 유형을 되돌리면
+    # 다시 쓰이는 값이라 문제가 아니다. 몇 건인지만 적는다.
+    vp = DiatomObject.objects.exclude(valve_pos="").exclude(label__in=["", "eucampia"])
+    if slug:
+        vp = vp.filter(viewpoint__slide__slug=slug)
+    if vp.exists():
+        print(f"   유형이 Eucampia 가 아닌데 판 위치가 남은 것 {vp.count()}건 "
+              f"(문제가 아니다 — 유형을 되돌리면 다시 쓰인다)")
+
     n_a = objs.filter(grade="A", species="").count()
     if n_a:
         print(f"   A 인데 종명이 빈 것 {n_a}건 "

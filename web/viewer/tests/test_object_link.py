@@ -186,6 +186,36 @@ class SaveLinkEndpointTest(DiaRUGATestCase):
         self.assertEqual(m.geom["bbox"], [40, 50, 60, 40])
         self.assertTrue(m.geom["polygon"])
 
+    def _seed_valve(self, *values):
+        """멤버마다 개체를 하나씩 세우고 판 위치를 매긴다 (0059)."""
+        for m, v in zip(self.good_members(), values):
+            o = fx.new_review(viewpoint=self.w.vp, image_id=m["image"],
+                              batch=self.batch, mask_key=m["mask_key"],
+                              label="eucampia",
+                              geom={"bbox": [40, 50, 60, 40]}).diatom_object
+            o.valve_pos = v
+            o.save()
+
+    def test_판_위치는_묶을_때_물려받고_풀_때_나눠_갖는다(self):
+        self._seed_valve("", "terminal")          # 대표(그릇)는 비어 있다
+        r = self.post({"members": self.good_members()})
+        self.assertEqual(r.status_code, 200, r.content[:300])
+        link = fx.links().get()
+        self.assertEqual(link.valve_pos, "terminal", "묶으면서 사라졌다")
+        r = self.post({"act": "unlink", "link_id": link.pk})
+        self.assertEqual(r.status_code, 200, r.content[:300])
+        from ..models import DiatomObject
+        self.assertEqual(
+            list(DiatomObject.objects.values_list("valve_pos", flat=True)),
+            ["terminal"] * 2, "풀면서 한쪽이 잃었다")
+
+    def test_판_위치가_엇갈리면_안_묶는다(self):
+        self._seed_valve("intercalary", "terminal")
+        r = self.post({"members": self.good_members()})
+        self.assertEqual(r.status_code, 409)
+        self.assertIn("판 위치", r.json()["error"])
+        self.assertEqual(fx.links().count(), 0)
+
     def test_고치면_갈아끼운다(self):
         self.post({"members": self.good_members()})
         link = fx.links().get()

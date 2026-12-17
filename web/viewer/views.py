@@ -1499,6 +1499,75 @@ CATALOG_FILTERS["off_stack"] = ("합성본에 없음",
                                 lambda r: r.get("on_stack") is False)
 
 
+# 종명이 어디까지 적혔나. `Chaetoceros spp.` · `Stephanopyxis group` 은 종까지
+# 간 것이 아니다 — 실제로 그렇게 적혀 있다.
+_NOT_SPECIES = {"sp.", "sp", "spp.", "spp", "group"}
+# **`indet.` 는 동정불가로 판정한 것이다** (사용자 2026-12-17) — `Centrales
+# indet.` · `Pennales indet.`. 아직 덜 한 것(종명 없음)과도, 속까지 간 것과도
+# 다르다. 이름은 적힌 그대로 두고, 학습 자료에서는 유형을 따라간다
+# (`export_yolo.py` 는 종명을 안 본다).
+_INDET = {"indet.", "indet"}
+_OPEN_NAME = {"cf.", "cf", "aff.", "aff", "?"}
+
+
+def name_level(species) -> str:
+    """`none` · `indet`(동정불가) · `open`(cf./aff.) · `genus` · `species`."""
+    words = (species or "").lower().split()
+    if not words:
+        return "none"
+    if any(w in _INDET for w in words):
+        return "indet"
+    if any(w in _OPEN_NAME or w.endswith("?") for w in words):
+        return "open"
+    if len(words) == 1 or any(w in _NOT_SPECIES for w in words[1:]):
+        return "genus"
+    return "species"
+
+
+def _whole(r):
+    """완형이거나 유형을 아직 안 정한 것 — 등급·자세를 매길 자리다."""
+    return not data.is_fragment(r.get("cls"))
+
+
+def _is_euc(r):
+    return r.get("cls") == data.EUCAMPIA_CLS
+
+
+# **값을 하나 고르는 거르개 줄들.** 주소의 칸마다 축 하나이고 서로 함께 걸린다.
+# 등급·자세의 「미정」 은 완형만 센다 — 파편에는 애초에 안 매긴다.
+# `scope` 는 산출표의 셈이 있어야 해서 뷰가 `r["tally_scope"]` 를 얹은 뒤에 돈다.
+CATALOG_AXES = {
+    "scope": ("산출", [
+        ("in", "산출 대상", lambda r: r.get("tally_scope") == "in"),
+        ("supp", "보충", lambda r: r.get("tally_scope") == "supp"),
+        ("out", "산출 밖", lambda r: not r.get("tally_scope"))]),
+    "lv": ("이름", [
+        ("species", "종까지", lambda r: name_level(r.get("species")) == "species"),
+        ("genus", "속까지", lambda r: name_level(r.get("species")) == "genus"),
+        ("open", "cf. · aff.", lambda r: name_level(r.get("species")) == "open"),
+        ("indet", "동정불가 (indet.)",
+         lambda r: name_level(r.get("species")) == "indet"),
+        ("none", "종명 없음", lambda r: name_level(r.get("species")) == "none")]),
+    "grade": ("등급", [
+        *[(k, k, lambda r, k=k: r.get("grade") == k) for k, _ in DiatomObject.GRADE],
+        ("none", "미정", lambda r: _whole(r) and not r.get("grade"))]),
+    "pose": ("자세", [
+        *[(k, t, lambda r, k=k: r.get("pose") == k) for k, t in DiatomObject.POSE],
+        ("none", "미정", lambda r: _whole(r) and not r.get("pose"))]),
+    "vpos": ("판 위치", [
+        *[(k, t, lambda r, k=k: _is_euc(r) and r.get("valve_pos") == k)
+          for k, t in DiatomObject.VALVE_POS],
+        ("none", "미정", lambda r: _is_euc(r) and not r.get("valve_pos"))]),
+    "var": ("변종", [
+        *[(k, t, lambda r, k=k: _is_euc(r) and r.get("variety") == k)
+          for k, t in data.EUCAMPIA_VARIETIES],
+        ("none", "변종 미정", lambda r: _is_euc(r) and not r.get("variety"))]),
+}
+# Eucampia 를 골랐을 때만 펴는 줄. 다른 유형으로 옮기면 함께 풀린다 — 남으면 빈
+# 화면이 뜨고 무엇이 걸렸는지는 접힌 줄에 있다.
+EUC_AXES = ("vpos", "var")
+
+
 def _catalog_hl(rows, hl):
     """짚어 온 개체(`?obj=&img=`)의 행. 없으면 `None` (149).
 
@@ -1728,6 +1797,28 @@ def catalog(request, slug):
             return name == sp.lower()
         return species_genus(name) == gen.lower()
 
+    # 값을 하나 고르는 줄들 (`CATALOG_AXES`). 모르는 값은 안 건 것으로 읽는다
+    ax, ax_pred = {}, {}
+    for name, (_label, opts) in CATALOG_AXES.items():
+        v = request.GET.get(name) or ""
+        pred = next((p for k, _t, p in opts if k == v), None)
+        ax[name] = v if pred else ""
+        ax_pred[name] = pred
+    # **지운 것은 산출표가 세지 않는다** — 그 화면에서는 이 줄이 뜻이 없다
+    if show_gone:
+        ax["scope"], ax_pred["scope"] = "", None
+    else:
+        from . import tally
+        sl0 = Slide.objects.select_related("sample__locality").filter(slug=slug).first()
+        in_tally = tally.scope_keys(sl0) if sl0 else {}
+        for r in rows:
+            r["tally_scope"] = next(
+                (in_tally[k] for k in r["member_keys"] if k in in_tally), "")
+
+    def ax_ok(r, skip=()):
+        return all(p is None or name in skip or p(r)
+                   for name, p in ax_pred.items())
+
     def st_ok(r, key=None):
         key = st if key is None else key
         return not key or bool(CATALOG_STATUS[key][1](r))
@@ -1753,13 +1844,19 @@ def catalog(request, slug):
     # 수가 0 인 유형은 칩을 안 놓는다(이 슬라이드에 없는 속까지 늘어놓던 것이
     # 줄을 길게 만들었다). 지금 골라 둔 것은 0 이어도 놓는다 — 안 놓으면 풀
     # 자리가 없다.
-    pool_t = [r for r in rows if q_ok(r) and st_ok(r) and size_ok(r) and sp_ok(r)]
-    pool_s = [r for r in rows if q_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)]
+    pool_0 = [r for r in rows if q_ok(r) and st_ok(r) and size_ok(r) and sp_ok(r)]
+    pool_t = [r for r in pool_0 if ax_ok(r)]
+    # 다른 유형으로 옮기면 Eucampia 줄은 풀린다 — 칩의 수도 푼 채로 센다
+    pool_e = [r for r in pool_0 if ax_ok(r, skip=EUC_AXES)]
+    pool_s = [r for r in rows if q_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)
+              and ax_ok(r)]
     # 학명 목록의 수는 학명 말고 다른 것을 다 건 채로 센다
-    pool_n = [r for r in rows if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r)]
+    pool_n = [r for r in rows if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r)
+              and ax_ok(r)]
 
     def n_cls(key):
-        return sum(1 for r in pool_t if cls_ok(r, key))
+        pool = pool_t if key == data.EUCAMPIA_CLS else pool_e
+        return sum(1 for r in pool if cls_ok(r, key))
 
     # 감춘 파편의 수 — **"없다" 와 "감췄다" 는 다르다.** 지금 건 거르개 안에서 센다
     # 유형 하나를 콕 집었을 때는 「전체」 로 돌아갔을 때의 수를 적는다 — 그
@@ -1773,8 +1870,10 @@ def catalog(request, slug):
         cur = {"cls": cls, "st": st, "q": q,
                "frag": "1" if frag_req else "", "gone": "1" if show_gone else "",
                "sort": sort, "lmin": um_str(lmin), "lmax": um_str(lmax),
-               "sp": sp, "gen": gen}
+               "sp": sp, "gen": gen, **ax}
         cur.update(over)
+        if cur["cls"] != cls and cur["cls"] != data.EUCAMPIA_CLS:
+            cur.update({k: "" for k in EUC_AXES})
         qd = {k: v for k, v in cur.items() if v}
         return "?" + urlencode(qd, safe=":")
 
@@ -1799,14 +1898,28 @@ def catalog(request, slug):
                "href": href(st="" if st == k else k)}
               for k, v in CATALOG_STATUS.items()]
 
+    def axis(name):
+        label, opts = CATALOG_AXES[name]
+        pool = [r for r in pool_0 if cls_ok(r) and ax_ok(r, skip=(name,))]
+        return {"label": label, "chips": [
+            {"key": k, "label": t, "on": ax[name] == k,
+             "n": sum(1 for r in pool if p(r)),
+             "href": href(**{name: "" if ax[name] == k else k})}
+            for k, t, p in opts]}
+
+    f_axes = {name: axis(name) for name in CATALOG_AXES
+              if not (name == "scope" and show_gone)
+              and (name not in EUC_AXES or cls == data.EUCAMPIA_CLS or ax[name])}
+
     f_species = _species_options(pool_n, sp, gen, href)
 
     # 범위 밖이라 빠진 카드의 수 — "없다" 와 "걸렀다" 는 다르다
     n_size_out = sum(1 for r in rows
                      if q_ok(r) and st_ok(r) and cls_ok(r) and sp_ok(r)
-                     and not size_ok(r))
+                     and ax_ok(r) and not size_ok(r))
     rows = [r for r in rows
-            if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)]
+            if q_ok(r) and st_ok(r) and cls_ok(r) and size_ok(r) and sp_ok(r)
+            and ax_ok(r)]
     if sort:
         # 안정 정렬이라 길이가 같으면 번호 차례가 남는다. **모르는 것은 끝이다** —
         # 0 으로 치면 「짧은 것부터」 에서 맨 앞을 차지한다
@@ -1869,6 +1982,7 @@ def catalog(request, slug):
             qd["sp"] = sp
         if gen:
             qd["gen"] = gen
+        qd.update({k: v for k, v in ax.items() if v})
         # 다음 쪽으로 넘어가면서 파편이 도로 감춰지면 안 된다 — 사람은 켠 것이
         # 꺼진 줄 모르고 개체가 사라졌다고 읽는다.
         if show_frag:
@@ -1941,9 +2055,12 @@ def catalog(request, slug):
         "f_cleanup": cleanup,
         "f_cleanup_open": cls in CATALOG_FILTERS,
         "f_all": {"n": n_cls(""), "href": href(cls="")},
-        "f_any": bool(cls or st or q or sp or gen
+        "f_axes": f_axes,
+        "ax_on": [(k, v) for k, v in ax.items() if v],
+        "f_any": bool(cls or st or q or sp or gen or any(ax.values())
                       or lmin is not None or lmax is not None),
-        "f_clear": href(cls="", st="", q="", lmin="", lmax="", sp="", gen=""),
+        "f_clear": href(cls="", st="", q="", lmin="", lmax="", sp="", gen="",
+                        **{k: "" for k in CATALOG_AXES}),
         # 학명 (344)
         "f_species": f_species,
         "sp": sp,
@@ -1982,6 +2099,8 @@ def catalog(request, slug):
         "counted_keys": [r["key"] for r in data.counted_classes()],
         "grades": DiatomObject.GRADE,
         "poses": DiatomObject.POSE,
+        "valve_positions": DiatomObject.VALVE_POS,
+        "varieties": data.EUCAMPIA_VARIETIES,
         "species_seen": data.species_seen(),
         # 짚어 온 개체 (149). 카드 하나에 표시가 붙고, 못 찾았으면 왜 없는지가
         # `hl_say` 에 있다 — 아무 말 없이 표시만 없으면 사람이 계속 찾는다.
@@ -2024,7 +2143,8 @@ def _catalog_fields(src, *, with_note=True):
               # 값이 셋뿐이라 자르는 길이가 뜻이 없다 — 모르는 값은
               # `check_grade_pose` 가 `ValueError` 로 물린다(409).
               "grade": text("grade", 8),
-              "pose": text("pose", 16)}
+              "pose": text("pose", 16),
+              "valve_pos": text("valve_pos", 16)}
     if with_note:
         fields["note"] = text("note", NOTE_MAX)
     return fields
@@ -3307,6 +3427,19 @@ def save_object_link(request, slug, gid):
                 raise _Reject(
                     f"판마다 {what} 이 다르다 — 무엇을 남길지 골라야 묶을 수 "
                     f"있다 ({' · '.join(sorted(vals))})", 409)
+            # **판 위치도 물려받는다** (0059). 팝업에는 이 칸이 없으므로 엇갈리면
+            # 카드에서 먼저 맞추게 한다 — 조용히 한쪽을 고르지 않는다.
+            vals = {r.diatom_object.valve_pos for r, _ in rows
+                    if r.diatom_object.valve_pos} | {link.valve_pos} - {""}
+            if len(vals) > 1:
+                names = dict(DiatomObject.VALVE_POS)
+                raise _Reject(
+                    "판마다 Eucampia 판 위치가 다르다 — 한쪽을 먼저 맞춰야 묶을 "
+                    f"수 있다 ({' · '.join(sorted(names.get(v, v) for v in vals))})",
+                    409)
+            if vals and not link.valve_pos:
+                link.valve_pos = next(iter(vals))
+                carried.append("valve_pos")
             link.batch_id = rb
             link.save(update_fields=["batch", "updated_at"] + carried)
 
@@ -3445,7 +3578,7 @@ def _split_off(row, src) -> DiatomObject:
     obj = DiatomObject.objects.create(
         viewpoint_id=src.viewpoint_id, batch_id=src.batch_id,
         label=src.label, species=src.species, note=src.note,
-        grade=src.grade, pose=src.pose)
+        grade=src.grade, pose=src.pose, valve_pos=src.valve_pos)
     ObjectReview.objects.filter(pk=row.pk).update(diatom_object=obj,
                                                   is_rep=True)
     # **갈라 나간 개체는 자기가 앵커다** (P18). 멤버가 하나뿐이라 고를 것이 없다.

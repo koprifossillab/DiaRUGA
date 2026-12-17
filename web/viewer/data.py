@@ -697,6 +697,8 @@ def _apply_review(det: Detection, reviews: dict, state) -> dict:
             d["grade"] = o.diatom_object.grade
         if o.diatom_object.pose:
             d["pose"] = o.diatom_object.pose
+        if o.diatom_object.valve_pos:
+            d["valve_pos"] = o.diatom_object.valve_pos
         # **어느 개체의 것인가** (P18). 카탈로그가 카드를 개체 단위로 모으는
         # 열쇠다 — 이 칸이 없는 후보는 **아직 아무도 안 본 것**이라 카드가 없다
         # (사용자 방침 2026-08-25: 개체는 사람이 손대기 전까지 없는 것이 맞다).
@@ -1513,6 +1515,13 @@ def catalog_rows(slug: str, gone: bool = False) -> list[dict]:
         r.setdefault("note", "")
         r.setdefault("grade", "")
         r.setdefault("pose", "")
+        r.setdefault("valve_pos", "")
+        # 변종은 종명에 적힌 것을 읽을 뿐이다 — 칸을 따로 두면 종명과 어긋난다
+        r["variety"] = eucampia_variety(r["species"])
+        # 이 개체를 이루는 판들의 열쇠 — 산출 범위 거르개가 쓴다. 산출표는 대표
+        # 이미지(합성본)의 판정을 세는데 카드의 줄은 다른 판의 것일 수 있다
+        r["member_keys"] = [(m.get("image_id"), m["key"])
+                            for m in extra.get(oid, [])]
         # **고른 줄이 대표가 아니면 대표를 그린다** (152). 대표 판에 현재
         # 검출이 없을 때가 그 자리다 — 그림·상자만 갈고 번호·지표는 이 줄의
         # 것으로 둔다(섞으면 화면이 다른 판의 숫자를 이 그림 옆에 적는다).
@@ -1745,6 +1754,45 @@ def check_grade_pose(label: str, grade="", pose="") -> None:
             f"있으면 먼저 비울 것")
 
 
+EUCAMPIA_CLS = "eucampia"
+EUCAMPIA_SPECIES = "Eucampia antarctica"
+# *E. antarctica* 의 두 변종 (Fryxell & Prasad 1990 · Fryxell 1991). 아극권의
+# var. antarctica 와 대륙 가까이의 var. recta 는 **말단판의 몫이 크게 달라**
+# (6/571 과 177/381) 섞어 세면 지수가 무엇을 뜻하는지 말할 수 없다.
+EUCAMPIA_VARIETIES = [("antarctica", "var. antarctica"), ("recta", "var. recta")]
+_VARIETY_RE = re.compile(r"^eucampia antarctica(?: var\. ?(antarctica|recta))?$")
+
+
+def eucampia_variety(species) -> str:
+    """종명에 적힌 변종 — `antarctica` · `recta` · 없으면 `""`."""
+    m = _VARIETY_RE.match(" ".join((species or "").split()).lower())
+    return (m.group(1) or "") if m else ""
+
+
+def fold_variety(species: str) -> str:
+    """변종까지 적힌 *E. antarctica* 를 종 이름으로 접는다. 나머지는 그대로다.
+
+    산출표가 쓴다 — 안 접으면 변종을 적는 순간 종의 합계와 그래프에서 그
+    개체가 빠진다.
+    """
+    return EUCAMPIA_SPECIES if eucampia_variety(species) else species
+
+
+def check_valve_pos(label: str, valve_pos: str) -> None:
+    """**판 위치는 Eucampia 완형에만 매긴다** (P35 4절). 못 매기면 `ValueError`.
+
+    유형이 비어 있으면 받는다 — 엔진이 Eucampia 로 낸 개체는 사람이 유형을 안
+    건드리면 `label` 이 비어 있고, 매기는 순서도 강제하지 않는다(자세와 같다).
+    비우는 것은 늘 된다.
+    """
+    if not valve_pos:
+        return
+    if valve_pos not in dict(DiatomObject.VALVE_POS):
+        raise ValueError(f"모르는 판 위치다: {valve_pos}")
+    if label and label != EUCAMPIA_CLS:
+        raise ValueError(f"판 위치는 Eucampia 완형에만 매긴다 (유형 {label})")
+
+
 def _catalog_target(vp: Viewpoint, image, key: str):
     """카드가 짚은 판정 행을 가져오거나 세운다. `(행, 이미지 id)` 를 돌려준다.
 
@@ -1809,7 +1857,7 @@ def _catalog_prune(obj) -> bool:
                  or dobj.note or dobj.species or obj.geom_edited or linked
                  # **등급·자세도 표시다** — 안 세면 종명을 비우는 한 번에 등급까지
                  # 함께 사라진다. 105 가 이 자리에서 실패 둘을 봤다.
-                 or dobj.grade or dobj.pose)
+                 or dobj.grade or dobj.pose or dobj.valve_pos)
     if empty and obj.source != "manual":
         oid = obj.diatom_object_id
         obj.delete()
@@ -1873,7 +1921,8 @@ def set_catalog_removed(vp: Viewpoint, image, key: str, removed: bool) -> dict:
 
 
 def save_catalog_entry(vp: Viewpoint, image, key: str, *, species=None,
-                       cls=None, note=None, grade=None, pose=None) -> dict:
+                       cls=None, note=None, grade=None, pose=None,
+                       valve_pos=None) -> dict:
     """개체 **하나**의 동정을 고친다 (개체 카탈로그 6단계).
 
     ## 왜 `/review` 를 안 쓰는가
@@ -1936,8 +1985,14 @@ def save_catalog_entry(vp: Viewpoint, image, key: str, *, species=None,
     # 등급은 그대로 두는 길이 있는데, 보낸 값만 보면 그것이 통과한다 — 남는 것은
     # "파편인데 A" 인 행이다.
     check_grade_pose(dobj.label, dobj.grade, dobj.pose)
+    if valve_pos is not None:
+        # **보낸 값만 검사한다** — 유형을 바꿔도 옛 값은 남기기로 했다(P35 4절).
+        # 남은 값까지 검사하면 유형을 못 바꾼다.
+        valve_pos = str(valve_pos).strip()
+        check_valve_pos(dobj.label, valve_pos)
+        dobj.valve_pos = valve_pos
     dobj.save(update_fields=["label", "species", "pose", "grade", "note",
-                             "updated_at"])
+                             "valve_pos", "updated_at"])
     obj.save()
 
     # 화면이 고쳐야 할 다른 판들 — **쓰지 않는다, 알리기만 한다** (P12).
@@ -1953,11 +2008,13 @@ def save_catalog_entry(vp: Viewpoint, image, key: str, *, species=None,
     n_spread = sum(len(v) for v in spread.values())
     if not _catalog_prune(obj):
         return {"species": "", "cls": "", "note": "", "grade": "", "pose": "",
+                "valve_pos": "",
                 # 줄이 지워졌으면 카드도 없다 — 번호도 개체도 있을 자리가 아니다
                 "catalog_no": "", "obj_id": None,
                 "kept": False, "spread": n_spread}
     return {"species": dobj.species, "cls": dobj.label, "note": dobj.note,
             "grade": dobj.grade, "pose": dobj.pose,
+            "valve_pos": dobj.valve_pos,
             # **번호와 개체 id 를 함께 낸다** (183). 검토 화면의 카탈로그 칸은
             # 처음 적는 순간 개체가 생기는 자리라, 안 주면 방금 만든 카드가
             # 화면에서 "없는 것" 으로 남는다 — 그 화면은 `obj_id` 로 카드가
@@ -2918,7 +2975,7 @@ SELECT v.slide_id, COUNT(*)
 # 묶지 않는다 — 목표에 닿는 자리를 찾으려면 시야·개체의 차례가 살아 있어야 한다.
 # 남는 개체의 조건도 `n_kept` 의 FILTER 와 같다.
 _SCOPE_ROWS_SQL = _SUMMARY_CTE_SQL + """
-SELECT v.slide_id, v.idx, c.mask_key, 0 AS manual,
+SELECT v.slide_id, v.idx, rep.image_id, c.mask_key, 0 AS manual,
        """ + _EFF_CLS_SQL + """ AS eff_cls,
        COALESCE(o.species, '') AS species
 """ + _ENGINE_FROM_SQL + """WHERE {where}
@@ -2927,7 +2984,7 @@ SELECT v.slide_id, v.idx, c.mask_key, 0 AS manual,
 
 UNION ALL
 
-SELECT v.slide_id, v.idx, r.mask_key, 1 AS manual,
+SELECT v.slide_id, v.idx, r.image_id, r.mask_key, 1 AS manual,
        COALESCE(NULLIF(o.label, ''), '') AS eff_cls,
        COALESCE(o.species, '') AS species
 """ + _MANUAL_FROM_SQL + """{where}
@@ -2958,7 +3015,8 @@ def _pos_key(mask_key: str, manual: int) -> tuple:
 
 
 def scope_rows(slides) -> dict[int, dict]:
-    """슬라이드 번호 → `{"vps": [시야 번호…], "rows": [(시야, 차례, 분류, 종명)…]}`.
+    """슬라이드 번호 → `{"vps": [시야 번호…], "rows": [(시야, 차례, 분류, 종명,
+    (이미지, 키))…]}`.
     둘 다 차례대로 정렬해서 낸다. 질의 두 번 — 슬라이드 수와 무관하다(253).
 
     **세는 규칙은 `_summary_rows` 와 같다** — 끊지 않고 이 줄을 전부 더하면 목록의
@@ -2974,8 +3032,9 @@ def scope_rows(slides) -> dict[int, dict]:
         for sid, idx in cur.fetchall():
             out[sid]["vps"].append(idx)
         cur.execute(_SCOPE_ROWS_SQL.format(where=where), ids * 2)
-        for sid, idx, key, manual, cls, sp in cur.fetchall():
-            out[sid]["rows"].append((idx, _pos_key(key, manual), cls or "", sp or ""))
+        for sid, idx, img, key, manual, cls, sp in cur.fetchall():
+            out[sid]["rows"].append((idx, _pos_key(key, manual), cls or "", sp or "",
+                                     (img, key)))
     for r in out.values():
         r["vps"].sort()
         r["rows"].sort(key=lambda x: (x[0], x[1]))
@@ -4606,6 +4665,8 @@ def group_detail(slug: str, gid: int, run_id: int | None = None) -> dict | None:
         ctx["species_seen"] = species_seen()
         ctx["grades"] = DiatomObject.GRADE
         ctx["poses"] = DiatomObject.POSE
+        ctx["valve_positions"] = DiatomObject.VALVE_POS
+        ctx["varieties"] = EUCAMPIA_VARIETIES
         return ctx
 
     slide = Slide.objects.filter(slug=slug).first()
@@ -4777,6 +4838,8 @@ def group_detail(slug: str, gid: int, run_id: int | None = None) -> dict | None:
         "species_seen": species_seen(),
         "grades": DiatomObject.GRADE,
         "poses": DiatomObject.POSE,
+        "valve_positions": DiatomObject.VALVE_POS,
+        "varieties": EUCAMPIA_VARIETIES,
     }
 
 
@@ -5075,6 +5138,7 @@ def save_review(vp: Viewpoint, done, note, removed, accepted,
                 .exclude(diatom_object__species="",
                          diatom_object__grade="",
                          diatom_object__pose="",
+                         diatom_object__valve_pos="",
                          diatom_object__note="")
                 .values_list("mask_key", flat=True))
 

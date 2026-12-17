@@ -37,6 +37,10 @@ from . import data, microcount
 TALLY_EXCLUDE_OBS = ("smear",)
 
 
+# CSV 는 영문이다 — 「변종 미정」 만 옮긴다
+VARIETY_CSV = {"": "variety undetermined"}
+
+
 def excluded_obs(slide) -> bool:
     """이 관찰을 이름표 때문에 산출표에서 빼는가."""
     return (slide.obs_label or "").strip().lower() in TALLY_EXCLUDE_OBS
@@ -52,11 +56,19 @@ def column(summary: dict) -> dict:
     counted = {c["key"] for c in data.counted_classes()}
     per_species: Counter = Counter()
     species_cls: dict[str, Counter] = {}
+    # *E. antarctica* 는 변종까지 적어도 **종 하나로 센다** — 변종마다의 수는
+    # `per_variety` 에 따로 든다(종 줄 아래에 나눠 보인다). 안 접으면 변종을 적는
+    # 순간 종의 합계와 그래프에서 그 개체가 빠진다.
+    per_variety: Counter = Counter()
     for sc in summary.get("species_counts", ()):
         if sc["cls"] not in counted:
             continue                       # 파편·미분류에 붙은 종명은 안 센다
-        per_species[sc["species"]] += sc["n"]
-        species_cls.setdefault(sc["species"], Counter())[sc["cls"]] += sc["n"]
+        name = data.fold_variety(sc["species"])
+        var = data.eucampia_variety(sc["species"])
+        if var:
+            per_variety[var] += sc["n"]
+        per_species[name] += sc["n"]
+        species_cls.setdefault(name, Counter())[sc["cls"]] += sc["n"]
     n_identified = sum(per_species.values())
     cc = data.count_column(per_cls, summary["n_detected"])
     return {
@@ -68,10 +80,28 @@ def column(summary: dict) -> dict:
                    if cc["n_counted"] else None),
         "per_species": dict(per_species),
         "species_cls": {k: dict(v) for k, v in species_cls.items()},
+        "per_variety": dict(per_variety),
         # 그래프의 CRS(분류 하나 전체)와 시야당 개체가 쓴다 (P34 5단계)
         "per_cls": per_cls,
         "detected_groups": summary.get("detected_groups", 0),
     }
+
+
+def variety_split(col: dict) -> list[dict]:
+    """*E. antarctica* 를 변종으로 나눈 수 — 변종마다, 끝에 「변종 미정」.
+
+    **더하면 종 줄의 수다.** 변종을 하나도 안 적었으면 빈 목록 — 전부 미정인
+    줄을 늘 놓으면 표만 길어진다. 말단판은 변종을 못 가르므로(Fryxell 1991)
+    미정이 남는 것이 정상이다.
+    """
+    per = col.get("per_variety") or {}
+    if not per:
+        return []
+    out = [{"key": k, "label": lab, "n": per.get(k, 0)}
+           for k, lab in data.EUCAMPIA_VARIETIES]
+    rest = col["per_species"].get(data.EUCAMPIA_SPECIES, 0) - sum(per.values())
+    out.append({"key": "", "label": "변종 미정", "n": rest})
+    return out
 
 
 def species_bars(col: dict) -> list[dict]:
@@ -109,7 +139,9 @@ def merge(cols: list[dict]) -> dict:
     """
     per: Counter = Counter()
     pcls: Counter = Counter()
+    pvar: Counter = Counter()
     for c in cols:
+        pvar.update(c.get("per_variety") or {})
         per.update(c["per_species"])
         pcls.update(c.get("per_cls") or {})
     n = {k: sum(c.get(k) or 0 for c in cols)
@@ -135,6 +167,7 @@ def merge(cols: list[dict]) -> dict:
             "id_pct": (round(100.0 * n["n_identified"] / n["n_counted"], 1)
                        if n["n_counted"] else None),
             "per_species": dict(per),
+            "per_variety": dict(pvar),
             "per_cls": dict(pcls)}
 
 
@@ -151,6 +184,27 @@ def _short(name: str, prev: str) -> str:
     if sp and prev.partition(" ")[0] == genus:
         return f"{genus[0]}. {rest}"
     return name
+
+
+def _variety_rows(cols: list[dict]) -> list[dict]:
+    """종 줄 아래의 변종 줄 — 칸의 모양은 종 줄과 같다. **합계에는 안 더한다**:
+    위 종 줄에 이미 들어 있다."""
+    whole = variety_split(merge(cols))
+    n_id = sum(c["n_identified"] for c in cols)
+    out = []
+    for v in whole:
+        cells = []
+        for c in cols:
+            # 이 열에는 변종이 하나도 없을 수 있다 — 그때 그 열은 전부 미정이다
+            n = ((c.get("per_variety") or {}).get(v["key"], 0) if v["key"]
+                 else c["per_species"].get(data.EUCAMPIA_SPECIES, 0)
+                 - sum((c.get("per_variety") or {}).values()))
+            cells.append({"n": n, "noid": not c["n_identified"],
+                          "pct": (round(100.0 * n / c["n_identified"], 1)
+                                  if n and c["n_identified"] else None)})
+        out.append({**v, "cells": cells, "total": v["n"],
+                    "total_pct": round(100.0 * v["n"] / n_id, 1) if n_id else None})
+    return out
 
 
 def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
@@ -233,6 +287,8 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
                      # 합계 열의 % — 더한 수에서 낸다(열마다의 % 를 평균하지 않는다)
                      "total_pct": round(100.0 * total / n_id, 1) if n_id else None})
         prev = name
+        if name == data.EUCAMPIA_SPECIES:
+            rows[-1]["varieties"] = _variety_rows(cols)
     tot = merge(cols) if cols else None
     mc_any = any(c["mc"]["n_entered"] for c in cols)
     return {"loc": loc, "site": loc.site, "is_outcrop": outcrop,
@@ -327,6 +383,13 @@ def cut(sc: dict, goal: dict, counted: set) -> dict:
             "reached": None if mode == "all" else done, "acc": acc}
 
 
+def _fold_per_sp(per_sp: Counter) -> Counter:
+    out: Counter = Counter()
+    for (cls, sp), n in per_sp.items():
+        out[(cls, data.fold_variety(sp))] += n
+    return out
+
+
 def cut_column(sc: dict, goal: dict) -> dict:
     """끊은 줄을 산출표 열 하나로 — `column()` 에 그대로 넣는다. 그 뒤의 표·그래프·
     CSV 는 무엇이 끊겼는지 모른다(끊은 결과만 받는다)."""
@@ -334,7 +397,7 @@ def cut_column(sc: dict, goal: dict) -> dict:
     ct = cut(sc, goal, counted)
     per_cls: Counter = Counter()
     per_sp: Counter = Counter()
-    for _vp, _pos, cls, sp in ct["rows"]:
+    for _vp, _pos, cls, sp, _key in ct["rows"]:
         per_cls[cls] += 1
         if sp:
             per_sp[(cls, sp)] += 1
@@ -360,7 +423,8 @@ def cut_column(sc: dict, goal: dict) -> dict:
         "target_pct": (round(100.0 * hit / goal["n"], 1) if goal["n"] else None),
         # 산출 비교(202)가 파편 분류 아래의 종명까지 쓴다 — `per_species` 는 세는
         # 분류만이라 그쪽에는 모자란다. 튜플 열쇠라 JSON 으로 내보내지 않는다
-        "_per_sp": dict(per_sp),
+        # 비교 화면도 변종을 종으로 접는다 — 산출표와 수가 같아야 한다
+        "_per_sp": dict(_fold_per_sp(per_sp)),
         "goal_label": goal["label"],
     })
     return c
@@ -374,6 +438,21 @@ def supplement_vps(slide) -> set:
     goal = goal_for("site", slide.locality)
     counted = {c["key"] for c in data.counted_classes()}
     return set(cut(sc, goal, counted)["supp"])
+
+
+def scope_keys(slide) -> dict:
+    """`(이미지, 키)` → `"in"`(산출표가 세는 개체) · `"supp"`(보충). 개체 카탈로그의
+    산출 범위 거르개가 쓴다.
+
+    **산출표와 같은 `cut` 을 지난다** — 여기서 시야로만 가르면 마지막 시야에서
+    목표를 넘친 완형이 「산출 대상」 에 들어 카드의 수와 산출표의 수가 어긋난다.
+    목표는 지점 설정이다(`supplement_vps` 와 같다). 열쇠가 없는 개체는 산출표가
+    아예 안 세는 것이다(합성본에 없는 것 등).
+    """
+    sc = data.scope_rows([slide])[slide.id]
+    counted = {c["key"] for c in data.counted_classes()}
+    kept = {r[4] for r in cut(sc, goal_for("site", slide.locality), counted)["rows"]}
+    return {r[4]: ("in" if r[4] in kept else "supp") for r in sc["rows"]}
 
 
 def table_csv(t: dict, unit: str = "n") -> str:
@@ -399,6 +478,12 @@ def table_csv(t: dict, unit: str = "n") -> str:
     w.writerow(["(fragment % of detected)",
                 *[c["frag_pct"] if c["frag_pct"] is not None else "" for c in t["cols"]],
                 tot.get("frag_pct") or ""])
+    # 변종은 종 줄에 이미 들어 있다 — 종 줄들 사이에 두면 받는 쪽이 두 번 더한다
+    for r in t["rows"]:
+        for v in r.get("varieties") or ():
+            w.writerow([f"({r['name']} {VARIETY_CSV.get(v['key'], v['label'])})",
+                        *[(x["pct"] or 0) if pct else x["n"] for x in v["cells"]],
+                        (v["total_pct"] or 0) if pct else v["total"]])
     # 산출 범위 (P36) — 어떤 목표로 끊었는지 표 밖에서도 읽혀야 한다
     g = t.get("goal") or {}
     cols = t["cols"]
@@ -854,6 +939,11 @@ def slide_table(slide, goal_key: str = "site", sort: str = "n") -> dict:
                      "color": (rows_by.get(k) or {}).get("color") or "",
                      "n": by_cls[k]} for k in cls_keys],
         })
+        if name == data.EUCAMPIA_SPECIES:
+            sp_rows[-1]["varieties"] = [
+                {**v, "share_id": round(100.0 * v["n"] / n_id, 1) if n_id else None,
+                 "share_cnt": round(100.0 * v["n"] / n_cnt, 1) if n_cnt else None}
+                for v in variety_split(col)]
     if sort == "name":
         sp_rows.sort(key=lambda r: _name_key(r["name"]))
         prev = ""
@@ -913,6 +1003,11 @@ def slide_csv(st: dict) -> str:
                     " ".join(f'{c["key"]}:{c["n"]}' for c in r["cls"])])
     c = st["col"]
     w.writerow([])
+    for r in st["sp_rows"]:
+        for v in r.get("varieties") or ():
+            w.writerow([f"({r['name']} {VARIETY_CSV.get(v['key'], v['label'])})",
+                        v["n"], v["share_id"] if v["share_id"] is not None else "",
+                        v["share_cnt"] if v["share_cnt"] is not None else "", ""])
     for k, v in (("identified", c["n_identified"]),
                  ("counted (non-fragment)", c["n_counted"]),
                  ("unnamed", c["n_unnamed"]),

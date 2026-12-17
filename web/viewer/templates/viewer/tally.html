@@ -39,6 +39,8 @@
   table.tly th.sp, table.tly td.sp { text-align: left; position: sticky; left: 0;
                                       background: var(--panel); z-index: 1; }
   table.tly td.sp i { color: var(--fg); }
+  table.tly tr.vary td, table.tly tr.vary td.sp i { color: var(--dim); font-weight: 400; }
+  table.tly tr.vary td.sp { padding-left: 24px; }
   table.tly td.n { text-align: right; min-width: 3.2em; }
   table.tly td.n a { color: var(--fg); text-decoration: none; }
   table.tly td.n a:hover { color: var(--accent); text-decoration: underline; }
@@ -106,6 +108,14 @@
       {% for x in r.cells %}<td class="n{% if x.noid %} noid{% endif %}">{% if x.n %}{% if x.slug %}<a href="{% url 'catalog' x.slug %}?q={{ r.name|urlencode }}" title="{{ r.name }}">{% endif %}{% if unit == 'pct' %}{{ x.pct }}{% else %}{{ x.n }}{% endif %}{% if x.slug %}</a>{% endif %}{% endif %}</td>{% endfor %}
       <td class="tot">{% if unit == 'pct' %}{{ r.total_pct }}{% else %}{{ r.total }}{% endif %}</td>
     </tr>
+    {# 변종 — 위 종 줄에 이미 들어 있는 수를 나눈 것이다(합계에 안 더한다) #}
+    {% for v in r.varieties %}
+    <tr class="vary">
+      <td class="sp" title="{{ r.name }} {{ v.label }} — 위 줄의 수를 나눈 것입니다">{% if v.key %}<i>{{ v.label }}</i>{% else %}{{ v.label }}{% endif %}</td>
+      {% for x in v.cells %}<td class="n{% if x.noid %} noid{% endif %}">{% if x.n %}{% if unit == 'pct' %}{{ x.pct }}{% else %}{{ x.n }}{% endif %}{% endif %}</td>{% endfor %}
+      <td class="tot">{% if unit == 'pct' %}{{ v.total_pct }}{% else %}{{ v.total }}{% endif %}</td>
+    </tr>
+    {% endfor %}
     {% empty %}
     <tr><td class="sp dim" colspan="{{ cols|length|add:2 }}">종명이 붙은 개체가 아직 없습니다 — 개체 카탈로그에서 적습니다.</td></tr>
     {% endfor %}

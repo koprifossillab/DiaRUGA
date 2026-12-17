@@ -1400,6 +1400,23 @@ class DiatomObject(models.Model):
              ("C", "C — 완형도 동정키도 잘 안 드러난다")]
     grade = models.CharField(max_length=1, choices=GRADE, blank=True,
                              default="", db_default="")
+    # **판 위치 — 사슬의 끝인가 안쪽인가** (P35 4절 · 0059). Eucampia 완형에만
+    # 매긴다. 말단판은 뿔 끝이 뾰족하고 중간판은 이웃 판과 맞닿는 면이 있다
+    # (Fryxell 1991, ODP 119 ch.36). 자세와 같은 자리다 — 개체의 성질이라
+    # **묶인 판들이 한 값을 함께 본다.**
+    #
+    # **빈 값은 "안 봤다", `unsure` 는 "봤는데 모르겠다" 다.** 둘을 섞으면 남은
+    # 일이 얼마인지 셀 수 없다.
+    #
+    # **유형을 바꿔도 값은 남긴다** — 되돌렸을 때 다시 매기지 않게. 유형이
+    # Eucampia 가 아닌 동안은 화면에도 거르개에도 안 나온다. 새로 매기는 것만
+    # 서버가 거절한다(`data.check_valve_pos`).
+    #
+    # **변종(var. recta 등)은 여기 칸이 없다** — 종명에 적는다(`data.eucampia_variety`).
+    VALVE_POS = [("terminal", "말단판"), ("intercalary", "중간판"),
+                 ("unsure", "모름")]
+    valve_pos = models.CharField(max_length=12, choices=VALVE_POS, blank=True,
+                                 default="", db_default="")
     # **코멘트 — 이 규조각을 두고 사람이 적는 말** (0036 으로 판정에서 옮겨 왔다).
     # "가장자리가 깨졌다" · "다시 봐야 한다" 처럼 **개체에 대한 말**이라 분류·
     # 종명·등급·자세와 같은 자리다 — 묶인 판들이 한 값을 함께 본다.

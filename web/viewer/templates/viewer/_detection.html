@@ -623,6 +623,26 @@
           <option value="">—</option>
           {% for k, text in poses %}<option value="{{ k }}">{{ text }}</option>{% endfor %}
         </select></div>
+      {% comment %}
+        **Eucampia 완형에만 뜬다** (P35 4절) — 카탈로그 카드와 같은 줄이다.
+        오프라인 파일에는 안 싣는다: 반입이 이 칸을 몰라 적은 것이 사라진다.
+      {% endcomment %}
+      {% if valve_positions %}
+      <div class="crow gp" id="cateuc-{{ uid }}" hidden>
+        <label for="catvpos-{{ uid }}">위치</label>
+        <select id="catvpos-{{ uid }}"
+                title="말단판: 사슬의 끝 · 뿔 끝이 뾰족하다 / 중간판: 사슬의 안쪽 · 이웃 판과 맞닿는 면이 있다 / 모름: 봤는데 가를 수 없다">
+          <option value="">—</option>
+          {% for k, text in valve_positions %}<option value="{{ k }}">{{ text }}</option>{% endfor %}
+        </select>
+        <label class="l2" for="catvar-{{ uid }}">변종</label>
+        <select id="catvar-{{ uid }}"
+                title="고르면 종명에 적습니다. var. antarctica: 두 뿔의 높이가 다르다 · var. recta: 두 뿔의 높이가 비슷하다. 말단판은 변종을 가를 수 없습니다 (Fryxell 1991)">
+          <option value="">미정</option>
+          {% for k, text in varieties %}<option value="{{ k }}">{{ text }}</option>{% endfor %}
+        </select></div>
+      {% include "viewer/_eucampia_js.html" %}
+      {% endif %}
       <div class="crow"><label for="catnote-{{ uid }}">코멘트</label>
         <textarea id="catnote-{{ uid }}" rows="2" maxlength="500"
                   placeholder="이 규조각을 두고 하는 말"></textarea></div>

@@ -395,6 +395,13 @@ class ExportGradePoseTest(DiaRUGATestCase):
         self.put(pose="girdle", label="round")
         self.assertEqual(self.objects(self.export()[0])[0]["pose"], "girdle")
 
+    def test_판_위치는_매긴_것에만_실린다(self):
+        """0059 — 재생성 불가라 감사 기록에 있어야 하고, 빈 값은 안 싣는다."""
+        o = self.put(label="eucampia")
+        self.assertNotIn("valve_pos", self.objects(self.export()[0])[0])
+        DiatomObject.objects.update(valve_pos="terminal")
+        self.assertEqual(self.objects(self.export()[0])[0]["valve_pos"], "terminal")
+
     def test_안_매겼으면_키가_아예_없다(self):
         """**빈 값을 실으면 두 칸이 없는 6,700행이 뜻 없이 다시 쓰인다** —
         그 diff 에 그 사이의 진짜 변화가 묻힌다 (`species` 와 같은 규칙)."""
