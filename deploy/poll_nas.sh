@@ -32,6 +32,13 @@
 # 트리거만 호스트가 맡고 실제 작업은 전부 컨테이너 안에서 돈다.
 set -euo pipefail
 
+# **본문 전체를 main() 으로 감싼다** (356 · sync_to_srv.sh 의 221 과 같은 이유).
+# bash 는 스크립트를 도는 대로 읽어 나가는데, `sync_to_srv.sh` 는 이 파일을 `cp` 로
+# 제자리에서 덮어쓴다. 폴러는 한 바퀴가 몇 시간이라 **도는 중에 덮어쓰일 일이
+# 흔하다** — 읽던 자리가 어긋나 엉뚱한 줄이 돈다. 함수로 감싸면 맨 끝의
+# `main "$@"` 에 닿기 전에 본문을 통째로 읽어 둔다. 들여쓰기는 일부러 안 했다.
+main() {
+
 DEPLOY_DIR=/srv/DiaRUGA
 # **저장소를 안 본다** (100 · 사용자 방침). 운영 서버에 저장소가 없을 수 있으므로
 # 이 스크립트가 쓰는 것은 전부 `/srv/DiaRUGA` 안에 있다 — 파이프라인·운영
@@ -68,6 +75,21 @@ say() { echo "[$(date '+%F %T')] $*" >>"$LOG"; }
 # 겹쳐 돌면 같은 슬라이드를 둘이 검출한다. 물러나는 것이 정상이라 적지 않는다.
 exec 9>"$LOCK"
 flock -n 9 || exit 0
+
+# 0) 남아 있는 GPU 양보 신호를 걷는다 (356 · `gpu_yield.py`).
+#
+# 검출은 GPU 잠금을 잡은 동안 Chandra OCR worker 에게 비켜 달라는 파일을 세우고
+# 끝나면 지운다 — SIGTERM 까지는 스스로 지운다. **SIGKILL·OOM killer 로 죽으면
+# 남는다**, 그러면 worker 가 다음 검출이 끝날 때까지(며칠일 수 있다) 안 올라온다.
+# GPU 잠금이 비어 있다는 것은 신호를 세운 검출이 없다는 뜻이라 그때만 걷는다 —
+# 잠금을 쥔 채로 지우므로 그 사이에 새 검출이 신호를 세울 수 없다.
+YIELD="${DIARUGA_GPU_YIELD-/srv/chandra-ocr-worker/signal/yield}"
+GPU_LOCK="${DIARUGA_GPU_LOCK:-/data3/DiaRUGA/locks/gpu.lock}"
+if [ -n "$YIELD" ] && [ -e "$YIELD" ] && [ -e "$GPU_LOCK" ]; then
+    if ( flock -n 8 && rm -f "$YIELD" ) 8>>"$GPU_LOCK"; then
+        say "남아 있던 GPU 양보 신호를 걷었다 ($YIELD) — 그것을 세운 검출이 끝나지 못하고 죽었다"
+    fi
+fi
 
 cd "$DEPLOY_DIR"
 # **stdin 을 끊는다** (079). `docker compose run` 은 `-T` 를 줘도 물려받은
@@ -258,3 +280,6 @@ else
 fi
 
 say "=== 처리 끝 ==="
+}
+
+main "$@"

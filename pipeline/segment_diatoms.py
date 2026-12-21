@@ -75,6 +75,7 @@ from django.db import transaction                                   # noqa: E402
 from django.utils import timezone                                   # noqa: E402
 
 import batch_scope                                                  # noqa: E402
+import gpu_yield                                                    # noqa: E402
 import rebind                                                       # noqa: E402
 import runlog                                                       # noqa: E402
 from viewer.images import ensure_image
@@ -687,7 +688,7 @@ def threshold_set_for(values: dict) -> ThresholdSet:
 
 
 @contextlib.contextmanager
-def gpu_lock(timeout: float = 7200.0):
+def gpu_lock(timeout: float = 7200.0, need_mib: int = 0):
     """GPU 를 쓰는 작업이 한 번에 하나만 돌게 한다.
 
     **부르는 쪽이 기억해야 하는 일로 두지 않는다.** 폴러는 `flock` 으로 자기들끼리
@@ -696,6 +697,11 @@ def gpu_lock(timeout: float = 7200.0):
 
     잠금 파일은 호스트와 컨테이너가 같은 경로로 보는 자리에 둔다. 컨테이너가
     죽어도 파일 잠금은 커널이 풀어 준다 — 남은 파일이 막지 않는다.
+
+    **잠금을 잡은 뒤에 Chandra OCR worker 에게 비켜 달라는 신호를 세운다** (356 ·
+    `gpu_yield.py`). 폴러가 아니라 여기인 것은 이 잠금과 같은 이유다 — 손으로 돌린
+    검출도 덮어야 하고, 부르는 쪽이 기억할 일로 두면 잊는다. `need_mib` 만큼 빌
+    때까지 기다리고(상한 있음), 끝나거나 실패해도 신호를 걷는다.
     """
     path = Path(os.environ.get("DIARUGA_GPU_LOCK",
                                str(Path(settings.DATA_ROOT) / "locks" / "gpu.lock")))
@@ -717,7 +723,8 @@ def gpu_lock(timeout: float = 7200.0):
                 waited += 5.0
         if waited:
             print(f"  {waited:.0f}초 기다렸다", file=sys.stderr)
-        yield
+        with gpu_yield.held(need_mib):
+            yield
     finally:
         fh.close()          # 닫으면 잠금도 풀린다
 
@@ -1345,7 +1352,8 @@ def main():
             return
 
     # GPU 를 잡는 것은 여기서부터다. 모델 적재도 VRAM 을 쓴다.
-    gpu = gpu_lock() if device == "cuda" else contextlib.nullcontext()
+    gpu = (gpu_lock(need_mib=gpu_yield.need_mib(args.backend))
+           if device == "cuda" else contextlib.nullcontext())
     stack_ctx = contextlib.ExitStack()
     stack_ctx.enter_context(gpu)
     gen = load_generator(args.backend, device, args)
