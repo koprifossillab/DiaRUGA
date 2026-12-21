@@ -2479,6 +2479,14 @@ window.initDetView = function (uid) {
   // 키 배정은 ClassDef.hotkey 다. 여기에 목록을 적지 않는다 — 분류를 더하면서
   // 이 자리만 옛 목록으로 남는 일이 이미 두 번 있었다.
   var HOTKEYS = {};
+  // **글자 단축키는 자판의 자리(`e.code`)로 읽는다** (357 · 2026-12-21). `e.key` 는
+  // 입력된 글자라 한글 입력 상태에서 D 가 'ㅇ'(Windows 는 'Process'), Caps Lock 이면
+  // 'D' 가 되어 그리기·분류·지우기가 아무 말 없이 안 들었다. 글자 자리가 아닌 키
+  // (숫자 등)는 전처럼 글자로 본다.
+  function letterOf(e) {
+    var m = /^Key([A-Z])$/.exec(e.code || '');
+    return m ? m[1].toLowerCase() : (e.key || '').toLowerCase();
+  }
   CLASS_DEFS.forEach(function (d) {
     var h = (d.hotkey || '').toLowerCase();
     if (!h) return;
@@ -2520,18 +2528,19 @@ window.initDetView = function (uid) {
       }
       return;
     }
-    if (e.key === 'd') { disarmWipe(); e.preventDefault(); drawStart(); return; }
+    var k = letterOf(e);
+    if (k === 'd') { disarmWipe(); e.preventDefault(); drawStart(); return; }
     // **`S` 는 두 번 연속으로 눌러야 지운다** (223 · 사용자 2026-10-21). 한 번에
     // 지우면 스치듯 눌러도 판의 검출이 날아간다. 처음 누르면 ⊘ 에 빨간 불만
     // 들어오고, 다른 키를 누르거나 잠시 두면 꺼진다.
-    if (e.key === 's') {
+    if (k === 's') {
       e.preventDefault();
       pressWipe('all');
       return;
     }
     disarmWipe();
 
-    var ring = HOTKEYS[(e.key || '').toLowerCase()];
+    var ring = HOTKEYS[k];
     if (!ring || !ring.length) return;
 
     // 지운 개체는 뺀다 — 우클릭 메뉴의 live 와 같은 규칙이어야 한다.
@@ -5109,7 +5118,8 @@ window.initDetView = function (uid) {
 
   // Ctrl+Z / Cmd+Z — 입력란에 포커스가 있을 때는 가로채지 않는다.
   document.addEventListener('keydown', function (e) {
-    if (!(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 'z') return;
+    if (!(e.ctrlKey || e.metaKey) ||
+        ((/^Key([A-Z])$/.exec(e.code || '') || [0, e.key || ''])[1].toLowerCase() !== 'z')) return;
     var t = document.activeElement;
     if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
     e.preventDefault();
