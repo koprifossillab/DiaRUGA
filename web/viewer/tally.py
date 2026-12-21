@@ -207,8 +207,17 @@ def _variety_rows(cols: list[dict]) -> list[dict]:
     return out
 
 
+def rule_excluded(slide) -> str:
+    """규칙으로 산출표에서 빠지는 관찰이면 그 이유, 아니면 빈 문자열."""
+    if excluded_obs(slide):
+        return "Smear"
+    if slide.exclude_from_totals:
+        return "집계 제외"
+    return ""
+
+
 def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
-                   goal_key: str = "site") -> dict | None:
+                   goal_key: str = "site", drop=(), add=()) -> dict | None:
     """지점 하나의 산출표 — 열은 시료(깊이·단면 위치 차례), 줄은 종.
 
     **`집계 제외` 관찰은 뺀다**(목록·합계·`derived_series` 와 같은 규칙).
@@ -219,6 +228,12 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
 
     **열은 산출 범위로 끊은 것이다** (P36). `goal_key` 는 `parse_goal` 의 열쇠 —
     `site` 면 이 지점의 해상도, `all` 이면 끊지 않는다(260 까지의 셈).
+
+    **넣을 관찰을 사람이 고른다** (358). `drop` 은 기본으로 들어가는 관찰 중 뺄
+    것, `add` 는 규칙(집계 제외 · Smear)으로 빠지는 관찰 중 넣을 것의 슬러그다.
+    **"고른 목록" 이 아니라 기본에서 달라진 것만 적는다** — 그래야 나중에 들어온
+    관찰이 고르기를 한 주소에도 저절로 들어가고, 주소가 짧다. 모르는 슬러그는
+    버린다(합쳐져 사라진 관찰 · 남의 지점).
     """
     from .models import Locality
 
@@ -228,8 +243,28 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
         return None
     slides = sorted((sl for sm in loc.samples.select_related("locality").all()
                      for sl in sm.slides.live()), key=data._slide_order)
-    smear = [sl for sl in slides if excluded_obs(sl)]
-    used = [sl for sl in slides if not sl.exclude_from_totals and not excluded_obs(sl)]
+    drop, add = set(drop), set(add)
+    used, slide_opts = [], []
+    n_excluded = n_obs_excluded = n_dropped = n_added = 0
+    for sl in slides:
+        why = rule_excluded(sl)
+        on = (sl.slug in add) if why else (sl.slug not in drop)
+        if on:
+            used.append(sl)
+            n_added += bool(why)
+        elif why == "Smear":
+            n_obs_excluded += 1
+        elif why:
+            n_excluded += 1
+        else:
+            n_dropped += 1
+        sm = sl.sample
+        slide_opts.append({
+            "slug": sl.slug, "name": sl.name, "on": on, "why": why,
+            "head": (sm.code if sm and (loc.kind == "outcrop" or sm.depth_cm is None)
+                     else f"{sm.depth_cm:g} cm" if sm else sl.name),
+            "obs": sl.obs_label or (f"({sl.obs_no})" if sl.obs_no else ""),
+        })
     goal = goal_for(goal_key, loc)
     scoped = data.scope_rows(used)
     outcrop = loc.kind == "outcrop"
@@ -295,8 +330,10 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
             "cols": cols, "rows": rows, "total": tot,
             "mc_any": mc_any, "mc_const": microcount.constants(),
             "split_obs": split_obs, "goal": goal, "target": goal["key"],
-            "n_excluded": len(slides) - len(used) - len(smear),
-            "n_obs_excluded": len(smear)}
+            "n_excluded": n_excluded, "n_obs_excluded": n_obs_excluded,
+            "n_dropped": n_dropped, "n_added": n_added, "slide_opts": slide_opts,
+            "drop": sorted(o["slug"] for o in slide_opts if not o["on"] and not o["why"]),
+            "add": sorted(o["slug"] for o in slide_opts if o["on"] and o["why"])}
 
 
 # ─────────────────────────────────────────── 산출 대상 시야 (260 → P36)
@@ -621,7 +658,20 @@ def _nice_max(v: float) -> float:
     return math.ceil(v / 50) * 50
 
 
-def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict:
+# 그래프에 기본으로 들어가는 요소 (358) — 종·코어 자료 말고 늘 그리던 것들.
+# 사람이 넣고 뺀다. 차례가 화면의 고르기 차례다.
+PLOT_ELEMENTS = (
+    ("id", "동정률 패널"),
+    ("tgt", "목표 달성 글자 (동정률 패널)"),
+    ("pv", "시야당 개체 패널"),
+    ("mc", "현미경 계수 패널"),
+    ("note", "아래 각주"),
+)
+PLOT_ELEMENT_KEYS = tuple(k for k, _ in PLOT_ELEMENTS)
+
+
+def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None,
+         show=None) -> dict:
     """현대식 산출 그래프 (견본 Fig. 2). **SVG 문자열을 서버가 만든다.**
 
     화면에 얹는 것과 내려받는 것이 같은 그림이어야 해서다 — 논문 그림으로 가져가
@@ -631,11 +681,13 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
       — cm 축에 얹으면 없는 간격을 지어낸다(지점 화면과 같은 규칙).
     - 패널마다 가로축이 따로다 — 한 종이 60% 면 나머지가 다 눌린다.
     - 맨 앞에 고른 **코어 자료**(P17), 맨 뒤에 **동정률**과 **시야당 세는 개체**.
+    - `show` — 넣을 기본 요소(`PLOT_ELEMENT_KEYS`). `None` 이면 전부다 (358).
     """
     from html import escape
     cols = t["cols"]
     loc = t["loc"]
     outcrop = t["is_outcrop"]
+    show = set(PLOT_ELEMENT_KEYS if show is None else show)
 
     # ── 세로축
     prof: list = []
@@ -683,21 +735,26 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
     # 동정률 점마다 **완형 수 / 목표 · 달성률** 을 적는다 (260) — 동정률 60% 가 완형
     # 20개의 60% 인지 400개의 60% 인지 그림에서 갈려야 한다. 못 닿은 열은 「미달」
     # (P36). 목표는 열마다다 — 관찰을 더한 열은 관찰 수만큼 크다.
+    with_tgt = bool(target) and "tgt" in show
     labels = ([(c.get("goal_hit"), c.get("goal_n"), c.get("target_pct"),
                 c.get("reached")) for c in cols]
-              if target else None)
-    panels.append({"title": "동정률", "italic": False,
-                   "sub": f"% · {hitname}/목표" if target else "%", "kind": "pct",
-                   "vals": idv, "xmax": 100, "labels": labels})
+              if with_tgt else None)
+    if "id" in show:
+        panels.append({"title": "동정률", "italic": False,
+                       "sub": f"% · {hitname}/목표" if with_tgt else "%", "kind": "pct",
+                       "vals": idv, "xmax": 100, "labels": labels})
     pv = [(round(c["n_counted"] / c["detected_groups"], 2)
            if c.get("detected_groups") else None) for c in cols]
-    panels.append({"title": "시야당 개체", "italic": False, "sub": "개/시야",
-                   "kind": "pct", "vals": pv,
-                   "xmax": _nice_max(max([v for v in pv if v is not None] + [0]))})
+    if "pv" in show:
+        panels.append({"title": "시야당 개체", "italic": False, "sub": "개/시야",
+                       "kind": "pct", "vals": pv,
+                       "xmax": _nice_max(max([v for v in pv if v is not None] + [0]))})
     # 현미경 계수 (P37) — **뷰어의 셈과 별개다.** 한 열도 안 적었으면 패널이 없다.
     # 1 g 당 값은 자릿수가 커서 가장 큰 값의 자릿수(×10ⁿ)로 나눠 그린다. 안 적은
     # 열은 None 이라 선이 끊긴다(0 이 아니다 — 0 은 세었더니 없었다는 뜻이다).
-    if t.get("mc_any"):
+    with_mc = bool(t.get("mc_any")) and "mc" in show
+    with_note = "note" in show
+    if with_mc:
         mcs = [c["mc"] for c in cols]
         top = max([m["vpg"] for m in mcs if m["vpg"] is not None] + [0])
         e = int(math.floor(math.log10(top))) if top > 0 else 0
@@ -711,9 +768,10 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
     # ── 그리기
     PW, GAP, LEFT, TOP, H, BOT = 96, 12, 64, 58, 440, 26
     W = LEFT + len(panels) * (PW + GAP) + 8
-    BASE = TOP + H + BOT
+    BASE = TOP + H + (BOT if with_note else 8)
     # 현미경 계수 각주 한 줄을 더 적을 자리
-    HH = BASE + (12 if t.get("mc_any") else 0)
+    HH = BASE + (12 if with_mc and with_note else 0)
+    W = max(W, 200)
 
     def Y(v):
         return TOP + (v - lo) / (hi - lo) * H
@@ -847,16 +905,17 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None) -> dict
                              f'font-size="8" fill="#555">{lab[2]:g}%'
                              + ("" if lab[3] else " 미달") + '</text>')
         o.append("</g>")
-    o.append(f'<text x="{LEFT}" y="{BASE - 8}" fill="#555">{escape(loc.code)} · '
-             f'% 의 분모: 종 = 종명이 붙은 개체 · 분류 항목 = 세는 개체 · 파편은 세지 않는다 · '
-             f'검토를 마친 시야만'
-             + (f' · 목표 {escape(goal.get("label", ""))} — g0 부터 검토를 마친 시야를 따라가'
-                f' {hitname} 수가 목표에 닿는 시야까지 센다(뒤는 보충 시야)' if target
-                else ' · 목표 없음 — 검토를 마친 시야 전부')
-             + "".join(f' · {escape(taxon_label(x)["name"])} = {escape(taxon_label(x)["note"])}'
-                       for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in GROUPS)
-             + '</text>')
-    if t.get("mc_any"):
+    if with_note:
+        o.append(f'<text x="{LEFT}" y="{BASE - 8}" fill="#555">{escape(loc.code)} · '
+                 f'% 의 분모: 종 = 종명이 붙은 개체 · 분류 항목 = 세는 개체 · 파편은 세지 않는다 · '
+                 f'검토를 마친 시야만'
+                 + (f' · 목표 {escape(goal.get("label", ""))} — g0 부터 검토를 마친 시야를 따라가'
+                    f' {hitname} 수가 목표에 닿는 시야까지 센다(뒤는 보충 시야)' if target
+                    else ' · 목표 없음 — 검토를 마친 시야 전부')
+                 + "".join(f' · {escape(taxon_label(x)["name"])} = {escape(taxon_label(x)["note"])}'
+                           for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in GROUPS)
+                 + '</text>')
+    if with_mc and with_note:
         k = microcount.constants()
         o.append(f'<text x="{LEFT}" y="{BASE + 4}" fill="#555">현미경 계수 = 사람이 '
                  f'현미경에서 센 완형 각 수(빈 시야 포함 · 파편 제외 · 뷰어의 셈과 별개) → '

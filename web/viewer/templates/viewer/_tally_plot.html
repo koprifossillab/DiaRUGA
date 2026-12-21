@@ -35,7 +35,10 @@
   <form class="pick" method="get">
     <input type="hidden" name="view" value="plot">
     <input type="hidden" name="pick" value="1">
+    <input type="hidden" name="elpick" value="1">
     <input type="hidden" name="target" value="{{ target }}">
+    {% for x in drop %}<input type="hidden" name="drop" value="{{ x }}">{% endfor %}
+    {% for x in add %}<input type="hidden" name="add" value="{{ x }}">{% endfor %}
     <h4>종 · 분류 항목</h4>
     {% for o in taxa_options %}
     <label title="{{ o.note|default:o.name }}"><input type="checkbox" name="sp" value="{{ o.item }}"{% if o.on %} checked{% endif %}>
@@ -49,6 +52,11 @@
       {{ cs.label }}{% if cs.unit %} <span class="dim">{{ cs.unit }}</span>{% endif %}</label>
     {% endfor %}
     {% endif %}
+    <h4>기본 요소</h4>
+    {% for el in elements %}
+    <label{% if el.idle %} class="dim" title="이 지점에는 그릴 것이 없습니다"{% endif %}><input type="checkbox" name="el" value="{{ el.key }}"{% if el.on %} checked{% endif %}>
+      {{ el.label }}</label>
+    {% endfor %}
     <div class="acts">
       <button type="submit" class="pri">다시 그리기</button>
       <a href="?{{ qs }}{% if qs %}&{% endif %}format=svg">SVG 내려받기</a>
@@ -58,6 +66,7 @@
   </form>
   <form class="pick" method="post" action="{% url 'tally_taxa_save' site.code loc.code %}" style="margin-top:10px">
     {% csrf_token %}
+    {% if sel_qs %}<input type="hidden" name="back" value="{{ sel_qs }}">{% endif %}
     <h4>이 지점의 기본 목록</h4>
     {% for o in taxa_options %}{% if o.on %}<input type="hidden" name="sp" value="{{ o.item }}">{% endif %}{% endfor %}
     <p class="hint" style="margin-top:0">{% if saved_taxa %}이 지점에 저장한 목록이 있습니다({{ saved_taxa|length }}개){% if is_saved %} — 지금 그림과 같습니다{% endif %}.{% else %}저장한 목록이 없어 전역 기본 목록을 씁니다.{% endif %}</p>

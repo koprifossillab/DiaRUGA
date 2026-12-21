@@ -452,17 +452,46 @@ def tally_page(request, site_code, core_code):
     """지점의 산출표 (P34 4단계) — 열은 시료, 줄은 종. 셈은 `tally.py` 머리말.
 
     `?obs=1` 관찰마다 열을 가른다 · `?unit=pct` 칸을 % 로 · `?format=csv` 내려받기.
+    `?drop=<slug>` 기본으로 들어가는 관찰을 뺀다 · `?add=<slug>` 규칙으로 빠지는
+    관찰(집계 제외 · Smear)을 넣는다 (358).
     **주소에 남긴다** — 논문 그림으로 가져갈 표라 같은 모양을 다시 열 수 있어야 한다.
     """
     from . import tally
+    # 관찰 고르기 폼(`slpick=1&sl=…`)은 **고른 목록**을 보낸다 — 기본에서 달라진
+    # 것(`drop`·`add`)으로 바꿔 다시 연다. 고른 목록을 주소에 그대로 두면 나중에
+    # 들어온 관찰이 그 주소에서 안 보인다.
+    if request.GET.get("slpick") == "1":
+        base = tally.locality_table(site_code, core_code)
+        if base is None:
+            raise Http404(f"unknown locality: {site_code}/{core_code}")
+        chosen = set(request.GET.getlist("sl"))
+        q = [(k, v) for k, vs in request.GET.lists()
+             if k not in ("slpick", "sl", "drop", "add", "msg") for v in vs]
+        for o in base["slide_opts"]:
+            if o["why"] and o["slug"] in chosen:
+                q.append(("add", o["slug"]))
+            elif not o["why"] and o["slug"] not in chosen:
+                q.append(("drop", o["slug"]))
+        return redirect(f"{request.path}?{urlencode(q)}")
     split = request.GET.get("obs") == "1"
     unit = "pct" if request.GET.get("unit") == "pct" else "n"
     # 산출 범위의 목표 (260 → P36) — 표·CSV·그래프가 같은 값으로 끊는다
     goal_key, goal_err = tally.parse_goal(request.GET.get("target"))
-    t = tally.locality_table(site_code, core_code, split_obs=split, goal_key=goal_key)
+    t = tally.locality_table(site_code, core_code, split_obs=split, goal_key=goal_key,
+                             drop=request.GET.getlist("drop"),
+                             add=request.GET.getlist("add"))
     if t is None:
         raise Http404(f"unknown locality: {site_code}/{core_code}")
     t["goal_err"] = goal_err
+    # 다른 단추(표·그래프 · 개수·% · 관찰 가르기 · CSV)가 고른 관찰을 잃지 않게
+    # 함께 싣는다 — 모르는 슬러그를 걸러 낸 값으로 다시 쓴다
+    t["sel_qs"] = urlencode([("drop", x) for x in t["drop"]]
+                            + [("add", x) for x in t["add"]])
+    t["sel_hidden"] = [(k, v) for k, vs in request.GET.lists()
+                       if k not in ("slpick", "sl", "drop", "add", "msg", "format")
+                       for v in vs]
+    t["reset_qs"] = urlencode(t["sel_hidden"])
+    t["n_used"] = sum(o["on"] for o in t["slide_opts"])
     if request.GET.get("view") == "plot":
         return _tally_plot(request, t)
     if request.GET.get("format") == "csv":
@@ -555,6 +584,12 @@ def _tally_plot(request, t):
     else:
         want = tally.taxa_for(loc)
         series = []
+    # 기본 요소 (358) — 같은 규칙이지만 **표시를 따로 둔다**(`elpick=1`). `pick=1`
+    # 에 기대면 358 전에 적어 둔 그림 주소가 요소를 다 끈 것으로 읽힌다.
+    if request.GET.get("elpick") == "1":
+        show = [x for x in request.GET.getlist("el") if x in tally.PLOT_ELEMENT_KEYS]
+    else:
+        show = list(tally.PLOT_ELEMENT_KEYS)
     options = tally.taxa_options(t, loc)
     known = {o["item"] for o in options}
     # **차례는 목록의 차례다** — 주소에 적힌 차례가 그림의 차례가 되면 같은
@@ -570,14 +605,19 @@ def _tally_plot(request, t):
     series = [k for k in series if k in have]
     for cs in core_opts:
         cs["on"] = cs["key"] in series
-    pl = tally.plot(t, taxa, series)
+    pl = tally.plot(t, taxa, series, show)
+    elements = [{"key": k, "label": lab, "on": k in show,
+                 # 그릴 것이 없는 요소 — 고를 수는 있지만 그림이 안 바뀐다
+                 "idle": (k == "mc" and not t.get("mc_any"))
+                         or (k == "tgt" and not t["goal"].get("n"))}
+                for k, lab in tally.PLOT_ELEMENTS]
     if request.GET.get("format") == "svg":
         resp = HttpResponse(pl["svg"], content_type="image/svg+xml; charset=utf-8")
         resp["Content-Disposition"] = (f'attachment; filename="{loc.code}_tally_plot.svg"')
         return resp
     return render(request, "viewer/tally.html", {
         **t, "view": "plot", "unit": "n", "plot": pl,
-        "taxa_options": options, "core_opts": core_opts,
+        "taxa_options": options, "core_opts": core_opts, "elements": elements,
         "unknown_taxa": [x for x in want if x not in known],
         "saved_taxa": list(loc.tally_taxa or []),
         "is_saved": list(loc.tally_taxa or []) == taxa,
@@ -611,7 +651,11 @@ def tally_taxa_save(request, site_code, core_code):
         msg = f"이 지점의 기본 목록으로 {len(loc.tally_taxa)}개를 저장했습니다."
     loc.save(update_fields=["tally_taxa"])
     url = reverse("tally", args=[site_code, core_code])
-    return redirect(f"{url}?{urlencode({'view': 'plot', 'msg': msg})}")
+    # 고른 관찰(358)을 잃지 않는다 — `drop`·`add` 만 다시 싣는다
+    from urllib.parse import parse_qsl
+    back = [(k, v) for k, v in parse_qsl(request.POST.get("back", ""))
+            if k in ("drop", "add")]
+    return redirect(f"{url}?{urlencode([('view', 'plot'), *back, ('msg', msg)])}")
 
 
 @require_POST
