@@ -8,6 +8,7 @@
     python batch_recipe.py --areas '' yolo-3차        # 권역 제한을 걷는다
     python batch_recipe.py --exclude-obs Smear yolo-4.1차   # 관찰 이름표로 뺀다 (248)
     python batch_recipe.py --exclude-obs '' yolo-4.1차      # 이름표 제한을 걷는다
+    python batch_recipe.py --include-obs Smear sam2-전수   # 권역 밖이어도 이 이름표는 돈다 (362)
     python batch_recipe.py --code Y41 yolo-4.1차            # 카탈로그 번호의 꼬리 (249)
     python batch_recipe.py --restore yolo-3차 '<json>'
 
@@ -103,13 +104,16 @@ def main() -> int:
                     help="쉼표로 여럿. 빈 문자열이면 제한을 걷는다")
     ap.add_argument("--exclude-obs", nargs=2, metavar=("이름표", "묶음"),
                     help="이 관찰 이름표를 뺀다(Smear 등). 쉼표로 여럿. 빈 문자열이면 걷는다")
+    ap.add_argument("--include-obs", nargs=2, metavar=("이름표", "묶음"),
+                    help="이 관찰 이름표는 권역 밖이어도 돈다(362). 쉼표로 여럿. 빈 문자열이면 걷는다")
     ap.add_argument("--restore", nargs=2, metavar=("묶음", "JSON"))
     ap.add_argument("--code", nargs=2, metavar=("코드", "묶음"),
                     help="카탈로그 번호의 꼬리(Y3 등). 이미 정한 것은 --force 로만 바꾼다")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
 
-    if a.list or not any([a.show, a.clear, a.areas, a.exclude_obs, a.restore, a.code]):
+    if a.list or not any([a.show, a.clear, a.areas, a.exclude_obs, a.include_obs,
+                               a.restore, a.code]):
         for b in RunBatch.objects.filter(kind="detect").order_by("id"):
             show(b)
         return 0
@@ -151,6 +155,22 @@ def main() -> int:
     if a.code:
         raw, label = a.code
         return set_code(find(label), raw, force=a.force)
+
+    if a.include_obs:
+        raw, label = a.include_obs
+        b = find(label)
+        if not b.recipe:
+            raise SystemExit(f"{b.label} 은 조리법이 없다 — 이름표만 적을 수 없다")
+        r = dict(b.recipe)
+        names = [x for x in (s.strip() for s in raw.split(",")) if x]
+        if names:
+            r[batch_scope.INCLUDE_OBS] = names
+        else:
+            r.pop(batch_scope.INCLUDE_OBS, None)
+        b.recipe = r
+        b.save(update_fields=["recipe"])
+        show(b)
+        return 0
 
     if a.exclude_obs:
         raw, label = a.exclude_obs

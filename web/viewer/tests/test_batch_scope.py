@@ -122,3 +122,42 @@ class SlideAreaTest(DiaRUGATestCase):
         self.assertEqual(
             getattr(getattr(getattr(w.slide, "sample", None),
                             "locality", None), "site", None), None)
+
+
+class IncludeObsTest(DiaRUGATestCase):
+    """**권역 밖이어도 도는 이름표** (362 · 사용자 2026-12-21).
+
+    `sam2-전수` 를 `kr` 로 좁히면 RS21 Smear(남극 · SAM 으로만 센다)가 어느 묶음에도
+    안 걸려 검출이 0 이 되고 검토가 영영 잠긴다. **되살려서 잡히는 것**: `allows` 의
+    `_included` 갈래를 빼면 `test_Smear_는_권역_밖이어도_돈다` 가 무너진다.
+    """
+    SAM = {"backend": "sam2", "areas": ["kr"], "include_obs": ["Smear"]}
+
+    def test_한국은_돈다(self):
+        self.assertTrue(batch_scope.allows(self.SAM, "kr", ""))
+
+    def test_남극은_건너뛴다(self):
+        self.assertFalse(batch_scope.allows(self.SAM, "ant", ""))
+        self.assertIn("ant", batch_scope.why(self.SAM, "ant", "sam2-전수", ""))
+
+    def test_Smear_는_권역_밖이어도_돈다(self):
+        self.assertTrue(batch_scope.allows(self.SAM, "ant", "Smear"))
+        self.assertTrue(batch_scope.allows(self.SAM, "ant", " smear "))
+
+    def test_이름표를_모르면_기대지_않는다(self):
+        self.assertFalse(batch_scope.allows(self.SAM, "ant"))
+        self.assertFalse(batch_scope.allows(self.SAM, "ant", None))
+
+    def test_빼는_이름표가_먼저다(self):
+        r = {**self.SAM, "exclude_obs": ["Smear"]}
+        self.assertFalse(batch_scope.allows(r, "ant", "Smear"))
+
+    def test_YOLO_조리법은_그대로다(self):
+        y = {"backend": "yolo", "areas": ["ant"], "exclude_obs": ["Smear"]}
+        self.assertTrue(batch_scope.allows(y, "ant", ""))
+        self.assertFalse(batch_scope.allows(y, "ant", "Smear"))
+        self.assertFalse(batch_scope.allows(y, "kr", ""))
+
+    def test_표에_적힌다(self):
+        self.assertEqual(batch_scope.label_for_plan(self.SAM),
+                         "권역 kr · 이름표 smear 는 권역 밖도")

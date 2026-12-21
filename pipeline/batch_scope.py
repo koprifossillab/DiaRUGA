@@ -35,6 +35,16 @@
 아니라 "이름표 없음" 이라 통과한다** — 대부분의 관찰이 그렇다. 부르는 쪽이 이름표를 안 넘기면
 (`obs_label` 을 빠뜨리면) 모르는 것으로 친다 — 넘기는 것을 잊은 자리가 조용히 통과시키지 않게.
 
+## 권역 밖이어도 도는 이름표 — `include_obs` (362)
+
+    recipe = {"backend": "sam2", ..., "areas": ["kr"], "include_obs": ["Smear"]}
+
+`exclude_obs` 의 거울이다. **남극 시료는 SAM 을 돌리지 않기로 했는데(사용자
+2026-12-21), RS21 Smear 는 SAM 으로만 센다.** 권역만 `kr` 로 좁히면 Smear 가
+어느 묶음에도 안 걸려 검출이 0 이 되고, 슬라이드가 `done` 이 못 되어 검토가
+영영 잠긴다. 그래서 이름표가 맞으면 권역과 상관없이 돈다. **이름표를 모르면
+기대지 않는다** — 권역 규칙대로 간다.
+
 Django 를 부르지 않는다 — `naming.py`·`judge.py` 와 같은 자리다. 부르는 쪽이
 조리법 dict 와 권역 문자열·관찰 이름표를 준다.
 """
@@ -42,6 +52,7 @@ from __future__ import annotations
 
 KEY = "areas"
 EXCLUDE_OBS = "exclude_obs"
+INCLUDE_OBS = "include_obs"
 _UNKNOWN = object()          # 이름표를 안 넘겼다 — 모르는 것으로 친다
 
 
@@ -66,6 +77,21 @@ def excluded_obs(recipe: dict | None) -> list[str]:
     if isinstance(raw, str):
         raw = raw.split(",")
     return [str(x).strip().lower() for x in raw if str(x).strip()]
+
+
+def included_obs(recipe: dict | None) -> list[str]:
+    """권역과 상관없이 이 조리법이 도는 관찰 이름표들(소문자) (362)."""
+    raw = (recipe or {}).get(INCLUDE_OBS) or []
+    if isinstance(raw, str):
+        raw = raw.split(",")
+    return [str(x).strip().lower() for x in raw if str(x).strip()]
+
+
+def _included(recipe, obs_label) -> bool:
+    inc = included_obs(recipe)
+    if not inc or obs_label is _UNKNOWN or obs_label is None:
+        return False
+    return str(obs_label).strip().lower() in inc
 
 
 def restricts(recipe: dict | None) -> bool:
@@ -97,6 +123,8 @@ def allows(recipe: dict | None, area: str | None, obs_label=_UNKNOWN) -> bool:
     `obs_label` 은 `Slide.obs_label` 그대로 준다 — 이름표가 없으면 `""`. 조리법이 이름표를 안
     가르면 안 줘도 된다.
     """
+    if _included(recipe, obs_label) and _obs_ok(recipe, obs_label):
+        return True                             # 권역 밖이어도 도는 이름표 (362)
     return _area_ok(recipe, area) and _obs_ok(recipe, obs_label)
 
 
@@ -126,4 +154,6 @@ def label_for_plan(recipe: dict | None) -> str:
     out = ("권역 전부" if areas is None
            else "권역 " + ("·".join(areas) if areas else "없음"))
     ex = excluded_obs(recipe)
-    return out + (f" · 이름표 {'·'.join(ex)} 빼고" if ex else "")
+    inc = included_obs(recipe)
+    return (out + (f" · 이름표 {'·'.join(ex)} 빼고" if ex else "")
+            + (f" · 이름표 {'·'.join(inc)} 는 권역 밖도" if inc else ""))
