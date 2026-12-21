@@ -88,9 +88,8 @@ from zen_meta import DEFAULT_UM_PER_PIXEL, ScaleLog, scaling_for    # noqa: E402
 # 판정 규칙은 judge.py 에 있다 — refilter.py 와 같은 함수를 써야 하고,
 # 문턱 재조정은 GPU 가 필요 없는 일이라 torch 에 기대지 않아야 한다.
 
-# µm/픽셀은 사진마다 딸려 오는 XML(Scaling/Items/Distance)에서 읽는다.
-# 상수로 박아 두면 촬영 조건이 바뀌었을 때 조용히 전부 틀리기 때문이다.
-# DEFAULT_UM_PER_PIXEL 은 XML 이 없을 때만 쓰는 최후의 값이다 — zen_meta.py 참조.
+# µm/픽셀은 zen_meta 가 정한다 — 전부 같은 배율로 찍으므로 XML 의 값은 안 쓴다 (354).
+# DEFAULT_UM_PER_PIXEL 은 배율을 따로 적지 않은 사진 전부의 값이다 — zen_meta.py 참조.
 
 # 규조각 조흔(striae)·areolae 의 주기 범위. 보통 10 µm 당 8~20 개다.
 # 픽셀이 아니라 µm 로 정의해야 --scale 을 바꿔도 같은 구조를 본다.

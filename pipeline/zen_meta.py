@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""사진에 딸려 오는 ZEISS ZEN 메타데이터(`<파일명>.jpg_metadata.xml`)를 읽는다.
+"""사진의 µm/픽셀을 정하고, ZEISS ZEN 메타데이터(`<파일명>.jpg_metadata.xml`)를 읽는다.
 
 µm/픽셀에는 계측값(면적·장단축)·크기 관문(10~150 µm)·텍스처 대역(0.4~1.6 µm)이
-모두 걸려 있다. 상수로 박아 두면 **촬영 조건이 바뀌었을 때 예외도 경고도 없이
-결과 전체가 배율만큼 어긋난다.** 그래서 XML 이 곁에 있으면 언제나 그쪽을 읽고,
-없을 때만 기본값으로 물러난다.
+모두 걸려 있다. 틀리면 **예외도 경고도 없이 결과 전체가 배율만큼 어긋난다.**
 
-합성본처럼 XML 이 없는 파생 이미지를 위해 `<파일명>_scale.json` 사이드카를
-쓴다(`write_scale_sidecar`). ZEN 의 명명 규칙을 그대로 따라 원본과 같은 자리에서
-찾을 수 있게 했다.
+**배율은 따로 적지 않으면 언제나 `DEFAULT_UM_PER_PIXEL` 이다** (사용자 2026-12-21 —
+전부 같은 배율로 찍고 반입한다). XML 의 값은 쓰지 않고, 어긋나면 알리기만 한다.
+다르게 찍었으면 슬라이드 속성의 배율 칸이나 `--um-per-pixel` 로 적는다.
+
+합성본처럼 XML 이 없는 파생 이미지에는 `<파일명>_scale.json` 사이드카를
+쓴다(`write_scale_sidecar`) — 리사이즈하거나 배율을 따로 적은 것이 거기 실린다.
 """
 import datetime as dt
 import json
@@ -17,32 +18,18 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-# 40x/0.95 + 1.6x optovar + 0.63x adapter, Axiocam 506 (4.54 µm pixel) 기준.
-# XML 도 사이드카도 없을 때만 쓰는 최후의 기본값이다.
+# 40x/0.95 + 1.6x optovar + 0.63x adapter, Axiocam 506 (4.54 µm pixel).
+# **따로 적지 않은 사진은 전부 이 값이다.**
+#
+# XML 을 믿지 않는 이유: ZEN 은 소프트웨어에서 *선택된* 렌즈로 배율을 적는다. 실제와
+# 어긋난 적이 세 번이다 —
+#
+# - 260731: 100x 로 적혀 µm/px 가 2.5배 작았다 (devlog 015)
+# - 261129 의 셋: 5x 로 적혔다
+# - 261220 `RS21-GC02 100cm`: 대물·옵토바 기록이 아예 없고 12.8배 큰 1.4413 이었다.
+#   앞의 둘을 고치던 "대물렌즈만 40x 로 놓고 다시 계산" 은 기록이 있어야 돌아서
+#   이것을 놓쳤고, 규조가 전부 크기 관문 밖으로 나가 **검출이 0개**였다 (354)
 DEFAULT_UM_PER_PIXEL = 0.11259920634920635
-
-# 규조류는 40x 로 찍는다. **따로 지정하지 않으면 이것으로 계산한다.**
-#
-# ZEN 은 소프트웨어에서 *선택된* 대물렌즈로 배율을 계산한다. 렌즈 교환대가 수동이면
-# 실제 광학계와 어긋날 수 있고, 실제로 그런 일이 있었다 — 260731 슬라이드의 XML 이
-# 100x 로 적혀 있어 µm/px 가 2.5배 작게 기록됐다(0.045 대신 0.1126).
-#
-# 그 오차는 조용히 번진다. 계측값은 비례해서 틀리는 데 그치지만 **텍스처는 무너진다** —
-# 조흔 대역(0.4~1.6 µm)을 픽셀로 환산해 스펙트럼의 어느 고리를 볼지 정하기 때문에,
-# 배율이 2.5배 틀리면 실제 대역과 20% 밖에 안 겹치는 엉뚱한 곳을 뒤진다. 그러고는
-# 예외도 경고도 없이 "규조각이 아니다" 라는 그럴듯한 답을 낸다(실측: 텍스처 중앙값이
-# 2,659 → 83 으로 떨어져 통과율이 1.6% 가 됐다).
-#
-# 그래서 XML 의 대물렌즈 배율을 그대로 믿지 않는다. 카메라 화소·옵토바·어댑터는
-# XML 에 기록된 실측값을 쓰고 **대물렌즈만 이 값으로 고정해 다시 계산한다.**
-# 장비 구성이 바뀌면 나머지는 따라간다.
-#
-# 다른 배율로 찍었다면 알려 줘야 한다 — `--um-per-pixel` 또는 슬라이드 속성의
-# 배율 칸으로. 자동으로 알아내려 하지 않는다.
-ASSUMED_OBJECTIVE_MAG = 40.0
-
-# 광학현미경에서 나올 수 있는 범위. 이 밖의 값이면 파싱을 잘못한 것으로 본다.
-PLAUSIBLE_UM_PER_PIXEL = (0.001, 100.0)
 
 _warned = set()
 
@@ -142,63 +129,23 @@ def optics(text):
     }
 
 
-def _um_at_assumed_objective(text):
-    """대물렌즈를 `ASSUMED_OBJECTIVE_MAG` 로 놓고 µm/px 를 다시 계산한다.
-
-    나머지(카메라 화소·옵토바·어댑터)는 XML 값을 그대로 쓴다 — 그쪽은 소프트웨어
-    설정이 아니라 장비 구성이라 어긋날 이유가 적다.
-    """
-    o = optics(text)
-    if not (o["camera_px_um"] and o["optovar"] and o["adapter"]):
-        return None, o
-    total = ASSUMED_OBJECTIVE_MAG * o["optovar"] * o["adapter"]
-    return (o["camera_px_um"] / total if total else None), o
-
-
-def read_um_per_pixel(img):
-    """픽셀 크기(µm). XML 이 없거나 값이 이상하면 None.
-
-    **XML 의 대물렌즈 배율을 그대로 믿지 않는다** — 위 `ASSUMED_OBJECTIVE_MAG`
-    주석을 볼 것.
-    """
-    xml = xml_sidecar(img)
-    text = _read_text(xml)
-    if text is None:
-        return None
-
-    # 대물렌즈가 가정과 다르면, 나머지 광학 경로는 그대로 두고 다시 계산한다.
-    fixed, o = _um_at_assumed_objective(text)
-    if fixed is not None and o["objective"] and \
-            abs(o["objective"] - ASSUMED_OBJECTIVE_MAG) > 1e-6:
-        _warn(f"objmismatch:{xml.parent}",
-              f"{xml.parent.name}: XML 의 대물렌즈가 "
-              f"{o['objective']:g}x 다 ({o['objective_name']}). "
-              f"규조류는 {ASSUMED_OBJECTIVE_MAG:g}x 로 찍으므로 "
-              f"{fixed:.9f} µm/px 로 계산한다. "
-              f"정말 {o['objective']:g}x 로 찍었다면 --um-per-pixel 로 알려 줄 것")
-        lo, hi = PLAUSIBLE_UM_PER_PIXEL
-        return fixed if lo <= fixed <= hi else None
-
+def _warn_if_xml_differs(xml, text):
+    """XML 에 적힌 배율이 정한 값과 다르면 알린다. **값은 안 바꾼다.**"""
     d = _distances(text)
-    if not d:
+    m = d.get("X", next(iter(d.values()), None))        # 값은 미터 단위
+    if m is None:
         _warn(f"noscaling:{xml.parent}",
-              f"{xml.name}: Scaling/Items/Distance 를 찾지 못했다")
-        return None
-
-    m = d.get("X", next(iter(d.values())))       # 값은 미터 단위
+              f"{xml.parent.name}: XML 에 픽셀 크기가 없다 — "
+              f"{DEFAULT_UM_PER_PIXEL:.9f} µm/px 로 둔다")
+        return
     um = m * 1e6
-    lo, hi = PLAUSIBLE_UM_PER_PIXEL
-    if not (lo <= um <= hi):
-        _warn(f"implausible:{xml.parent}",
-              f"{xml.name}: {um:g} µm/px 는 광학현미경 범위 밖이라 쓰지 않는다")
-        return None
-
-    y = d.get("Y")
-    if y is not None and abs(y * 1e6 - um) > um * 0.01:
-        _warn(f"anisotropic:{xml.parent}",
-              f"{xml.name}: X({um:.6f})와 Y({y * 1e6:.6f}) 픽셀 크기가 다르다 "
-              "— X 를 쓴다")
-    return um
+    if abs(um - DEFAULT_UM_PER_PIXEL) > DEFAULT_UM_PER_PIXEL * 1e-3:
+        name = optics(text)["objective_name"] or "기록 없음"
+        _warn(f"scalediff:{xml.parent}",
+              f"{xml.parent.name}: XML 의 배율은 {um:.6g} µm/px 다 (대물 {name}). "
+              f"배율은 늘 같으므로 {DEFAULT_UM_PER_PIXEL:.9f} 로 둔다. "
+              f"정말 다르게 찍었다면 슬라이드 속성의 배율 칸이나 "
+              f"--um-per-pixel 로 적을 것")
 
 
 def read_timestamp(img):
@@ -216,17 +163,21 @@ def read_timestamp(img):
 
 
 def scaling_for(img, default=DEFAULT_UM_PER_PIXEL):
-    """이미지 하나의 µm/픽셀을 정한다. XML > 사이드카 > 기본값.
+    """이미지 하나의 µm/픽셀을 정한다. 원본 사진은 언제나 `default` 다.
 
-    항상 dict 를 반환한다: `um_per_pixel`, `source`("xml"/"sidecar"/"default"),
-    `path`. source 를 결과 JSON 에 같이 남겨 두면 나중에 계측값을 의심할 때
-    어디서 온 값인지 바로 알 수 있다.
+    파생 이미지(XML 이 없고 사이드카가 있는 것)만 사이드카의 값을 쓴다.
+    항상 dict 를 반환한다: `um_per_pixel`, `source`("sidecar"/"default"), `path`.
+    슬라이드에 적은 배율(`um_per_pixel_override`)과 `--um-per-pixel` 은 부르는
+    쪽이 이 함수보다 먼저 본다.
     """
     img = Path(img)
+    fixed = {"um_per_pixel": default, "source": "default", "path": None}
 
-    um = read_um_per_pixel(img)
-    if um is not None:
-        return {"um_per_pixel": um, "source": "xml", "path": str(xml_sidecar(img))}
+    xml = xml_sidecar(img)
+    text = _read_text(xml)
+    if text is not None:
+        _warn_if_xml_differs(xml, text)
+        return fixed
 
     side = scale_sidecar(img)
     text = _read_text(side)
@@ -239,11 +190,7 @@ def scaling_for(img, default=DEFAULT_UM_PER_PIXEL):
         if v is not None:
             return {"um_per_pixel": v, "source": "sidecar", "path": str(side)}
         _warn(f"badsidecar:{side}", f"{side.name}: um_per_pixel 을 읽지 못했다")
-
-    _warn(f"default:{img.parent}",
-          f"{img.name}: 메타데이터가 없어 기본값 {default:g} µm/px 를 쓴다 "
-          "— 촬영 조건이 다르면 계측값이 통째로 틀린다")
-    return {"um_per_pixel": float(default), "source": "default", "path": None}
+    return fixed
 
 
 def write_scale_sidecar(img, um_per_pixel, **extra):

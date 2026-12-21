@@ -48,6 +48,7 @@ def check(name, got, want):
 
 def write(name, xml=None, jpg=True):
     img = TMP / name
+    img.parent.mkdir(exist_ok=True)
     if jpg:
         img.write_bytes(b"notarealjpeg")
     if xml is not None:
@@ -59,23 +60,30 @@ print("1. 정상 ZEN XML")
 img = write("Snap-21365.jpg", ZEN)
 sc = zm.scaling_for(img)
 check("um_per_pixel", round(sc["um_per_pixel"], 8), 0.11259921)
-check("source", sc["source"], "xml")
+check("source", sc["source"], "default")
 check("timestamp", str(zm.read_timestamp(img))[:19], "2026-07-29 04:51:43")
 
-print("2. 다른 배율 (63x 상당) — 하드코딩이었다면 놓쳤을 값")
-img2 = write("Snap-99999.jpg", ZEN.replace("1.1259920634920635E-07", "7.15E-08"))
-check("um_per_pixel", round(zm.scaling_for(img2)["um_per_pixel"], 6), 0.0715)
+print("2. XML 이 다른 배율을 적어도 값은 그대로 — 경고만 낸다")
+for i, bad in enumerate(("4.503968E-08",            # 260731: 100x 로 적힌 것
+                         "9.0079365079365077E-07",  # 261129: 5x 로 적힌 것
+                         "1.4412698412698414E-06",  # 261220: 렌즈 기록이 없는 것
+                         "1.0")):
+    im = write(f"d{i}/Snap-1.jpg", ZEN.replace("1.1259920634920635E-07", bad))
+    n = len(zm._warned)
+    check(f"um_per_pixel ({bad})", zm.scaling_for(im)["um_per_pixel"], zm.DEFAULT_UM_PER_PIXEL)
+    check("경고", len(zm._warned) - n, 1)
 
-print("3. 네임스페이스가 붙은 XML")
-img3 = write("ns.jpg", ZEN.replace("<ImageMetadata>", '<ImageMetadata xmlns="http://zeiss">'))
-sc3 = zm.scaling_for(img3)
-check("source", sc3["source"], "xml")   # 기본값과 값이 같아 source 로 구분해야 한다
-check("um_per_pixel", round(sc3["um_per_pixel"], 8), 0.11259921)
+print("3. 맞는 XML 은 조용하다 (네임스페이스 · 잘린 XML 도)")
+for i, x in enumerate((ZEN,
+                       ZEN.replace("<ImageMetadata>", '<ImageMetadata xmlns="http://zeiss">'),
+                       ZEN[: ZEN.index("</Items>")] + "  <!-- 여기서 잘림")):
+    im = write(f"s{i}/Snap-1.jpg", x)
+    n = len(zm._warned)
+    check("um_per_pixel", zm.scaling_for(im)["um_per_pixel"], zm.DEFAULT_UM_PER_PIXEL)
+    check("경고", len(zm._warned) - n, 0)
 
-print("4. 잘린 XML — 정규식 폴백")
-img4 = write("broken.jpg", ZEN[: ZEN.index("</Items>")] + "  <!-- 여기서 잘림")
-check("source", zm.scaling_for(img4)["source"], "xml")
-check("um_per_pixel", round(zm.scaling_for(img4)["um_per_pixel"], 8), 0.11259921)
+print("4. 부르는 쪽이 준 기본값을 쓴다")
+check("um_per_pixel", zm.scaling_for(write("def.jpg", ZEN), default=0.2)["um_per_pixel"], 0.2)
 
 print("5. XML 없음 → 기본값")
 img5 = write("noxml.jpg")
@@ -90,26 +98,16 @@ sc6 = zm.scaling_for(img6)
 check("source", sc6["source"], "sidecar")
 check("um_per_pixel", sc6["um_per_pixel"], 0.2251984)
 
-print("7. XML 이 사이드카보다 우선한다")
+print("7. 원본 사진(XML 이 있는 것)은 사이드카를 안 본다")
 img7 = write("both.jpg", ZEN)
 zm.write_scale_sidecar(img7, 9.99)
 check("um_per_pixel", round(zm.scaling_for(img7)["um_per_pixel"], 8), 0.11259921)
 
-print("8. 말도 안 되는 값 → 거부하고 기본값")
-img8 = write("crazy.jpg", ZEN.replace("1.1259920634920635E-07", "1.0"))
-check("source", zm.scaling_for(img8)["source"], "default")
-
-print("9. Scaling 블록이 없음 → 기본값")
+print("8. Scaling 블록이 없음 → 정한 값")
 img9 = write("noscaling.jpg", "<ImageMetadata><Information/></ImageMetadata>")
 check("source", zm.scaling_for(img9)["source"], "default")
 
-print("10. X/Y 가 다름 → 경고하고 X 사용")
-img10 = write("aniso.jpg", ZEN.replace(
-    '<Distance Id="Y"><Value>1.1259920634920635E-07</Value>',
-    '<Distance Id="Y"><Value>2.0E-07</Value>'))
-check("um_per_pixel", round(zm.scaling_for(img10)["um_per_pixel"], 8), 0.11259921)
-
-print("11. ScaleLog — 섞이면 경고")
+print("9. ScaleLog — 섞이면 경고")
 log = zm.ScaleLog()
 log.add("a.jpg", 0.1126)
 log.add("b.jpg", 0.1126)   # 조용

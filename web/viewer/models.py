@@ -436,8 +436,8 @@ class Slide(models.Model):
     mc_note = models.TextField(blank=True, default="", db_default="")
     # 사람이 적는 설명. state_note 와 갈라 둔다 — 그쪽은 자동 처리가 덮어쓴다.
     description = models.TextField(blank=True, default="")
-    # 배율을 사람이 못 박는다. 비어 있으면 zen_meta 가 40x 로 가정해 계산한다.
-    # ZEN 이 소프트웨어에서 선택된 대물렌즈로 적어서 실제와 어긋난 적이 있다
+    # 배율을 사람이 못 박는다. 비어 있으면 언제나 zen_meta 의 정한 값(0.1126)이다.
+    # XML 의 배율은 안 쓴다 — ZEN 이 소프트웨어에서 선택된 대물렌즈로 적어서 실제와 어긋난 적이 있다
     # (260731 이 100x 로 기록돼 µm/px 가 2.5배 작았다 — devlog 015).
     um_per_pixel_override = models.FloatField(null=True, blank=True)
     corr_thresh = models.FloatField(null=True, blank=True)
