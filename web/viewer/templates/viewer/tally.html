@@ -52,6 +52,18 @@
   /* 동정이 하나도 없는 열 — 빈 칸이 "안 나왔다" 로 읽히면 안 된다 */
   table.tly .noid { opacity: .45; }
   .tlyempty { padding: 18px; color: var(--dim); font-size: 13px; }
+  .tlyslides { border: 1px solid var(--line); border-radius: 8px; background: var(--panel);
+               padding: 6px 12px; margin: 0 0 12px; font-size: 12.5px; }
+  .tlyslides summary { cursor: pointer; color: var(--dim); }
+  .tlyslides summary b { color: var(--fg); }
+  .tlyslides .sllist { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+                       gap: 2px 14px; margin: 8px 0; }
+  .tlyslides label { display: flex; gap: 6px; align-items: baseline; }
+  .tlyslides label.why .h { color: var(--dim); }
+  .tlyslides .acts { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .tlyslides button { font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 6px; cursor: pointer;
+                      border: 1px solid var(--line); background: transparent; color: var(--fg); }
+  .tlyslides button.pri { border-color: var(--accent); color: var(--accent); }
 </style>
 
 <div class="crumb"><a href="{% url 'index' %}">데이터셋</a> /
@@ -59,33 +71,36 @@
 <div class="pagehead"><h2>{{ loc.code }} 산출표</h2>
   <span class="tlyopts" style="margin:0">
     <span class="seg" aria-label="보기">
-      <a href="?target={{ target }}" class="{% if view != 'plot' %}on{% endif %}">표</a><a
-         href="?view=plot&target={{ target }}" class="{% if view == 'plot' %}on{% endif %}">그래프</a>
+      <a href="?target={{ target }}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if view != 'plot' %}on{% endif %}">표</a><a
+         href="?view=plot&target={{ target }}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if view == 'plot' %}on{% endif %}">그래프</a>
     </span>
   </span>
 </div>
 {% if msg %}<div class="okbar">{{ msg }}</div>{% endif %}
+{% include "viewer/_tally_slides.html" %}
 
 {% if view == 'plot' %}
 {% include "viewer/_tally_plot.html" %}
 {% else %}
 <div class="tlyopts">
   <span class="seg" aria-label="칸에 적을 값">
-    <a href="?target={{ target }}{% if split_obs %}&obs=1{% endif %}" class="{% if unit == 'n' %}on{% endif %}">개수</a><a
-       href="?target={{ target }}&unit=pct{% if split_obs %}&obs=1{% endif %}" class="{% if unit == 'pct' %}on{% endif %}">%</a>
+    <a href="?target={{ target }}{% if split_obs %}&obs=1{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if unit == 'n' %}on{% endif %}">개수</a><a
+       href="?target={{ target }}&unit=pct{% if split_obs %}&obs=1{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if unit == 'pct' %}on{% endif %}">%</a>
   </span>
   <span class="seg" aria-label="같은 시료의 관찰">
-    <a href="?target={{ target }}{% if unit == 'pct' %}&unit=pct{% endif %}" class="{% if not split_obs %}on{% endif %}">시료마다 (관찰을 더한다)</a><a
-       href="?target={{ target }}&obs=1{% if unit == 'pct' %}&unit=pct{% endif %}" class="{% if split_obs %}on{% endif %}">관찰마다</a>
+    <a href="?target={{ target }}{% if unit == 'pct' %}&unit=pct{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if not split_obs %}on{% endif %}">시료마다 (관찰을 더한다)</a><a
+       href="?target={{ target }}&obs=1{% if unit == 'pct' %}&unit=pct{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if split_obs %}on{% endif %}">관찰마다</a>
   </span>
   {% include "viewer/_tally_target.html" %}
-  <a class="dl" href="?format=csv&target={{ target }}{% if unit == 'pct' %}&unit=pct{% endif %}{% if split_obs %}&obs=1{% endif %}">CSV 내려받기</a>
+  <a class="dl" href="?format=csv&target={{ target }}{% if unit == 'pct' %}&unit=pct{% endif %}{% if split_obs %}&obs=1{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}">CSV 내려받기</a>
 </div>
 <p class="tlynote">
   {% if goal.n %}목표 <b>{{ goal.label }}</b> — g0 부터 검토를 마친 시야를 따라가 {% if goal.mode == 'E' %}완형 Eucampia 수가{% else %}완형 수가{% endif %} 목표에 닿는 시야까지 셉니다(뒤는 보충 시야) ·
   {% else %}목표 없음 — 검토를 마친 시야를 전부 셉니다 · {% endif %}<b>파편은 세지 않습니다</b>{% if unit == 'pct' %} · % 의 분모는 <b>그 열에서 종명이 붙은 개체</b>{% endif %}
   {% if n_excluded %} · 집계 제외 관찰 {{ n_excluded }}개는 뺐습니다{% endif %}
   {% if n_obs_excluded %} · Smear 관찰 {{ n_obs_excluded }}개는 뺐습니다{% endif %}
+  {% if n_dropped %} · <b>고르기로 뺀 관찰 {{ n_dropped }}개</b>{% endif %}
+  {% if n_added %} · <b>규칙을 넘어 넣은 관찰 {{ n_added }}개</b>{% endif %}
   · 칸을 누르면 그 관찰의 개체 카탈로그를 그 종명으로 찾습니다(관찰이 하나인 열만)
 </p>
 

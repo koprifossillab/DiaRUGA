@@ -1,0 +1,37 @@
+{% comment %}
+  **넣을 관찰 고르기** (358) — 표·그래프·CSV 가 같은 고르기를 쓴다. GET 폼이고
+  서버가 고른 목록을 **기본에서 달라진 것**(`drop`·`add`)으로 바꿔 다시 연다 —
+  나중에 들어온 관찰이 고르기를 한 주소에도 저절로 들어간다.
+  규칙으로 빠지는 관찰(집계 제외 · Smear)은 꺼진 채로 보이고 켜면 들어간다.
+{% endcomment %}
+<details class="tlyslides"{% if n_dropped or n_added %} open{% endif %}>
+  <summary>넣을 관찰 <b>{{ slide_opts|length }}</b>개 중
+    <b>{{ n_used }}</b>개{% if n_dropped %} · 뺀 것 {{ n_dropped }}{% endif %}{% if n_added %} · 규칙을 넘어 넣은 것 {{ n_added }}{% endif %}</summary>
+  <form method="get" action="">
+    <input type="hidden" name="slpick" value="1">
+    {% for k, v in sel_hidden %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
+    <div class="sllist">
+    {% for o in slide_opts %}
+      <label title="{{ o.name }}{% if o.why %} — {{ o.why }} 관찰이라 기본으로는 빠집니다{% endif %}" class="{% if o.why %}why{% endif %}">
+        <input type="checkbox" name="sl" value="{{ o.slug }}"{% if o.on %} checked{% endif %}>
+        <span class="h">{{ o.head }}</span>{% if o.obs %} <span class="dim">{{ o.obs }}</span>{% endif %}
+        {% if o.why and o.why|lower != o.obs|lower %}<span class="short">{{ o.why }}</span>{% elif o.why %}<span class="short">빠짐</span>{% endif %}
+      </label>
+    {% endfor %}
+    </div>
+    <div class="acts">
+      <button type="submit" class="pri">적용</button>
+      <button type="button" data-all="1">전부 켜기</button>
+      <button type="button" data-all="0">전부 끄기</button>
+      {% if n_dropped or n_added %}<a href="?{{ reset_qs }}">기본으로 되돌리기</a>{% endif %}
+    </div>
+  </form>
+</details>
+<script>
+  document.querySelectorAll('.tlyslides button[data-all]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.dataset.all === '1';
+      b.closest('form').querySelectorAll('input[name="sl"]').forEach(function (x) { x.checked = on; });
+    });
+  });
+</script>

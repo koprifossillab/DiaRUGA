@@ -645,3 +645,120 @@ class SupplementMarkTest(DiaRUGATestCase):
     def test_목표에_못_닿으면_보충이_없다(self):
         d = data.dataset_detail("s")
         self.assertFalse(any(g["supp"] for g in d["groups"]))
+
+
+class TallySlidePickTest(DiaRUGATestCase):
+    """넣을 관찰 고르기 (358) — 표·그래프·CSV 가 같은 고르기를 쓴다.
+
+    자료는 `LocalityTableTest` 와 같다: 71 cm 관찰 a1·a2 · 231 cm b · 300 cm x(집계
+    제외) · 231 cm sm(Smear).
+    """
+
+    setUpTestData = LocalityTableTest.setUpTestData
+
+    def url(self, qs=""):
+        return reverse("tally", args=["RS23", "GC03"]) + "?" + qs
+
+    def heads(self, t):
+        return [(c["head"], c["slugs"]) for c in t["cols"]]
+
+    def test_기본은_규칙대로다(self):
+        t = tally.locality_table("RS23", "GC03")
+        self.assertEqual({o["slug"]: (o["on"], o["why"]) for o in t["slide_opts"]},
+                         {"a1": (True, ""), "a2": (True, ""), "b": (True, ""),
+                          "x": (False, "집계 제외"), "sm": (False, "Smear")})
+        self.assertEqual((t["drop"], t["add"]), ([], []))
+
+    def test_뺀_관찰은_열에서_빠지고_더한_수도_줄어든다(self):
+        t = tally.locality_table("RS23", "GC03", drop=["a2", "b"])
+        self.assertEqual(self.heads(t), [("71 cm", ["a1"])])
+        self.assertEqual(t["n_dropped"], 2)
+        # a2 의 F. curta 하나가 빠진다 — a1 의 것(세는 분류 하나)만 남는다
+        row = {r["name"]: r["total"] for r in t["rows"]}
+        self.assertEqual(row["Fragilariopsis curta"], 1)
+        self.assertNotIn("Actinocyclus ingens", row)
+
+    def test_규칙으로_빠진_관찰도_넣을_수_있다(self):
+        t = tally.locality_table("RS23", "GC03", add=["sm", "x"])
+        self.assertEqual([c["head"] for c in t["cols"]], ["71 cm", "231 cm", "300 cm"])
+        self.assertIn("sm", t["cols"][1]["slugs"])
+        self.assertEqual((t["n_added"], t["n_excluded"], t["n_obs_excluded"]), (2, 0, 0))
+
+    def test_모르는_슬러그는_버린다(self):
+        t = tally.locality_table("RS23", "GC03", drop=["nope"], add=["a1", "zzz"])
+        self.assertEqual((t["drop"], t["add"], t["n_dropped"]), ([], [], 0))
+
+    def test_고르기_폼은_달라진_것만_주소에_남긴다(self):
+        r = self.client.get(self.url("view=plot&target=all&slpick=1&sl=a1&sl=b&sl=sm"))
+        self.assertEqual(r.status_code, 302)
+        from urllib.parse import parse_qs, urlsplit
+        q = parse_qs(urlsplit(r["Location"]).query)
+        self.assertEqual(q, {"view": ["plot"], "target": ["all"],
+                             "drop": ["a2"], "add": ["sm"]})
+
+    def test_다른_단추와_CSV_가_고르기를_잃지_않는다(self):
+        html = self.client.get(self.url("drop=a2")).content.decode()
+        self.assertIn("고르기로 뺀 관찰 1개", html)
+        for frag in ('format=csv', 'view=plot', 'unit=pct', 'obs=1'):
+            hrefs = re.findall(r'href="\?([^"]*' + re.escape(frag) + r'[^"]*)"', html)
+            self.assertTrue(hrefs, frag)
+            self.assertTrue(all("drop=a2" in h for h in hrefs), (frag, hrefs))
+        csv = self.client.get(self.url("format=csv&drop=a2&drop=b")).content.decode("utf-8-sig")
+        self.assertNotIn("231", csv.splitlines()[0])
+        # 그래프 폼 · 목표 단추도 싣는다
+        html = self.client.get(self.url("view=plot&drop=b")).content.decode()
+        self.assertRegex(html, r'<input type="hidden" name="drop" value="b">')
+        self.assertTrue(all("drop=b" in h for h in
+                            re.findall(r'href="\?([^"]*target=[^"]*)"', html)))
+
+    def test_종_목록을_저장해도_고르기가_남는다(self):
+        save = reverse("tally_taxa_save", args=["RS23", "GC03"])
+        r = self.client.post(save, {"sp": ["Fragilariopsis curta"], "back": "drop=a2&add=sm"})
+        self.assertIn("drop=a2", r["Location"])
+        self.assertIn("add=sm", r["Location"])
+
+
+class TallyPlotElementTest(DiaRUGATestCase):
+    """그래프 기본 요소 넣고 빼기 (358)."""
+
+    setUpTestData = TallyPlotTest.setUpTestData
+    url = TallyPlotTest.url
+    panels = TallyPlotTest.panels
+
+    def test_기본은_전부다(self):
+        html = self.client.get(self.url("&target=200")).content.decode()
+        titles = [p[2] for p in self.panels(html)]
+        self.assertTrue(any(t.startswith("동정률") for t in titles))
+        self.assertTrue(any(t.startswith("시야당") for t in titles))
+        self.assertIn("% 의 분모", html.split("<svg ", 2)[-1])
+        self.assertIn('class="tgt"', html)
+
+    def test_고른_것만_그린다(self):
+        html = self.client.get(self.url("&target=200&pick=1&elpick=1&el=pv")).content.decode()
+        titles = [p[2] for p in self.panels(html)]
+        self.assertEqual(len(titles), 1)
+        self.assertTrue(titles[0].startswith("시야당"))
+        svg = re.search(r"<svg [^>]*font-family=.*?</svg>", html, re.S).group(0)
+        self.assertNotIn("% 의 분모", svg)
+        # 체크 상자도 그대로 따라간다
+        self.assertRegex(html, r'name="el" value="pv" checked')
+        self.assertNotRegex(html, r'name="el" value="id" checked')
+
+    def test_동정률은_두고_달성_글자만_뺀다(self):
+        html = self.client.get(self.url("&target=200&pick=1&elpick=1&el=id&el=note")).content.decode()
+        svg = re.search(r"<svg [^>]*font-family=.*?</svg>", html, re.S).group(0)
+        self.assertNotIn('class="tgt"', svg)
+        self.assertNotIn("완형/목표", svg)
+        self.assertIn("% 의 분모", svg)
+
+    def test_다_끄면_종_패널만_남는다(self):
+        q = "&pick=1&elpick=1&sp=Fragilariopsis+curta"
+        html = self.client.get(self.url(q)).content.decode()
+        self.assertEqual([p[0] for p in self.panels(html)], ["pct"])
+        svg = self.client.get(self.url(q + "&format=svg")).content.decode()
+        self.assertNotIn("% 의 분모", svg)
+
+    def test_358_전의_주소는_요소를_다_그린다(self):
+        # `pick=1&sp=` 만 있는 옛 주소 — 요소 고르기 표시가 없으니 기본(전부)이다
+        html = self.client.get(self.url("&pick=1&sp=Fragilariopsis+curta")).content.decode()
+        self.assertEqual(len(self.panels(html)), 3)
