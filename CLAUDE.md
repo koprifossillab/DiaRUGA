@@ -296,7 +296,7 @@ docker compose run --rm pipeline python pipeline/segment_diatoms.py --slide <slu
 
 ```bash
 python web/manage.py test viewer --exclude-tag browser   # 1,407개 · 45초
-python web/manage.py test viewer                         # 1,740개 (브라우저 333개 포함, 684초)
+python web/manage.py test viewer                         # 1,745개 (브라우저 338개 포함, 700초)
 # 3.14 는 multiprocessing 기본이 forkserver 라 --parallel 이 깨진다 — 나란히 없이 돌린다
 ```
 
