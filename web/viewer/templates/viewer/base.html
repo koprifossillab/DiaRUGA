@@ -1717,6 +1717,12 @@
   .detview svg.masks g.drawing polyline.rubber.close {
     stroke: rgba(90,200,250,.45); stroke-dasharray: 2 5;
   }
+  /* 원 도구의 미리보기 (360). 위의 `g.drawing circle` 이 점을 흰 원으로 채우므로
+     클래스로 특이도를 올려 채우기를 끈다 — 안 그러면 흰 원판이 사진을 가린다. */
+  .detview svg.masks g.drawing circle.ring {
+    fill: none; stroke: rgba(90,200,250,.9); stroke-width: 1.6px;
+    stroke-dasharray: 6 4; vector-effect: non-scaling-stroke;
+  }
   /* 첫 점 — 여기를 다시 누르면 닫힌다. 크기와 색으로 그것을 말한다. */
   .detview svg.masks g.drawing circle.first {
     fill: rgba(90,200,250,.95); stroke: rgba(255,255,255,.9);

@@ -2519,6 +2519,8 @@ window.initDetView = function (uid) {
     if (drawing) {
       if (e.key === 'Enter') { e.preventDefault(); drawFinish(); }
       else if (e.key === 'Escape') { e.preventDefault(); drawCancel(); }
+      // **그리는 중에 D 를 한 번 더 = 다각형 ⇄ 원** (360 · 사용자 2026-12-21)
+      else if (letterOf(e) === 'd') { e.preventDefault(); drawSwitch(); }
       else if (e.key === 'Backspace') {
         // **그리는 중의 무르기는 `history` 와 따로다.** 그리다 만 것과 저장된
         // 교정은 다른 층이라, 섞으면 Ctrl+Z 가 어느 쪽을 되돌리는지 모호해진다.
@@ -4038,6 +4040,16 @@ window.initDetView = function (uid) {
   // 여기서는 Backspace 가 점 하나를 무른다.
   var drawing = null;
   var drawG = null;
+  // **도구는 둘이다 — 다각형(점 찍기)과 원** (360 · 사용자 2026-12-21). 원은
+  // 테두리의 마주 보는 두 점(지름)을 누르면 생긴다 — 둥근 중심목 규조는 테두리가
+  // 보이고 중심은 표시가 없어서, 중심을 짚게 하면 눈대중이 하나 더 든다.
+  // **결과는 다각형이다**(꼭짓점 `CIRCLE_N` 개) — 저장·고치기·크롭·계측이 전부
+  // 폴리곤을 보므로 서버는 원을 따로 알 필요가 없다. 고르던 도구는 다음
+  // 그리기에도 남는다(`localStorage`) — 원만 이어 그리는 시야가 흔하다.
+  var CIRCLE_N = 48;
+  var TOOL_KEY = 'diaruga.drawTool';
+  var drawTool = 'poly';
+  try { if (localStorage.getItem(TOOL_KEY) === 'circle') drawTool = 'circle'; } catch (e) {}
   // 첫 점을 다시 눌러 닫는다. 화면 화소 기준이라 확대해도 손맛이 같다.
   var CLOSE_PX = 12;
 
@@ -4064,11 +4076,48 @@ window.initDetView = function (uid) {
     return drawG;
   }
 
+  function circleOf(a, b) {
+    return { cx: (a[0] + b[0]) / 2, cy: (a[1] + b[1]) / 2,
+             r: Math.hypot(b[0] - a[0], b[1] - a[1]) / 2 };
+  }
+
+  function circlePoly(a, b) {
+    var c = circleOf(a, b), out = [];
+    for (var i = 0; i < CIRCLE_N; i++) {
+      var t = 2 * Math.PI * i / CIRCLE_N;
+      out.push(inImage({ x: c.cx + c.r * Math.cos(t), y: c.cy + c.r * Math.sin(t) }));
+    }
+    return out;
+  }
+
   function drawRender() {
     var g = drawLayer();
     g.textContent = '';
     if (!drawing) return;
     var pts = drawing.pts;
+    if (drawing.tool === 'circle') {
+      // 첫 점에서 커서까지가 지름이다 — 그 지름의 원을 미리 보인다
+      if (pts.length && drawing.at) {
+        var cc = circleOf(pts[0], drawing.at);
+        var ring = document.createElementNS(SVGNS, 'circle');
+        ring.setAttribute('class', 'ring');
+        ring.setAttribute('cx', cc.cx); ring.setAttribute('cy', cc.cy);
+        ring.setAttribute('r', cc.r);
+        g.appendChild(ring);
+        var dia = document.createElementNS(SVGNS, 'polyline');
+        dia.setAttribute('class', 'rubber');
+        dia.setAttribute('points', pts[0][0] + ',' + pts[0][1] + ' ' +
+                         drawing.at[0] + ',' + drawing.at[1]);
+        g.appendChild(dia);
+      }
+      pts.forEach(function (p) {
+        var c0 = document.createElementNS(SVGNS, 'circle');
+        c0.setAttribute('cx', p[0]); c0.setAttribute('cy', p[1]);
+        c0.setAttribute('r', 5); c0.setAttribute('class', 'first');
+        g.appendChild(c0);
+      });
+      return;
+    }
     // **마지막 점에서 커서까지 이어 그린다** (082). 점만 찍히면 다음 변이 어디로
     // 갈지 **찍어 봐야** 안다 — 규조각의 윤곽은 굽은 선이라 그 한 걸음이 눈에
     // 보여야 형태를 따라갈 수 있다.
@@ -4112,10 +4161,18 @@ window.initDetView = function (uid) {
     if (!saveState) return;
     if (!drawing) return;
     var n = drawing.pts.length;
+    if (drawing.tool === 'circle') {
+      saveState.textContent = (n === 0
+        ? '원 그리는 중 — 테두리의 한 점을 누른다'
+        : '원 그리는 중 — 맞은편 테두리를 누르면 닫힌다 · Backspace 무르기')
+        + ' · D 다각형으로 · Esc 취소';
+      return;
+    }
     saveState.textContent = n < 3
       ? '마스크 그리는 중 — 점 ' + n + '개 (최소 3개) · Esc 취소'
       : '마스크 그리는 중 — 점 ' + n + '개 · 첫 점을 다시 누르거나 Enter 로 닫는다'
         + ' · Backspace 무르기 · Esc 취소';
+    saveState.textContent += ' · D 원으로';
   }
 
   // **단추와 상태를 한 자리에서 맞춘다.** 따로 두면 Esc 로 끄고도 단추가
@@ -4126,13 +4183,27 @@ window.initDetView = function (uid) {
     // 으로 나갔고, 상자를 짚어 찾으면 여기가 조용히 아무 일도 안 하게 된다 —
     // 그러면 Esc 로 끄고도 단추가 눌린 채 남는다(위 주석이 막으려던 그것이다).
     var b = view && view.querySelector('button[data-act="draw"]');
-    if (b) b.classList.toggle('on', !!(drawing || editing));
+    if (b) {
+      b.classList.toggle('on', !!(drawing || editing));
+      b.dataset.tool = drawTool;
+      var lab = b.querySelector('span');
+      if (lab) lab.textContent = drawTool === 'circle' ? '원 그리기' : '그리기';
+    }
+  }
+
+  function drawSwitch() {
+    if (!drawing) return;
+    drawTool = drawTool === 'circle' ? 'poly' : 'circle';
+    try { localStorage.setItem(TOOL_KEY, drawTool); } catch (e) {}
+    // 찍던 점은 버린다 — 다각형의 점과 원의 지름은 뜻이 달라 옮겨 쓸 수 없다
+    drawing = { pts: [], at: drawing.at, tool: drawTool };
+    drawRender(); drawStatus(); syncDrawBtn();
   }
 
   function drawStart() {
     if (readOnly) return;
     if (meas) measStop();
-    drawing = { pts: [], at: null };
+    drawing = { pts: [], at: null, tool: drawTool };
     view.classList.add('drawing');
     sel.clear();
     closeMenu(); closeSpread();
@@ -4149,6 +4220,12 @@ window.initDetView = function (uid) {
   function drawFinish() {
     if (!drawing) return;
     var pts = drawing.pts;
+    if (drawing.tool === 'circle') {
+      // Enter 로 닫으면 커서 자리를 맞은편으로 쓴다
+      var b2 = pts[1] || (pts.length && drawing.at ? inImage({ x: drawing.at[0], y: drawing.at[1] }) : null);
+      if (!b2) { drawCancel(); return; }
+      pts = circlePoly(pts[0], b2);
+    }
     if (pts.length < 3) { drawCancel(); return; }
     var poly = [];
     pts.forEach(function (p) { poly.push(p[0], p[1]); });
@@ -4304,6 +4381,19 @@ window.initDetView = function (uid) {
 
   function drawPoint(p) {
     var pts = drawing.pts;
+    if (drawing.tool === 'circle') {
+      if (pts.length) {
+        // 같은 자리를 두 번 누른 것은 원이 아니다 — 화면 화소로 잰다
+        var bx = svg.getBoundingClientRect(), sc = W ? bx.width / W : 1;
+        if (Math.hypot(p.x - pts[0][0], p.y - pts[0][1]) * sc < 4) return;
+        pts.push(inImage(p));
+        drawFinish();
+        return;
+      }
+      pts.push(inImage(p));
+      drawRender(); drawStatus();
+      return;
+    }
     if (pts.length >= 3) {
       // 첫 점 근처면 닫는다. **화면 화소로 잰다** — 이미지 좌표로 재면 확대
       // 배율에 따라 손맛이 달라진다(확대할수록 닫기가 어려워진다).
