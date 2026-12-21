@@ -575,6 +575,20 @@ GROUPS = {
     "fcc": {"name": "FCC complex",
             "members": ("Fragilariopsis curta", "Fragilariopsis cylindrus")},
 }
+# **사람이 만드는 종 묶음** (361 · 사용자 2026-12-21) — 그래프 옆에서 종 몇 개를
+# 골라 이름을 붙인다. 위의 `GROUPS` 는 코드에 박은 것이라 화면에서 못 지운다.
+#
+# **전역이다** — 지점마다 두지 않는다. 같은 묶음을 여러 코어에서 비교하는 것이
+# 쓰임새라, 지점마다 따로 만들면 이름이 같고 구성이 다른 묶음이 생긴다.
+# `Setting` 하나에 `{열쇠: {"name", "members"}}` 로 둔다 — 마이그레이션이 없다.
+#
+# **열쇠는 이름에서 만들지 않는다**(`u` + 무작위). 저장한 목록·주소가 `grp:<열쇠>`
+# 를 들고 있어서, 지운 묶음의 열쇠를 새 묶음이 이어받으면 옛 그림 주소가 말없이
+# 다른 묶음을 그린다.
+GROUP_SETTING_KEY = "tally_groups"
+GROUP_NAME_MAX = 60
+GROUP_MEMBERS_MIN = 2
+GROUP_MEMBERS_MAX = 30
 DEFAULT_TAXA = ["Actinocyclus actinochilus", "Eucampia antarctica",
                 "Fragilariopsis kerguelensis", "grp:fcc",
                 "Rhizosolenia styliformis",
@@ -597,6 +611,75 @@ def taxa_for(loc) -> list[str]:
     return list(own) if own else default_taxa()
 
 
+def user_groups() -> dict:
+    """사람이 만든 묶음 — 깨진 값은 조용히 거르지 않고 **빼기만** 한다(화면이 죽으면 안 된다)."""
+    from .models import Setting
+    row = Setting.objects.filter(key=GROUP_SETTING_KEY).first()
+    v = row.value if row else None
+    out = {}
+    if isinstance(v, dict):
+        for k, g in v.items():
+            if (k not in GROUPS and isinstance(g, dict)
+                    and isinstance(g.get("name"), str)
+                    and isinstance(g.get("members"), list)):
+                ms = tuple(m for m in g["members"] if isinstance(m, str) and m)
+                if ms:
+                    out[k] = {"name": g["name"], "members": ms}
+    return out
+
+
+def groups() -> dict:
+    """코드에 박은 묶음 + 사람이 만든 묶음. 차례도 그렇다."""
+    out = {k: {**g, "builtin": True} for k, g in GROUPS.items()}
+    for k, g in user_groups().items():
+        out[k] = {**g, "builtin": False}
+    return out
+
+
+def create_group(name: str, members) -> tuple[bool, str, str]:
+    """`(됐나, 말, 열쇠)`. **서버가 다시 검사한다** — 화면의 체크 상자를 믿지 않는다."""
+    import secrets
+    from .models import Setting
+    name = " ".join((name or "").split())
+    if not name:
+        return False, "묶음 이름을 적어 주세요.", ""
+    if len(name) > GROUP_NAME_MAX:
+        return False, f"묶음 이름은 {GROUP_NAME_MAX}자까지입니다.", ""
+    ms = list(dict.fromkeys(" ".join(m.split()) for m in (members or []) if m and m.strip()))
+    if any(m.startswith((CLS_PREFIX, GRP_PREFIX)) for m in ms):
+        return False, "묶음에는 종만 넣을 수 있습니다(분류 항목·다른 묶음은 안 됩니다).", ""
+    if len(ms) < GROUP_MEMBERS_MIN:
+        return False, f"종을 {GROUP_MEMBERS_MIN}개 이상 골라 주세요.", ""
+    if len(ms) > GROUP_MEMBERS_MAX:
+        return False, f"한 묶음에는 종을 {GROUP_MEMBERS_MAX}개까지 넣습니다.", ""
+    allg = groups()
+    if any(g["name"].casefold() == name.casefold() for g in allg.values()):
+        return False, f"같은 이름의 묶음이 이미 있습니다: {name}", ""
+    row, _ = Setting.objects.get_or_create(key=GROUP_SETTING_KEY, defaults={"value": {}})
+    v = row.value if isinstance(row.value, dict) else {}
+    key = "u" + secrets.token_hex(3)
+    while key in v or key in GROUPS:
+        key = "u" + secrets.token_hex(3)
+    v[key] = {"name": name, "members": ms}
+    row.value = v
+    row.save(update_fields=["value", "updated_at"])
+    return True, f"묶음 「{name}」 을 만들었습니다 — " + " + ".join(_abbr(m) for m in ms), key
+
+
+def delete_group(key: str) -> tuple[bool, str]:
+    from .models import Setting
+    if key in GROUPS:
+        return False, "기본 묶음은 지울 수 없습니다."
+    row = Setting.objects.filter(key=GROUP_SETTING_KEY).first()
+    v = row.value if row and isinstance(row.value, dict) else {}
+    if key not in v:
+        return False, "그 묶음이 없습니다 — 이미 지워졌을 수 있습니다."
+    name = (v.pop(key) or {}).get("name", key)
+    row.value = v
+    row.save(update_fields=["value", "updated_at"])
+    return True, f"묶음 「{name}」 을 지웠습니다."
+
+
 def taxon_label(item: str) -> dict:
     """항목의 이름표. 분류 항목은 약칭(`ClassDef.short`)을 이름으로 쓴다 — CRS."""
     if item.startswith(CLS_PREFIX):
@@ -607,7 +690,7 @@ def taxon_label(item: str) -> dict:
         return {"item": item, "name": name, "note": f"{full} 분류 전체",
                 "italic": False, "is_cls": True}
     if item.startswith(GRP_PREFIX):
-        g = GROUPS.get(item[len(GRP_PREFIX):])
+        g = groups().get(item[len(GRP_PREFIX):])
         if g:
             note = " + ".join(_abbr(m) for m in g["members"])
             return {"item": item, "name": g["name"], "note": note,
@@ -625,7 +708,7 @@ def _members(item: str) -> tuple:
     """종 묶음이면 구성 종, 아니면 그 종 하나. 모르는 묶음은 빈 것 — 0 이 아니라
     `None` 이 나오게 부르는 쪽이 거른다."""
     if item.startswith(GRP_PREFIX):
-        g = GROUPS.get(item[len(GRP_PREFIX):])
+        g = groups().get(item[len(GRP_PREFIX):])
         return tuple(g["members"]) if g else ()
     return (item,)
 
@@ -754,6 +837,7 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None,
     # 열은 None 이라 선이 끊긴다(0 이 아니다 — 0 은 세었더니 없었다는 뜻이다).
     with_mc = bool(t.get("mc_any")) and "mc" in show
     with_note = "note" in show
+    gr = groups() if with_note else {}
     if with_mc:
         mcs = [c["mc"] for c in cols]
         top = max([m["vpg"] for m in mcs if m["vpg"] is not None] + [0])
@@ -913,7 +997,7 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None,
                     f' {hitname} 수가 목표에 닿는 시야까지 센다(뒤는 보충 시야)' if target
                     else ' · 목표 없음 — 검토를 마친 시야 전부')
                  + "".join(f' · {escape(taxon_label(x)["name"])} = {escape(taxon_label(x)["note"])}'
-                           for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in GROUPS)
+                           for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in gr)
                  + '</text>')
     if with_mc and with_note:
         k = microcount.constants()
@@ -949,7 +1033,7 @@ def taxa_options(t: dict, loc) -> list[dict]:
         add(x, "saved")
     for r in t["rows"]:
         add(r["name"], "table")
-    for k in GROUPS:
+    for k in groups():
         add(GRP_PREFIX + k, "group")
     for r in data._class_rows():
         if r["counted"] and r.get("is_taxon"):

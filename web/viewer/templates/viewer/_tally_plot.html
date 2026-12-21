@@ -22,6 +22,14 @@
                         border: 1px solid var(--line); background: transparent; color: var(--fg); }
   .tplot .pick button.pri { border-color: var(--accent); color: var(--accent); }
   .tplot .pick .hint { color: var(--dim); font-size: 11.5px; margin: 6px 0 0; }
+  /* 종 묶음 만들기 (361) — 종 목록이 길어(백 개 안팎) 칸 안에서 굴린다 */
+  .tplot .pick .grpsp { max-height: 220px; overflow-y: auto; border: 1px solid var(--line);
+                        border-radius: 6px; padding: 4px 6px; margin: 4px 0; }
+  .tplot .pick input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 3px 6px;
+                                  border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  .tplot .pick .grprow { display: flex; gap: 6px; align-items: baseline; padding: 1px 0; }
+  .tplot .pick .grprow form { margin-left: auto; }
+  .tplot .pick .grprow button { padding: 0 6px; font-size: 11px; }
 </style>
 <p class="tlynote">
   % 의 분모 — <b>종은 그 시료에서 종명이 붙은 개체</b>, 분류 항목(CRS 등)은 <b>세는 개체 전체</b> ·
@@ -75,5 +83,39 @@
       {% if saved_taxa %}<button type="submit" name="reset" value="1">비우기 (전역 기본으로)</button>{% endif %}
     </div>
   </form>
+  {% comment %}
+    **종 묶음** (361) — 종 몇 개를 골라 이름을 붙이면 그래프에 한 줄(종 합의 %)로 선다.
+    전역이라 다른 지점의 고르기에도 뜬다. 만들면 바로 켜진다. 지우기는 묶음마다 작은
+    폼이다 — 폼 안에 폼을 못 넣어 만들기 폼 밖에 둔다.
+  {% endcomment %}
+  <div class="pick" style="margin-top:10px">
+    <h4>종 묶음</h4>
+    {% for g in user_groups %}
+    <div class="grprow"><span title="{{ g.note }}">{{ g.name }} <span class="dim">({{ g.note }})</span></span>
+      <form method="post" action="{% url 'tally_group_edit' site.code loc.code %}">
+        {% csrf_token %}
+        <input type="hidden" name="act" value="delete"><input type="hidden" name="key" value="{{ g.key }}">
+        <input type="hidden" name="back" value="{{ qs }}">
+        {% for o in taxa_options %}{% if o.on %}<input type="hidden" name="sp" value="{{ o.item }}">{% endif %}{% endfor %}
+        <button type="submit" title="모든 지점에서 이 묶음이 없어집니다">지우기</button>
+      </form></div>
+    {% empty %}
+    <p class="hint" style="margin-top:0">만든 묶음이 없습니다. 아래에서 종을 골라 이름을 붙이면 그래프에 한 줄로 들어갑니다.</p>
+    {% endfor %}
+    <form method="post" action="{% url 'tally_group_edit' site.code loc.code %}">
+      {% csrf_token %}
+      <input type="hidden" name="act" value="create">
+      <input type="hidden" name="back" value="{{ qs }}">
+      {% for o in taxa_options %}{% if o.on %}<input type="hidden" name="sp" value="{{ o.item }}">{% endif %}{% endfor %}
+      <input type="text" name="name" maxlength="60" placeholder="묶음 이름 (예: 해빙 지표종)" aria-label="묶음 이름">
+      <div class="grpsp">
+        {% for o in group_species %}
+        <label><input type="checkbox" name="member" value="{{ o.item }}"> <i>{{ o.name }}</i><span class="n">{{ o.total }}</span></label>
+        {% endfor %}
+      </div>
+      <div class="acts"><button type="submit" class="pri">묶음 만들기</button></div>
+      <p class="hint">종을 2개 이상 고릅니다. 묶음의 % = 고른 종의 합 ÷ 종명이 붙은 개체. 모든 지점의 그래프에서 고를 수 있습니다.</p>
+    </form>
+  </div>
   </div>
 </div>

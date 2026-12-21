@@ -20,6 +20,8 @@ urlpatterns = [
          name="tally"),
     path("loc/<str:site_code>/<str:core_code>/tally/taxa", views.tally_taxa_save,
          name="tally_taxa_save"),
+    path("loc/<str:site_code>/<str:core_code>/tally/group", views.tally_group_edit,
+         name="tally_group_edit"),
     # **시스템 설정** — 층을 만들고 고치고 지운다. 쓰기는 전부 POST 다.
     # 화면 셋 (083). 묻는 것이 달라 갈랐다 — `_managenav.html` 머리말.
     #

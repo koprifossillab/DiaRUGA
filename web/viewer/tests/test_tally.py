@@ -762,3 +762,102 @@ class TallyPlotElementTest(DiaRUGATestCase):
         # `pick=1&sp=` 만 있는 옛 주소 — 요소 고르기 표시가 없으니 기본(전부)이다
         html = self.client.get(self.url("&pick=1&sp=Fragilariopsis+curta")).content.decode()
         self.assertEqual(len(self.panels(html)), 3)
+
+
+class TallyGroupTest(DiaRUGATestCase):
+    """사람이 만드는 종 묶음 (361 · 사용자 2026-12-21).
+
+    **되살려서 잡히는 것**: `create_group` 의 종 수 검사를 빼면
+    `test_종이_하나면_안_만든다` 가, 열쇠를 이름에서 만들면
+    `test_지운_묶음의_열쇠를_새_묶음이_잇지_않는다` 가 무너진다.
+    """
+
+    setUpTestData = TallyPlotTest.setUpTestData
+    url = TallyPlotTest.url
+    panels = TallyPlotTest.panels
+    MEMBERS = ["Thalassiosira gracilis", "Fragilariopsis curta"]
+
+    def post(self, **kw):
+        return self.client.post(reverse("tally_group_edit", args=["RS23", "GC03"]), kw)
+
+    def make(self, name="해빙 지표종", members=None, **kw):
+        return self.post(act="create", name=name, member=members or self.MEMBERS, **kw)
+
+    def test_만들면_바로_그래프에_한_줄로_선다(self):
+        r = self.make(sp=["Fragilariopsis curta"], back="view=plot&target=200&el=pv&elpick=1")
+        self.assertEqual(r.status_code, 302)
+        (key, g), = tally.user_groups().items()
+        self.assertEqual(g["members"], tuple(self.MEMBERS))
+        loc = r["Location"]
+        self.assertIn(f"sp=grp%3A{key}", loc)
+        self.assertIn("sp=Fragilariopsis+curta", loc)       # 켜 둔 것은 그대로
+        self.assertIn("target=200", loc)
+        self.assertIn("el=pv", loc)
+        html = self.client.get(loc).content.decode()
+        # 제목은 낱말마다 `<text>` 로 갈려 이어 붙으면 띄어쓰기가 빠진다
+        grp = [p for p in self.panels(html) if p[2].startswith("해빙지표종")]
+        self.assertEqual(len(grp), 1, "묶음 패널이 안 그려진다")
+        self.assertEqual(grp[0][1], 2)                      # 71 · 369 — 231 은 분모 없음
+        t = tally.locality_table("RS23", "GC03")
+        self.assertEqual(tally.taxon_values(t["cols"], f"grp:{key}"), [100.0, None, 100.0])
+
+    def test_각주에_구성이_적힌다(self):
+        self.make()
+        (key, _), = tally.user_groups().items()
+        svg = self.client.get(self.url(f"&pick=1&sp=grp:{key}&format=svg")).content.decode()
+        self.assertIn("해빙 지표종 = T. gracilis + F. curta", svg)
+
+    def test_전역이라_고르기에_뜨고_지우면_사라진다(self):
+        self.make()
+        (key, _), = tally.user_groups().items()
+        html = self.client.get(self.url()).content.decode()
+        self.assertIn(f'value="grp:{key}"', html)
+        r = self.post(act="delete", key=key, sp=[f"grp:{key}", "Fragilariopsis curta"])
+        self.assertEqual(tally.user_groups(), {})
+        self.assertNotIn(f"grp%3A{key}", r["Location"])
+        self.assertIn("sp=Fragilariopsis+curta", r["Location"])
+
+    def test_종이_하나면_안_만든다(self):
+        self.make(members=["Fragilariopsis curta"])
+        self.assertEqual(tally.user_groups(), {})
+
+    def test_이름이_비거나_겹치면_안_만든다(self):
+        self.make(name="   ")
+        self.make(name="fcc COMPLEX")                       # 기본 묶음과 대소문자만 다르다
+        self.assertEqual(tally.user_groups(), {})
+        self.make(name="A")
+        self.make(name="a")
+        self.assertEqual(len(tally.user_groups()), 1)
+
+    def test_분류_항목이나_묶음은_못_넣는다(self):
+        self.make(members=["Fragilariopsis curta", "cls:rod"])
+        self.make(members=["Fragilariopsis curta", "grp:fcc"])
+        self.assertEqual(tally.user_groups(), {})
+
+    def test_기본_묶음은_지울_수_없다(self):
+        ok, _ = tally.delete_group("fcc")
+        self.assertFalse(ok)
+        self.assertIn("fcc", tally.groups())
+
+    def test_지운_묶음의_열쇠를_새_묶음이_잇지_않는다(self):
+        """옛 그림 주소의 `grp:<열쇠>` 가 말없이 다른 묶음을 그리면 안 된다."""
+        self.make(name="X")
+        (k1, _), = tally.user_groups().items()
+        tally.delete_group(k1)
+        self.make(name="X", members=["Fragilariopsis curta", "Thalassiosira gracilis"])
+        (k2, _), = tally.user_groups().items()
+        self.assertNotEqual(k1, k2)
+
+    def test_GET_으로는_안_만든다(self):
+        r = self.client.get(reverse("tally_group_edit", args=["RS23", "GC03"]),
+                            {"act": "create", "name": "X", "member": self.MEMBERS})
+        self.assertEqual(r.status_code, 405)
+        self.assertEqual(tally.user_groups(), {})
+
+    def test_못_만들면_경고로_말한다(self):
+        r = self.make(members=["Fragilariopsis curta"])
+        self.assertIn("bad=1", r["Location"])
+        html = self.client.get(r["Location"]).content.decode()
+        self.assertIn('class="okbar bad"', html)
+        self.assertIn("2개 이상", html)
+        self.assertNotIn("bad=1", self.make()["Location"])

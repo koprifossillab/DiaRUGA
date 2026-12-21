@@ -64,6 +64,8 @@
   .tlyslides button { font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 6px; cursor: pointer;
                       border: 1px solid var(--line); background: transparent; color: var(--fg); }
   .tlyslides button.pri { border-color: var(--accent); color: var(--accent); }
+  .okbar.bad { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line);
+               border-radius: 6px; padding: 4px 10px; }
 </style>
 
 <div class="crumb"><a href="{% url 'index' %}">데이터셋</a> /
@@ -76,7 +78,7 @@
     </span>
   </span>
 </div>
-{% if msg %}<div class="okbar">{{ msg }}</div>{% endif %}
+{% if msg %}<div class="okbar{% if msg_bad %} bad{% endif %}" role="status">{{ msg }}</div>{% endif %}
 {% include "viewer/_tally_slides.html" %}
 
 {% if view == 'plot' %}

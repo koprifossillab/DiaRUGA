@@ -619,10 +619,17 @@ def _tally_plot(request, t):
         **t, "view": "plot", "unit": "n", "plot": pl,
         "taxa_options": options, "core_opts": core_opts, "elements": elements,
         "unknown_taxa": [x for x in want if x not in known],
+        # 묶음 만들기 (361) — 종만 고른다(분류 항목·묶음은 묶음에 못 든다)
+        "group_species": [o for o in options if o.get("italic")],
+        "user_groups": [{"key": k, "name": g["name"],
+                         "note": " + ".join(tally._abbr(m) for m in g["members"])}
+                        for k, g in tally.user_groups().items()],
         "saved_taxa": list(loc.tally_taxa or []),
         "is_saved": list(loc.tally_taxa or []) == taxa,
         "qs": request.GET.urlencode(),
         "msg": request.GET.get("msg", ""),
+        # 묶음을 못 만든 말(361)은 성공 띠와 달라 보여야 한다
+        "msg_bad": request.GET.get("bad") == "1",
         **_target_ctx(request, t),
     })
 
@@ -656,6 +663,40 @@ def tally_taxa_save(request, site_code, core_code):
     back = [(k, v) for k, v in parse_qsl(request.POST.get("back", ""))
             if k in ("drop", "add")]
     return redirect(f"{url}?{urlencode([('view', 'plot'), *back, ('msg', msg)])}")
+
+
+@require_POST
+def tally_group_edit(request, site_code, core_code):
+    """종 묶음을 만들고 지운다 (361). **묶음은 전역이다** — 어느 지점의 그래프에서
+    만들어도 모든 지점의 고르기에 뜬다(`tally.create_group` 머리말).
+
+    돌아갈 때 **지금 그림을 잃지 않는다** — 켜 둔 종(`sp`)·코어 자료·요소·목표·
+    고른 관찰을 다시 싣고, 만든 묶음은 바로 켜서 보여 준다.
+    """
+    from urllib.parse import parse_qsl, urlencode
+    from . import tally
+    loc = Locality.objects.filter(site__code=site_code, code=core_code).first()
+    if loc is None:
+        raise Http404(f"unknown locality: {site_code}/{core_code}")
+    act = request.POST.get("act", "")
+    on = [x for x in request.POST.getlist("sp") if x]
+    if act == "create":
+        ok, msg, key = tally.create_group(request.POST.get("name", ""),
+                                          request.POST.getlist("member"))
+        if ok:
+            on.append(tally.GRP_PREFIX + key)
+    elif act == "delete":
+        key = request.POST.get("key", "")
+        ok, msg = tally.delete_group(key)
+        if ok:
+            on = [x for x in on if x != tally.GRP_PREFIX + key]
+    else:
+        ok, msg = False, "모르는 요청입니다."
+    keep = [(k, v) for k, v in parse_qsl(request.POST.get("back", ""))
+            if k in ("series", "el", "elpick", "target", "drop", "add")]
+    q = [("view", "plot"), ("pick", "1"), *[("sp", x) for x in dict.fromkeys(on)],
+         *keep, ("msg", msg), *([] if ok else [("bad", "1")])]
+    return redirect(f"{reverse('tally', args=[site_code, core_code])}?{urlencode(q)}")
 
 
 @require_POST
