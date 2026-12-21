@@ -31,7 +31,9 @@ jobs:
           cache: pip
 
       # torch 는 안 깐다 — 뷰어는 Django 와 PIL 만 쓴다 (requirements-web.txt).
+      # CZI 변환(359)은 뷰어 이미지에 얹혀 가므로 시험도 같은 것으로 돈다.
       - run: pip install -r requirements-web.txt -r requirements-dev.txt
+      - run: pip install --no-deps -r requirements-czi.txt
 
       # **자료도 DB 도 저장소에 없다.** 시험이 픽스처를 전부 스스로 세운다.
       # 마이그레이션은 실제로 돌린다 — `db_default` 를 빠뜨린 칸은 그래야 보인다.

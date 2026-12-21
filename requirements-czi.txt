@@ -1,0 +1,13 @@
+# CZI 를 JPG 로 바꾸는 것 (359 · pipeline/czi_inbox.py). **뷰어 이미지에 얹힌다**
+# — 폴러가 `czi` 서비스(뷰어 이미지)로 돌린다. torch 가 필요 없고, 7 GB
+# 파이프라인 이미지는 CI 가 안 굽기 때문이다.
+#
+# **`--no-deps` 로 넣는다.** pylibCZIrw 가 의존으로 cmake(31 MB)를 끌고 오는데
+# 실행에는 안 쓴다(빌드 도구다). 실행에 필요한 것만 손으로 적었다 — 올릴 때
+# `pip show pylibCZIrw` 의 Requires 와 함께 볼 것.
+#
+#   pip install --no-deps -r requirements-czi.txt
+numpy==2.4.4          # 파이프라인 이미지와 같은 판
+pylibCZIrw==7.0.0     # ZEISS 공식 CZI 읽기·쓰기
+xmltodict==1.1.1      # pylibCZIrw 가 메타데이터를 읽을 때
+validators==0.36.0    # pylibCZIrw 가 open_czi 에서 경로·URL 을 가를 때

@@ -158,7 +158,10 @@ def scan(stable_min: float = 5.0, remember: bool = True) -> dict:
     state_out = {}
 
     rows = []
-    for date_dir in sorted(p for p in root.iterdir() if p.is_dir()):
+    # `_` 나 `.` 로 시작하는 것은 날짜 폴더가 아니다 — `_czi/` 는 CZI 받는
+    # 폴더다(359). 그 안을 슬라이드로 읽으면 바뀌기 전의 폴더를 반입하려 든다.
+    for date_dir in sorted(p for p in root.iterdir()
+                           if p.is_dir() and not p.name.startswith(("_", "."))):
         for slide_dir in sorted(p for p in date_dir.iterdir() if p.is_dir()):
             rel = f"{date_dir.name}/{slide_dir.name}"
             local = f"{PHOTOS}/{rel}"

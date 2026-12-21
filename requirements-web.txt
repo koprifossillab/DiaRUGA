@@ -4,6 +4,8 @@
 # 않는다. 판정 규칙 judge.py 는 import 가 하나도 없고(P02 6단계에서 그렇게
 # 떼어냈다), web/ 전체가 Django 와 PIL 만 쓴다.
 # 이 경계가 뷰어 이미지를 200 MB 대로 유지한다. 파이프라인 이미지는 6 GB 다.
+# (359 부터 CZI 변환용 numpy·pylibCZIrw 가 `requirements-czi.txt` 로 따로 얹힌다
+# — 뷰어 코드는 여전히 그것을 안 쓴다.)
 
 Django==5.2.16
 pillow==12.2.0        # 썸네일·크롭 (web/viewer/views.py)

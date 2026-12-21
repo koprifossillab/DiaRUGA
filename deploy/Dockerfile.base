@@ -23,6 +23,14 @@ COPY requirements-web.txt ./
 RUN pip install --upgrade "pip>=26.1" \
  && pip install -r requirements-web.txt
 
+# CZI → JPG (359). 폴러가 `czi` 서비스로 이 이미지를 쓴다 — torch 가 필요 없고,
+# 파이프라인 이미지는 CI 가 안 굽는다. numpy 까지 해서 50 MB 남짓 는다.
+# **`--no-deps`** 인 이유는 requirements-czi.txt 머리말. 설치 뒤 import 로
+# 확인한다 — 빌드가 조용히 성공하고 실행에서 죽는 것이 가장 나쁘다.
+COPY requirements-czi.txt ./
+RUN pip install --no-deps -r requirements-czi.txt \
+ && python -c "import numpy, pylibCZIrw.czi; print('numpy', numpy.__version__)"
+
 COPY . .
 
 # 컨테이너는 1000:1000 으로 돈다 (compose 의 user:). root 로 돌면 DiaRUGA.db 의

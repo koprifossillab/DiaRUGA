@@ -110,6 +110,30 @@ run_raw() { timeout "$1" docker compose run --rm -T pipeline "${@:2}" </dev/null
 # 뷰어 이미지라 torch 가 없고, 스크립트는 /srv/DiaRUGA/scripts 의 것이 돈다.
 rundb() { timeout "$1" docker compose run --rm -T dbtool "${@:2}" </dev/null; }
 
+# 0.5) CZI 받는 폴더를 JPG 날짜 폴더로 바꾼다 (359 · `czi_inbox.py`).
+#
+# 정찰보다 먼저 돈다 — 바꿔 놓은 날짜 폴더를 같은 주기의 정찰이 본다(그래도
+# 방금 쓴 파일이라 `--stable-min` 만큼 기다렸다 가져간다).
+#
+# **CZI 가 없으면 컨테이너를 안 띄운다.** 1분마다 도는데 거의 늘 비어 있다 —
+# 호스트에서 glob 한 번이면 안다. 변환이 실패해도 **폴러를 멈추지 않는다**:
+# 그 폴더의 CZI 는 그대로 남고(스크립트가 지우지 않는다), 나머지 반입은
+# 돌아야 한다. 같은 폴더의 실패는 내용이 바뀔 때까지 한 번만 적힌다.
+NAS_PHOTOS="${DIARUGA_NAS_PHOTOS:-/nfs/temp-share/DiatomPhotos}"
+T_CZI=1800                      # 30분 — 장당 0.13초라 300장도 1분이 안 걸린다
+if compgen -G "$NAS_PHOTOS/_czi/*/*.[cC][zZ][iI]" >/dev/null; then
+    CZI_OUT=$(mktemp)
+    if ! timeout "$T_CZI" docker compose run --rm -T czi czi_inbox.py \
+            --stable-min "$STABLE_MIN" >"$CZI_OUT" 2>&1 </dev/null; then
+        say "CZI 변환 — 실패한 폴더가 있다 (CZI 는 그대로 남았다)"
+    fi
+    if [ -s "$CZI_OUT" ]; then
+        say "CZI 변환"
+        sed 's/^/    /' "$CZI_OUT" >>"$LOG"
+    fi
+    rm -f "$CZI_OUT"
+fi
+
 # 1) 정찰. 조용히 돌리고, 실패하거나 할 일이 있을 때만 남긴다.
 SCAN_JSON="$LOG_DIR/last_scan.json"
 SCAN_OUT=$(mktemp); trap 'rm -f "$SCAN_OUT"' EXIT
