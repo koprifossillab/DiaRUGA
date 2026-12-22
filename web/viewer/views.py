@@ -2947,6 +2947,13 @@ def atlas_page(request, atlas, vol, n):
     # 갈 때 첫 쪽으로 돌아가면 찾던 자리를 잃는다.
     here = reverse("atlas_page", args=[atlas, vol, n])
     ctx["one_url"], ctx["two_url"] = here, here + "?spread=1"
+    # 한 장 보기의 오른쪽 목록 (364) — 이 쪽에 나오는 항목. 두 쪽 보기는
+    # 펼침이 화면 폭을 다 쓰므로 안 붙인다
+    if not two:
+        ctx["entries"] = data.atlas_page_entries(atlas, vol, n)
+        # 한 항목이라도 크롭이 있으면 모든 줄에 썸네일 칸을 둔다 — 없는
+        # 줄만 글자가 왼쪽으로 붙으면 학명 줄이 들쭉날쭉해 훑기 어렵다
+        ctx["entries_have_crops"] = any(r["here"] for r in ctx["entries"])
     return render(request,
                   "viewer/atlas_spread.html" if two else "viewer/atlas_page.html",
                   ctx)

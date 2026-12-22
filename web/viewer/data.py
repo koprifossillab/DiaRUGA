@@ -6788,6 +6788,67 @@ def _atlas_rows(page) -> list[dict]:
     return rows
 
 
+def atlas_page_entries(atlas_key: str, vol: str, n: int) -> list[dict]:
+    """도감 쪽 하나에 나오는 항목 — 한쪽 보기의 오른쪽 목록 (364).
+
+    **그 쪽을 짚는 자리**가 열쇠다 — 해설면(`pdf_page`)이든 도판면
+    (`pdf_plate_page`)이든. 논문 도판은 도판 쪽이 `pdf_page` 다(347).
+    행 꼴은 검색 결과와 같다(`_atlas_rows`) — 화면이 같은 조각으로 그린다.
+
+    **권은 경로용 코드로 맞춘다** (`atlas.vol_code`). 색인은 `Band1` 처럼
+    원문 표기를 들고 있어 질의로 바로 못 맞춘다 — 도감 하나·쪽 하나로 좁힌
+    뒤 파이썬에서 거른다. Schmidt 는 쪽 번호가 권마다 다시 세서 권을 안
+    보면 **다른 권의 같은 쪽 번호 항목**이 섞인다.
+
+    정렬은 이 쪽에서의 도판 · 그림 번호 순이다(사람이 도판을 훑는 차례).
+    그 다음이 색인 순(`seq`).
+    """
+    from django.db.models import Prefetch
+    from . import atlas as atlas_mod
+    from .models import AtlasEntry, AtlasPlacement
+
+    try:
+        n = int(n)
+    except (TypeError, ValueError):
+        return []
+    here = (AtlasPlacement.objects
+            .filter(entry__atlas__key=atlas_key)
+            .filter(Q(pdf_page=n) | Q(pdf_plate_page=n))
+            .only("entry_id", "volume", "plate", "figures", "seq"))
+    first: dict[int, tuple] = {}
+    for p in here:
+        if atlas_mod.vol_code(p.volume) != vol:
+            continue
+        k = (p.plate or 0, _fig_sort_key(p.figures), p.seq)
+        if p.entry_id not in first or k < first[p.entry_id]:
+            first[p.entry_id] = k
+    if not first:
+        return []
+    entries = list(AtlasEntry.objects
+                   .filter(id__in=first)
+                   .select_related("atlas")
+                   .prefetch_related(Prefetch(
+                       "placements",
+                       queryset=AtlasPlacement.objects.select_related("entry__atlas"))))
+    entries.sort(key=lambda e: (first[e.id], e.seq))
+    rows = _atlas_rows(entries)
+    # 그림은 **이 쪽의 크롭**을 먼저 든다 — `_row_figure` 는 자리 중 첫
+    # 크롭을 집어 다른 쪽(다른 도판)의 그림이 올 수 있다
+    for row in rows:
+        mine = [p for p in row["places"]
+                if atlas_mod.vol_code(p["volume"]) == vol
+                and n in (p["pdf_page"], p["pdf_plate_page"])]
+        row["here"] = [p for p in mine if p["crop_rel"]]
+    return rows
+
+
+def _fig_sort_key(figures: str) -> tuple:
+    """그림 번호(`3` · `2a` · `11–13` · `4, 6`)의 첫 숫자로 정렬한다.
+    숫자가 없으면(`SEM`) 뒤로 간다."""
+    m = re.match(r"\D*(\d+)", figures or "")
+    return (0, int(m.group(1))) if m else (1, 0)
+
+
 def _row_figure(places) -> dict | None:
     """바둑판 칸에 띄울 그림 하나 (238). **크롭이 먼저, 도판 쪽이 그다음이다.**
 

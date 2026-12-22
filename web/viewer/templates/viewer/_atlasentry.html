@@ -1,0 +1,145 @@
+{% comment %}
+  도감 항목 한 줄 — **검색 결과(`atlas.html`)와 한쪽 보기(`atlas_page.html`)가
+  같이 쓴다** (364). 행은 `data._atlas_rows` 가 만든 꼴(`r`)이다. 서식은
+  `_atlasentry_style.html`, 「해설 p.」·「그림 보기」 칩의 미리보기는
+  `_atlaspreview.html` 이 맡는다 — 부르는 쪽이 둘 다 한 번씩 놓는다.
+  갈라 적으면 한쪽만 고치는 날이 온다(`_atlasview.html` 과 같은 이유).
+{% endcomment %}
+<div class="entry">
+  <div class="ename">
+    <i>{{ r.name }}</i>
+    {% if r.genus_guess %}
+      {% comment %}
+        **"확정" 이라는 말을 안 쓴다.** 표시가 없는데 잘못 펴진 것이 있다는
+        것이 119 의 요점이라, 표시가 있는 쪽만 말한다 (`models.py` 머리말).
+      {% endcomment %}
+      <span class="chip warnchip" title="색인이 속명을 문맥에서 복원했다고 표시한 항목"
+            data-en-title="Index marked this genus as inferred from context"
+            data-en="Genus inferred">속명 추정</span>
+    {% endif %}
+    {% if r.rank == 'genus_only' %}
+      <span class="chip" title="도감이 속까지만 내려간 항목 (sp. · group)"
+            data-en-title="Atlas identifies only to genus (sp. · group)"
+            data-en="Genus only">속까지</span>
+    {% elif r.rank == 'unreadable' %}
+      <span class="chip warnchip" title="색인의 표기를 우리가 못 읽는다 — 도감이 속까지만 적은 것과 다른 말이다"
+            data-en-title="We cannot read the index entry — different from the atlas stopping at genus"
+            data-en="Unreadable">못 읽음</span>
+    {% endif %}
+    <span class="dim">{{ r.atlas.short }}{% if r.item_no %} #{{ r.item_no }}{% endif %}</span>
+  </div>
+  <div class="places">
+    {% for pl in r.places %}
+      <span class="place">
+        {% if pl.volume %}<span class="dim">{{ pl.volume }}</span> {% endif %}
+        {% if pl.where %}{{ pl.where }}{% endif %}
+        {% if pl.figures %} <span class="dim">fig. {{ pl.figures }}</span>{% endif %}
+        {% if pl.book_page %} <span class="dim">책 p.{{ pl.book_page }}</span>{% endif %}
+        {% comment %}
+          **PDF 쪽이 없으면 링크를 안 낸다** (한국 도감 201건). 눌러서 404 가
+          나는 링크는 "아직 안 구웠다" 로 읽혀 원인을 엉뚱한 데서 찾게 한다.
+        {% endcomment %}
+        {% comment %}
+          `data-prev` 는 **미리 볼 쪽의 상대경로**다 — 마우스를 올리거나
+          키보드로 짚으면 그 자리에서 축소본을 낸다(아래 스크립트).
+        {% endcomment %}
+        {% if pl.text_url %}<a class="chip" href="{{ pl.text_url }}"
+           data-prev="{{ pl.text_rel }}" data-prevlabel="해설 p.{{ pl.pdf_page }}">해설 p.{{ pl.pdf_page }}</a>{% endif %}
+        {% if pl.plate_url %}<a class="chip" href="{{ pl.plate_url }}"
+           data-prev="{{ pl.plate_rel }}" data-prevlabel="도판 p.{{ pl.pdf_plate_page }}">도판 p.{{ pl.pdf_plate_page }}</a>{% endif %}
+        {% comment %}
+          **개체 하나의 크롭** (P23 · 논문 도판). 도판 쪽 전체가 아니라
+          이 그림 하나만 미리 보여준다 — `data-prev` 가 이미 범용이라
+          JS 는 그대로다. 누르면 도판 쪽으로 간다(크롭 자체는 쪽이 아니다).
+        {% endcomment %}
+        {% if pl.crop_rel %}<a class="chip"{% if pl.crop_url %} href="{{ pl.crop_url }}"{% else %} tabindex="0"{% endif %}
+           data-prev="{{ pl.crop_rel }}" data-prevlabel="fig.{{ pl.figures }}"
+           data-en="View figure">그림 보기</a>{% endif %}
+        {% if pl.note %}
+          {% comment %}
+            **주석이 `plate` 를 뒤집는 자리가 21건이다** (`Tafel 아님 · 권 뒤
+            Verzeichnis`). 번호만 내면 없는 Tafel 을 있다고 말한다.
+          {% endcomment %}
+          <span class="pnote">{{ pl.note }}</span>
+        {% endif %}
+      </span>
+    {% empty %}<span class="dim" data-en="No location recorded">자리가 안 적혀 있다</span>{% endfor %}
+  </div>
+  {% if r.extra.description or r.extra.description_text %}
+    {% comment %}
+      기재문 (257). **OCR 이 읽은 것이라 오독이 있다** — 그것을 화면이 말한다.
+      텍스트 레이어가 있는 항목은 그것도 함께 낸다: 한글은 그쪽이 낫고
+      `μ`·한자는 OCR 쪽이 낫다. 어느 쪽도 고쳐 쓰지 않았다
+    {% endcomment %}
+    <details class="entryextra entrydesc">
+      <summary><span class="dim" data-en="Description">기재</span>
+        <span class="pnote" data-en="machine-read — check the page">기계가 읽은 원문 · 쪽과 대조할 것</span></summary>
+      {% if r.extra.description %}<div class="desctext">{{ r.extra.description }}</div>{% endif %}
+      {% if r.extra.description_text %}
+        <div class="desctext alt"><span class="dim" data-en="PDF text layer">PDF 텍스트 레이어</span> {{ r.extra.description_text }}</div>
+      {% endif %}
+      {% if r.extra.description_source %}<div class="desctext src dim">{{ r.extra.description_source }}</div>{% endif %}
+    </details>
+  {% endif %}
+  {% if r.extra.ecology or r.extra.distribution or r.extra.original_note %}
+    <div class="entryextra">
+      {% if r.extra.ecology %}<div><span class="dim" data-en="Ecology">생태</span> {{ r.extra.ecology }}</div>{% endif %}
+      {% if r.extra.distribution %}<div><span class="dim" data-en="Distribution">분포</span> {{ r.extra.distribution }}</div>{% endif %}
+      {% comment %}
+        원문 표기 — 동남극 도판집의 오식 메모와, 논문 캡션의 속명 약자
+        (`C. centralis`, 211)가 여기 온다. `name` 은 편 이름이라 원문과
+        대조할 때 이 줄이 필요하다. 오프라인 도감(app.js)도 같은 줄을 낸다
+      {% endcomment %}
+      {% if r.extra.original_note %}<div><span class="dim" data-en="As printed">원문 표기</span> {{ r.extra.original_note }}</div>{% endif %}
+    </div>
+  {% endif %}
+  {% if r.taxon %}
+    {% comment %}
+      학명 유효성 (P24) — 사람이 AlgaeBase 를 열어 확인한 이명 판정.
+      **원본은 이 화면이 아니라 NAS 다**(`TaxonName` 머리말) — 판정을
+      고치려면 그 자리를 고치고 다시 반입한다. 유효·미확인은 낼 것이
+      없어(`data.atlas_search` 가 이미 걸렀다) 여기 오지 않는다.
+    {% endcomment %}
+    <div class="entryextra taxon">
+      <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다"
+            data-en-title="AlgaeBase-verified — this name is a synonym"
+            data-en="Synonym">이명</span>
+      <span data-en="Currently accepted name">현재 통용 학명</span> <i>{{ r.taxon.valid_name }}</i>
+      {% if r.taxon.note %}<span class="pnote">{{ r.taxon.note }}</span>{% endif %}
+    </div>
+  {% endif %}
+  {% if r.occurrences %}
+    {% comment %}
+      출현 기록 (P20 · 164) — 도감의 "분포" 문장이 낳은 종 × 지역 × 문헌.
+      **`r.extra.distribution` 과 다른 자리다** — 저것은 도감 원문 문장을
+      그대로 두는 칸이고 이것은 문장을 갈라 지역·문헌으로 맞춘 값이다.
+      둘 다 있으면 원문과 맞춰 읽을 수 있어 나란히 낸다.
+    {% endcomment %}
+    <div class="entryextra occurrences">
+      <span class="dim" data-en="Occurrence">출현</span>
+      {% for o in r.occurrences %}
+        <span class="occ">{{ o.region }}
+          <span class="dim">({{ o.authors }}, {{ o.year }})</span
+          >{% if o.note %} <span class="pnote">{{ o.note }}</span>{% endif %}</span
+        >{% if not forloop.last %} · {% endif %}
+      {% endfor %}
+    </div>
+  {% endif %}
+  {% if r.biodatums %}
+    {% comment %}
+      생층서 기준면 (P28 §4.1) — 이 종의 FO·LO 를 어느 문헌이 몇 Ma 로
+      봤나. 없으면 줄을 안 낸다(출현과 같은 원칙). 변종 행은 `infra` 를
+      달고 오고, 재인용은 경유 문헌을 함께 적는다. 그림은 `→` 뒤에 있다.
+    {% endcomment %}
+    <div class="entryextra biodatums">
+      <span class="dim" data-en="Datum">기준면</span>
+      {% for b in r.biodatums %}
+        <span class="bdm">{{ b.datum }} {{ b.age }}{% if b.uncertainty %}±{{ b.uncertainty }}{% endif %} Ma
+          <span class="dim">({{ b.ref_label }}{% if b.via_label %} — {{ b.via_label }} 경유{% endif %}{% if b.infra %} · {{ b.infra }}{% endif %}{% if b.variant %} · {{ b.variant_label }}{% endif %})</span></span
+        >{% if not forloop.last %} · {% endif %}
+      {% endfor %}
+      <a href="{% url 'biodatum' %}?q={{ r.binomial|urlencode }}&amp;area=antarctic&amp;area=npacific"
+         title="범위 그림으로 — 문헌마다의 점과 시간척도를 함께 본다">→ 그림</a>
+    </div>
+  {% endif %}
+</div>

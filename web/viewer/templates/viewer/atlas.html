@@ -28,33 +28,8 @@
                   background: var(--panel); color: inherit; }
   .atlaschips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
                 margin-bottom: 12px; }
-  .entry { border-bottom: 1px solid var(--line); padding: 9px 2px; }
-  .ename { display: flex; flex-wrap: wrap; gap: 7px; align-items: baseline; }
-  .ename i { font-size: 1.02rem; }
-  .places { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 5px;
-            font-size: .88rem; }
-  .place { display: inline-flex; gap: 5px; align-items: center; }
-  /* 테마가 둘이라 색을 박지 않는다 — 이미 갈려 있는 토큰을 빌린다 (107) */
-  .warnchip { background: var(--warn-bg); color: var(--warn-fg); }
-  .pnote { font-size: .82rem; color: var(--warn-fg); }
-  .entryextra { margin-top: 4px; font-size: .86rem; }
-  .entrydesc > summary { cursor: pointer; }
-  .entrydesc .desctext { margin: 4px 0 0 14px; line-height: 1.55; max-width: 72ch; }
-  .entrydesc .desctext.alt { opacity: .8; }
-  .entrydesc .desctext.src { font-size: .8rem; }
   .platehead { margin: 22px 0 10px; font-size: 1rem; }
   .pager { display: flex; gap: 8px; margin: 14px 0; align-items: center; }
-  /* 미리보기. **`display` 를 안 준다** — 주면 브라우저 기본 `[hidden]` 을
-     특이도에서 이겨 감추라고 해 놓고 그대로 보인다(CLAUDE.md, 세 번 당한 자리). */
-  .apreview { position: fixed; z-index: 40; width: 320px; padding: 6px;
-              pointer-events: none; background: var(--panel);
-              border: 1px solid var(--line); border-radius: 6px;
-              box-shadow: 0 6px 24px rgba(0, 0, 0, .35); }
-  .apreview img { width: 100%; display: block; background: #fff;
-                  border-radius: 3px; min-height: 40px; }
-  .apreview.failed img { display: none; }
-  .apreview .cap { font-size: .78rem; color: var(--dim); padding: 4px 2px 0; }
-  .apreview.failed .cap { color: var(--warn-fg); }
   .nocover { width: 132px; aspect-ratio: 700/990; border-radius: 4px;
              background: var(--panel); border: 1px dashed var(--line);
              display: grid; place-items: center; font-size: .78rem;
@@ -137,6 +112,7 @@
   .atray .tname i { margin-right: 3px; }
   .atray .chip.off { opacity: .45; pointer-events: none; }
 </style>
+{% include "viewer/_atlasentry_style.html" %}
 
 {% comment %}
   **검색이 먼저다.** 찾으러 온 사람에게 목록을 먼저 보이면 한 번 더 눌러야 한다.
@@ -347,144 +323,7 @@
   </script>
   <div class="alist">
   {% for r in rows %}
-    <div class="entry">
-      <div class="ename">
-        <i>{{ r.name }}</i>
-        {% if r.genus_guess %}
-          {% comment %}
-            **"확정" 이라는 말을 안 쓴다.** 표시가 없는데 잘못 펴진 것이 있다는
-            것이 119 의 요점이라, 표시가 있는 쪽만 말한다 (`models.py` 머리말).
-          {% endcomment %}
-          <span class="chip warnchip" title="색인이 속명을 문맥에서 복원했다고 표시한 항목"
-                data-en-title="Index marked this genus as inferred from context"
-                data-en="Genus inferred">속명 추정</span>
-        {% endif %}
-        {% if r.rank == 'genus_only' %}
-          <span class="chip" title="도감이 속까지만 내려간 항목 (sp. · group)"
-                data-en-title="Atlas identifies only to genus (sp. · group)"
-                data-en="Genus only">속까지</span>
-        {% elif r.rank == 'unreadable' %}
-          <span class="chip warnchip" title="색인의 표기를 우리가 못 읽는다 — 도감이 속까지만 적은 것과 다른 말이다"
-                data-en-title="We cannot read the index entry — different from the atlas stopping at genus"
-                data-en="Unreadable">못 읽음</span>
-        {% endif %}
-        <span class="dim">{{ r.atlas.short }}{% if r.item_no %} #{{ r.item_no }}{% endif %}</span>
-      </div>
-      <div class="places">
-        {% for pl in r.places %}
-          <span class="place">
-            {% if pl.volume %}<span class="dim">{{ pl.volume }}</span> {% endif %}
-            {% if pl.where %}{{ pl.where }}{% endif %}
-            {% if pl.figures %} <span class="dim">fig. {{ pl.figures }}</span>{% endif %}
-            {% if pl.book_page %} <span class="dim">책 p.{{ pl.book_page }}</span>{% endif %}
-            {% comment %}
-              **PDF 쪽이 없으면 링크를 안 낸다** (한국 도감 201건). 눌러서 404 가
-              나는 링크는 "아직 안 구웠다" 로 읽혀 원인을 엉뚱한 데서 찾게 한다.
-            {% endcomment %}
-            {% comment %}
-              `data-prev` 는 **미리 볼 쪽의 상대경로**다 — 마우스를 올리거나
-              키보드로 짚으면 그 자리에서 축소본을 낸다(아래 스크립트).
-            {% endcomment %}
-            {% if pl.text_url %}<a class="chip" href="{{ pl.text_url }}"
-               data-prev="{{ pl.text_rel }}" data-prevlabel="해설 p.{{ pl.pdf_page }}">해설 p.{{ pl.pdf_page }}</a>{% endif %}
-            {% if pl.plate_url %}<a class="chip" href="{{ pl.plate_url }}"
-               data-prev="{{ pl.plate_rel }}" data-prevlabel="도판 p.{{ pl.pdf_plate_page }}">도판 p.{{ pl.pdf_plate_page }}</a>{% endif %}
-            {% comment %}
-              **개체 하나의 크롭** (P23 · 논문 도판). 도판 쪽 전체가 아니라
-              이 그림 하나만 미리 보여준다 — `data-prev` 가 이미 범용이라
-              JS 는 그대로다. 누르면 도판 쪽으로 간다(크롭 자체는 쪽이 아니다).
-            {% endcomment %}
-            {% if pl.crop_rel %}<a class="chip"{% if pl.crop_url %} href="{{ pl.crop_url }}"{% else %} tabindex="0"{% endif %}
-               data-prev="{{ pl.crop_rel }}" data-prevlabel="fig.{{ pl.figures }}"
-               data-en="View figure">그림 보기</a>{% endif %}
-            {% if pl.note %}
-              {% comment %}
-                **주석이 `plate` 를 뒤집는 자리가 21건이다** (`Tafel 아님 · 권 뒤
-                Verzeichnis`). 번호만 내면 없는 Tafel 을 있다고 말한다.
-              {% endcomment %}
-              <span class="pnote">{{ pl.note }}</span>
-            {% endif %}
-          </span>
-        {% empty %}<span class="dim" data-en="No location recorded">자리가 안 적혀 있다</span>{% endfor %}
-      </div>
-      {% if r.extra.description or r.extra.description_text %}
-        {% comment %}
-          기재문 (257). **OCR 이 읽은 것이라 오독이 있다** — 그것을 화면이 말한다.
-          텍스트 레이어가 있는 항목은 그것도 함께 낸다: 한글은 그쪽이 낫고
-          `μ`·한자는 OCR 쪽이 낫다. 어느 쪽도 고쳐 쓰지 않았다
-        {% endcomment %}
-        <details class="entryextra entrydesc">
-          <summary><span class="dim" data-en="Description">기재</span>
-            <span class="pnote" data-en="machine-read — check the page">기계가 읽은 원문 · 쪽과 대조할 것</span></summary>
-          {% if r.extra.description %}<div class="desctext">{{ r.extra.description }}</div>{% endif %}
-          {% if r.extra.description_text %}
-            <div class="desctext alt"><span class="dim" data-en="PDF text layer">PDF 텍스트 레이어</span> {{ r.extra.description_text }}</div>
-          {% endif %}
-          {% if r.extra.description_source %}<div class="desctext src dim">{{ r.extra.description_source }}</div>{% endif %}
-        </details>
-      {% endif %}
-      {% if r.extra.ecology or r.extra.distribution or r.extra.original_note %}
-        <div class="entryextra">
-          {% if r.extra.ecology %}<div><span class="dim" data-en="Ecology">생태</span> {{ r.extra.ecology }}</div>{% endif %}
-          {% if r.extra.distribution %}<div><span class="dim" data-en="Distribution">분포</span> {{ r.extra.distribution }}</div>{% endif %}
-          {% comment %}
-            원문 표기 — 동남극 도판집의 오식 메모와, 논문 캡션의 속명 약자
-            (`C. centralis`, 211)가 여기 온다. `name` 은 편 이름이라 원문과
-            대조할 때 이 줄이 필요하다. 오프라인 도감(app.js)도 같은 줄을 낸다
-          {% endcomment %}
-          {% if r.extra.original_note %}<div><span class="dim" data-en="As printed">원문 표기</span> {{ r.extra.original_note }}</div>{% endif %}
-        </div>
-      {% endif %}
-      {% if r.taxon %}
-        {% comment %}
-          학명 유효성 (P24) — 사람이 AlgaeBase 를 열어 확인한 이명 판정.
-          **원본은 이 화면이 아니라 NAS 다**(`TaxonName` 머리말) — 판정을
-          고치려면 그 자리를 고치고 다시 반입한다. 유효·미확인은 낼 것이
-          없어(`data.atlas_search` 가 이미 걸렀다) 여기 오지 않는다.
-        {% endcomment %}
-        <div class="entryextra taxon">
-          <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다"
-                data-en-title="AlgaeBase-verified — this name is a synonym"
-                data-en="Synonym">이명</span>
-          <span data-en="Currently accepted name">현재 통용 학명</span> <i>{{ r.taxon.valid_name }}</i>
-          {% if r.taxon.note %}<span class="pnote">{{ r.taxon.note }}</span>{% endif %}
-        </div>
-      {% endif %}
-      {% if r.occurrences %}
-        {% comment %}
-          출현 기록 (P20 · 164) — 도감의 "분포" 문장이 낳은 종 × 지역 × 문헌.
-          **`r.extra.distribution` 과 다른 자리다** — 저것은 도감 원문 문장을
-          그대로 두는 칸이고 이것은 문장을 갈라 지역·문헌으로 맞춘 값이다.
-          둘 다 있으면 원문과 맞춰 읽을 수 있어 나란히 낸다.
-        {% endcomment %}
-        <div class="entryextra occurrences">
-          <span class="dim" data-en="Occurrence">출현</span>
-          {% for o in r.occurrences %}
-            <span class="occ">{{ o.region }}
-              <span class="dim">({{ o.authors }}, {{ o.year }})</span
-              >{% if o.note %} <span class="pnote">{{ o.note }}</span>{% endif %}</span
-            >{% if not forloop.last %} · {% endif %}
-          {% endfor %}
-        </div>
-      {% endif %}
-      {% if r.biodatums %}
-        {% comment %}
-          생층서 기준면 (P28 §4.1) — 이 종의 FO·LO 를 어느 문헌이 몇 Ma 로
-          봤나. 없으면 줄을 안 낸다(출현과 같은 원칙). 변종 행은 `infra` 를
-          달고 오고, 재인용은 경유 문헌을 함께 적는다. 그림은 `→` 뒤에 있다.
-        {% endcomment %}
-        <div class="entryextra biodatums">
-          <span class="dim" data-en="Datum">기준면</span>
-          {% for b in r.biodatums %}
-            <span class="bdm">{{ b.datum }} {{ b.age }}{% if b.uncertainty %}±{{ b.uncertainty }}{% endif %} Ma
-              <span class="dim">({{ b.ref_label }}{% if b.via_label %} — {{ b.via_label }} 경유{% endif %}{% if b.infra %} · {{ b.infra }}{% endif %}{% if b.variant %} · {{ b.variant_label }}{% endif %})</span></span
-            >{% if not forloop.last %} · {% endif %}
-          {% endfor %}
-          <a href="{% url 'biodatum' %}?q={{ r.binomial|urlencode }}&amp;area=antarctic&amp;area=npacific"
-             title="범위 그림으로 — 문헌마다의 점과 시간척도를 함께 본다">→ 그림</a>
-        </div>
-      {% endif %}
-    </div>
+    {% include "viewer/_atlasentry.html" %}
   {% endfor %}
   </div>
 
@@ -551,96 +390,7 @@
     {% if next_url %}<a class="chip" href="{{ next_url }}" data-en="Next →">뒤 →</a>{% endif %}
   </div>
 
-  {% comment %}
-    **미리보기** (141). 한 낱말로 예순 건이 나오는데 어느 쪽인지 고르려면
-    지금까지는 눌러 들어갔다 돌아 나오기를 되풀이해야 했다 — 도판면인지
-    해설면인지도 눌러 봐야 알았다.
-
-    **디스크를 안 짚는다.** 축소본 주소를 서버가 미리 만들면 링크 하나마다
-    `stat` 이 나가 한 판에 수백 번이 된다(`atlas.page_url` 머리말과 같은 줄).
-    그래서 경로만 내려보내고 **띄울 때** 주소를 만든다. `v=`(수정 시각)를 안
-    붙이므로 브라우저가 옛 그림을 붙잡을 수 있는데, 도판 PNG 는 한 번 굽고
-    안 바뀌는 것이라 여기서는 성립하지 않는다.
-
-    **아직 안 구운 쪽이면 그림이 안 뜬다** — 그때 빈 칸을 남기지 않고 말한다.
-  {% endcomment %}
-  <div class="apreview" id="apreview" hidden>
-    <img alt="" id="apreview-img">
-    <div class="cap" id="apreview-cap"></div>
-  </div>
-  <script>
-  (function () {
-    var IMG = "{% url 'image' %}";
-    var panel = document.getElementById('apreview');
-    var img = document.getElementById('apreview-img');
-    var cap = document.getElementById('apreview-cap');
-    var timer = null, cur = null, anchor = null;
-
-    function place() {
-      if (!anchor) return;
-      var r = anchor.getBoundingClientRect(), pad = 10;
-      var w = panel.offsetWidth, h = panel.offsetHeight;
-      panel.style.left = Math.min(window.innerWidth - w - pad,
-                                  Math.max(pad, r.left)) + 'px';
-      var top = r.bottom + 8;
-      // 아래에 자리가 모자라면 위로 올린다 — 화면 밖으로 나가면 안 뜬 것과 같다
-      if (top + h > window.innerHeight - pad) {
-        top = Math.max(pad, r.top - h - 8);
-      }
-      panel.style.top = top + 'px';
-    }
-
-    function show(a) {
-      var rel = a.getAttribute('data-prev');
-      if (!rel) return;
-      anchor = a;
-      if (cur !== rel) {
-        cur = rel;
-        cap.textContent = a.getAttribute('data-prevlabel') || '';
-        panel.classList.remove('failed');
-        img.setAttribute('src', IMG + '?p=' + encodeURIComponent(rel) + '&w=420');
-      }
-      panel.hidden = false;
-      place();
-    }
-
-    function hide() { panel.hidden = true; anchor = null; if (timer) { clearTimeout(timer); timer = null; } }
-
-    // 그림이 붙으면 높이가 달라진다 — 다시 놓는다
-    img.addEventListener('load', place);
-    img.addEventListener('error', function () {
-      // **"아직 안 떴다" 를 말한다.** 빈 칸을 남기면 원본에 그 쪽이 없는 것으로 읽는다
-      panel.classList.add('failed');
-      cap.textContent = (anchor && anchor.getAttribute('data-prevlabel') || '') +
-                        ' — 이 쪽은 아직 안 떴습니다';
-      place();
-    });
-
-    function over(e) {
-      var a = e.target.closest && e.target.closest('a[data-prev]');
-      if (!a) return;
-      if (timer) clearTimeout(timer);
-      timer = setTimeout(function () { show(a); }, 140);
-    }
-    function out(e) {
-      var a = e.target.closest && e.target.closest('a[data-prev]');
-      if (!a) return;
-      hide();
-    }
-    document.addEventListener('mouseover', over);
-    document.addEventListener('mouseout', out);
-    // 키보드로 짚어도 뜬다 — 탭으로 옮겨 다니는 사람에게도 같은 것이 보여야 한다
-    document.addEventListener('focusin', function (e) {
-      var a = e.target.closest && e.target.closest('a[data-prev]');
-      if (a) show(a);
-    });
-    document.addEventListener('focusout', hide);
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') hide();
-    });
-    window.addEventListener('scroll', hide, true);
-  })();
-  </script>
+  {% include "viewer/_atlaspreview.html" %}
   {% comment %}
     보기 단추·비교에 담기 (238). 담은 것은 `diaruga.atlas.compare` 에
     `[{k: <도감>:<표제어>, n: 표제어}]` 로 둔다 — 비교 화면이 주소로 받는

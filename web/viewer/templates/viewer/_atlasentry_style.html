@@ -1,0 +1,20 @@
+{% comment %}
+  도감 항목 한 줄의 서식 (`_atlasentry.html`) — 부르는 화면이 한 번 놓는다.
+  테마가 둘이라 색을 박지 않는다 — 이미 갈려 있는 토큰을 빌린다 (107)
+{% endcomment %}
+<style>
+  .entry { border-bottom: 1px solid var(--line); padding: 9px 2px; }
+  .ename { display: flex; flex-wrap: wrap; gap: 7px; align-items: baseline; }
+  .ename i { font-size: 1.02rem; }
+  .places { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 5px;
+            font-size: .88rem; }
+  .place { display: inline-flex; gap: 5px; align-items: center; }
+  /* 테마가 둘이라 색을 박지 않는다 — 이미 갈려 있는 토큰을 빌린다 (107) */
+  .warnchip { background: var(--warn-bg); color: var(--warn-fg); }
+  .pnote { font-size: .82rem; color: var(--warn-fg); }
+  .entryextra { margin-top: 4px; font-size: .86rem; }
+  .entrydesc > summary { cursor: pointer; }
+  .entrydesc .desctext { margin: 4px 0 0 14px; line-height: 1.55; max-width: 72ch; }
+  .entrydesc .desctext.alt { opacity: .8; }
+  .entrydesc .desctext.src { font-size: .8rem; }
+</style>
