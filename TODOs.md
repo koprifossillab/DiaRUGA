@@ -17,6 +17,18 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
 > **끝난 일은 여기 안 쌓는다** — 아래 "최근에 끝난 것" 만 남기고 지웠다.
 > 그때의 판단과 근거는 `devlog/` 에 있다.
 
+## 도감 학명 확인 — 나중에 한 번에 (365 · 사용자 2026-12-28)
+
+- [ ] **AlgaeBase 로 확인할 학명 448개** — 12-09 목록(`Diadiction/temp/algaebase_todo_p38_20261209.md` 883개)에서
+  답이 온 450개(`p38_filled_20261214.json`)를 뺀 433개 + 365 의 새 문헌에서 나온 15개:
+  1988 Kim & Park *Cocconeis schuetii* · *Licmophora juergensii* · *Navicula grevillei* · *N. grimmei* var.
+  *rostellata* · *Nitzschia cylindra* · *N. sublinearis* · *Pseudogomphonema groenlandicum* · *Thalassiosira
+  gracilis* var. *expecta* / 1988 Koizumi *Melosira distans* var. *alpigena* · var. *lirata* · *M. granulata* var.
+  *curvata* · *M. islandica* f. *curvata* / 2013 塩見 *Achnanthes hauckiana* · *Amphora ventricosa* · *Nitzschia littoralis*
+- [ ] **받은 답 둘을 고친 이름에 옮겨 적는다** — 대조표에 오타로만 있어 현재 학명이 안 뜬다.
+  *Baxteria brunii* → *Baxteriopsis brunii* · *Stephanopyxis schulzii* → *Costopyxis schulzii*
+- [ ] **PM 처리가 안 끝난 논문 20편의 크롭 교체** — 끝나면 `tools/pm_figures.py --fetch --cut` 뒤 색인을 다시 뽑는다
+
 ## 현미경 계수 — 전수 기준 (351 · 2026-12-11)
 
 - [ ] **다른 깊이도 전수 관찰을 만든다**(사용자) — 300시야 계수와 비교해 어느 수치가 틀렸는지 가린다.
