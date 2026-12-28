@@ -111,6 +111,12 @@ urlpatterns = [
     # 여기로 온다. `atlas/<도감>/<권>/` 보다 앞에 둔다
     path("atlas/datums/", views.biodatum_chart, name="biodatum"),
     # 종 2~5개를 나란히 (238). 고른 종은 `?e=<도감>:<표제어>` 반복이다
+    # 종 하나 (368). `atlas/<도감>/<권>/` 보다 앞에 둔다
+    # 도판집 목록 (368) — 첫 화면은 종 바둑판이다
+    path("atlas/works/", views.atlas_works, name="atlas_works"),
+    path("atlas/taxon/<str:name>/", views.atlas_taxon, name="atlas_taxon"),
+    path("api/atlas/species", views.atlas_species, name="atlas_species"),
+    path("api/atlas/taxa", views.atlas_taxa, name="atlas_taxa"),
     path("atlas/compare/", views.atlas_compare, name="atlas_compare"),
     path("atlas/<slug:atlas>/<slug:vol>/", views.atlas_volume,
          name="atlas_volume"),

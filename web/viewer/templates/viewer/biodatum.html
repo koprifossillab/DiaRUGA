@@ -1,6 +1,7 @@
-{% extends "viewer/base.html" %}
-{% block title %}기준면 — DiaRUGA{% endblock %}
-{% block subtitle %}<b>생층서 기준면</b> · <a href="{% url 'atlas' %}">도감</a>{% endblock %}
+{% extends "viewer/atlas_base.html" %}
+{% load viewer_extras %}
+{% block title %}기준면 — Diadiction{% endblock %}
+{% block lang %}{% endblock %}
 
 {% block content %}
 {% comment %}
@@ -103,6 +104,7 @@
   **권역은 체크박스다** — 태평양 자료를 남극과 한 축에 놓고 볼 때가 있다
   (사용자, 09-18). 둘 다 끄면 아무것도 안 그리고 그렇게 말한다.
 {% endcomment %}
+<h1 class="dxh1">생층서 기준면</h1>
 <form class="bdq" method="get" action="{% url 'biodatum' %}" id="bdq">
   {% comment %}폼이 보냈다는 표시 — 체크박스는 다 끄면 아무것도 안 보내서, 이것이
      없으면 "아직 아무것도 안 골랐다" 로 보고 권역 둘을 켠다{% endcomment %}
@@ -310,7 +312,7 @@
           {% if p.link %}</a>{% endif %}
         {% endfor %}
         {% if c.binomial %}
-          <a href="{% url 'atlas' %}?q={{ c.binomial|urlencode }}">
+          <a href="{% taxon_url c.binomial %}">
             <text x="{{ c.x|add:4 }}" y="{{ L.axis_bottom|add:10 }}"
                   transform="rotate({{ L.label_deg }} {{ c.x|add:4 }} {{ L.axis_bottom|add:10 }})">{{ c.label }}{% if not c.in_atlas %} ⁽도감에 없다⁾{% endif %}</text>
           </a>
@@ -341,7 +343,7 @@
     <tbody>
     {% for s in chart.layout.cols %}{% for p in s.points %}
       <tr{% if p.confidence == 'low' %} class="low"{% endif %}>
-        <td><i>{{ p.name }}</i>{% if not s.in_atlas and s.binomial %} <span class="pnote">도감에 없다</span>{% endif %}{% if s.taxon.status == 'synonym' %} <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다{% if s.taxon.note %} · {{ s.taxon.note }}{% endif %}">이명</span> <i class="dim">{{ s.taxon.valid_name }}</i>{% elif s.taxon.status == 'absent' %} <span class="pnote" title="{{ s.taxon.note }}">AlgaeBase 에 없다</span>{% endif %}</td>
+        <td>{% if s.binomial %}<a href="{% taxon_url s.binomial %}"><i>{{ p.name }}</i></a>{% else %}<i>{{ p.name }}</i>{% endif %}{% if not s.in_atlas and s.binomial %} <span class="pnote">도감에 없다</span>{% endif %}{% if s.taxon.status == 'synonym' %} <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다{% if s.taxon.note %} · {{ s.taxon.note }}{% endif %}">이명</span> <i class="dim">{{ s.taxon.valid_name }}</i>{% elif s.taxon.status == 'absent' %} <span class="pnote" title="{{ s.taxon.note }}">AlgaeBase 에 없다</span>{% endif %}</td>
         <td>{{ p.datum }}{% if p.primary %} <b title="원문이 주요 지시종·기준면으로 표시">+</b>{% endif %}</td>
         <td class="num">{{ p.age }}{% if p.uncertainty %} ± {{ p.uncertainty }}{% endif %}</td>
         <td>{{ p.age_text }}{% if p.name_printed != p.name %} <span class="dim">{{ p.name_printed }}</span>{% endif %}</td>

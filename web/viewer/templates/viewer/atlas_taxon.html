@@ -1,0 +1,145 @@
+{% extends "viewer/atlas_base.html" %}
+{% load viewer_extras %}
+{% block title %}{{ name }} — Diadiction{% endblock %}
+{% block mainclass %} class="dxmain"{% endblock %}
+{% block content %}
+{% comment %}
+  종 하나 (368). 문헌마다 흩어진 도판·기재·기준면을 현재 학명으로 모은다
+  (`viewer/taxa.py`). **원문은 고치지 않는다** — 그림마다 그 문헌이 적은 이름을
+  그대로 단다. 빈 절은 내지 않는다.
+{% endcomment %}
+{% include "viewer/_atlastaxon_style.html" %}
+<div class="dxcols">
+{% include "viewer/_atlastaxa.html" with cur=name %}
+<div class="dxbody tx">
+  {% if came %}<p class="came"><i>{{ came }}</i><span data-en=" — a synonym, shown under the current name."> — 이명이라 현재 이름으로 모아 보여 줍니다.</span></p>{% endif %}
+  <div class="eyebrow" data-en="SPECIES">종</div>
+  <div class="crumbs"><a href="{% url 'atlas' %}">Diadiction</a> › <a href="{% taxon_url genus %}"><i>{{ genus }}</i></a></div>
+  <h1><i>{{ name }}</i>{% if authority %} <span class="au">{{ authority }}</span>{% endif %}</h1>
+  {% if old %}<div class="aka"><span class="dim" data-en="Also figured as">옛 이름</span>
+    {% for o in old %}<i>{{ o }}</i>{% if not forloop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+
+  <dl class="txfacts">
+    <div><dt data-en="Name">학명</dt><dd><span data-en="{{ status_en }}">{{ status_ko }}</span>
+      <small>{% if status %}AlgaeBase{% if old %} · {% endif %}{% endif %}{% if old %}이명 {{ old|length }}{% endif %}</small></dd></div>
+    <div><dt data-en="Figures">도판</dt><dd>{{ n_figs }}<small>문헌 {{ works|length }}편</small></dd></div>
+    <div><dt data-en="Areas">권역</dt><dd>{{ areas|length }}<small>{{ areas|join:" · " }}</small></dd></div>
+    <div><dt data-en="Datums (Ma)">기준면 (Ma)</dt><dd>{% if fo or lo %}{% if fo %}FO {{ fo }}{% endif %}{% if fo and lo %} · {% endif %}{% if lo %}LO {{ lo }}{% endif %}<small>{{ datums|length }}건</small>{% elif datums %}{{ datums|length }}건{% else %}—{% endif %}</dd></div>
+  </dl>
+
+  <nav class="txjump" aria-label="이 쪽의 절">
+    {% if n_figs %}<a href="#figs"><span data-en="Figures">도판</span> <span class="n">{{ n_figs }}</span></a>{% endif %}
+    {% if n_texts %}<a href="#desc"><span data-en="Descriptions">기재</span> <span class="n">{{ n_texts }}</span></a>{% endif %}
+    {% if datums %}<a href="#datums"><span data-en="Datums">기준면</span> <span class="n">{{ datums|length }}</span></a>{% endif %}
+    {% if occurrences %}<a href="#occ"><span data-en="Occurrences">산출 기록</span> <span class="n">{{ occurrences|length }}</span></a>{% endif %}
+    {% if names %}<a href="#names"><span data-en="Names">실린 이름</span> <span class="n">{{ names|length }}</span></a>{% endif %}
+    {% if works %}<a href="#lit"><span data-en="Literature">문헌</span> <span class="n">{{ works|length }}</span></a>{% endif %}
+  </nav>
+
+  {% if n_figs %}
+  <section class="txsec" id="figs">
+    <h2><span data-en="Figures">도판</span><span class="n">{{ n_figs }}</span></h2>
+    {% for w in fig_works %}
+      <div class="txwork">
+        <div class="head"><b>{{ w.short }}</b><span>{{ w.area }}{% if w.area and w.age %} · {% endif %}{{ w.age }}</span></div>
+        <div class="txfigs">
+          {% for f in w.figs %}
+          <figure class="txfig{% if forloop.counter > 14 %} rest{% endif %}">
+            {% if f.url %}<a href="{{ f.url }}">{% else %}<div class="f">{% endif %}<img loading="lazy" alt="{{ f.name }} {{ f.where }} {{ f.fig }}"
+              src="{% url 'image' %}?p={{ f.rel|urlencode }}&amp;w=360">{% if f.url %}</a>{% else %}</div>{% endif %}
+            <figcaption>{{ f.where }}{% if f.fig %} fig. {{ f.fig }}{% endif %}{% if not f.crop %} · 도판 쪽 전체{% endif %}{% if f.name != name %}<br><i>{{ f.name }}</i>{% endif %}</figcaption>
+          </figure>
+          {% endfor %}
+        </div>
+        {% if w.figs|length > 14 %}<button type="button" class="txmore">그림 {{ w.figs|length }}개 모두 보기</button>{% endif %}
+      </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if n_texts %}
+  <section class="txsec" id="desc">
+    <h2><span data-en="Descriptions">기재</span><span class="n">{{ n_texts }}</span></h2>
+    <p class="hint" data-en="Machine-read from the originals. Check the page before quoting.">기계가 읽은 원문입니다. 인용하기 전에 쪽과 대조하세요.</p>
+    {% for w in text_works %}{% for t in w.texts %}
+      <details class="txdesc"{% if forloop.parentloop.first and forloop.first %} open{% endif %}>
+        <summary><b>{{ w.short }}</b><i>{{ t.name }}</i></summary>
+        <div class="body">{% if t.description %}<p>{{ t.description }}</p>{% endif %}{% if t.description_text %}<p class="alt"><span class="k" data-en="PDF text layer">PDF 텍스트 레이어</span>{{ t.description_text }}</p>{% endif %}{% if t.ecology %}<p><span class="k" data-en="Ecology">생태</span>{{ t.ecology }}</p>{% endif %}{% if t.distribution %}<p><span class="k" data-en="Distribution">분포</span>{{ t.distribution }}</p>{% endif %}{% if t.original_note %}<p><span class="k" data-en="As printed">원문 표기</span>{{ t.original_note }}</p>{% endif %}{% if t.description_source %}<p class="alt"><span class="k" data-en="Source">출처</span>{{ t.description_source }}</p>{% endif %}</div>
+      </details>
+    {% endfor %}{% endfor %}
+  </section>
+  {% endif %}
+
+  {% if datums %}
+  <section class="txsec" id="datums">
+    <h2><span data-en="Datums">기준면</span><span class="n">{{ datums|length }}</span></h2>
+    <div class="tscroll"><table>
+      <thead><tr><th data-en="Event">사건</th><th>Ma</th><th data-en="Region">지역</th><th data-en="Source">문헌</th><th data-en="Name used">적힌 이름</th></tr></thead>
+      <tbody>{% for b in datums %}<tr>
+        <td class="num"><b>{{ b.datum }}</b></td>
+        <td class="num">{{ b.age }}{% if b.uncertainty %} ± {{ b.uncertainty }}{% endif %}</td>
+        <td>{{ b.region }}</td>
+        <td>{% if b.link %}<a href="{{ b.link }}" rel="noopener" target="_blank">{{ b.ref_label }}</a>{% else %}{{ b.ref_label }}{% endif %}{% if b.via_label %} <span class="dim">({{ b.via_label }} 경유)</span>{% endif %}</td>
+        <td><i>{{ b.name_printed }}</i></td>
+      </tr>{% endfor %}</tbody>
+    </table></div>
+    <p>{% for n in datum_q %}<a href="{% url 'biodatum' %}?q={{ n|urlencode }}"><span data-en="Range chart: ">범위 그림: </span><i>{{ n }}</i> →</a>{% if not forloop.last %} · {% endif %}{% endfor %}</p>
+  </section>
+  {% endif %}
+
+  {% if occurrences %}
+  <section class="txsec" id="occ">
+    <h2><span data-en="Occurrences">산출 기록</span><span class="n">{{ occurrences|length }}</span></h2>
+    <div class="tscroll"><table>
+      <thead><tr><th data-en="Locality">지역</th><th data-en="Source">문헌</th><th data-en="Note">비고</th></tr></thead>
+      <tbody>{% for o in occurrences %}<tr><td>{{ o.region }}</td><td>{{ o.authors }}, {{ o.year }}</td><td>{{ o.note }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+  {% endif %}
+
+  {% if names %}
+  <section class="txsec" id="names">
+    <h2><span data-en="Names">실린 이름</span><span class="n">{{ names|length }}</span></h2>
+    <div class="tscroll"><table>
+      <thead><tr><th data-en="Name used">문헌이 적은 이름</th><th>AlgaeBase</th><th data-en="Works">문헌</th></tr></thead>
+      <tbody>{% for n in names %}<tr>
+        <td><i>{{ n.label }}</i></td>
+        <td{% if n.note %} title="{{ n.note }}"{% endif %}><span class="st {{ n.status }}" data-en="{{ n.status_en }}">{{ n.status_ko }}</span>{% if n.valid %} → <i>{{ n.valid }}</i>{% endif %}</td>
+        <td>{{ n.works|join:" · " }}</td>
+      </tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+  {% endif %}
+
+  {% if works %}
+  <section class="txsec" id="lit">
+    <h2><span data-en="Literature">문헌</span><span class="n">{{ works|length }}</span></h2>
+    <div class="tscroll"><table>
+      <thead><tr><th data-en="Work">문헌</th><th data-en="Area">권역</th><th data-en="Age">시대</th><th data-en="Figures">그림</th></tr></thead>
+      <tbody>{% for w in works %}<tr>
+        <td>{% if w.url %}<a href="{{ w.url }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</td>
+        <td>{{ w.area|default:"—" }}</td><td>{{ w.age|default:"—" }}</td><td class="num">{{ w.figs|length }}</td>
+      </tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+  {% endif %}
+</div>
+</div>
+<script>
+(function () {
+  function failed(img) {
+    var f = img.parentNode;
+    if (f.classList.contains('failed')) return;
+    f.classList.add('failed');
+    f.appendChild(document.createTextNode('그림을 못 불러왔습니다'));
+  }
+  document.querySelectorAll('.txfig img').forEach(function (img) {
+    img.addEventListener('error', function () { failed(img); });
+    if (img.complete && img.naturalWidth === 0 && img.currentSrc) failed(img);
+  });
+  document.querySelectorAll('.txmore').forEach(function (b) {
+    b.addEventListener('click', function () { b.closest('.txwork').classList.add('all'); b.remove(); });
+  });
+})();
+</script>
+{% endblock %}

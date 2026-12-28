@@ -5,9 +5,10 @@
   `_atlaspreview.html` 이 맡는다 — 부르는 쪽이 둘 다 한 번씩 놓는다.
   갈라 적으면 한쪽만 고치는 날이 온다(`_atlasview.html` 과 같은 이유).
 {% endcomment %}
+{% load viewer_extras %}
 <div class="entry">
   <div class="ename">
-    <i>{{ r.name }}</i>
+    {% if r.binomial %}<a class="tolink" href="{% taxon_url r.binomial %}" title="이 종의 자료를 모아 본다"><i>{{ r.name }}</i></a>{% else %}<i>{{ r.name }}</i>{% endif %}
     {% if r.genus_guess %}
       {% comment %}
         **"확정" 이라는 말을 안 쓴다.** 표시가 없는데 잘못 펴진 것이 있다는

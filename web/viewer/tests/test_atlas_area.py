@@ -49,6 +49,12 @@ def seed_plates(root: Path, codes):
         json.dumps({"dpi": 300, "atlases": mf}), encoding="utf-8")
 
 
+def page_of(q):
+    """찾은 것이 없으면 도판집 목록이다 (368) — `/atlas/` 는 종 바둑판이 됐다."""
+    return reverse("atlas" if any(q.get(k) for k in ("q", "atlas", "genus"))
+                   else "atlas_works")
+
+
 class AtlasAreaTests(DiaRUGATestCase):
     def setUp(self):
         super().setUp()
@@ -70,7 +76,7 @@ class AtlasAreaTests(DiaRUGATestCase):
             AtlasPlacement.objects.create(entry=en, seq=0, plate=1, pdf_page=1)
 
     def get(self, **q):
-        return self.c.get(reverse("atlas"), q).content.decode()
+        return self.c.get(page_of(q), q).content.decode()
 
     # 1) 권역으로 거르면 그 권역의 도감만 나온다
     def test_area_filters_search(self):
@@ -203,7 +209,7 @@ class AtlasAreaPaperTests(DiaRUGATestCase):
         seed_paper_world(self)
 
     def get(self, **q):
-        return self.c.get(reverse("atlas"), q).content.decode()
+        return self.c.get(page_of(q), q).content.decode()
 
     # 8) 권역 없이는 논문이 고르기 목록에, 권역을 고르면 칩에
     def test_papers_in_picker_without_area_and_chips_with_area(self):
@@ -220,7 +226,7 @@ class AtlasAreaPaperTests(DiaRUGATestCase):
         self.assertNotIn('class="bookpick"', html)
         # 권역 칩이 도감 수를 말한다
         # 켜진 권역 칩을 다시 누르면 빠진다(346)
-        self.assertIn('<a class="chip on" href="/atlas/">북대서양·북극해 <span class="dim">14</span>', html)
+        self.assertIn('<a class="chip on" href="/atlas/works/">북대서양·북극해 <span class="dim">14</span>', html)
 
         # 목록에서 고른 것은 칩으로도 남고, 누르면 빠진다(346 — 여럿을 고른다)
         html = self.get(atlas="1999-koc-gardar")
@@ -275,7 +281,7 @@ class AtlasEraTests(DiaRUGATestCase):
         seed_paper_world(self)
 
     def get(self, **q):
-        return self.c.get(reverse("atlas"), q)
+        return self.c.get(page_of(q), q)
 
     # 11) 시대로 거르면 그 시대의 도감만 찾는다
     def test_era_filters_search(self):
@@ -348,7 +354,7 @@ class AtlasMultiPickTests(DiaRUGATestCase):
         seed_paper_world(self)
 
     def get(self, **q):
-        return self.c.get(reverse("atlas"), q)
+        return self.c.get(page_of(q), q)
 
     # 15) 권역 둘 · 시대 둘 — 칸 안은 어느 하나, 칸끼리는 둘 다
     def test_many_areas_and_eras(self):
@@ -379,14 +385,14 @@ class AtlasMultiPickTests(DiaRUGATestCase):
         self.assertTrue(chips["antarctic"]["on"])
         self.assertFalse(chips["natlantic"]["on"])
         self.assertEqual(chips["natlantic"]["url"],
-                         "/atlas/?area=antarctic&area=natlantic&era=K")
-        self.assertEqual(chips["antarctic"]["url"], "/atlas/?era=K")
+                         "/atlas/works/?area=antarctic&area=natlantic&era=K")
+        self.assertEqual(chips["antarctic"]["url"], "/atlas/works/?era=K")
         eras = {c["code"]: c for c in ctx["era_chips"]}
-        self.assertEqual(eras["K"]["url"], "/atlas/?area=antarctic")
-        self.assertEqual(eras["Pg"]["url"], "/atlas/?area=antarctic&era=Pg&era=K"
+        self.assertEqual(eras["K"]["url"], "/atlas/works/?area=antarctic")
+        self.assertEqual(eras["Pg"]["url"], "/atlas/works/?area=antarctic&era=Pg&era=K"
                          if [p for p, _ in atlas_mod.PERIODS].index("Pg")
                          < [p for p, _ in atlas_mod.PERIODS].index("K")
-                         else "/atlas/?area=antarctic&era=K&era=Pg")
+                         else "/atlas/works/?area=antarctic&era=K&era=Pg")
         # 차례는 표의 차례다 — 누른 차례가 주소를 가르지 않는다
         a = self.get(area=["natlantic", "antarctic"]).context["areas"]
         self.assertEqual(a, ["antarctic", "natlantic"]

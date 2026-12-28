@@ -1,0 +1,330 @@
+"""도감을 **종 중심으로** 다시 묶는다 — Diadiction 의 분류 목록·종 쪽 (368).
+
+도감 화면은 문헌마다의 항목(`AtlasEntry`)을 한 줄씩 낸다. 같은 종이 문헌 수만큼
+나뉘고, 옛 이름으로 실린 것은 다른 자리에 놓인다. 여기서는 **현재 학명 하나에
+그 이름과 이명으로 실린 항목을 전부 모은다.**
+
+**읽기만 한다.** 이명을 잇는 근거는 `TaxonName`(AlgaeBase 판정 · P24)이고 여기서
+새로 판단하지 않는다. 판정이 없는 이름은 적힌 이름 그대로 한 종이다.
+
+- **이명법으로만 묶는다.** `binomial` 이 빈 항목(속까지만 적힌 것 · `cf.` · 못 읽은
+  것)은 어느 종인지 말할 수 없어 종 쪽에 안 넣는다
+- **변종은 그 종의 쪽에 든다.** 이름표에 변종 표기를 함께 낸다
+"""
+import re
+
+from django.db.models import Count
+from django.urls import reverse
+
+from . import atlas as atlas_mod
+from . import data
+from .models import AtlasEntry, AtlasPlacement, Biodatum, TaxonName
+
+_BINOMIAL = re.compile(r"^([A-Z][a-zë-]+) ([a-zë-]{3,})(?=\s|$)")
+
+STATUS_LABEL = {
+    "accepted": ("유효", "Accepted"),
+    "synonym": ("이명", "Synonym"),
+    "absent": ("AlgaeBase 에 없음", "Not in AlgaeBase"),
+    "unassessed": ("확인 필요", "Unassessed"),
+    "": ("판정 없음", "Not checked"),
+}
+
+
+def is_binomial(name: str) -> bool:
+    m = _BINOMIAL.match(name or "")
+    return bool(m) and " ".join(m.groups()) == name
+
+
+def url_of(name: str) -> str:
+    return reverse("atlas_taxon", args=[name.replace(" ", "_")])
+
+
+def _synonyms() -> dict[str, str]:
+    """이명 → 현재 이름의 이명법. 못 읽는 값(`사람 메모` 두 건)은 안 잇는다."""
+    out = {}
+    for name, valid in (TaxonName.objects.filter(status="synonym")
+                        .values_list("binomial", "valid_name")):
+        m = _BINOMIAL.match(valid or "")
+        if m and " ".join(m.groups()) != name:
+            out[name] = " ".join(m.groups())
+    return out
+
+
+def _resolve(name: str, syn: dict) -> str:
+    """이명을 따라 현재 이름까지 간다. **현재 이름이 다시 이명인 판정이 여덟
+    있다** — 끝까지 따라가고, 돌고 도는 것이면 처음 이름에 멈춘다."""
+    seen, cur = {name}, name
+    while cur in syn:
+        cur = syn[cur]
+        if cur in seen:
+            return name
+        seen.add(cur)
+    return cur
+
+
+def tree(area=(), era=(), atlas_key=()) -> list[dict]:
+    """분류 목록 — 속마다 종. `[{genus, n, species: [{epithet, n, old}]}]`.
+
+    `n` 은 도감 항목 수이고 `old` 는 도감에 실린 옛 이름이다. 옛 이름을 함께
+    내려야 목록에서 `Nitzschia curta` 로 찾아도 *Fragilariopsis curta* 가 나온다.
+    """
+    syn = _synonyms()
+    qs = data._atlas_scope(AtlasEntry.objects.exclude(binomial=""),
+                          atlas_key, area, era)
+    by: dict[str, dict] = {}
+    for name, n in (qs.order_by().values_list("binomial")
+                    .annotate(n=Count("id"))):
+        cur = _resolve(name, syn)
+        row = by.setdefault(cur, {"n": 0, "old": []})
+        row["n"] += n
+        if name != cur:
+            row["old"].append(name)
+    out: dict[str, dict] = {}
+    for name in sorted(by):
+        genus, _, epithet = name.partition(" ")
+        g = out.setdefault(genus, {"genus": genus, "n": 0, "species": []})
+        g["n"] += by[name]["n"]
+        g["species"].append({"epithet": epithet, "n": by[name]["n"],
+                             "old": sorted(by[name]["old"])})
+    return list(out.values())
+
+
+def match(q: str = "", genus: str = "", limit: int = 24, **scope) -> dict:
+    """검색 결과 위에 놓을 종 — 현재 이름이나 옛 이름이 걸린 것. 아래 항목 목록과
+    같은 거르개(`scope`)를 따른다: 남극만 고른 화면에 한국 도감에만 있는 종이
+    놓이면 거르개가 죽은 것으로 읽힌다."""
+    q, genus = (q or "").strip().lower(), (genus or "").strip().lower()
+    hits = []
+    if q or genus:
+        for g in tree(**scope):
+            for s in g["species"]:
+                name = f"{g['genus']} {s['epithet']}"
+                if genus and g["genus"].lower() != genus:
+                    continue
+                via = "" if q in name.lower() else next(
+                    (o for o in s["old"] if q in o.lower()), None)
+                if via is None:
+                    continue
+                hits.append({"name": name, "n": s["n"], "via": via,
+                             "url": url_of(name)})
+    return {"rows": hits[:limit], "total": len(hits),
+            "more": max(0, len(hits) - limit)}
+
+
+def totals() -> dict:
+    """첫 화면의 숫자."""
+    t = tree()
+    return {
+        "genera": len(t),
+        "species": sum(len(g["species"]) for g in t),
+        "figures": AtlasPlacement.objects.exclude(crop_image="").count(),
+        "works": AtlasEntry.objects.values("atlas").distinct().count(),
+    }
+
+
+def grid() -> dict:
+    """첫 화면의 바둑판 — 모든 종과, 종마다 실린 문헌 (368).
+
+    `{works: [[도감 코드, 권역, 시대]], species: [[이름, [옛 이름], 기준면,
+    [[문헌 번호, 크롭, 기재]]]]}`. **문헌마다 크롭 하나씩 준다** — 화면이 권역을
+    거르면 그 권역 문헌의 그림을 놓아야 한다. 크롭은 `atlas/<코드>/` 를 뗀
+    나머지다(그 앞은 문헌이 말한다).
+
+    글자를 물질화하지 않는다: 기재는 있느냐만 본다."""
+    syn = _synonyms()
+    works: dict[str, int] = {}
+    by: dict[str, dict] = {}
+    crops: dict[int, str] = {}
+    for eid, crop in (AtlasPlacement.objects.exclude(crop_image="")
+                      .order_by("entry_id", "seq").values_list("entry_id", "crop_image")):
+        crops.setdefault(eid, crop)
+    rows = (AtlasEntry.objects.exclude(binomial="")
+            .order_by("atlas__key", "seq")
+            .values_list("id", "atlas__key", "binomial", "infra",
+                         "extra__description", "extra__description_text"))
+    for eid, key, name, infra, d1, d2 in rows:
+        cur = _resolve(name, syn)
+        s = by.setdefault(cur, {"old": set(), "w": {}})
+        if name != cur:
+            s["old"].add(name)
+        w = s["w"].setdefault(works.setdefault(key, len(works)),
+                              {"crop": "", "rank": 9, "text": 0})
+        w["text"] |= int(bool(d1 or d2))
+        # 대표를 고르는 차례는 속 쪽과 같다 — 현재 이름의 기본종이 먼저
+        rank = (name != cur) + 2 * bool(infra)
+        crop = crops.get(eid, "")
+        if crop and rank < w["rank"]:
+            w["crop"], w["rank"] = crop.removeprefix(f"atlas/{key}/"), rank
+    dated = {_resolve(n, syn) for n in
+             Biodatum.objects.exclude(binomial="").exclude(variant="total")
+             .values_list("binomial", flat=True).distinct()}
+    return {
+        "works": [[k, atlas_mod.area_of(k), atlas_mod.profile_of(k)["period"]]
+                  for k in works],
+        "species": [[n, sorted(s["old"]), int(n in dated),
+                     # 그림이 현재 이름으로 실린 문헌을 앞에 둔다 — 화면은 첫 것을 쓴다
+                     [[i, w["crop"], w["text"]] for i, w in
+                      sorted(s["w"].items(), key=lambda x: x[1]["rank"])]]
+                    for n, s in sorted(by.items())],
+    }
+
+
+def _figures(row) -> list[dict]:
+    """그 항목의 그림 — 크롭이 있으면 크롭 전부, 없으면 도판 쪽.
+
+    주석이 달린 자리는 도판이 아니다(`data._row_figure` 머리말)."""
+    crops = [p for p in row["places"] if p["crop_rel"]]
+    if crops:
+        return [{"rel": p["crop_rel"], "url": p["crop_url"],
+                 "where": p["where"], "fig": p["figures"], "crop": True}
+                for p in crops]
+    return [{"rel": p["plate_rel"], "url": p["plate_url"],
+             "where": p["where"], "fig": p["figures"], "crop": False}
+            for p in row["places"] if p["plate_rel"] and not p["note"]]
+
+
+def _span(datums, kind) -> str:
+    ages = [b["age"] for b in datums if b["datum"] == kind]
+    if not ages:
+        return ""
+    lo, hi = min(ages), max(ages)
+    return f"{hi:g}" if lo == hi else f"{hi:g}–{lo:g}"
+
+
+def genus_page(genus: str) -> dict | None:
+    """속 하나 — 속한 종마다 대표 그림 하나 (368). 없는 속이면 `None`.
+
+    `moved` 는 문헌이 이 속으로 적었지만 현재 다른 속인 종이다. 이것이 없으면
+    *Denticulopsis* 로 옮겨 간 종을 *Denticula* 에서 찾는 사람이 빈손이 된다."""
+    if not re.fullmatch(r"[A-Z][a-zë-]+", genus or ""):
+        return None
+    syn = _synonyms()
+    species = next((g["species"] for g in tree() if g["genus"] == genus), [])
+    loose = AtlasEntry.objects.filter(genus=genus, binomial="").count()
+    moved = []
+    for old in (AtlasEntry.objects.filter(binomial__startswith=genus + " ")
+                .order_by("binomial").values_list("binomial", flat=True).distinct()):
+        cur = _resolve(old, syn)
+        if not cur.startswith(genus + " "):
+            moved.append({"old": old, "name": cur, "url": url_of(cur)})
+    if not species and not moved and not loose:
+        return None
+    of = {}
+    for s in species:
+        cur = f"{genus} {s['epithet']}"
+        for n in [cur, *s["old"]]:
+            of[n] = cur
+    got: dict[str, dict] = {c: {"rel": "", "rank": 9, "figs": 0, "works": set()}
+                            for c in of.values()}
+    works, n_entries = set(), 0
+    for r in data._atlas_rows(list(data._atlas_entry_qs()
+                                   .filter(binomial__in=list(of))
+                                   .order_by("atlas__key", "seq"))):
+        g = got[of[r["binomial"]]]
+        figs = _figures(r)
+        n_entries += 1
+        g["figs"] += len(figs)
+        g["works"].add(r["atlas"]["key"])
+        works.add(r["atlas"]["key"])
+        # 현재 이름으로 실린 기본종의 그림이 먼저다 — 변종이나 옛 이름의 것은
+        # 그것뿐일 때 쓴다
+        rank = (r["binomial"] != of[r["binomial"]]) + 2 * bool(r["infra"])
+        crop = next((f["rel"] for f in figs if f["crop"]), "")
+        if crop and rank < g["rank"]:
+            g["rel"], g["rank"] = crop, rank
+    dated = {of[n] for n, rows in data._biodatums_by_binomial(set(of)).items() if rows}
+    return {
+        "genus": genus, "moved": moved, "n_loose": loose,
+        "n_entries": n_entries, "n_works": len(works),
+        "n_figs": sum(g["figs"] for g in got.values()), "n_datum": len(dated),
+        "species": [{
+            "name": n, "url": url_of(n), "old": s["old"], "datum": n in dated,
+            "rel": got[n]["rel"], "figs": got[n]["figs"], "works": len(got[n]["works"]),
+        } for s in species for n in [f"{genus} {s['epithet']}"]],
+    }
+
+
+def page(name: str) -> dict | None:
+    """종 하나. 옛 이름으로 와도 현재 이름의 쪽을 내고 `asked` 로 그 사실을 준다.
+    도감에도 기준면 표에도 없는 이름이면 `None`."""
+    if not is_binomial(name):
+        return None
+    syn = _synonyms()
+    cur = _resolve(name, syn)
+    members = {cur} | {n for n in syn if _resolve(n, syn) == cur}
+    entries = list(data._atlas_entry_qs().filter(binomial__in=members)
+                   .order_by("atlas__key", "seq"))
+    datums = [b for rows in data._biodatums_by_binomial(members).values()
+              for b in rows]
+    if not entries and not datums:
+        return None
+    datums.sort(key=lambda b: (b["datum"], -b["age"], b["ref_label"]))
+    rows = data._atlas_rows(entries)
+    verdicts = {t.binomial: t for t in TaxonName.objects.filter(binomial__in=members)}
+
+    # --- 문헌마다 묶는다. 다권 도감이 먼저, 논문은 연도순(코드가 연도로 시작한다)
+    works: dict[str, dict] = {}
+    names: dict[str, dict] = {}
+    for r in rows:
+        key = r["atlas"]["key"]
+        label = f"{r['binomial']} {r['infra']}".strip()
+        w = works.setdefault(key, {
+            **r["atlas"], "names": [], "figs": [], "texts": [],
+            "area": atlas_mod.AREA_LABEL.get(atlas_mod.area_of(key), ""),
+            "age": atlas_mod.profile_of(key).get("age", ""), "url": ""})
+        if label not in w["names"]:
+            w["names"].append(label)
+        for f in _figures(r):
+            w["figs"].append({**f, "name": label})
+        w["url"] = w["url"] or next(
+            (p["plate_url"] or p["text_url"] for p in r["places"]
+             if p["plate_url"] or p["text_url"]), "")
+        x = r["extra"]
+        if any(x.get(k) for k in ("description", "description_text", "ecology",
+                                  "distribution", "original_note")):
+            w["texts"].append({"name": r["name"], **{k: x.get(k, "") for k in (
+                "description", "description_text", "description_source",
+                "ecology", "distribution", "original_note")}})
+        n = names.setdefault(label, {"label": label, "binomial": r["binomial"],
+                                     "infra": r["infra"], "works": []})
+        if r["atlas"]["short"] not in n["works"]:
+            n["works"].append(r["atlas"]["short"])
+    ordered = sorted(works.values(), key=lambda w: (w["key"][:1].isdigit(), w["key"]))
+
+    for n in names.values():
+        t = verdicts.get(n["binomial"])
+        # **판정은 종 단위다** — 변종 줄에 종의 판정을 달면 변종을 확인한 것이 된다
+        st = "" if n["infra"] else (t.status if t else "")
+        n["status"] = st
+        n["status_ko"], n["status_en"] = STATUS_LABEL[st]
+        n["valid"] = t.valid_name if t and st == "synonym" else ""
+        n["note"] = t.note if t and not n["infra"] else ""
+    head = verdicts.get(cur)
+    st = head.status if head else ""
+    authority = next((e.authority for e in entries
+                      if e.binomial == cur and not e.infra and e.authority), "")
+    genus = cur.split(" ")[0]
+    occ = [o for v in data._occurrences_by_binomial(members).values() for o in v]
+    old = sorted({e.binomial for e in entries if e.binomial != cur})
+    return {
+        "name": cur, "genus": genus, "authority": authority,
+        "asked": name if name != cur else "",
+        "status": st, "status_ko": STATUS_LABEL[st][0], "status_en": STATUS_LABEL[st][1],
+        "status_note": head.note if head else "",
+        "old": old,
+        "works": ordered,
+        "text_works": [w for w in ordered if w["texts"]],
+        "n_texts": sum(len(w["texts"]) for w in ordered),
+        # 그 종만 잘라 낸 그림이 있는 문헌이 먼저다 — 도판 쪽 전체는 어느 것이
+        # 이 종인지 찾아야 보인다
+        "fig_works": sorted((w for w in ordered if w["figs"]),
+                            key=lambda w: not any(f["crop"] for f in w["figs"])),
+        "n_figs": sum(len(w["figs"]) for w in ordered),
+        "areas": list(dict.fromkeys(w["area"] for w in ordered if w["area"])),
+        "names": sorted(names.values(), key=lambda n: (n["binomial"] != cur, n["label"])),
+        "datums": datums,
+        "fo": _span(datums, "FO"), "lo": _span(datums, "LO"),
+        "datum_q": sorted({b["binomial"] for b in datums}),
+        "occurrences": occ,
+    }

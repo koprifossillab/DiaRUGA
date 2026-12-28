@@ -1,8 +1,7 @@
-{% extends "viewer/base.html" %}
+{% extends "viewer/atlas_base.html" %}
 {% load viewer_extras %}
-{% block title %}도감 — DiaRUGA{% endblock %}
-{% block subtitle %}<b>도감</b> · {{ atlases|length }}종 · <a href="{% url 'biodatum' %}" title="생층서 기준면 — 종마다 FO·LO 를 문헌별로 그린다 (P28)">기준면</a>{% endblock %}
-{% block nav %}{% include "viewer/_atlaslang.html" %}{% endblock %}
+{% block title %}Diadiction{% endblock %}
+{% block mainclass %} class="dxmain"{% endblock %}
 
 {% block content %}
 {% comment %}
@@ -114,6 +113,34 @@
 </style>
 {% include "viewer/_atlasentry_style.html" %}
 
+<style>
+  .dxhits { margin: 6px 0 26px; }
+  .dxhits h2 { margin-bottom: 10px; }
+  .dxhits h2 span { font-size: 14px; font-weight: 400; color: var(--dim); }
+  .dxhits ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 28px;
+               grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+  .dxhits a { display: flex; gap: 8px; align-items: baseline; padding: 7px 0; color: var(--fg);
+              border-top: 1px solid var(--line); }
+  .dxhits a .dim { font-size: 12.5px; }
+  .dxhits a .n { margin-left: auto; }
+  /* 켜진 칩은 여럿일 수 있다 — 체크 표시로 "더 고를 수 있다" 를 말한다 */
+  .atlaschips a.chip.on[href]:not(:nth-child(2))::before { content: "✓ "; }
+  .atlasq button { padding: 0 18px; font: inherit; font-weight: 600; color: var(--bg);
+                   background: var(--fg); border: 0; border-radius: 6px; cursor: pointer; }
+  .atlasq > .chip { align-self: center; }
+  .atlasq input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  @media (max-width: 900px) {
+    .atlasq { flex-wrap: wrap; }
+    .atlasq input { flex: 1 0 100%; min-width: 0; }
+    .atlasq select { flex: 1 1 auto; }
+    .atlasq button { min-height: 40px; }
+    .atlaschips select.bookpick { max-width: 100%; }
+  }
+</style>
+<div class="dxcols">
+{% include "viewer/_atlastaxa.html" with cur="" %}
+<div class="dxbody">
+<h1 class="dxh1">{% if searched %}<span data-en="Search entries">항목 찾기</span>{% else %}<span data-en="Plates">도판집</span>{% endif %}</h1>
 {% comment %}
   **검색이 먼저다.** 찾으러 온 사람에게 목록을 먼저 보이면 한 번 더 눌러야 한다.
 {% endcomment %}
@@ -195,6 +222,16 @@
 })();
 </script>
 
+{% if taxa.rows %}
+{% comment %}
+  걸린 **종** (368). 아래는 문헌마다의 항목이다 — 같은 종이 문헌 수만큼 나온다.
+  거르개는 아래 목록과 같은 것을 따른다. 종 쪽은 문헌을 가리지 않고 모은다.
+{% endcomment %}
+<section class="dxhits">
+  <h2><b data-en="Species">종</b> <span>{{ taxa.total }}{% if taxa.more %} · 앞 {{ taxa.rows|length }}종{% endif %}</span></h2>
+  <ul>{% for t in taxa.rows %}<li><a href="{{ t.url }}"><i>{{ t.name }}</i>{% if t.via %}<span class="dim">← {{ t.via }}</span>{% endif %}<span class="n dim">항목 {{ t.n }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 {% comment %}
   **거르개 주소는 뷰가 만든다** (`_atlas_chips` · 141). 셋(`q`·`atlas`·`genus`)이
   서로 살아남아야 하는데 여기서 이어 붙이면 자리마다 빠뜨리는 것이 달라진다 —
@@ -209,7 +246,7 @@
   켜진 칩을 다시 누르면 빠지고, 「모든 …」 이 그 줄을 비운다.
 {% endcomment %}
 <div class="atlaschips">
-  <span class="dim" data-en="Area">권역</span>
+  <span class="dim" data-en="Area" title="여러 개를 고를 수 있다 — 다시 누르면 빠진다">권역</span>
   <a class="chip{% if not areas %} on{% endif %}" href="{{ area_all_url }}" data-en="All areas">모든 권역</a>
   {% for c in area_chips %}
     <a class="chip{% if c.on %} on{% endif %}{% if not c.n and not c.on %} zero{% endif %}" href="{{ c.url }}">{{ c.label }} <span class="dim">{{ c.n }}</span></a>
@@ -223,7 +260,7 @@
   Schmidt 는 시대를 걸면 빠진다.
 {% endcomment %}
 <div class="atlaschips">
-  <span class="dim" data-en="Period">시대</span>
+  <span class="dim" data-en="Period" title="여러 개를 고를 수 있다 — 다시 누르면 빠진다">시대</span>
   <a class="chip{% if not eras %} on{% endif %}" href="{{ era_all_url }}" data-en="All periods">모든 시대</a>
   {% for c in era_chips %}
     <a class="chip{% if c.on %} on{% endif %}{% if not c.n and not c.on %} zero{% endif %}" href="{{ c.url }}"
@@ -502,8 +539,6 @@
     draw();
   })();
   </script>
-{% else %}
-  <h2 class="platehead" data-en="Plates">도판</h2>
 {% endif %}
 
 {% if partial %}
@@ -589,4 +624,6 @@
     {% endif %}
   {% endfor %}
 {% endif %}
+</div>
+</div>
 {% endblock %}

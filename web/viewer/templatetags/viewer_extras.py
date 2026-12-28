@@ -128,3 +128,17 @@ def class_json():
 def groups_json(slug):
     """슬러그를 groups_*.json 파일명으로 되돌린다 — 안내 문구용."""
     return f"groups_{slug}.json"
+
+
+@register.simple_tag
+def taxon_url(name):
+    """도감의 종 쪽 주소 (368). 이름의 빈칸을 `_` 로 잇는 규칙은 `taxa` 하나뿐이다."""
+    from urllib.parse import urlencode
+
+    from django.urls import reverse
+
+    from .. import taxa
+    if " " in name and not taxa.is_binomial(name):
+        # `T. kennettii` 처럼 속이 안 정해진 이름은 종 쪽이 없다 — 검색으로 보낸다
+        return reverse("atlas") + "?" + urlencode({"q": name})
+    return taxa.url_of(name)

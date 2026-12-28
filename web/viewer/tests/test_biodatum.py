@@ -201,7 +201,7 @@ class BiodatumChartTests(DiaRUGATestCase):
     def test_속_목록에_기준면_수가_붙는다(self):
         rows = {g["genus"]: g for g in data.atlas_genera()}
         self.assertEqual(rows["Rouxia"]["nd"], Biodatum.objects.filter(genus="Rouxia").count())
-        r = self.client.get("/atlas/")
+        r = self.client.get("/atlas/works/")
         self.assertIn("· 기준면 ", r.content.decode())
         # 기준면 쪽 속 목록은 도감에 없는 속을 그렇게 말한다
         datum(self.cody, "Alveus marinus", "FO", 10.0)
@@ -275,8 +275,8 @@ class BiodatumChartTests(DiaRUGATestCase):
         self.assertIn("축 0.071–0.424 Ma", body)
         # 창 밖의 점(1.495 · 4.5 — 막대 1.26–4.57 도 창에 안 걸친다)은 표에 없고,
         # 안의 점(0.24)은 있다. 종 체크박스 목록에는 둘 다 남는다(창은 보기다)
-        self.assertIn("<td><i>Rouxia constricta</i>", body)
-        self.assertNotIn("<td><i>Rouxia antarctica</i>", body)
+        self.assertRegex(body, r"<td><a [^>]*><i>Rouxia constricta</i>")
+        self.assertNotRegex(body, r"<td>(<a [^>]*>)?<i>Rouxia antarctica</i>")
         self.assertIn("<i>Rouxia antarctica</i></label>", body)
         self.assertIn("&amp;from=", body)
         self.assertIn(">전체</a>", body)

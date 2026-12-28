@@ -74,6 +74,8 @@
       lang = lang === 'en' ? 'ko' : 'en';
       try { localStorage.setItem(KEY, lang); } catch (err) { /* 사생활 모드 */ }
       apply();
+      // 스크립트가 만든 문구(종 바둑판 · 368)는 저마다 다시 적는다
+      document.dispatchEvent(new CustomEvent('dxlang'));
     });
   });
   apply();

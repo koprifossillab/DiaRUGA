@@ -75,6 +75,8 @@ except (OSError, ValueError, KeyError):
 
 def version(request):
     return {
+        # 도감 머리줄이 지금 있는 메뉴를 켜는 데 쓴다 (368 · `atlas_base.html`)
+        "url_name": getattr(getattr(request, "resolver_match", None), "url_name", None) or "",
         "image_tag": os.environ.get("IMAGE_TAG", ""),
         "preview_url": os.environ.get("DIARUGA_PREVIEW_URL",
                                       DEFAULT_PREVIEW_URL).strip(),

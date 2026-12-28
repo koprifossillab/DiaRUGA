@@ -1,13 +1,12 @@
-{% extends "viewer/base.html" %}
+{% extends "viewer/atlas_base.html" %}
 {% load viewer_extras %}
-{% block title %}{{ atlas.label }} {{ volume.label }} — DiaRUGA{% endblock %}
-{% block subtitle %}<a href="{% url 'atlas' %}" data-en="Atlas">도감</a> /
+{% block title %}{{ atlas.label }} {{ volume.label }} — Diadiction{% endblock %}
+{% block subtitle %}<a href="{% url 'atlas_works' %}" data-en="Plates">도판집</a> /
   {{ atlas.label }} / <b>{{ volume.label }}</b> · {{ total }}쪽{% endblock %}
 {% block nav %}
-  {% for v in atlas.volumes %}
-    <a href="{% url 'atlas_volume' atlas.code v.code %}">{{ v.label }}</a>
-  {% endfor %}
-  {% include "viewer/_atlaslang.html" %}
+  {% if atlas.volumes|length > 1 %}{% for v in atlas.volumes %}
+    <a href="{% url 'atlas_volume' atlas.code v.code %}"{% if v.code == volume.code %} aria-current="true"{% endif %}>{{ v.label }}</a>
+  {% endfor %}{% endif %}
 {% endblock %}
 
 {% block content %}
@@ -28,6 +27,7 @@
   .jump { margin-left: auto; display: flex; gap: 6px; align-items: center; }
 </style>
 
+<h1 class="dxh1">{{ atlas.label }}<small>{{ volume.label }} · {{ total }}쪽</small></h1>
 {% if missing_n %}
   {% comment %}
     **못 갔다는 것을 말한다.** 조용히 격자 첫 판을 내면 사람이 갔다고 믿고

@@ -1,7 +1,7 @@
-{% extends "viewer/base.html" %}
-{% block title %}도감 비교 — DiaRUGA{% endblock %}
+{% extends "viewer/atlas_base.html" %}
+{% load viewer_extras %}
+{% block title %}도감 비교 — Diadiction{% endblock %}
 {% block subtitle %}<a href="{% url 'atlas' %}" id="cmpback" data-en="Atlas">도감</a> · <b data-en="Compare">비교</b> · {{ rows|length }}종{% endblock %}
-{% block nav %}{% include "viewer/_atlaslang.html" %}{% endblock %}
 
 {% block content %}
 {% comment %}
@@ -50,6 +50,7 @@
   .pnote { font-size: .82rem; color: var(--warn-fg); }
 </style>
 
+<h1 class="dxh1"><span data-en="Compare species">종 비교</span>{% if rows %}<small>{{ rows|length }}</small>{% endif %}</h1>
 {% if missing %}
   {% comment %}
     **못 찾은 것을 조용히 빼지 않는다.** 다섯을 골랐는데 넷이 뜨면 까닭을
@@ -74,7 +75,7 @@
     <thead><tr>
       {% for r in rows %}
         <th data-key="{{ r.key }}">
-          <div class="cname"><i>{{ r.name }}</i></div>
+          <div class="cname">{% if r.binomial %}<a href="{% taxon_url r.binomial %}"><i>{{ r.name }}</i></a>{% else %}<i>{{ r.name }}</i>{% endif %}</div>
           <div class="cmeta dim">{{ r.atlas.short }}{% if r.item_no %} #{{ r.item_no }}{% endif %}
             {% if r.genus_guess %}<span class="chip warnchip" data-en="Genus inferred">속명 추정</span>{% endif %}
             {% if r.rank == 'genus_only' %}<span class="chip" data-en="Genus only">속까지</span>
@@ -170,7 +171,16 @@
   // 담은 목록에 그대로 적는다 — 여기서 빼고 돌아갔는데 도감 화면에 그대로
   // 담겨 있으면 무엇을 비교하고 있는지가 두 자리에서 갈린다.
   var rows = [{% for r in rows %}{k: "{{ r.key|escapejs }}", n: "{{ r.name|escapejs }}"}{% if not forloop.last %}, {% endif %}{% endfor %}];
-  try { localStorage.setItem('diaruga.atlas.compare', JSON.stringify(rows)); } catch (err) { /* 사생활 모드 */ }
+  function keep(t) { try { localStorage.setItem('diaruga.atlas.compare', JSON.stringify(t)); } catch (err) { /* 사생활 모드 */ } }
+  // **빈 주소로 연 것은 담은 것을 비우라는 뜻이 아니다** (368) — 메뉴로 들어오면
+  // 담아 둔 종이 지워졌다. 마지막 하나를 뺀 것은 아래에서 뺄 때 적는다
+  if (rows.length) keep(rows);
+  document.querySelectorAll('.cmp th .cdrop').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var k = a.closest('th').dataset.key;
+      keep(rows.filter(function (r) { return r.k !== k; }));
+    });
+  });
 
   // 검색 결과에서 왔으면 그 결과로 돌아간다 — 도감 첫 화면으로 보내면
   // 검색을 다시 해야 한다

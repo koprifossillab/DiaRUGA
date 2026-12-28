@@ -1,0 +1,140 @@
+{% extends "viewer/base.html" %}
+{% comment %}
+  Diadiction(도감) 화면의 공통 뼈대 (368). **머리줄과 색이 뷰어의 나머지와
+  따로다** — 도감은 자료를 찾아 읽는 곳이고 저쪽은 검토하는 곳이다. 여기 적은
+  색·모양은 도감 화면에만 먹는다(다른 화면은 이 파일을 안 읽는다).
+
+  메뉴 · 학명 검색 · 영문 토글 · 테마가 모든 도감 화면에서 같은 자리다.
+  화면마다의 자리(`subtitle`)와 옆으로 가는 길(`nav`)은 아랫줄에 놓인다.
+{% endcomment %}
+{% block header %}
+<style>
+  :root { --bg: #14171b; --panel: #1b1f24; --line: #2a2f36; --line2: #3a4049;
+          --fg: #e8eaed; --fg2: #c3c8ce; --dim: #9aa1a9; --field-bg: #101317;
+          --dx-pick: #1d2b36; }
+  :root[data-theme="light"] {
+          --bg: #fff; --panel: #f6f7f9; --line: #e4e7eb; --line2: #cfd4da;
+          --fg: #1b1f24; --fg2: #454b54; --dim: #6b7280; --field-bg: #fff;
+          --dx-pick: #e8f2f9; }
+  .watermark { display: none; }
+  header.dx { display: block; padding: 0; background: var(--bg); }
+  .dxtop { display: flex; align-items: center; gap: 26px; height: 54px; padding: 0 20px; }
+  .dxtop h1 { font-size: 18px; font-weight: 700; margin: 0; letter-spacing: 0; white-space: nowrap; }
+  .dxtop h1 a:hover { text-decoration: none; }
+  /* base 의 `header nav` 가 오른쪽으로 미는 것을 되돌린다 */
+  header .dxnav { display: flex; gap: 22px; height: 100%; margin: 0; align-items: stretch; }
+  .dxnav a { display: flex; align-items: center; color: var(--fg2); font-size: 14px;
+             white-space: nowrap; border: solid transparent; border-width: 2px 0; }
+  .dxnav a:hover { color: var(--fg); text-decoration: none; border-bottom-color: var(--line2); }
+  .dxnav a[aria-current] { color: var(--fg); font-weight: 650; border-bottom-color: var(--fg); }
+  .dxsearch { margin-left: auto; flex: 0 1 280px; min-width: 130px; }
+  .dxsearch input { width: 100%; height: 32px; padding: 0 11px; font: inherit; font-size: 13.5px;
+                    color: var(--fg); background: var(--panel);
+                    border: 1px solid transparent; border-radius: 6px; }
+  .dxsearch input:focus { outline: 0; background: var(--bg); border-color: var(--accent); }
+  .dxsearch input::placeholder { opacity: .9; }
+  .dxbtns { display: flex; align-items: center; gap: 8px; }
+  .dxbtns .themebtn, .dxbtns .gearlink { margin: 0; }
+  .dxbtns .atlaslangbtn { padding: 2px 9px; background: none; font-size: 12px; }
+  .dxbtns .toviewer { font-size: 13px; color: var(--dim); white-space: nowrap; }
+  .dxsub { display: flex; align-items: center; gap: 14px; min-height: 34px; padding: 3px 20px;
+           border-top: 1px solid var(--line); }
+  .dxsub:has(> .sub:empty):has(> nav:empty) { display: none; }
+  /* 분류 목록이 붙는 화면 — 왼쪽 목록은 제 안에서 구른다 */
+  main.dxmain { max-width: none; padding: 0; }
+  .dxcols { display: flex; align-items: flex-start; }
+  .dxbody { flex: 1 1 auto; min-width: 0; max-width: 1240px; padding: 30px 36px 70px; }
+  /* 클래스 없는 단추·고르기 칸의 기본 모양 — 화면마다 다시 적지 않는다.
+     `:where` 라 각 화면의 규칙이 그대로 이긴다 */
+  :where(main) button:not([class]), :where(main select) {
+    min-height: 30px; padding: 3px 12px; font: inherit; font-size: 13.5px; color: var(--fg);
+    background: var(--bg); border: 1px solid var(--line2); border-radius: 6px; cursor: pointer; }
+  :where(main) button:not([class]):hover { border-color: var(--accent); color: var(--accent); }
+  :where(main input[type=number]) { min-height: 30px; padding: 2px 8px; font: inherit; color: var(--fg);
+    background: var(--field-bg); border: 1px solid var(--line2); border-radius: 6px; }
+  .dxh1 { font-size: 26px; font-weight: 700; letter-spacing: -.015em; margin: 6px 0 14px; }
+  .dxh1 small { font-size: 14px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-left: 6px; }
+  .eyebrow { font-size: 12px; font-weight: 650; letter-spacing: .06em; color: var(--dim); }
+  .dxbody h2 { font-size: 21px; font-weight: 700; letter-spacing: -.01em; margin: 0; }
+  @media (max-width: 900px) {
+    .dxtop { height: auto; flex-wrap: wrap; gap: 4px 14px; padding: 8px 12px; }
+    .dxtop h1 { margin-right: auto; }
+    .dxbtns { order: 1; }
+    header .dxnav { order: 2; width: 100%; height: 36px; gap: 18px; overflow-x: auto; }
+    .dxsearch { order: 3; flex: 1 0 100%; }
+    .dxsearch input { height: 38px; font-size: 16px; }
+    .dxsub { padding: 6px 12px; flex-wrap: wrap; }
+    .dxcols { display: block; }
+    .dxbody { padding: 18px 12px 40px; }
+  }
+</style>
+{% with here=url_name %}
+<header class="dx">
+  <div class="dxtop">
+    <h1><a href="{% url 'atlas' %}">{% include "viewer/_logo.html" %}<span class="wordmark">Diadiction</span></a></h1>
+    <nav class="dxnav" aria-label="도감 메뉴">
+      <a href="{% url 'atlas' %}"{% if here == 'atlas' or here == 'atlas_taxon' %} aria-current="true"{% endif %} data-en="Species">종 찾기</a>
+      <a href="{% url 'atlas_works' %}"{% if here == 'atlas_works' or here == 'atlas_volume' or here == 'atlas_page' %} aria-current="true"{% endif %} data-en="Plates">도판집</a>
+      <a href="{% url 'biodatum' %}"{% if here == 'biodatum' %} aria-current="true"{% endif %} data-en="Datums">기준면</a>
+      <a id="dxcmp" href="{% url 'atlas_compare' %}"{% if here == 'atlas_compare' %} aria-current="true"{% endif %} data-en="Compare">비교</a>
+    </nav>
+    <form class="dxsearch" method="get" action="{% url 'atlas' %}" role="search">
+      <input type="search" name="q" id="dxq" list="dxq-list" autocomplete="off"
+             placeholder="속·종 이름 찾기" data-en-placeholder="Search genus or species"
+             aria-label="속·종 이름 찾기" data-en-aria-label="Search genus or species">
+      <datalist id="dxq-list"></datalist>
+    </form>
+    <div class="dxbtns">
+      {% block lang %}{% include "viewer/_atlaslang.html" %}{% endblock %}
+      <button type="button" class="themebtn" id="themebtn" aria-label="테마">
+        <svg class="ic-system" viewBox="-12 -12 24 24" aria-hidden="true"><circle r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M0 -9A9 9 0 0 1 0 9Z" fill="currentColor"/></svg>
+        <svg class="ic-light" viewBox="-12 -12 24 24" aria-hidden="true"><circle r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M0 -10V-7.5M0 7.5V10M-10 0H-7.5M7.5 0H10M-7.1 -7.1L-5.3 -5.3M5.3 5.3L7.1 7.1M-7.1 7.1L-5.3 5.3M5.3 -5.3L7.1 -7.1"/></g></svg>
+        <svg class="ic-dark" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M3 -9.5A8.5 8.5 0 1 0 9.5 3A7 7 0 0 1 3 -9.5Z" fill="currentColor"/></svg>
+      </button>
+      <a class="toviewer" href="{% url 'index' %}" title="검토 뷰어로 돌아간다{% if image_tag %} · {{ image_tag }}{% endif %}">DiaRUGA →</a>
+    </div>
+  </div>
+  <div class="dxsub"><span class="sub">{% block subtitle %}{% endblock %}</span><nav>{% block nav %}{% endblock %}</nav></div>
+</header>
+{% endwith %}
+<script>
+(function () {
+  // 머리줄 검색의 자동완성 — 도감 검색 칸(196)과 같은 문이다
+  var inp = document.getElementById('dxq'), dl = document.getElementById('dxq-list');
+  var timer = null, last = '';
+  // 비교는 담아 둔 종을 들고 간다 — 빈 주소로 가면 담은 것이 안 보인다
+  var cmp = document.getElementById('dxcmp'), cmpBase = cmp.getAttribute('href');
+  function fillCompare() {
+    var t = [];
+    try { t = JSON.parse(localStorage.getItem('diaruga.atlas.compare') || '[]'); } catch (e) { /* 사생활 모드 */ }
+    t = Array.isArray(t) ? t.filter(function (x) { return x && x.k; }) : [];
+    cmp.href = cmpBase + (t.length ? '?' + t.map(function (x) { return 'e=' + encodeURIComponent(x.k); }).join('&') : '');
+  }
+  fillCompare();
+  cmp.addEventListener('pointerdown', fillCompare);
+  cmp.addEventListener('click', fillCompare);
+  inp.form.addEventListener('submit', function (e) {
+    if (!inp.value.trim()) { e.preventDefault(); inp.focus(); }
+  });
+  inp.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var q = inp.value.trim();
+      if (q.length < 2 || q === last) return;
+      last = q;
+      fetch('{% url "atlas_suggest" %}?q=' + encodeURIComponent(q), {credentials: 'same-origin'})
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (inp.value.trim() !== q) return;
+          dl.textContent = '';
+          ((j && j.rows) || []).forEach(function (row) {
+            var o = document.createElement('option');
+            o.value = row.value;
+            dl.appendChild(o);
+          });
+        }).catch(function () { /* 거드는 것이라 조용히 지나간다 */ });
+    }, 160);
+  });
+})();
+</script>
+{% endblock %}

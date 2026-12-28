@@ -2855,7 +2855,7 @@
   눌러도 아무 일도 안 일어나는 자리를 남기지 않는다(063 계열). 대신 그 파일이
   무엇인지는 `env_label` 워터마크가 화면 전체에 적는다.
 {% endcomment %}
-<header>
+{% block header %}<header>
   <h1>{% if offline %}{% include "viewer/_logo.html" %}<span class="wordmark">DiaRUGA</span>{% else %}<a href="{% url 'index' %}">{% include "viewer/_logo.html" %}<span class="wordmark">DiaRUGA</span></a>{% endif %}{% if image_tag %}<span class="ver" title="지금 떠 있는 뷰어 이미지의 판">{{ image_tag }}</span>{% endif %}</h1>
   <span class="sub">{% block subtitle %}{% endblock %}</span>
   <nav>{% block nav %}{% endblock %}</nav>
@@ -2904,7 +2904,7 @@
     </svg>
   </a>
   {% endif %}
-</header>
+</header>{% endblock %}
 <main{% block mainclass %}{% endblock %}>{% block content %}{% endblock %}</main>
 <script>
   (function () {

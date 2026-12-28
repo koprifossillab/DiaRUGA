@@ -1,0 +1,231 @@
+{% comment %}
+  왼쪽 분류 목록 — 속을 펴면 종이 나온다 (368). `cur` 가 지금 종(없으면 빈 것).
+
+  **자료는 따로 부른다**(`api/atlas/taxa`). 3천 종을 쪽마다 박으면 쪽이 그만큼
+  무겁고, 부른 것은 브라우저가 들고 있어 다음 쪽에서 다시 안 받는다. 종 줄은
+  **펼 때** 만든다. 찾는 칸은 옛 이름도 짚는다 — `Nitzschia curta` 로 쳐도
+  *Fragilariopsis curta* 가 나온다.
+{% endcomment %}
+<style>
+  .dxside { flex: 0 0 290px; position: sticky; top: var(--dxhead, 54px);
+            height: calc(100vh - var(--dxhead, 54px)); display: flex; flex-direction: column;
+            border-right: 1px solid var(--line); font-size: 13px; }
+  .dxside .pick { padding: 14px 14px 10px; display: grid; gap: 6px; grid-template-columns: 1fr 1fr; }
+  .dxside .pick > input { grid-column: 1 / -1; }
+  .dxside .pick > input {
+    width: 100%; min-width: 0; height: 29px; padding: 0 8px; font: inherit; color: var(--fg);
+    background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+  /* 여럿을 고르는 칸 — 접으면 고른 것을 말한다. 펴진 판은 목록 위에 뜬다 */
+  .dxdrop { position: relative; min-width: 0; }
+  .dxdrop > summary { height: 29px; line-height: 27px; padding: 0 22px 0 8px; cursor: pointer;
+    list-style: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+  .dxdrop > summary::-webkit-details-marker { display: none; }
+  .dxdrop > summary::after { content: "▾"; position: absolute; right: 8px; color: var(--dim); }
+  .dxdrop.on > summary { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .dxdrop .opts { position: absolute; z-index: 20; top: 33px; left: 0; min-width: 190px;
+    padding: 5px; background: var(--bg); border: 1px solid var(--line2); border-radius: 8px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, .22); }
+  #dxera .opts { left: auto; right: 0; min-width: 150px; }
+  .dxdrop label, .dxdrop button.none { display: flex; gap: 7px; align-items: center; width: 100%;
+    padding: 5px 8px; font: inherit; color: var(--fg); text-align: left; background: none;
+    border: 0; border-radius: 5px; cursor: pointer; }
+  .dxdrop label:hover, .dxdrop button.none:hover { background: var(--panel); }
+  .dxdrop button.none { min-height: 0; color: var(--dim); }
+  .dxside .pick .dxdrop input { width: auto; height: auto; margin: 0; grid-column: auto; }
+  .dxside .say { padding: 0 14px 6px; font-size: 12px; color: var(--dim); }
+  .dxtree { overflow-y: auto; flex: 1 1 auto; padding: 0 8px 30px; }
+  .dxtree .g { display: flex; align-items: stretch; }
+  .dxtree .g > button { flex: 0 0 24px; min-height: 0; padding: 0; font-size: 10px; color: var(--dim);
+    background: none; border: 0; border-radius: 5px; cursor: pointer; }
+  .dxtree .g > button::before { content: "▸"; }
+  .dxtree .open > .g > button::before { content: "▾"; }
+  .dxtree .g > a { flex: 1 1 auto; min-width: 0; padding: 3px 6px 3px 2px; color: var(--fg); }
+  .dxtree .g > button:hover, .dxtree a:hover { background: var(--panel); text-decoration: none; }
+  .dxtree i.gn { font-weight: 600; }
+  .dxtree .n { margin-left: auto; font-size: 11px; color: var(--dim); font-variant-numeric: tabular-nums; }
+  .dxtree .kids { margin-left: 12px; padding-left: 8px; border-left: 1px solid var(--line); }
+  .dxtree a { display: flex; gap: 6px; align-items: baseline; padding: 2px 6px; color: var(--fg2);
+              border-radius: 5px; }
+  .dxtree a .old { font-size: 11px; color: var(--dim); }
+  .dxtree a[aria-current] { background: var(--dx-pick); color: var(--fg); font-weight: 650; }
+  .dxsidebtn { display: none; }
+  @media (max-width: 900px) {
+    .dxsidebtn { display: block; width: calc(100% - 24px); margin: 12px 12px 0; padding: 9px;
+      font: inherit; color: var(--fg); background: var(--panel);
+      border: 1px solid var(--line); border-radius: 6px; }
+    .dxside { display: none; position: static; height: 60vh; border-right: 0;
+              border-bottom: 1px solid var(--line); }
+    .dxside.show { display: flex; }
+    .dxside .pick > input { height: 36px; font-size: 16px; }
+    .dxdrop > summary { height: 36px; line-height: 34px; }
+    .dxdrop .opts { top: 40px; }
+    .dxdrop label, .dxdrop button.none { padding: 9px 8px; }
+    .dxtree a, .dxtree .g > a { padding: 7px 6px; }
+    .dxtree .g > button { flex-basis: 36px; }
+  }
+</style>
+<button type="button" class="dxsidebtn" id="dxsidebtn" aria-expanded="false" data-en="Browse taxa">분류 목록 열기</button>
+<aside class="dxside" id="dxside" aria-label="분류 목록" data-cur="{{ cur }}">
+  <div class="pick">
+    <input type="search" id="dxfind" placeholder="목록에서 찾기 (옛 이름도)" data-en-placeholder="Filter (old names too)"
+           aria-label="목록에서 찾기" data-en-aria-label="Filter the list" autocomplete="off">
+    <details class="dxdrop" id="dxarea" data-any="모든 권역" data-any-en="Any area">
+      <summary aria-label="권역 고르기" data-en-aria-label="Pick Area"></summary>
+      <div class="opts" role="group" aria-label="권역" data-en-aria-label="Area">
+        <button type="button" class="none" data-en="Any area">모든 권역</button>
+        {% for code, label in taxa_areas %}<label><input type="checkbox" value="{{ code }}"> <span>{{ label }}</span></label>{% endfor %}
+      </div>
+    </details>
+    <details class="dxdrop" id="dxera" data-any="모든 시대" data-any-en="Any period">
+      <summary aria-label="시대 고르기" data-en-aria-label="Pick Period"></summary>
+      <div class="opts" role="group" aria-label="시대" data-en-aria-label="Period">
+        <button type="button" class="none" data-en="Any period">모든 시대</button>
+        {% for code, label in taxa_eras %}<label><input type="checkbox" value="{{ code }}"> <span>{{ label }}</span></label>{% endfor %}
+      </div>
+    </details>
+  </div>
+  <div class="say" id="dxsay" role="status"></div>
+  <div class="dxtree" id="dxtree"></div>
+</aside>
+<script>
+(function () {
+  var side = document.getElementById('dxside'), tree = document.getElementById('dxtree'),
+      say = document.getElementById('dxsay'), find = document.getElementById('dxfind'),
+      area = document.getElementById('dxarea'), era = document.getElementById('dxera'),
+      btn = document.getElementById('dxsidebtn');
+  var API = '{% url "atlas_taxa" %}', TAXON = '{% url "atlas_taxon" "NAME" %}';
+  var KEY = 'diadiction.side', cur = side.dataset.cur, data = [], ask = 0;
+
+  // 머리줄이 한 줄인지 두 줄인지에 따라 목록이 붙을 자리가 다르다
+  function fit() {
+    document.documentElement.style.setProperty('--dxhead', document.querySelector('header.dx').offsetHeight + 'px');
+  }
+  fit(); window.addEventListener('resize', fit);
+  btn.addEventListener('click', function () {
+    btn.setAttribute('aria-expanded', side.classList.toggle('show') ? 'true' : 'false');
+  });
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  // --- 권역·시대는 여럿을 고른다. 같은 칸끼리는 "또는", 두 칸은 "그리고" 다
+  function boxes(d) { return [].slice.call(d.querySelectorAll('input')); }
+  function chosen(d) { return boxes(d).filter(function (b) { return b.checked; }).map(function (b) { return b.value; }); }
+  function check(d, vals) { vals = [].concat(vals || []); boxes(d).forEach(function (b) { b.checked = vals.indexOf(b.value) >= 0; }); }
+  function label(d) {
+    var on = boxes(d).filter(function (b) { return b.checked; }), en = false;
+    try { en = localStorage.getItem('diaruga.atlas.lang') === 'en'; } catch (e) { /* 사생활 모드 */ }
+    var names = on.map(function (b) { return b.parentNode.textContent.trim(); });
+    d.classList.toggle('on', on.length > 0);
+    var s = d.querySelector('summary');
+    s.textContent = !on.length ? (en ? d.dataset.anyEn : d.dataset.any)
+      : names[0] + (on.length > 1 ? ' +' + (on.length - 1) : '');
+    s.title = names.join(' · ');
+  }
+  function species(genus, s, via) {
+    var name = genus + ' ' + s[0], a = el('a');
+    a.href = TAXON.replace('NAME', encodeURIComponent(name.replace(/ /g, '_')));
+    a.appendChild(el('i', '', genus.charAt(0) + '. ' + s[0]));
+    if (via) a.appendChild(el('span', 'old', '← ' + via));
+    a.appendChild(el('span', 'n', s[1]));
+    a.title = name + (s[2].length ? ' (옛 이름: ' + s[2].join(', ') + ')' : '');
+    if (name === cur) a.setAttribute('aria-current', 'page');
+    return a;
+  }
+  function group(genus, list, open) {
+    // 화살표는 펴고 접고, 이름은 속 쪽으로 간다
+    var box = el('div'), row = el('div', 'g'), b = el('button'), a = el('a'), kids = null;
+    b.type = 'button';
+    b.setAttribute('aria-label', genus + ' 펼치기');
+    a.href = TAXON.replace('NAME', encodeURIComponent(genus));
+    a.appendChild(el('i', 'gn', genus));
+    a.appendChild(el('span', 'n', list.length));
+    if (genus === cur) a.setAttribute('aria-current', 'page');
+    row.appendChild(b); row.appendChild(a);
+    function set(on) {
+      box.classList.toggle('open', on);
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (on && !kids) {
+        kids = el('div', 'kids');
+        list.forEach(function (x) { kids.appendChild(species(genus, x.s, x.via)); });
+        box.appendChild(kids);
+      }
+      if (kids) kids.style.display = on ? '' : 'none';
+    }
+    b.addEventListener('click', function () { set(!box.classList.contains('open')); });
+    box.appendChild(row);
+    set(open);
+    return box;
+  }
+  function draw() {
+    var q = find.value.trim().toLowerCase(), n = 0, shown = [];
+    data.forEach(function (g) {
+      var whole = !q || g[0].toLowerCase().indexOf(q) === 0, list = [];
+      g[1].forEach(function (s) {
+        if (whole || (g[0] + ' ' + s[0]).toLowerCase().indexOf(q) >= 0) { list.push({s: s}); return; }
+        var via = s[2].filter(function (o) { return o.toLowerCase().indexOf(q) >= 0; })[0];
+        if (via) list.push({s: s, via: via});
+      });
+      if (list.length) { shown.push([g[0], list]); n += list.length; }
+    });
+    tree.textContent = '';
+    var frag = document.createDocumentFragment(), mine = cur.split(' ')[0];
+    shown.forEach(function (g) {
+      frag.appendChild(group(g[0], g[1], q ? n <= 60 : g[0] === mine));
+    });
+    tree.appendChild(frag);
+    say.textContent = n ? shown.length + '속 ' + n + '종' : '맞는 이름이 없습니다';
+    var on = tree.querySelector('[aria-current]');
+    if (on && !q) tree.scrollTop = on.offsetTop - tree.offsetTop - tree.clientHeight / 3;
+  }
+  function load() {
+    var me = ++ask, p = [];
+    chosen(area).forEach(function (v) { p.push('area=' + encodeURIComponent(v)); });
+    chosen(era).forEach(function (v) { p.push('era=' + encodeURIComponent(v)); });
+    say.textContent = '불러오는 중';
+    fetch(API + (p.length ? '?' + p.join('&') : ''), {credentials: 'same-origin'})
+      .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+      .then(function (j) { if (me === ask) { data = j.genera; draw(); } })
+      .catch(function () { if (me === ask) say.textContent = '목록을 못 불러왔습니다 — 새로고침해 보세요'; });
+  }
+  try {
+    var was = JSON.parse(sessionStorage.getItem(KEY) || '{}');
+    check(area, was.area); check(era, was.era);
+  } catch (e) { /* 사생활 모드 */ }
+  [area, era].forEach(function (d) {
+    function changed() { changedAll(); }
+    label(d);
+    d.addEventListener('change', changed);
+    d.querySelector('.none').addEventListener('click', function () { check(d, []); d.open = false; changed(); });
+    d.addEventListener('toggle', function () {
+      if (d.open) (d === area ? era : area).open = false;
+    });
+  });
+  function changedAll() {
+      label(area); label(era);
+      try { sessionStorage.setItem(KEY, JSON.stringify({area: chosen(area), era: chosen(era)})); } catch (e) { /* 사생활 모드 */ }
+      load();
+      document.dispatchEvent(new CustomEvent('dxscope', {detail: window.dxScope.get()}));
+  }
+  // 첫 화면의 바둑판이 같은 권역·시대를 쓴다 (368)
+  window.dxScope = {
+    get: function () { return {area: chosen(area), era: chosen(era)}; },
+    set: function (a, e) { check(area, a); check(era, e); changedAll(); }
+  };
+  // 바깥을 누르거나 Esc 면 접는다
+  document.addEventListener('click', function (e) {
+    [area, era].forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    [area, era].forEach(function (d) { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  });
+  document.addEventListener('dxlang', function () { label(area); label(era); });
+  find.addEventListener('input', draw);
+  load();
+})();
+</script>

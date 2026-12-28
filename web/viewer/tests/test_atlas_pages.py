@@ -95,14 +95,14 @@ class AtlasPageTests(DiaRUGATestCase):
     def test_missing_root_still_renders(self):
         import shutil
         shutil.rmtree(self.root / "atlas")
-        r = self.c.get(reverse("atlas"))
+        r = self.c.get(reverse("atlas_works"))
         self.assertEqual(r.status_code, 200)
         self.assertIn("아직 하나도 안 떠", r.content.decode())
 
     # 8) 목록 파일이 없으면 폴더로 물러나되 화면은 선다 (굽는 중)
     def test_manifest_missing_falls_back(self):
         (self.root / "atlas" / "atlases.json").unlink()
-        r = self.c.get(reverse("atlas"))
+        r = self.c.get(reverse("atlas_works"))
         self.assertEqual(r.status_code, 200)
         self.assertIn("schmidt", r.content.decode())
 

@@ -23,6 +23,7 @@ from . import (antarctica, atlas as atlas_mod, biodatum as bd_mod, data, korea,
                ross, manage_data, offline, outcrop, regroup, thresholds as th)
 from . import observations as obs
 from . import microcount
+from . import taxa
 from .models import (Candidate, Detection, DiatomObject,  # noqa: E501
                      Frame, Image as ImageModel,
                      Locality,
@@ -2536,12 +2537,9 @@ def _crop_thumb(path, box, width, pad=None):
 _BOOK_ATLAS_CODES = {"korean", "schmidt"}
 
 
-def atlas_index(request):
-    """도감 — **검색이 먼저고 도판이 그다음이다** (P15 §6 · 129 · 131).
-
-    사용자가 청한 것은 "DB 내용을 빠르게 검색해 찾아오는" 화면이다. 그래서
-    검색창을 맨 위에 두고, 아무것도 안 찾았을 때만 도감 카드를 낸다 — 찾으러
-    온 사람에게 목록을 먼저 보이면 한 번 더 눌러야 한다.
+def atlas_index(request, works=False):
+    """도감 — 첫 화면은 **모든 종의 바둑판**(368), 찾으면 문헌마다의 항목이다
+    (P15 §6 · 129 · 131). `works` 면 도판집 목록이다(`atlas_works`).
 
     **두 자료가 한 화면에 있고 서로 안 매달린다.** 글자(`AtlasEntry`)는 DB 에서
     오고 도판은 파일에서 온다(`viewer/atlas.py`). 반입 전이면 검색만 비고,
@@ -2564,6 +2562,10 @@ def atlas_index(request):
     # 목록이 그 권역으로 좁혀질 뿐 결과 화면으로 안 넘어간다 — 사람이 청한
     # 것이 "한국·남극·전역으로 구분해서 보는 것" 이다.
     searched = bool(q or atlas_keys or genus)
+    if not searched and not works:
+        # 첫 화면 (368). 거르기는 화면이 한다 — 주소의 `area`·`era` 도 거기서 읽는다
+        return render(request, "viewer/atlas_home.html",
+                      {"totals": taxa.totals(), **_taxa_picks()})
     books = data.atlas_list()
     if areas or eras:
         # 도감 칩도 그 권역·시대 것만 — 범위 밖의 도감을 고를 문이 애초에
@@ -2605,7 +2607,18 @@ def atlas_index(request):
     # 자리마다 빠뜨리는 것이 달라진다 — 실제로 도감 칩이 `genus` 를 떨어뜨리고
     # 있었다. 거른 것을 **하나씩 지울 수 있어야** 한다.
     ctx.update(_atlas_chips(q, atlas_keys, genus, areas, ctx["books"], eras))
+    if searched:
+        # 걸린 종 (368)
+        ctx["taxa"] = (taxa.match(q, genus, area=areas, era=eras,
+                                  atlas_key=atlas_keys) if q or genus else None)
+    ctx.update(_taxa_picks())
     return render(request, "viewer/atlas.html", ctx)
+
+
+def atlas_works(request):
+    """도판집 목록 — 권역·시대로 묶은 도감 카드 (196 · 343). 첫 화면이 종
+    바둑판이 되면서 제 주소를 받았다 (368)."""
+    return atlas_index(request, works=True)
 
 
 def _atlas_picks(get):
@@ -2790,6 +2803,53 @@ def biodatum_chart(request):
     return render(request, "viewer/biodatum.html", ctx)
 
 
+def _taxa_picks() -> dict:
+    """왼쪽 분류 목록의 권역·시대 고르기."""
+    return {"taxa_areas": atlas_mod.AREAS, "taxa_eras": atlas_mod.PERIODS}
+
+
+def atlas_taxon(request, name):
+    """종 하나 — 그 이름과 이명으로 실린 것을 문헌을 넘어 모은다 (368).
+
+    주소는 `_` 로 잇는다(`Fragilariopsis_curta`). **옛 이름으로 오면 현재 이름의
+    주소로 넘긴다** — 같은 종이 주소 둘을 가지면 적어 둔 링크가 갈린다. 무엇으로
+    왔는지는 `from` 이 들고 간다."""
+    want = name.replace("_", " ").strip()
+    if " " not in want:                       # 이름 하나면 속이다
+        got = taxa.genus_page(want)
+        if got is None:
+            raise Http404(f"unknown genus: {name}")
+        return render(request, "viewer/atlas_genus.html", {**got, **_taxa_picks()})
+    got = taxa.page(want)
+    if got is None:
+        raise Http404(f"unknown taxon: {name}")
+    if got["asked"]:
+        return redirect(taxa.url_of(got["name"]) + "?" + urlencode({"from": want}))
+    came = (request.GET.get("from") or "").strip()
+    # 주소에 아무 글자나 적어 넣을 수 있다 — 실제로 이 종의 옛 이름일 때만 낸다
+    got["came"] = came if came in got["old"] or came in {
+        n["binomial"] for n in got["names"]} - {got["name"]} else ""
+    return render(request, "viewer/atlas_taxon.html", {**got, **_taxa_picks()})
+
+
+def atlas_species(request):
+    """첫 화면의 바둑판 자료 — 모든 종 (368). 거르기는 화면이 한다."""
+    r = JsonResponse(taxa.grid())
+    r["Cache-Control"] = "private, max-age=600"
+    return r
+
+
+def atlas_taxa(request):
+    """왼쪽 분류 목록의 자료 (368). 화면마다 싣지 않고 따로 부른다 — 3천 종을
+    쪽마다 박으면 쪽이 그만큼 무거워진다. 브라우저가 10분 들고 있는다."""
+    _, areas, eras = _atlas_picks(request.GET)
+    r = JsonResponse({"genera": [
+        [g["genus"], [[s["epithet"], s["n"], s["old"]] for s in g["species"]]]
+        for g in taxa.tree(areas, eras)]})
+    r["Cache-Control"] = "private, max-age=600"
+    return r
+
+
 def atlas_suggest(request):
     """종명 칸의 자동완성 (149). **읽기만 한다.**
 
@@ -2826,7 +2886,9 @@ def _atlas_chips(q, atlas_keys, genus, areas, books, eras=()):
     속은 칩이 아니라 폼의 고르는 목록이라(196) 여기 주소가 없다 — 폼이 `q`·
     `atlas`·`area`·`era` 를 숨은 칸으로 들고 가서 같은 것이 살아남는다.
     """
-    base = reverse("atlas")
+    # 찾은 것이 없는 주소는 도판집 목록이다 (368) — `/atlas/` 는 종 바둑판이라
+    # 권역 칩을 눌렀는데 다른 화면이 열린다. 찾은 채로 있다가 다 빼면 첫 화면이다
+    here = reverse("atlas" if q or atlas_keys or genus else "atlas_works")
 
     def url(atlas=None, area=None, era=None, **over):
         a = areas if area is None else area
@@ -2837,6 +2899,7 @@ def _atlas_chips(q, atlas_keys, genus, areas, books, eras=()):
             k = [x for x in k if x in inside]
         keep = {"q": q, "genus": genus, **over}
         pairs = _atlas_qs(keep["q"], k, keep["genus"], a, e)
+        base = reverse("atlas") if keep["q"] or k or keep["genus"] else here
         return f"{base}?{urlencode(pairs)}" if pairs else base
 
     def flip(lst, code, table):
