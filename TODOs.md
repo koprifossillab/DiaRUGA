@@ -19,8 +19,9 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
 
 ## 도감 학명 확인 — 나중에 한 번에 (365 · 사용자 2026-12-28)
 
-- [ ] **AlgaeBase 로 확인할 학명 448개** — 12-09 목록(`Diadiction/temp/algaebase_todo_p38_20261209.md` 883개)에서
-  답이 온 450개(`p38_filled_20261214.json`)를 뺀 433개 + 365 의 새 문헌에서 나온 15개:
+- [ ] **P38 답의 변종·품종 159행을 싣는다** (367) — `taxon_names` 열쇠가 종 단위라 뺐다. 판정표가 변종까지
+  짚게 고치고(`AtlasEntry.infra` 는 이미 있다) 화면도 맞춘다. 판이 필요하다
+- [ ] **AlgaeBase 로 확인할 학명 15개** — PM 작업에서 나온 이름. **PM OCR 이 다 끝나면 한 번에 묻는다**(사용자 12-28):
   1988 Kim & Park *Cocconeis schuetii* · *Licmophora juergensii* · *Navicula grevillei* · *N. grimmei* var.
   *rostellata* · *Nitzschia cylindra* · *N. sublinearis* · *Pseudogomphonema groenlandicum* · *Thalassiosira
   gracilis* var. *expecta* / 1988 Koizumi *Melosira distans* var. *alpigena* · var. *lirata* · *M. granulata* var.

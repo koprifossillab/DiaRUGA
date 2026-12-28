@@ -467,6 +467,22 @@ class TaxonNamesAnswerTests(DiaRUGATestCase):
     def setUp(self):
         self.mod = _load("parse_taxon_names", "tools")
 
+    def test_변종의_답이_종의_답을_덮지_않는다(self):
+        """열쇠가 종 단위라 뒤에 온 변종 행이 이긴다 (367 — *Rocella gelida*)."""
+        import json
+        import tempfile
+        from pathlib import Path
+        rows = [["Rocella gelida", "a", "(그대로 유효)", ""],
+                ["Rocella gelida var. schraderi", "a", "AlgaeBase에 없음", ""],
+                ["Asteromphalus peterssonii n. comb.", "a", "(그대로 유효)", ""]]
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "x.json"
+            f.write_text(json.dumps(rows), encoding="utf-8")
+            got = self.mod.from_paper_plates(f, "x", species_only=True)
+        self.assertEqual({k: v["status"] for k, v in got.items()},
+                         {"Rocella gelida": "accepted",
+                          "Asteromphalus peterssonii": "accepted"})
+
     def test_마크다운_표를_읽는다(self):
         md = (
             "| # | 이름 | AlgaeBase 현재 통용명 | 비고 |\n|---|---|---|---|\n"
