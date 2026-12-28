@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -102,7 +102,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -128,7 +128,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -154,7 +154,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -180,7 +180,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -206,7 +206,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl1_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl1_fig9.png"
     }
    ],
    "extra": {},
@@ -232,7 +232,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -243,7 +243,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -269,7 +269,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -280,7 +280,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig4.png"
     },
     {
      "plate": 2,
@@ -291,7 +291,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -317,7 +317,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -343,7 +343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -369,7 +369,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -395,7 +395,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig9.png"
     },
     {
      "plate": 2,
@@ -406,7 +406,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig10.png"
     }
    ],
    "extra": {},
@@ -432,7 +432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig11.png"
     }
    ],
    "extra": {},
@@ -458,7 +458,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -484,7 +484,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig13.png"
     },
     {
      "plate": 2,
@@ -495,7 +495,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig14.png"
     },
     {
      "plate": 2,
@@ -506,7 +506,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig15.png"
     },
     {
      "plate": 2,
@@ -517,7 +517,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig16.png"
     }
    ],
    "extra": {},
@@ -543,7 +543,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl2_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl2_fig17.png"
     }
    ],
    "extra": {},
@@ -569,7 +569,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -580,7 +580,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -606,7 +606,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig3.png"
     }
    ],
    "extra": {},
@@ -632,7 +632,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig4.png"
     }
    ],
    "extra": {},
@@ -658,7 +658,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -684,7 +684,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -695,7 +695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -721,7 +721,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig8.png"
     },
     {
      "plate": 3,
@@ -732,7 +732,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig9.png"
     }
    ],
    "extra": {},
@@ -758,7 +758,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig10.png"
     },
     {
      "plate": 3,
@@ -769,7 +769,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig11.png"
     }
    ],
    "extra": {},
@@ -795,7 +795,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig12.png"
     },
     {
      "plate": 3,
@@ -806,7 +806,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig13.png"
     },
     {
      "plate": 3,
@@ -817,7 +817,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig14.png"
     },
     {
      "plate": 3,
@@ -828,7 +828,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig15.png"
     }
    ],
    "extra": {},
@@ -854,7 +854,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig16.png"
     },
     {
      "plate": 3,
@@ -865,7 +865,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl3_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl3_fig17.png"
     },
     {
      "plate": 8,
@@ -876,7 +876,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig12.png"
     },
     {
      "plate": 8,
@@ -887,7 +887,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig13.png"
     },
     {
      "plate": 11,
@@ -898,7 +898,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig1.png"
     }
    ],
    "extra": {},
@@ -924,7 +924,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -935,7 +935,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -946,7 +946,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -957,7 +957,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -983,7 +983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -1009,7 +1009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -1020,7 +1020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -1046,7 +1046,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -1057,7 +1057,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig9.png"
     },
     {
      "plate": 4,
@@ -1068,7 +1068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig10.png"
     },
     {
      "plate": 4,
@@ -1079,7 +1079,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -1090,7 +1090,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -1116,7 +1116,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig13.png"
     },
     {
      "plate": 4,
@@ -1127,7 +1127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig14.png"
     }
    ],
    "extra": {},
@@ -1153,7 +1153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig15.png"
     }
    ],
    "extra": {},
@@ -1179,7 +1179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig16.png"
     }
    ],
    "extra": {},
@@ -1205,7 +1205,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig17.png"
     },
     {
      "plate": 5,
@@ -1216,7 +1216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -1242,7 +1242,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig18.png"
     }
    ],
    "extra": {},
@@ -1268,7 +1268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl4_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl4_fig19.png"
     }
    ],
    "extra": {},
@@ -1294,7 +1294,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -1305,7 +1305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -1331,7 +1331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -1342,7 +1342,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -1368,7 +1368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig6.png"
     },
     {
      "plate": 5,
@@ -1379,7 +1379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -1390,7 +1390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig8.png"
     },
     {
      "plate": 5,
@@ -1401,7 +1401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -1427,7 +1427,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig10.png"
     }
    ],
    "extra": {},
@@ -1453,7 +1453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig11.png"
     }
    ],
    "extra": {},
@@ -1479,7 +1479,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -1505,7 +1505,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig13.png"
     }
    ],
    "extra": {},
@@ -1531,7 +1531,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig14.png"
     },
     {
      "plate": 14,
@@ -1542,7 +1542,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig12.png"
     },
     {
      "plate": 14,
@@ -1553,7 +1553,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig13.png"
     },
     {
      "plate": 14,
@@ -1564,7 +1564,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig14.png"
     }
    ],
    "extra": {},
@@ -1590,7 +1590,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig15.png"
     },
     {
      "plate": 19,
@@ -1601,7 +1601,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig12.png"
     },
     {
      "plate": 19,
@@ -1612,7 +1612,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig13.png"
     },
     {
      "plate": 19,
@@ -1623,7 +1623,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig14.png"
     },
     {
      "plate": 19,
@@ -1634,7 +1634,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig15.png"
     }
    ],
    "extra": {},
@@ -1660,7 +1660,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl5_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl5_fig16.png"
     }
    ],
    "extra": {},
@@ -1686,7 +1686,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -1697,7 +1697,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -1708,7 +1708,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -1719,7 +1719,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig4.png"
     },
     {
      "plate": 7,
@@ -1730,7 +1730,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -1741,7 +1741,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -1752,7 +1752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig3.png"
     },
     {
      "plate": 7,
@@ -1763,7 +1763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -1774,7 +1774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig6.png"
     },
     {
      "plate": 7,
@@ -1785,7 +1785,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig7.png"
     },
     {
      "plate": 7,
@@ -1796,7 +1796,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig8.png"
     },
     {
      "plate": 7,
@@ -1807,7 +1807,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig9.png"
     },
     {
      "plate": 7,
@@ -1818,7 +1818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig11.png"
     },
     {
      "plate": 7,
@@ -1829,7 +1829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig12.png"
     },
     {
      "plate": 7,
@@ -1840,7 +1840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig13.png"
     },
     {
      "plate": 9,
@@ -1851,7 +1851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -1862,7 +1862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig2.png"
     },
     {
      "plate": 9,
@@ -1873,7 +1873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig3.png"
     },
     {
      "plate": 9,
@@ -1884,7 +1884,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig4.png"
     },
     {
      "plate": 9,
@@ -1895,7 +1895,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig10.png"
     },
     {
      "plate": 9,
@@ -1906,7 +1906,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig11.png"
     },
     {
      "plate": 9,
@@ -1917,7 +1917,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig12.png"
     },
     {
      "plate": 9,
@@ -1928,7 +1928,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig13.png"
     },
     {
      "plate": 9,
@@ -1939,7 +1939,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig14.png"
     },
     {
      "plate": 10,
@@ -1950,7 +1950,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig7.png"
     }
    ],
    "extra": {},
@@ -1976,7 +1976,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -1987,7 +1987,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig6.png"
     },
     {
      "plate": 6,
@@ -1998,7 +1998,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig7.png"
     },
     {
      "plate": 7,
@@ -2009,7 +2009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig10.png"
     },
     {
      "plate": 9,
@@ -2020,7 +2020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig5.png"
     },
     {
      "plate": 9,
@@ -2031,7 +2031,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig6.png"
     },
     {
      "plate": 9,
@@ -2042,7 +2042,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig7.png"
     },
     {
      "plate": 9,
@@ -2053,7 +2053,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig8.png"
     },
     {
      "plate": 9,
@@ -2064,7 +2064,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig9.png"
     },
     {
      "plate": 9,
@@ -2075,7 +2075,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig15.png"
     },
     {
      "plate": 9,
@@ -2086,7 +2086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig16.png"
     },
     {
      "plate": 9,
@@ -2097,7 +2097,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig17.png"
     },
     {
      "plate": 9,
@@ -2108,7 +2108,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig18.png"
     },
     {
      "plate": 9,
@@ -2119,7 +2119,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig22.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig22.png"
     },
     {
      "plate": 9,
@@ -2130,7 +2130,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig23.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig23.png"
     },
     {
      "plate": 10,
@@ -2141,7 +2141,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig5.png"
     },
     {
      "plate": 10,
@@ -2152,7 +2152,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig6.png"
     },
     {
      "plate": 10,
@@ -2163,7 +2163,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig12.png"
     },
     {
      "plate": 10,
@@ -2174,7 +2174,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig14.png"
     }
    ],
    "extra": {},
@@ -2200,7 +2200,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig8.png"
     },
     {
      "plate": 6,
@@ -2211,7 +2211,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig9.png"
     },
     {
      "plate": 6,
@@ -2222,7 +2222,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig10.png"
     },
     {
      "plate": 6,
@@ -2233,7 +2233,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig12.png"
     },
     {
      "plate": 6,
@@ -2244,7 +2244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig14.png"
     },
     {
      "plate": 6,
@@ -2255,7 +2255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig15.png"
     },
     {
      "plate": 6,
@@ -2266,7 +2266,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig16.png"
     },
     {
      "plate": 6,
@@ -2277,7 +2277,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig17.png"
     }
    ],
    "extra": {},
@@ -2303,7 +2303,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig11.png"
     },
     {
      "plate": 6,
@@ -2314,7 +2314,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig18.png"
     },
     {
      "plate": 6,
@@ -2325,7 +2325,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig19.png"
     },
     {
      "plate": 6,
@@ -2336,7 +2336,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig20.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig20.png"
     }
    ],
    "extra": {},
@@ -2362,7 +2362,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig13.png"
     }
    ],
    "extra": {},
@@ -2388,7 +2388,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig21.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig21.png"
     }
    ],
    "extra": {},
@@ -2414,7 +2414,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl6_fig22.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl6_fig22.png"
     },
     {
      "plate": 7,
@@ -2425,7 +2425,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig17.png"
     },
     {
      "plate": 9,
@@ -2436,7 +2436,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig27.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig27.png"
     }
    ],
    "extra": {},
@@ -2462,7 +2462,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig5.png"
     },
     {
      "plate": 8,
@@ -2473,7 +2473,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig4.png"
     },
     {
      "plate": 8,
@@ -2484,7 +2484,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -2495,7 +2495,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig11.png"
     },
     {
      "plate": 8,
@@ -2506,7 +2506,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig14.png"
     },
     {
      "plate": 8,
@@ -2517,7 +2517,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig15.png"
     }
    ],
    "extra": {},
@@ -2543,7 +2543,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig14.png"
     },
     {
      "plate": 8,
@@ -2554,7 +2554,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -2565,7 +2565,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig2.png"
     },
     {
      "plate": 8,
@@ -2576,7 +2576,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -2587,7 +2587,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig16.png"
     },
     {
      "plate": 9,
@@ -2598,7 +2598,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig19.png"
     },
     {
      "plate": 9,
@@ -2609,7 +2609,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig20.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig20.png"
     },
     {
      "plate": 9,
@@ -2620,7 +2620,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig21.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig21.png"
     },
     {
      "plate": 10,
@@ -2631,7 +2631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig3a.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig3.png"
     },
     {
      "plate": 10,
@@ -2642,7 +2642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig13.png"
     }
    ],
    "extra": {},
@@ -2668,7 +2668,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig15.png"
     }
    ],
    "extra": {},
@@ -2694,7 +2694,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl7_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl7_fig16.png"
     }
    ],
    "extra": {},
@@ -2720,7 +2720,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig5.png"
     },
     {
      "plate": 8,
@@ -2731,7 +2731,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -2742,7 +2742,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig7.png"
     },
     {
      "plate": 8,
@@ -2753,7 +2753,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig8.png"
     },
     {
      "plate": 8,
@@ -2764,7 +2764,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig17.png"
     },
     {
      "plate": 9,
@@ -2775,7 +2775,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig24.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig24.png"
     },
     {
      "plate": 9,
@@ -2786,7 +2786,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig25.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig25.png"
     },
     {
      "plate": 9,
@@ -2797,7 +2797,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl9_fig26.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl9_fig26.png"
     },
     {
      "plate": 10,
@@ -2808,7 +2808,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig1.png"
     }
    ],
    "extra": {},
@@ -2834,7 +2834,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl8_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl8_fig10.png"
     },
     {
      "plate": 11,
@@ -2845,7 +2845,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig4.png"
     },
     {
      "plate": 11,
@@ -2856,7 +2856,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig6.png"
     },
     {
      "plate": 12,
@@ -2867,7 +2867,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig8.png"
     }
    ],
    "extra": {},
@@ -2893,7 +2893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig2.png"
     }
    ],
    "extra": {},
@@ -2919,7 +2919,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig4.png"
     }
    ],
    "extra": {},
@@ -2945,7 +2945,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig8a.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig8.png"
     },
     {
      "plate": 10,
@@ -2956,7 +2956,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig9a.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig9.png"
     },
     {
      "plate": 10,
@@ -2967,7 +2967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig10.png"
     },
     {
      "plate": 10,
@@ -2978,7 +2978,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig11.png"
     },
     {
      "plate": 10,
@@ -2989,7 +2989,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig15.png"
     },
     {
      "plate": 10,
@@ -3000,7 +3000,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig16.png"
     }
    ],
    "extra": {},
@@ -3026,7 +3026,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl10_fig17a.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl10_fig17.png"
     }
    ],
    "extra": {},
@@ -3052,7 +3052,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig2.png"
     }
    ],
    "extra": {},
@@ -3078,7 +3078,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig3.png"
     }
    ],
    "extra": {},
@@ -3104,7 +3104,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig5.png"
     }
    ],
    "extra": {},
@@ -3130,7 +3130,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig7.png"
     }
    ],
    "extra": {},
@@ -3156,7 +3156,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig8.png"
     },
     {
      "plate": 11,
@@ -3167,7 +3167,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig9.png"
     }
    ],
    "extra": {},
@@ -3193,7 +3193,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig10.png"
     }
    ],
    "extra": {},
@@ -3219,7 +3219,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig11.png"
     }
    ],
    "extra": {},
@@ -3245,7 +3245,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig12.png"
     }
    ],
    "extra": {},
@@ -3271,7 +3271,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl11_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl11_fig13.png"
     }
    ],
    "extra": {},
@@ -3297,7 +3297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -3308,7 +3308,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig2.png"
     },
     {
      "plate": 12,
@@ -3319,7 +3319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -3345,7 +3345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig4.png"
     },
     {
      "plate": 12,
@@ -3356,7 +3356,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig5.png"
     }
    ],
    "extra": {},
@@ -3382,7 +3382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig6.png"
     }
    ],
    "extra": {},
@@ -3408,7 +3408,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig7.png"
     }
    ],
    "extra": {},
@@ -3434,7 +3434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig9.png"
     },
     {
      "plate": 12,
@@ -3445,7 +3445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig10.png"
     },
     {
      "plate": 12,
@@ -3456,7 +3456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig11.png"
     }
    ],
    "extra": {},
@@ -3482,7 +3482,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig12.png"
     }
    ],
    "extra": {},
@@ -3508,7 +3508,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig13.png"
     },
     {
      "plate": 12,
@@ -3519,7 +3519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig14.png"
     }
    ],
    "extra": {},
@@ -3545,7 +3545,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig15.png"
     }
    ],
    "extra": {
@@ -3573,7 +3573,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl12_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl12_fig16.png"
     }
    ],
    "extra": {},
@@ -3599,7 +3599,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -3610,7 +3610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -3621,7 +3621,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig6.png"
     },
     {
      "plate": 13,
@@ -3632,7 +3632,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig7.png"
     },
     {
      "plate": 13,
@@ -3643,7 +3643,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig8.png"
     },
     {
      "plate": 13,
@@ -3654,7 +3654,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig10.png"
     },
     {
      "plate": 13,
@@ -3665,7 +3665,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig11.png"
     },
     {
      "plate": 13,
@@ -3676,7 +3676,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig13.png"
     }
    ],
    "extra": {},
@@ -3702,7 +3702,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -3713,7 +3713,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig4.png"
     },
     {
      "plate": 13,
@@ -3724,7 +3724,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig5.png"
     }
    ],
    "extra": {},
@@ -3750,7 +3750,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig9.png"
     },
     {
      "plate": 13,
@@ -3761,7 +3761,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig12.png"
     }
    ],
    "extra": {},
@@ -3787,7 +3787,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig14.png"
     },
     {
      "plate": 13,
@@ -3798,7 +3798,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl13_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl13_fig15.png"
     }
    ],
    "extra": {},
@@ -3824,7 +3824,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -3835,7 +3835,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -3846,7 +3846,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig6.png"
     },
     {
      "plate": 14,
@@ -3857,7 +3857,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig7.png"
     },
     {
      "plate": 14,
@@ -3868,7 +3868,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig11.png"
     }
    ],
    "extra": {},
@@ -3894,7 +3894,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig3.png"
     },
     {
      "plate": 14,
@@ -3905,7 +3905,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig4.png"
     },
     {
      "plate": 14,
@@ -3916,7 +3916,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -3942,7 +3942,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig8.png"
     },
     {
      "plate": 14,
@@ -3953,7 +3953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig9.png"
     },
     {
      "plate": 14,
@@ -3964,7 +3964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig10.png"
     },
     {
      "plate": 14,
@@ -3975,7 +3975,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig16.png"
     }
    ],
    "extra": {},
@@ -4001,7 +4001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig15.png"
     },
     {
      "plate": 14,
@@ -4012,7 +4012,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig18.png"
     },
     {
      "plate": 14,
@@ -4023,7 +4023,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig19.png"
     },
     {
      "plate": 14,
@@ -4034,7 +4034,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig20.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig20.png"
     }
    ],
    "extra": {},
@@ -4060,7 +4060,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig17.png"
     }
    ],
    "extra": {},
@@ -4086,7 +4086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl14_fig21.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl14_fig21.png"
     }
    ],
    "extra": {},
@@ -4112,7 +4112,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig1.png"
     }
    ],
    "extra": {},
@@ -4138,7 +4138,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig2.png"
     },
     {
      "plate": 15,
@@ -4149,7 +4149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig3.png"
     }
    ],
    "extra": {},
@@ -4175,7 +4175,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig4.png"
     },
     {
      "plate": 15,
@@ -4186,7 +4186,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig5.png"
     },
     {
      "plate": 15,
@@ -4197,7 +4197,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig6.png"
     }
    ],
    "extra": {},
@@ -4223,7 +4223,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig7.png"
     },
     {
      "plate": 15,
@@ -4234,7 +4234,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig8.png"
     },
     {
      "plate": 15,
@@ -4245,7 +4245,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl15_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl15_fig9.png"
     }
    ],
    "extra": {},
@@ -4271,7 +4271,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -4282,7 +4282,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig2.png"
     },
     {
      "plate": 16,
@@ -4293,7 +4293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig3.png"
     }
    ],
    "extra": {},
@@ -4319,7 +4319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig4.png"
     }
    ],
    "extra": {},
@@ -4345,7 +4345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig5.png"
     },
     {
      "plate": 16,
@@ -4356,7 +4356,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -4367,7 +4367,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig7.png"
     }
    ],
    "extra": {},
@@ -4393,7 +4393,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig8.png"
     },
     {
      "plate": 16,
@@ -4404,7 +4404,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig9.png"
     },
     {
      "plate": 16,
@@ -4415,7 +4415,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig10.png"
     }
    ],
    "extra": {},
@@ -4441,7 +4441,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig11.png"
     }
    ],
    "extra": {},
@@ -4467,7 +4467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig12.png"
     }
    ],
    "extra": {},
@@ -4493,7 +4493,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig13.png"
     }
    ],
    "extra": {},
@@ -4519,7 +4519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl16_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl16_fig14.png"
     }
    ],
    "extra": {},
@@ -4545,7 +4545,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig1.png"
     },
     {
      "plate": 17,
@@ -4556,7 +4556,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig2.png"
     },
     {
      "plate": 17,
@@ -4567,7 +4567,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig3.png"
     },
     {
      "plate": 17,
@@ -4578,7 +4578,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig4.png"
     }
    ],
    "extra": {},
@@ -4604,7 +4604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -4615,7 +4615,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig6.png"
     },
     {
      "plate": 17,
@@ -4626,7 +4626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig7.png"
     },
     {
      "plate": 17,
@@ -4637,7 +4637,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig8.png"
     }
    ],
    "extra": {},
@@ -4663,7 +4663,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig9.png"
     },
     {
      "plate": 17,
@@ -4674,7 +4674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig10.png"
     }
    ],
    "extra": {},
@@ -4700,7 +4700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig11.png"
     }
    ],
    "extra": {},
@@ -4726,7 +4726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig12.png"
     }
    ],
    "extra": {},
@@ -4752,7 +4752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig13.png"
     }
    ],
    "extra": {},
@@ -4778,7 +4778,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig14.png"
     },
     {
      "plate": 17,
@@ -4789,7 +4789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig15.png"
     },
     {
      "plate": 17,
@@ -4800,7 +4800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig16.png"
     },
     {
      "plate": 17,
@@ -4811,7 +4811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig17.png"
     }
    ],
    "extra": {},
@@ -4837,7 +4837,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig18.png"
     }
    ],
    "extra": {},
@@ -4863,7 +4863,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig19.png"
     },
     {
      "plate": 17,
@@ -4874,7 +4874,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig20.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig20.png"
     }
    ],
    "extra": {},
@@ -4900,7 +4900,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig21.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig21.png"
     },
     {
      "plate": 17,
@@ -4911,7 +4911,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig22.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig22.png"
     },
     {
      "plate": 17,
@@ -4922,7 +4922,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig23.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig23.png"
     }
    ],
    "extra": {},
@@ -4948,7 +4948,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig24.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig24.png"
     }
    ],
    "extra": {},
@@ -4974,7 +4974,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig25.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig25.png"
     },
     {
      "plate": 17,
@@ -4985,7 +4985,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig26.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig26.png"
     }
    ],
    "extra": {},
@@ -5011,7 +5011,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig27.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig27.png"
     },
     {
      "plate": 17,
@@ -5022,7 +5022,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig28.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig28.png"
     }
    ],
    "extra": {},
@@ -5048,7 +5048,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl17_fig29.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl17_fig29.png"
     }
    ],
    "extra": {},
@@ -5074,7 +5074,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig1.png"
     },
     {
      "plate": 18,
@@ -5085,7 +5085,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig2.png"
     }
    ],
    "extra": {},
@@ -5111,7 +5111,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig3.png"
     },
     {
      "plate": 18,
@@ -5122,7 +5122,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig4.png"
     }
    ],
    "extra": {},
@@ -5148,7 +5148,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig5.png"
     },
     {
      "plate": 18,
@@ -5159,7 +5159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig6.png"
     }
    ],
    "extra": {},
@@ -5185,7 +5185,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig7.png"
     },
     {
      "plate": 18,
@@ -5196,7 +5196,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig8.png"
     },
     {
      "plate": 18,
@@ -5207,7 +5207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig9.png"
     },
     {
      "plate": 18,
@@ -5218,7 +5218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig10.png"
     }
    ],
    "extra": {},
@@ -5244,7 +5244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig11.png"
     },
     {
      "plate": 18,
@@ -5255,7 +5255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig18.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig18.png"
     },
     {
      "plate": 18,
@@ -5266,7 +5266,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig19.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig19.png"
     }
    ],
    "extra": {},
@@ -5292,7 +5292,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig12.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig12.png"
     }
    ],
    "extra": {},
@@ -5318,7 +5318,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig13.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig13.png"
     },
     {
      "plate": 18,
@@ -5329,7 +5329,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig14.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig14.png"
     }
    ],
    "extra": {},
@@ -5355,7 +5355,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig15.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig15.png"
     },
     {
      "plate": 18,
@@ -5366,7 +5366,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig17.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig17.png"
     }
    ],
    "extra": {},
@@ -5392,7 +5392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig16.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig16.png"
     }
    ],
    "extra": {},
@@ -5418,7 +5418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl18_fig20.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl18_fig20.png"
     }
    ],
    "extra": {},
@@ -5444,7 +5444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig01.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -5455,7 +5455,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig02.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig2.png"
     }
    ],
    "extra": {},
@@ -5481,7 +5481,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig03.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig3.png"
     },
     {
      "plate": 19,
@@ -5492,7 +5492,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig04.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig4.png"
     }
    ],
    "extra": {},
@@ -5518,7 +5518,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig05.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig5.png"
     },
     {
      "plate": 19,
@@ -5529,7 +5529,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig06.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig6.png"
     },
     {
      "plate": 19,
@@ -5540,7 +5540,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig07.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig7.png"
     }
    ],
    "extra": {},
@@ -5566,7 +5566,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig08.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig8.png"
     }
    ],
    "extra": {},
@@ -5592,7 +5592,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig09.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig9.png"
     },
     {
      "plate": 19,
@@ -5603,7 +5603,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig10.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig10.png"
     },
     {
      "plate": 19,
@@ -5614,7 +5614,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1992-harwood-kerguelen/crops/pl19_fig11.png"
+     "crop_image": "atlas/1992-harwood-kerguelen/pm/pl19_fig11.png"
     }
    ],
    "extra": {},

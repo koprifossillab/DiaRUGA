@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -65,7 +65,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -98,7 +98,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl1_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -124,7 +124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -135,7 +135,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -161,7 +161,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -172,7 +172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -198,7 +198,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -209,7 +209,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl2_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -235,7 +235,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl3_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -246,7 +246,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl3_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -272,7 +272,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl3_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -283,7 +283,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl3_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -294,7 +294,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl3_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -320,7 +320,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -331,7 +331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -357,7 +357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -368,7 +368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -394,7 +394,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -405,7 +405,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig6.png"
     }
    ],
    "extra": {},
@@ -431,7 +431,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig7.png"
     },
     {
      "plate": 4,
@@ -442,7 +442,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -453,7 +453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl4_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl4_fig9.png"
     }
    ],
    "extra": {},
@@ -479,7 +479,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig1.png"
     }
    ],
    "extra": {},
@@ -505,7 +505,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig2.png"
     },
     {
      "plate": 5,
@@ -516,7 +516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -527,7 +527,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -553,7 +553,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -579,7 +579,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -605,7 +605,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -616,7 +616,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl5_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -642,7 +642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -653,7 +653,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -664,7 +664,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -690,7 +690,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig4.png"
     },
     {
      "plate": 6,
@@ -701,7 +701,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -712,7 +712,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig6.png"
     },
     {
      "plate": 6,
@@ -723,7 +723,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl6_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -749,7 +749,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl7_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -760,7 +760,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl7_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -771,7 +771,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl7_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl7_fig3.png"
     },
     {
      "plate": 7,
@@ -782,7 +782,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl7_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl7_fig4.png"
     }
    ],
    "extra": {},
@@ -808,7 +808,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -819,7 +819,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig2.png"
     }
    ],
    "extra": {},
@@ -845,7 +845,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig3.png"
     }
    ],
    "extra": {},
@@ -871,7 +871,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -897,7 +897,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -923,7 +923,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -934,7 +934,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig7.png"
     },
     {
      "plate": 8,
@@ -945,7 +945,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig8.png"
     },
     {
      "plate": 8,
@@ -956,7 +956,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -967,7 +967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl8_fig10.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl8_fig10.png"
     }
    ],
    "extra": {},
@@ -993,7 +993,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig1.png"
     }
    ],
    "extra": {},
@@ -1019,7 +1019,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -1045,7 +1045,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig3.png"
     },
     {
      "plate": 9,
@@ -1056,7 +1056,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -1082,7 +1082,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig5.png"
     },
     {
      "plate": 9,
@@ -1093,7 +1093,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -1119,7 +1119,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig7.png"
     },
     {
      "plate": 9,
@@ -1130,7 +1130,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig8.png"
     },
     {
      "plate": 9,
@@ -1141,7 +1141,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl9_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl9_fig9.png"
     }
    ],
    "extra": {},
@@ -1167,7 +1167,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig1.png"
     }
    ],
    "extra": {},
@@ -1193,7 +1193,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -1204,7 +1204,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig3.png"
     },
     {
      "plate": 10,
@@ -1215,7 +1215,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig11.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig11.png"
     }
    ],
    "extra": {},
@@ -1241,7 +1241,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig4.png"
     },
     {
      "plate": 16,
@@ -1252,7 +1252,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -1263,7 +1263,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig7.png"
     }
    ],
    "extra": {},
@@ -1289,7 +1289,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig5.png"
     },
     {
      "plate": 10,
@@ -1300,7 +1300,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig6.png"
     },
     {
      "plate": 10,
@@ -1311,7 +1311,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig7.png"
     }
    ],
    "extra": {},
@@ -1337,7 +1337,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig8.png"
     },
     {
      "plate": 10,
@@ -1348,7 +1348,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig9.png"
     }
    ],
    "extra": {},
@@ -1374,7 +1374,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl10_fig10.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl10_fig10.png"
     }
    ],
    "extra": {},
@@ -1685,7 +1685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -1696,7 +1696,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig2.png"
     }
    ],
    "extra": {},
@@ -1722,7 +1722,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -1748,7 +1748,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig4.png"
     }
    ],
    "extra": {},
@@ -1774,7 +1774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig5.png"
     }
    ],
    "extra": {},
@@ -1800,7 +1800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig6.png"
     }
    ],
    "extra": {},
@@ -1826,7 +1826,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig7.png"
     }
    ],
    "extra": {},
@@ -1852,7 +1852,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig8.png"
     }
    ],
    "extra": {},
@@ -1878,7 +1878,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig9.png"
     },
     {
      "plate": 12,
@@ -1889,7 +1889,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig10.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig10.png"
     }
    ],
    "extra": {},
@@ -1915,7 +1915,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig11.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig11.png"
     },
     {
      "plate": 12,
@@ -1926,7 +1926,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig12.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig12.png"
     },
     {
      "plate": 12,
@@ -1937,7 +1937,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig13.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig13.png"
     },
     {
      "plate": 12,
@@ -1948,7 +1948,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl12_fig14.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl12_fig14.png"
     }
    ],
    "extra": {},
@@ -1974,7 +1974,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -1985,7 +1985,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -1996,7 +1996,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -2007,7 +2007,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig4.png"
     }
    ],
    "extra": {},
@@ -2033,7 +2033,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig5.png"
     }
    ],
    "extra": {},
@@ -2059,7 +2059,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl13_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl13_fig6.png"
     }
    ],
    "extra": {},
@@ -2085,7 +2085,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -2096,7 +2096,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig2.png"
     }
    ],
    "extra": {},
@@ -2122,7 +2122,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig3.png"
     }
    ],
    "extra": {},
@@ -2148,7 +2148,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig4.png"
     },
     {
      "plate": 14,
@@ -2159,7 +2159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -2185,7 +2185,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig6.png"
     },
     {
      "plate": 14,
@@ -2196,7 +2196,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig7.png"
     }
    ],
    "extra": {},
@@ -2222,7 +2222,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig8.png"
     },
     {
      "plate": 14,
@@ -2233,7 +2233,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig9.png"
     }
    ],
    "extra": {},
@@ -2259,7 +2259,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl14_fig10.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl14_fig10.png"
     }
    ],
    "extra": {},
@@ -2285,7 +2285,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig1.png"
     },
     {
      "plate": 15,
@@ -2296,7 +2296,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig2.png"
     }
    ],
    "extra": {},
@@ -2322,7 +2322,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig3.png"
     }
    ],
    "extra": {},
@@ -2348,7 +2348,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig4.png"
     },
     {
      "plate": 15,
@@ -2359,7 +2359,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig5.png"
     }
    ],
    "extra": {},
@@ -2385,7 +2385,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig06.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig6.png"
     },
     {
      "plate": 15,
@@ -2396,7 +2396,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig07.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig7.png"
     },
     {
      "plate": 15,
@@ -2407,7 +2407,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig8.png"
     },
     {
      "plate": 15,
@@ -2418,7 +2418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl15_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl15_fig9.png"
     }
    ],
    "extra": {},
@@ -2444,7 +2444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig01.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig1.png"
     }
    ],
    "extra": {},
@@ -2470,7 +2470,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig02.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig2.png"
     },
     {
      "plate": 16,
@@ -2481,7 +2481,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig03.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig3.png"
     }
    ],
    "extra": {},
@@ -2507,7 +2507,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig04.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig4.png"
     },
     {
      "plate": 16,
@@ -2518,7 +2518,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig05.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig5.png"
     }
    ],
    "extra": {},
@@ -2544,7 +2544,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig08.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig8.png"
     },
     {
      "plate": 16,
@@ -2555,7 +2555,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig09.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig9.png"
     }
    ],
    "extra": {},
@@ -2581,7 +2581,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1975-mccollum-southernocean/crops/pl16_fig10.png"
+     "crop_image": "atlas/1975-mccollum-southernocean/pm/pl16_fig10.png"
     }
    ],
    "extra": {},

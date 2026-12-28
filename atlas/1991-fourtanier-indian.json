@@ -4,7 +4,7 @@
   "title": "Fourtanier, E. (1991) 적도 인도양 ODP Site 758 규조 생층서 (Proc. ODP Sci. Results 121, ch.7 · doi:10.2973/odp.proc.sr.121.137.1991)",
   "short": "1991 Fourtanier 적도 인도양",
   "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
-  "source_sha256": "23834247a0d96dd55d31fe840bde0586331212a80b0eaaac340cfcc5205fb823",
+  "source_sha256": "0081ba7f6074e363be51406581b5d47bf2159a3ed0b880316352189ac066cf56",
   "note": "도판 5장 · 그림 54개 · 종 항목 48개"
  },
  "entries": [
@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig01.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig02.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -80,7 +80,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig03.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -106,7 +106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig04.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -132,7 +132,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig05.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig5.png"
     },
     {
      "plate": 2,
@@ -143,7 +143,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig03.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig3.png"
     }
    ],
    "extra": {},
@@ -169,7 +169,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig06.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -195,7 +195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl1_fig07.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -221,7 +221,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig01.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -247,7 +247,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig02.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -273,7 +273,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig04.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -299,7 +299,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig5a.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -325,7 +325,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig06.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -351,7 +351,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig07.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -377,7 +377,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig08.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -403,7 +403,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig09.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig9.png"
     }
    ],
    "extra": {},
@@ -429,7 +429,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig10.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig10.png"
     }
    ],
    "extra": {},
@@ -455,7 +455,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig11.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig11.png"
     }
    ],
    "extra": {},
@@ -481,7 +481,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl2_fig12.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -507,7 +507,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig01.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig1.png"
     }
    ],
    "extra": {},
@@ -533,7 +533,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig02.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -559,7 +559,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig03.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig3.png"
     },
     {
      "plate": 5,
@@ -570,7 +570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig14.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig14.png"
     }
    ],
    "extra": {},
@@ -596,7 +596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig04.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig4.png"
     }
    ],
    "extra": {},
@@ -622,7 +622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig05.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -648,7 +648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig06.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -659,7 +659,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig08.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -685,7 +685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl3_fig07.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -711,7 +711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig01.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig1.png"
     }
    ],
    "extra": {},
@@ -737,7 +737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig02.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -763,7 +763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig03.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -789,7 +789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig04.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -815,7 +815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig05.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -841,7 +841,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig06.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig6.png"
     }
    ],
    "extra": {},
@@ -867,7 +867,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig07.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -893,7 +893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig08.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig8.png"
     }
    ],
    "extra": {},
@@ -919,7 +919,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig09.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig9.png"
     }
    ],
    "extra": {},
@@ -945,7 +945,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig10.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig10.png"
     }
    ],
    "extra": {},
@@ -971,7 +971,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig11.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig11.png"
     }
    ],
    "extra": {},
@@ -997,7 +997,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl4_fig12.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -1023,7 +1023,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig01.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -1034,7 +1034,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig02.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -1060,7 +1060,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig03.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -1086,7 +1086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig04.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig4.png"
     },
     {
      "plate": 5,
@@ -1097,7 +1097,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig05.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -1106,9 +1106,9 @@
   {
    "seq": 41,
    "item_no": null,
-   "name": "Triceratium schuhii",
+   "name": "Triceratium schulzii",
    "genus": "Triceratium",
-   "binomial": "Triceratium schuhii",
+   "binomial": "Triceratium schulzii",
    "rank": "species",
    "infra": null,
    "authority": null,
@@ -1123,7 +1123,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig06.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -1149,7 +1149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig07.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -1158,9 +1158,9 @@
   {
    "seq": 43,
    "item_no": null,
-   "name": "Stephanopyxis schuhii",
+   "name": "Stephanopyxis schulzii",
    "genus": "Stephanopyxis",
-   "binomial": "Stephanopyxis schuhii",
+   "binomial": "Stephanopyxis schulzii",
    "rank": "species",
    "infra": null,
    "authority": null,
@@ -1175,7 +1175,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig08.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -1201,7 +1201,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig09.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig9.png"
     },
     {
      "plate": 5,
@@ -1212,7 +1212,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig10.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig10.png"
     }
    ],
    "extra": {},
@@ -1238,7 +1238,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig11.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig11.png"
     }
    ],
    "extra": {},
@@ -1264,7 +1264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig12.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -1290,7 +1290,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig13.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig13.png"
     }
    ],
    "extra": {},
@@ -1316,7 +1316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fourtanier-indian/crops/pl5_fig15.png"
+     "crop_image": "atlas/1991-fourtanier-indian/pm/pl5_fig15.png"
     }
    ],
    "extra": {},

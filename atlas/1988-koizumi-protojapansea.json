@@ -1,0 +1,608 @@
+{
+ "atlas": {
+  "key": "1988-koizumi-protojapansea",
+  "title": "Koizumi, I. (1988) 전기 마이오세 원시 동해의 규조 (J. Paleont. Soc. Korea)",
+  "short": "1988 Koizumi 원시 동해",
+  "source": "PaperMeister 의 도판 이미지 · tools/plate_figs.py 의 CAPTIONS",
+  "source_sha256": "9ec876780b815e465eee916a2f6d28dad8e6e0ce252a8b945ad8ded4f1bc7ecc",
+  "note": "도판 2장 · 그림 31개 · 종 항목 17개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Achnanthes lanceolata",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes lanceolata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig1.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Plagiogramma staurophorum",
+   "genus": "Plagiogramma",
+   "binomial": "Plagiogramma staurophorum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig2.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Paralia sulcata",
+   "genus": "Paralia",
+   "binomial": "Paralia sulcata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig3.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Rhopalodia gibberula",
+   "genus": "Rhopalodia",
+   "binomial": "Rhopalodia gibberula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig4.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Rhizosolenia miocenica",
+   "genus": "Rhizosolenia",
+   "binomial": "Rhizosolenia miocenica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig5.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig6.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "1",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig1.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Asterionella formosa",
+   "genus": "Asterionella",
+   "binomial": "Asterionella formosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig7.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig2.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Melosira distans var. alpigena",
+   "genus": "Melosira",
+   "binomial": "Melosira distans",
+   "rank": "infraspecies",
+   "infra": "var. alpigena",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig8.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig9.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig8.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Melosira granulata",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig10.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "17",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig17.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig9.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Melosira distans",
+   "genus": "Melosira",
+   "binomial": "Melosira distans",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig11.png"
+    },
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig13.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig6.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Melosira islandica",
+   "genus": "Melosira",
+   "binomial": "Melosira islandica",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig14.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig4.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Melosira granulata var. curvata",
+   "genus": "Melosira",
+   "binomial": "Melosira granulata",
+   "rank": "infraspecies",
+   "infra": "var. curvata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "15",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig15.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Melosira islandica f. curvata",
+   "genus": "Melosira",
+   "binomial": "Melosira islandica",
+   "rank": "infraspecies",
+   "infra": "f. curvata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 1,
+     "plate_label": null,
+     "figures": "16",
+     "book_page": 4,
+     "pdf_page": 3,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl1_fig16.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig5.png"
+    }
+   ],
+   "extra": {},
+   "line": 1
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Actinocyclus tenellus",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus tenellus",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig3.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "13",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig13.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Melosira distans var. lirata",
+   "genus": "Melosira",
+   "binomial": "Melosira distans",
+   "rank": "infraspecies",
+   "infra": "var. lirata",
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig7.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Actinoptychus senarius",
+   "genus": "Actinoptychus",
+   "binomial": "Actinoptychus senarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "11",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig11.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  },
+  {
+   "seq": 17,
+   "item_no": null,
+   "name": "Actinocyclus octonarius",
+   "genus": "Actinocyclus",
+   "binomial": "Actinocyclus octonarius",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "12",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig12.png"
+    },
+    {
+     "plate": 2,
+     "plate_label": null,
+     "figures": "14",
+     "book_page": 6,
+     "pdf_page": 5,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/1988-koizumi-protojapansea/pm/pl2_fig14.png"
+    }
+   ],
+   "extra": {},
+   "line": 2
+  }
+ ]
+}

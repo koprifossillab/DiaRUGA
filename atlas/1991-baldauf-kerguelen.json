@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -98,7 +98,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -124,7 +124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl1_fig07.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -150,7 +150,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl2_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -161,7 +161,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl2_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl2_fig2.png"
     },
     {
      "plate": 3,
@@ -172,7 +172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -183,7 +183,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -194,7 +194,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -205,7 +205,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig6.png"
     },
     {
      "plate": 5,
@@ -216,7 +216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -242,7 +242,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl2_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -253,7 +253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl2_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl2_fig4.png"
     },
     {
      "plate": 2,
@@ -264,7 +264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl2_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl2_fig5.png"
     },
     {
      "plate": 3,
@@ -275,7 +275,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -286,7 +286,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl3_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl3_fig4.png"
     },
     {
      "plate": 4,
@@ -297,7 +297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -308,7 +308,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -319,7 +319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -330,7 +330,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig4.png"
     },
     {
      "plate": 4,
@@ -341,7 +341,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -352,7 +352,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl4_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl4_fig6.png"
     }
    ],
    "extra": {},
@@ -378,7 +378,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig1.png"
     }
    ],
    "extra": {},
@@ -404,7 +404,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -430,7 +430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -456,7 +456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -482,7 +482,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -508,7 +508,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig07.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -519,7 +519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig08.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -545,7 +545,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig09.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -571,7 +571,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl5_fig10.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl5_fig10.png"
     }
    ],
    "extra": {},
@@ -597,7 +597,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -608,7 +608,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -634,7 +634,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig2.png"
     }
    ],
    "extra": {},
@@ -660,7 +660,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -671,7 +671,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -697,7 +697,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig5.png"
     }
    ],
    "extra": {},
@@ -723,7 +723,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig07.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -749,7 +749,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig08.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -775,7 +775,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl6_fig09.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl6_fig9.png"
     }
    ],
    "extra": {},
@@ -801,7 +801,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig01.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig1.png"
     }
    ],
    "extra": {},
@@ -827,7 +827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig02.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig2.png"
     }
    ],
    "extra": {},
@@ -853,7 +853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig03.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -879,7 +879,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig04.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig4.png"
     }
    ],
    "extra": {},
@@ -905,7 +905,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig05.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -931,7 +931,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig06.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -957,7 +957,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig07.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig7.png"
     }
    ],
    "extra": {},
@@ -983,7 +983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig08.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig8.png"
     }
    ],
    "extra": {},
@@ -1009,7 +1009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig09.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -1035,7 +1035,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig10.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig10.png"
     }
    ],
    "extra": {},
@@ -1061,7 +1061,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig11.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig11.png"
     }
    ],
    "extra": {},
@@ -1087,7 +1087,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig12.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig12.png"
     }
    ],
    "extra": {},
@@ -1113,7 +1113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig13.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig13.png"
     }
    ],
    "extra": {},
@@ -1139,7 +1139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig14.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig14.png"
     }
    ],
    "extra": {},
@@ -1165,7 +1165,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-baldauf-kerguelen/crops/pl7_fig15.png"
+     "crop_image": "atlas/1991-baldauf-kerguelen/pm/pl7_fig15.png"
     }
    ],
    "extra": {},

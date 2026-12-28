@@ -12,6 +12,7 @@
 """
 
 import json as _json
+import re as _re
 from pathlib import Path as _Path
 
 
@@ -32,6 +33,18 @@ def _load_ak85_captions():
     # 파서가 놓쳤다 — `peragalli` 앞의 "cf." 뒤 저자 인용이 규칙과 안 맞아서다.
     # 부록에 없는 비교종이라 검산에 안 걸려 나중에야 눈에 띄었다. 손으로 채운다
     out[46].update({k: "Rouxia cf. peragalli Brun and Héribaud" for k in (6, 7, 8, 12)})
+    # Plate 22·15·44 는 PM 의 상자와 번호를 대조하다 드러났다(365) — 22 는 캡션의
+    # 번호(`1-2, 5A-B, 8`)가 학명 꼬리에 붙어 그 다섯 자리가 빠졌고, 15 는 닫는
+    # 괄호 뒤의 `12, 14-15, …` 를, 44 는 첫 그림을 놓쳤다. 캡션을 보고 채운다
+    nk = "Neodenticula kamtschatica (Zabelina) Akiba and Yanagisawa n. comb"
+    out[22] = {k: nk for k in (*out[22], 1, 2, "5a", "5b", 8)}
+    out[15].update({k: "Denticulopsis dimorpha (Schrader) Simonsen"
+                    for k in (12, 14, 15, 17, 24, 25)})
+    out[44][1] = "Rhizosolenia barboi Brun"
+    # 학명 뒤의 그림 설명(`, (1-3) girdle view …`)도 함께 붙어 온 다섯 종이 있다
+    for figs in out.values():
+        for k, name in figs.items():
+            figs[k] = _re.sub(r",? \(\d[^)]*\) .*$", "", name)
     return out
 
 
@@ -1827,7 +1840,7 @@ CAPTIONS = {
   18: {1: 'Lisitzinia ornata', 2: 'Lisitzinia ornata', 3: 'Lisitzinia ornata', 4: 'Lisitzinia ornata'},
   19: {1: 'Hemiaulus taurus n. sp.', 2: 'Hemiaulus taurus n. sp.', 3: 'Hemiaulus taurus n. sp.', 4: 'Hemiaulus taurus n. sp.', 5: 'Hemiaulus taurus n. sp.', 6: 'Hemiaulus taurus n. sp.', 7: 'Hemiaulus taurus n. sp.', 8: 'Hemiaulus taurus n. sp.'},
   20: {1: 'Hemiaulus caracteristicus', 2: 'Hemiaulus caracteristicus', 3: 'Hemiaulus caracteristicus', 4: 'Hemiaulus caracteristicus', 5: 'Hemiaulus caracteristicus', 6: 'Hemiaulus incisus', 7: 'Hemiaulus sp.', 8: 'Hemiaulus sp.', 9: 'Hemiaulus sp.'},
-  21: {1: 'Hemiaulus reflexispinosus', 2: 'Hemiaulus reflexispinosus', 3: 'Hemiaulus reflexispinosus', 4: 'Skeletonema barbadensis', 5: 'Baxtena brunii', 6: 'Baxtena brunii', 7: 'Baxtena brunii', 8: 'Navicula udintsevii', 9: 'Grammatophora sp.', 10: 'Sceptroneis pesplanus', 11: 'Rouxia granda', 12: 'Rouxia obesa', 13: 'Rouxia hannae'},
+  21: {1: 'Hemiaulus reflexispinosus', 2: 'Hemiaulus reflexispinosus', 3: 'Hemiaulus reflexispinosus', 4: 'Skeletonema barbadensis', 5: 'Baxteria brunii', 6: 'Baxteria brunii', 7: 'Baxteria brunii', 8: 'Navicula udintsevii', 9: 'Grammatophora sp.', 10: 'Sceptroneis pesplanus', 11: 'Rouxia granda', 12: 'Rouxia obesa', 13: 'Rouxia hannae'},
   22: {1: 'Kozloviella minor', 2: 'Hyalodiscus sp.', 3: 'Stictodiscus novaezealandica', 4: 'Coscinodiscus praenitidus', 5: 'Coscinodiscus praenitidus', 6: 'Rocella schraderi', 7: 'Stictodiscus sp.', 8: 'Stictodiscus sp.', 9: 'Goniothecium odontella'},
   23: {1: 'Brightwellia spiralis', 2: 'Brightwellia spiralis', 3: 'Brightwellia spiralis', 4: 'Coscinodiscus bulliens', 5: 'Coscinodiscus bulliens v. 1', 6: 'Coscinodiscus excavatus v. tuberosa'},
   24: {1: 'Rossiella sp.', 2: 'Rossiella sp.', 3: 'Synedra jouseana', 4: 'Synedra jouseana', 5: 'Synedra jouseana', 6: 'Synedra jouseana', 7: 'Synedra jouseana', 8: 'Sceptroneis ligulatus', 9: 'Pleurosigma sp.', 10: 'Rhizosolenia praebarboi'},
@@ -2600,7 +2613,7 @@ CAPTIONS = {
   3: {1: 'Brightwellia coronata', 2: 'Coscinodiscus sp. 6', 3: 'Coscinodiscus praenitidus', 4: 'Glyphodiscus sp.', 5: 'Stictodiscus californicus var. nitida', 6: 'Coscinodiscus sp. 7', 7: 'Thalassiosira? sp. 1', 8: 'Thalassiosira? sp. 1', 9: 'Coscinodiscus sp. 7', 10: 'Melosira sulcata'},
   4: {1: 'Coscinodiscus demergitus n. sp.', 2: 'Coscinodiscus demergitus n. sp.', 3: 'Coscinodiscus demergitus n. sp.', 4: 'Coscinodiscus aff. tabularis', 5: 'Coscinodiscus oligocenicus', 6: 'Coscinodiscus oligocenicus', 7: 'Coscinodiscus oligocenicus', 8: 'Coscinodiscus oligocenicus', 9: 'Coscinodiscus oligocenicus', 10: 'Coscinodiscus oligocenicus', 11: 'Genus and species indet. 2', 12: 'Melosira concentrica'},
   5: {1: 'Thalassiosira eccentrica var. leasareolatus', 2: 'Coscinodiscus sp. 3', 3: 'Coscinodiscus sp. 8', 4: 'Coscinodiscus sp. 8', 5: 'Genus and species indet.', 6: 'Coscinodiscus sp. 4', 7: 'Coscinodiscus vetustissimus'},
-  6: {1: 'Coscinodiscus sp. 2', 2: 'Coscinodiscus sp. 2', 3: 'Stephanopyxis inordinata', 4: 'Stephanopyxis inordinata', 5: 'Coscinodiscus gorbunowi?', 6: 'Coscinodiscus sp. 5', 7: 'Coscinodiscus sp. 1', 8: 'Coscinodiscus sp. 1', 9: 'Actinoptychus undulatus', 10: 'Melosira sulcata', 11: 'Melosira sulcata'},
+  6: {1: 'Coscinodiscus sp. 2', 2: 'Coscinodiscus sp. 2', 3: 'Stephanopyxis inordinata', 4: 'Stephanopyxis inordinata', 5: 'Coscinodiscus gorbunowii?', 6: 'Coscinodiscus sp. 5', 7: 'Coscinodiscus sp. 1', 8: 'Coscinodiscus sp. 1', 9: 'Actinoptychus undulatus', 10: 'Melosira sulcata', 11: 'Melosira sulcata'},
   7: {1: 'Coscinodiscus heteroporus', 2: 'Coscinodiscus heteroporus', 3: 'Coscinodiscus apiculatus', 4: 'Coscinodiscus decrescens', 5: 'Coscinodiscus sp.', 6: 'Coscinodiscus radiatus', 7: 'Melosira sp. 1', 8: 'Melosira sp. 1', 9: 'Melosira sp. 1'},
   8: {1: 'Coscinodiscus heteroporus', 2: 'Coscinodiscus aff. radiatus', 3: 'Coscinodiscus marginatus', 4: 'Coscinodiscus subtilis', 5: 'Coscinodiscus subtilis', 6: 'Coscinodiscus subtilis', 7: 'Coscinodiscus marginatus'},
   9: {1: 'Coscinodiscus perforatus', 2: 'Pterotheca kittoniana var. kamtschatika', 3: 'Craspedodiscus aff. elegans', 4: 'Thalassiosira sp.', 5: 'Pterotheca kittoniana var. kamtschatika', 6: 'Coscinodiscus perforatus', 7: 'Coscinodiscus lentiginosus', 8: 'Coscinodiscus lentiginosus', 9: 'Coscinodiscus curvatulus'},
@@ -2647,7 +2660,7 @@ CAPTIONS = {
   4: {1: 'Sceptroneis propinqua n. sp.', 2: 'Sceptroneis propinqua n. sp.', 3: 'Sceptroneis propinqua n. sp.', 4: 'Sceptroneis propinqua n. sp.', 5: 'Sceptroneis propinqua n. sp.', 6: 'Sceptroneis propinqua n. sp.', 7: 'Sceptroneis propinqua n. sp.', 8: 'Sceptroneis propinqua n. sp.', 9: 'Sceptroneis sp.', 10: 'Genus and species indet.', 11: 'Sceptroneis aff. caducea', 12: 'Sceptroneis aff. caducea', 13: 'Sceptroneis aff. caducea', 14: 'Sceptroneis aff. caducea', 15: 'Sceptroneis aff. caducea', 16: 'Sceptroneis aff. caducea'},
   5: {1: 'Thalassiothrix miocenica', 2: 'Synedra miocenica', 3: 'Thalassionema hirosakiensis', 4: 'Thalassionema hirosakiensis', 5: 'Thalassionema lineatum', 6: 'Thalassionema hirosakiensis', 7: 'Thalassionema hirosakiensis', 8: 'Thalassionema nitzschioides', 9: 'Thalassionema lineatum', 10: 'Synedra pulchella', 11: 'Synedra pulchella', 12: 'Dimerogramma fossile', 13: 'Dimerogramma fossile', 14: 'Rhaphoneis robustata n. sp.', 15: 'Rhaphoneis parallelica n. sp.', 16: 'Rhaphoneis parallelica n. sp.', 17: 'Rhaphoneis parallelica n. sp.', 18: 'Rhaphoneis parallelica n. sp.', 19: 'Rhaphoneis parallelica n. sp.', 20: 'Rhaphoneis ossiformis n. sp.', 21: 'Pseudodimerogramma sp. 1', 22: 'Dimerogramma fossile', 23: 'Rhaphoneis margaritalimbata', 24: 'Rhaphoneis margaritalimbata', 25: 'Pleurosigma planktonica n. sp.'},
   6: {1: 'Goniothecium odontella', 2: 'Goniothecium odontella', 3: 'Goniothecium decoratum', 4: 'Goniothecium odontella', 5: 'Goniothecium decoratum', 6: 'Goniothecium tenue', 7: 'Goniothecium tenue', 8: 'Goniothecium tenue', 9: 'Goniothecium tenue', 10: 'Goniothecium tenue', 11: 'Chaetoceros sp. 2', 12: 'Periptera tetracladia', 13: 'Dicladia norwegica n. sp.', 14: 'Dicladia norwegica n. sp.', 15: 'Chaetoceros sp.', 16: 'Dicladia elliptica n. sp.'},
-  7: {1: 'Rhizosolenia hebetata var. subacuta', 2: 'Rhizosolenia hebetata f. semispina', 3: 'Rhizosolenia hebetata var. subacuta', 4: 'Rhaphoneis amphiceros', 5: 'Rhabdonema sp.', 6: 'Dimerogramma furcigerum', 7: 'Rhaphoneis angulata n. sp.', 8: 'Rhizosolenia pokrovskajae', 9: 'Rhizosolenia pokrovskajae', 10: 'Rhizosolenia praebarboi', 11: 'Rhaphoneis wicomicoensis', 12: 'Rhaphoneis amphiceros', 13: 'Rhabdonema sp.', 14: 'Rouxia isopolica', 15: 'Rouxia sp.', 16: 'Raphidodiscus marylandicus', 17: 'Rouxia granda n. sp.', 18: 'Rhaphoneis elliptica n. sp.', 19: 'Dimerogramma aff. fulvum', 20: 'Dimerogramma aff. fulvum', 21: 'Rhaphoneis amphiceros?'},
+  7: {1: 'Rhizosolenia hebetata var. subacuta', 2: 'Rhizosolenia hebetata f. semispina', 3: 'Rhizosolenia hebetata var. subacuta', 4: 'Rhaphoneis amphiceros', 5: 'Rhabdonema sp.', 6: 'Dimerogramma furcigerum', 7: 'Rhaphoneis angulata n. sp.', 8: 'Rhizosolenia pokrovskajae', 9: 'Rhizosolenia pokrovskajae', 10: 'Rhizosolenia praebarboi', 11: 'Rhaphoneis wicomicoensis', 12: 'Rhaphoneis amphiceros', 13: 'Rhabdonema sp.', '14a': 'Rhaphoneis gemmifera', '14b': 'Rouxia isopolica', 15: 'Rouxia sp.', 16: 'Raphidodiscus marylandicus', 17: 'Rouxia granda n. sp.', 18: 'Rhaphoneis elliptica n. sp.', 19: 'Dimerogramma aff. fulvum', 20: 'Dimerogramma aff. fulvum', 21: 'Rhaphoneis amphiceros?'},
   8: {1: 'Cymatosira biharensis', 2: 'Cymatosira biharensis', 3: 'Cymatosira biharensis', 4: 'Cymatosira biharensis', 5: 'Cymatosira biharensis', 6: 'Cymatosira cornuta n. sp.', 7: 'Cymatosira biharensis', 8: 'Cymatosira lorenziana', 9: 'Cymatosira lorenziana', 10: 'Genus and species indet.', 11: 'Rutilaria areolata', 12: 'Rutilaria areolata', 13: 'Cymatosira sp.', 14: 'Cymatosira fossilis n. sp.', 15: 'Cymatosira fossilis n. sp.', 16: 'Cymatosira robusta n. sp.', 17: 'Cymatosira robusta n. sp.', 18: 'Mediaria splendida', 19: 'Cymatosira praecompacta n. sp.', 20: 'Cymatosira sp.', 21: 'Cymatosira fossilis n. sp.', 22: 'Cymatosira compacta n. sp.', 23: 'Cymatosira praecompacta n. sp.', 24: 'Cymatosira praecompacta n. sp.', 25: 'Cymatosira compacta n. sp.'},
   9: {1: 'Rhizosolenia bulbosa n. sp.', 2: 'Rhizosolenia bulbosa n. sp.', 3: 'Rhizosolenia hebetata var. volatis n. sp.', 4: 'Rhizosolenia norwegica n. sp.', 5: 'Rhizosolenia miocenica', 6: 'Pterotheca carinifera', 7: 'Pseudopyxilla americana', 8: 'Pseudopyxilla directa', 9: 'Pseudopyxilla directa', 10: 'Rhizosolenia norwegica n. sp.', 11: 'Rhizosolenia miocenica', 12: 'Rhizosolenia styliformis', 13: 'Rhizosolenia miocenica', 14: 'Rhizosolenia miocenica', 15: 'Rhizosolenia hebetata f. semispina', 16: 'Rhizosolenia praebarboi', 17: 'Rhizosolenia barboi'},
   10: {1: 'Hemiaulus sp.', 2: 'Hemiaulus sp.', 3: 'Hemiaulus sp.', 4: 'Hemiaulus sp.', 5: 'Hemiaulus malleolus', 6: 'Hemiaulus malleolus?', 7: 'Hemiaulus pungens', 8: 'Hemiaulus pungens', 9: 'Hemiaulus pungens', 10: 'Hemiaulus sp. a', 11: 'Hemiaulus danicus', 12: 'Hemiaulus danicus', 13: 'Hemiaulus sp.', 14: 'Hemiaulus malleolus', 15: 'Eucampia aff. balaustium', 16: 'Eucampia aff. balaustium', 17: 'Eucampia balaustium', 18: 'Eucampia balaustium', 19: 'Hemiaulus kittonii', 20: 'Hemiaulus polycystinorum', 21: 'Hemiaulus polycystinorum'},
@@ -6823,8 +6836,8 @@ CAPTIONS[_F91] = {
     5: {1: "Eunotogramma polymorphus", 2: "Eunotogramma polymorphus",
         3: "Eunotogramma sp.",
         4: "Triceratium sp. 1", 5: "Triceratium sp. 1",
-        6: "Triceratium schuhii", 7: "Trinacria pileolus",
-        8: "Stephanopyxis schuhii",
+        6: "Triceratium schulzii", 7: "Trinacria pileolus",
+        8: "Stephanopyxis schulzii",
         9: "Gladius speciosus", 10: "Gladius speciosus",
         11: "Stephanopyxis reticulata", 12: "Rhizosolenia cretacea",
         13: "Coscinodiscus morenoensis",
@@ -7697,3 +7710,95 @@ ASSIGN.update({
     (_KH99, 11): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None],
     (_KH99, 12): [1, 2, 3, 4, 5, 6, 7, 8, 9, None, None, None, None, None, None, None, None, None, None, None, None, None],
 })
+
+# ── PaperMeister 에만 있는 문헌 넷 (365 · P40) ───────────────────────────
+#
+# **PDF 가 우리에게 없다.** 도판 이미지·그림 상자·캡션 글자를 PM 에서 받았다.
+# 이름은 PM 의 캡션을 그대로 믿지 않고 도판 사진과 같은 논문의 본문에 맞춰 봤다:
+#
+# - 1988 Kim & Park — 캡션의 `Coconeis`·`Navicula gevillei`·`Thalassiosira
+#   freguellioopsis`·`Odonetella` 는 본문 종 목록이 `Cocconeis`·`N. grevillei`·
+#   `T. frenguelliopsis`·`Odontella` 로 적는다 — 목록 쪽을 쓴다. Plate IV 는 캡션이
+#   12 를 두 번 적었고(뒤엣것이 `T. gracilis var. expecta`) 도판에는 13 이 있다 —
+#   뒤엣것을 13 으로 읽었다
+# - 1988 Koizumi — Plate 2 의 11 은 PM 이 `Actinocyclus senarius` 로 읽었는데 사진이
+#   여섯 구역으로 갈린 *Actinoptychus* 이고 같은 논문의 표가 `Actinoptychus` 로
+#   적는다. 7 의 `var. litrata` 는 `var. lirata` 로 읽었다
+# - 2013 塩見 외 — PM 에서 두 도판의 캡션이 서로 바뀌어 있다(중심규조 사진에
+#   *Nitzschia* 캡션). 사진을 보고 이름을 맞췄다. `Amphora venticosa` 는
+#   `ventricosa` 로 읽었다
+# - 2014 嶋田 외 — 속까지만 적은 논문이라 `sp.` 를 붙였다. 11(소속 미상 무종구 규조)은 뺐다
+#
+# 齋藤·林 2009(PM 9016)는 도판에 학명이 안 적혀 있어 안 넣었다.
+SOURCE["1988_kim_park_marian_cove"] = {1: (9, 8), 2: (11, 10), 3: (13, 12), 4: (15, 14), 5: (17, 16)}
+CAPTIONS["1988_kim_park_marian_cove"] = {
+    1: {1: "Nitzschia curta", 2: "Nitzschia curta", 3: "Nitzschia curta", 4: "Nitzschia curta",
+        5: "Nitzschia kerguelensis", 6: "Nitzschia kerguelensis", 7: "Nitzschia kerguelensis",
+        8: "Nitzschia kerguelensis", 9: "Nitzschia kerguelensis", 10: "Nitzschia kerguelensis",
+        11: "Nitzschia kerguelensis", 12: "Nitzschia cylindra", 13: "Nitzschia sublinearis",
+        14: "Nitzschia separanda", 15: "Nitzschia vitrea", 16: "Nitzschia sp. A",
+        17: "Trachyneis aspera", 18: "Nitzschia obliquecostata",
+        19: "Nitzschia obliquecostata", 20: "Nitzschia sublinearis", 21: "Nitzschia separanda",
+        22: "Nitzschia angulata", 23: "Nitzschia angulata", 24: "Nitzschia sp. A"},
+    2: {1: "Amphora sp. A", 2: "Amphora sp. B", 3: "Amphora sp. B",
+        4: "Achnanthes groenlandica", 5: "Achnanthes groenlandica",
+        6: "Achnanthes groenlandica", 7: "Achnanthes spp.", 8: "Achnanthes spp.",
+        9: "Rhizosolenia hebetata f. hiemalis", 10: "Licmophora juergensii",
+        11: "Licmophora aff. juergensii", 12: "Licmophora aff. juergensii",
+        13: "Licmophora aff. juergensii", 14: "Pseudogomphonema groenlandicum",
+        15: "Pseudogomphonema groenlandicum", 16: "Pseudogomphonema groenlandicum",
+        17: "Pseudogomphonema groenlandicum", 18: "Pinnularia quadratarea"},
+    3: {1: "Navicula directa", 2: "Navicula radiosa", 3: "Navicula grevillei",
+        4: "Navicula grevillei", 5: "Navicula grimmei var. rostellata",
+        6: "Navicula grimmei var. rostellata", 7: "Cocconeis costata", 8: "Cocconeis costata",
+        9: "Cocconeis cf. antiqua", 10: "Cocconeis californica", 11: "Cocconeis disculoides",
+        12: "Cocconeis spp.", 13: "Cocconeis costata", 14: "Cocconeis costata",
+        15: "Cocconeis schuetii"},
+    4: {1: "Odontella weissflogii", 2: "Odontella weissflogii", 3: "Odontella weissflogii",
+        4: "Actinocyclus actinochilus", 5: "Asteromphalus parvulus",
+        6: "Thalassiosira lentiginosa", 7: "Thalassiosira lentiginosa",
+        8: "Thalassiosira gracilis", 9: "Coscinodiscus marginatus",
+        10: "Coscinodiscus marginatus", 11: "Thalassiosira gracilis",
+        12: "Thalassiosira gracilis", 13: "Thalassiosira gracilis var. expecta"},
+    5: {1: "Coscinodiscus stellaris", 2: "Coscinodiscus stellaris",
+        3: "Thalassiosira frenguelliopsis", 4: "Thalassiosira frenguelliopsis",
+        5: "Thalassiosira frenguelliopsis", 6: "Thalassiosira frenguelliopsis",
+        7: "Thalassiosira scotia", 8: "Thalassiosira scotia", 9: "Thalassiosira scotia",
+        10: "Thalassiosira aff. scotia", 11: "Thalassiosira sp. A", 12: "Thalassiosira sp. A",
+        13: "Thalassiosira sp. A", 14: "Thalassiosira sp. B"},
+}
+SOURCE["1988_koizumi_proto_japan_sea"] = {1: (4, 3), 2: (6, 5)}
+CAPTIONS["1988_koizumi_proto_japan_sea"] = {
+    1: {1: "Achnanthes lanceolata", 2: "Plagiogramma staurophorum", 3: "Paralia sulcata",
+        4: "Rhopalodia gibberula", 5: "Rhizosolenia miocenica",
+        6: "Thalassionema nitzschioides", 7: "Asterionella formosa",
+        8: "Melosira distans var. alpigena", 9: "Melosira distans var. alpigena",
+        10: "Melosira granulata", 11: "Melosira distans", 12: "Melosira distans var. alpigena",
+        13: "Melosira distans", 14: "Melosira islandica",
+        15: "Melosira granulata var. curvata", 16: "Melosira islandica f. curvata",
+        17: "Melosira granulata"},
+    2: {1: "Thalassionema nitzschioides", 2: "Asterionella formosa",
+        3: "Actinocyclus tenellus", 4: "Melosira islandica",
+        5: "Melosira islandica f. curvata", 6: "Melosira distans",
+        7: "Melosira distans var. lirata", 8: "Melosira distans var. alpigena",
+        9: "Melosira granulata", 10: "Melosira distans", 11: "Actinoptychus senarius",
+        12: "Actinocyclus octonarius", 13: "Actinocyclus tenellus",
+        14: "Actinocyclus octonarius"},
+}
+SOURCE["2013_shiomi_kesennuma_bay"] = {19: (14, 14), 20: (15, 15)}
+CAPTIONS["2013_shiomi_kesennuma_bay"] = {
+    19: {'a': "Thalassiosira sp. 1", 'b': "Thalassiosira sp. 2",
+        'c': "Thalassionema nitzschioides", 'd': "Amphora ventricosa",
+        'e': "Cocconeis scutellum", 'f': "Cocconeis pseudomarginata",
+        'g': "Cocconeis pellucida"},
+    20: {'a': "Nitzschia littoralis", 'b': "Nitzschia panduriformis",
+        'c': "Achnanthes brevipes", 'd': "Achnanthes hauckiana", 'e': "Bacillaria paradoxa",
+        'f': "Cocconeis placentula", 'g': "Gomphonema parvulum", 'h': "Navicula radiosa",
+        'i': "Synedra ulna"},
+}
+SOURCE["2014_shimada_mesozoic_diatoms"] = {4: (6, 6)}
+CAPTIONS["2014_shimada_mesozoic_diatoms"] = {
+    4: {'1a': "Praethalassiosiropsis sp.", '1b': "Praethalassiosiropsis sp.", 2: "Amblypyrgus sp.",
+        3: "Kreagra sp.", 4: "Basilicostephanus sp.", 5: "Anuloplicata sp.", 6: "Triceratium sp.",
+        7: "Triceratium sp.", 8: "Paralia sp.", 9: "Cortinocornus sp.", 10: "Hemiaulus? sp."},
+}

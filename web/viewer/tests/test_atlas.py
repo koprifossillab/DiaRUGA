@@ -181,7 +181,8 @@ class AtlasImportTest(DiaRUGATestCase):
         # P38 · 1996-scherer-greenland 103 · 1984-gombos-cape 27 · 1974-jouse-timor 47 · 1973-hajos-mediterranean 83 — 81
         # P38 · 1980-bukry-northwestatlantic 8 · 1984-fenner-paleogene 11 · 1990-kaczmarska-bengalfan 4 · 1996-burckle-newjersey 18 — 85
         # P38 · 1996-koc-iceland 20 · 1993-lange-ontongjava 14 · 1989-baldauf-labrador 51 · 1989-monjanel-baffin 28 · 1984-sancetta-benguela 4 · 1984-gombos-southatlantic 6 · 1982-martini-philippine 13 · 1978-schrader-messinian 21 · 1999-koc-gardar 10 — 94
-        self.assertEqual(Atlas.objects.count(), 94)
+        # 365 · PaperMeister 에만 있던 넷(항목 42·17·16·9) — 98
+        self.assertEqual(Atlas.objects.count(), 98)
         # 2,751 이었다가 **논문 캡션의 속명 약자를 펴면서 셋이 합쳐졌다**(211 ·
         # 2001 브랜스필드의 `C. fasciolata`·`T. antarctica`·`F. ritscheri` 가
         # 같은 논문의 온전한 이름과 한 항목이 됐다). P38 의 179 를 더해 2,927,
@@ -208,7 +209,9 @@ class AtlasImportTest(DiaRUGATestCase):
         # 항목 260 더해 7,010
         # 항목 41 더해 7,051
         # 항목 167 더해 7,218
-        self.assertEqual(total_e, 7218)
+        # 365 — 넷이 84 를 더하고, 1985 Akiba 의 꼬리 붙은 이름 다섯이 제 종에 합쳐지고,
+        # 1976 노르웨이해 pl.7 의 14a·14b 가 갈려 7,298
+        self.assertEqual(total_e, 7298)
         # **속 자리에 약자가 남아 있으면 안 된다** (211). `C.` 가 속 필터에
         # 속처럼 뜨고 `binomial` 이 `C. centralis` 라 학명·산출·기준면을 하나도
         # 못 짚는다 — 14건이 그랬다. 파서가 못 편 것은 여기서 잡힌다

@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig01.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig2a.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig03.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl1_fig04.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl1_fig4.png"
     },
     {
      "plate": 2,
@@ -72,7 +72,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig01.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -83,7 +83,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig2a.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl2_fig2.png"
     },
     {
      "plate": 3,
@@ -94,7 +94,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig01.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -105,7 +105,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig02.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -116,7 +116,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig03.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -127,7 +127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig04.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -138,7 +138,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl3_fig05.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl3_fig5.png"
     },
     {
      "plate": 4,
@@ -149,7 +149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig01.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -160,7 +160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig02.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -171,7 +171,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig03.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -197,7 +197,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig03.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -208,7 +208,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl2_fig04.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl2_fig4.png"
     },
     {
      "plate": 4,
@@ -219,7 +219,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig04.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl4_fig4.png"
     },
     {
      "plate": 4,
@@ -230,7 +230,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1991-fryxell-eucampia/crops/pl4_fig05.png"
+     "crop_image": "atlas/1991-fryxell-eucampia/pm/pl4_fig5.png"
     }
    ],
    "extra": {},

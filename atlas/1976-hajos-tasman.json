@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig2.png"
     },
     {
      "plate": 2,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -98,7 +98,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig4.png"
     },
     {
      "plate": 2,
@@ -109,7 +109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -120,7 +120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -146,7 +146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -157,7 +157,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -183,7 +183,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig7.png"
     },
     {
      "plate": 1,
@@ -194,7 +194,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -220,7 +220,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig9.png"
     },
     {
      "plate": 1,
@@ -231,7 +231,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig10.png"
     }
    ],
    "extra": {},
@@ -257,7 +257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig11.png"
     },
     {
      "plate": 1,
@@ -268,7 +268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig12.png"
     },
     {
      "plate": 1,
@@ -279,7 +279,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl1_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl1_fig13.png"
     }
    ],
    "extra": {},
@@ -305,7 +305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -316,7 +316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig6.png"
     },
     {
      "plate": 3,
@@ -327,7 +327,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -338,7 +338,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig6.png"
     }
    ],
    "extra": {},
@@ -364,7 +364,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig7.png"
     },
     {
      "plate": 2,
@@ -375,7 +375,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl2_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -401,7 +401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -412,7 +412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -438,7 +438,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -449,7 +449,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig4.png"
     },
     {
      "plate": 4,
@@ -460,7 +460,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -471,7 +471,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -497,7 +497,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -523,7 +523,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig8.png"
     },
     {
      "plate": 3,
@@ -534,7 +534,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl3_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl3_fig9.png"
     }
    ],
    "extra": {},
@@ -560,7 +560,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -571,7 +571,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -597,7 +597,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -608,7 +608,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -619,7 +619,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig7.png"
     },
     {
      "plate": 19,
@@ -630,7 +630,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -641,7 +641,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig2.png"
     }
    ],
    "extra": {},
@@ -667,7 +667,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -678,7 +678,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig9.png"
     },
     {
      "plate": 6,
@@ -689,7 +689,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -700,7 +700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -726,7 +726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig10.png"
     },
     {
      "plate": 4,
@@ -737,7 +737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig11.png"
     }
    ],
    "extra": {},
@@ -763,7 +763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig12.png"
     },
     {
      "plate": 4,
@@ -774,7 +774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig13.png"
     },
     {
      "plate": 4,
@@ -785,7 +785,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl4_fig14.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl4_fig14.png"
     },
     {
      "plate": 5,
@@ -796,7 +796,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -807,7 +807,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig4.png"
     },
     {
      "plate": 5,
@@ -818,7 +818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -844,7 +844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -855,7 +855,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig2.png"
     },
     {
      "plate": 5,
@@ -866,7 +866,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig6.png"
     },
     {
      "plate": 5,
@@ -877,7 +877,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -888,7 +888,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl5_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -914,7 +914,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -925,7 +925,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig2.png"
     },
     {
      "plate": 10,
@@ -936,7 +936,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig1.png"
     },
     {
      "plate": 20,
@@ -947,7 +947,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig15.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig15.png"
     }
    ],
    "extra": {},
@@ -973,7 +973,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -984,7 +984,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl6_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -1010,7 +1010,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl7_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -1021,7 +1021,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl7_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -1032,7 +1032,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl7_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -1058,7 +1058,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl7_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -1069,7 +1069,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl7_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -1095,7 +1095,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -1106,7 +1106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig2.png"
     }
    ],
    "extra": {},
@@ -1132,7 +1132,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -1143,7 +1143,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig4.png"
     },
     {
      "plate": 8,
@@ -1154,7 +1154,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -1180,7 +1180,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -1191,7 +1191,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl8_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl8_fig7.png"
     }
    ],
    "extra": {},
@@ -1217,7 +1217,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -1228,7 +1228,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -1254,7 +1254,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -1280,7 +1280,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -1306,7 +1306,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig5.png"
     }
    ],
    "extra": {},
@@ -1332,7 +1332,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl9_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -1358,7 +1358,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -1369,7 +1369,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig3.png"
     }
    ],
    "extra": {},
@@ -1395,7 +1395,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig4.png"
     },
     {
      "plate": 10,
@@ -1406,7 +1406,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig5.png"
     },
     {
      "plate": 10,
@@ -1417,7 +1417,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig6.png"
     }
    ],
    "extra": {},
@@ -1443,7 +1443,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl10_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl10_fig7.png"
     }
    ],
    "extra": {},
@@ -1469,7 +1469,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig1.png"
     },
     {
      "plate": 11,
@@ -1480,7 +1480,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig2.png"
     },
     {
      "plate": 11,
@@ -1491,7 +1491,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig3.png"
     },
     {
      "plate": 11,
@@ -1502,7 +1502,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig4.png"
     }
    ],
    "extra": {},
@@ -1528,7 +1528,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig5.png"
     },
     {
      "plate": 17,
@@ -1539,7 +1539,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig9.png"
     }
    ],
    "extra": {},
@@ -1565,7 +1565,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl11_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl11_fig6.png"
     },
     {
      "plate": 17,
@@ -1576,7 +1576,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig10.png"
     },
     {
      "plate": 17,
@@ -1587,7 +1587,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig12.png"
     },
     {
      "plate": 21,
@@ -1598,7 +1598,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig5.png"
     }
    ],
    "extra": {},
@@ -1624,7 +1624,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig1.png"
     }
    ],
    "extra": {},
@@ -1650,7 +1650,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig2.png"
     },
     {
      "plate": 12,
@@ -1661,7 +1661,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -1687,7 +1687,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig4.png"
     },
     {
      "plate": 12,
@@ -1698,7 +1698,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig5.png"
     }
    ],
    "extra": {},
@@ -1724,7 +1724,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig6.png"
     },
     {
      "plate": 12,
@@ -1735,7 +1735,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig7.png"
     }
    ],
    "extra": {},
@@ -1761,7 +1761,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig8.png"
     },
     {
      "plate": 12,
@@ -1772,7 +1772,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl12_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl12_fig9.png"
     },
     {
      "plate": 13,
@@ -1783,7 +1783,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -1794,7 +1794,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig4.png"
     },
     {
      "plate": 14,
@@ -1805,7 +1805,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -1816,7 +1816,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -1827,7 +1827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig3.png"
     },
     {
      "plate": 14,
@@ -1838,7 +1838,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig4.png"
     },
     {
      "plate": 14,
@@ -1849,7 +1849,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig5.png"
     },
     {
      "plate": 14,
@@ -1860,7 +1860,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig6.png"
     },
     {
      "plate": 14,
@@ -1871,7 +1871,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig7.png"
     },
     {
      "plate": 14,
@@ -1882,7 +1882,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig8.png"
     },
     {
      "plate": 21,
@@ -1893,7 +1893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig11.png"
     },
     {
      "plate": 21,
@@ -1904,7 +1904,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig12.png"
     }
    ],
    "extra": {},
@@ -1930,7 +1930,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -1941,7 +1941,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig2.png"
     }
    ],
    "extra": {},
@@ -1967,7 +1967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig5.png"
     },
     {
      "plate": 13,
@@ -1978,7 +1978,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig6.png"
     }
    ],
    "extra": {},
@@ -2004,7 +2004,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig7.png"
     },
     {
      "plate": 13,
@@ -2015,7 +2015,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl13_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl13_fig8.png"
     }
    ],
    "extra": {},
@@ -2041,7 +2041,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig9.png"
     },
     {
      "plate": 15,
@@ -2052,7 +2052,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig8.png"
     },
     {
      "plate": 15,
@@ -2063,7 +2063,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig9.png"
     },
     {
      "plate": 23,
@@ -2074,7 +2074,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig1.png"
     }
    ],
    "extra": {},
@@ -2100,7 +2100,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig10.png"
     },
     {
      "plate": 14,
@@ -2111,7 +2111,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig11.png"
     },
     {
      "plate": 14,
@@ -2122,7 +2122,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig12.png"
     }
    ],
    "extra": {},
@@ -2148,7 +2148,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl14_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl14_fig13.png"
     },
     {
      "plate": 15,
@@ -2159,7 +2159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig5.png"
     },
     {
      "plate": 15,
@@ -2170,7 +2170,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig6.png"
     },
     {
      "plate": 15,
@@ -2181,7 +2181,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig7.png"
     }
    ],
    "extra": {},
@@ -2207,7 +2207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig1.png"
     },
     {
      "plate": 15,
@@ -2218,7 +2218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig2.png"
     },
     {
      "plate": 15,
@@ -2229,7 +2229,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig3.png"
     },
     {
      "plate": 15,
@@ -2240,7 +2240,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig4.png"
     }
    ],
    "extra": {},
@@ -2266,7 +2266,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig10.png"
     }
    ],
    "extra": {},
@@ -2292,7 +2292,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig11.png"
     },
     {
      "plate": 15,
@@ -2303,7 +2303,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl15_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl15_fig12.png"
     }
    ],
    "extra": {},
@@ -2329,7 +2329,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -2340,7 +2340,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig2.png"
     },
     {
      "plate": 16,
@@ -2351,7 +2351,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig3.png"
     },
     {
      "plate": 16,
@@ -2362,7 +2362,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig4.png"
     },
     {
      "plate": 16,
@@ -2373,7 +2373,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig5.png"
     }
    ],
    "extra": {},
@@ -2399,7 +2399,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -2410,7 +2410,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig7.png"
     },
     {
      "plate": 16,
@@ -2421,7 +2421,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig8.png"
     }
    ],
    "extra": {},
@@ -2447,7 +2447,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig9.png"
     },
     {
      "plate": 16,
@@ -2458,7 +2458,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig10.png"
     },
     {
      "plate": 16,
@@ -2469,7 +2469,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig11.png"
     },
     {
      "plate": 16,
@@ -2480,7 +2480,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig16.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig16.png"
     },
     {
      "plate": 24,
@@ -2491,7 +2491,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig6.png"
     },
     {
      "plate": 24,
@@ -2502,7 +2502,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig7.png"
     },
     {
      "plate": 24,
@@ -2513,7 +2513,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig10.png"
     },
     {
      "plate": 24,
@@ -2524,7 +2524,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig11.png"
     },
     {
      "plate": 24,
@@ -2535,7 +2535,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig12.png"
     }
    ],
    "extra": {},
@@ -2561,7 +2561,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig12.png"
     },
     {
      "plate": 16,
@@ -2572,7 +2572,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig13.png"
     },
     {
      "plate": 16,
@@ -2583,7 +2583,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig14.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig14.png"
     },
     {
      "plate": 16,
@@ -2594,7 +2594,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl16_fig15.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl16_fig15.png"
     }
    ],
    "extra": {},
@@ -2620,7 +2620,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig1.png"
     },
     {
      "plate": 17,
@@ -2631,7 +2631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig2.png"
     }
    ],
    "extra": {},
@@ -2657,7 +2657,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig3.png"
     }
    ],
    "extra": {},
@@ -2683,7 +2683,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig4.png"
     }
    ],
    "extra": {},
@@ -2709,7 +2709,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -2720,7 +2720,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig6.png"
     }
    ],
    "extra": {},
@@ -2746,7 +2746,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig7.png"
     },
     {
      "plate": 17,
@@ -2757,7 +2757,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig8.png"
     }
    ],
    "extra": {},
@@ -2783,7 +2783,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig11.png"
     }
    ],
    "extra": {},
@@ -2809,7 +2809,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl17_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl17_fig13.png"
     },
     {
      "plate": 25,
@@ -2820,7 +2820,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig1.png"
     },
     {
      "plate": 25,
@@ -2831,7 +2831,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig2.png"
     }
    ],
    "extra": {},
@@ -2857,7 +2857,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig3.png"
     },
     {
      "plate": 19,
@@ -2868,7 +2868,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig4.png"
     }
    ],
    "extra": {},
@@ -2894,7 +2894,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig5.png"
     },
     {
      "plate": 19,
@@ -2905,7 +2905,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig6.png"
     },
     {
      "plate": 19,
@@ -2916,7 +2916,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig7.png"
     },
     {
      "plate": 19,
@@ -2927,7 +2927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig8.png"
     }
    ],
    "extra": {},
@@ -2953,7 +2953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig9.png"
     },
     {
      "plate": 19,
@@ -2964,7 +2964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig10.png"
     }
    ],
    "extra": {},
@@ -2990,7 +2990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig11.png"
     },
     {
      "plate": 19,
@@ -3001,7 +3001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl19_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl19_fig12.png"
     }
    ],
    "extra": {},
@@ -3027,7 +3027,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig1.png"
     },
     {
      "plate": 20,
@@ -3038,7 +3038,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig2.png"
     },
     {
      "plate": 20,
@@ -3049,7 +3049,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig3.png"
     }
    ],
    "extra": {},
@@ -3075,7 +3075,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig4.png"
     },
     {
      "plate": 20,
@@ -3086,7 +3086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig5.png"
     }
    ],
    "extra": {},
@@ -3112,7 +3112,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig6.png"
     },
     {
      "plate": 20,
@@ -3123,7 +3123,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig7.png"
     },
     {
      "plate": 20,
@@ -3134,7 +3134,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig8.png"
     }
    ],
    "extra": {},
@@ -3160,7 +3160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig9.png"
     },
     {
      "plate": 20,
@@ -3171,7 +3171,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig10.png"
     }
    ],
    "extra": {},
@@ -3197,7 +3197,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig11.png"
     },
     {
      "plate": 20,
@@ -3208,7 +3208,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig12.png"
     }
    ],
    "extra": {},
@@ -3234,7 +3234,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig13.png"
     },
     {
      "plate": 20,
@@ -3245,7 +3245,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl20_fig14.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl20_fig14.png"
     }
    ],
    "extra": {},
@@ -3271,7 +3271,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig1.png"
     },
     {
      "plate": 21,
@@ -3282,7 +3282,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig2.png"
     }
    ],
    "extra": {},
@@ -3308,7 +3308,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig3.png"
     },
     {
      "plate": 21,
@@ -3319,7 +3319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig4.png"
     }
    ],
    "extra": {},
@@ -3345,7 +3345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig6.png"
     }
    ],
    "extra": {},
@@ -3371,7 +3371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig7.png"
     }
    ],
    "extra": {},
@@ -3397,7 +3397,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig8.png"
     }
    ],
    "extra": {},
@@ -3423,7 +3423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig9.png"
     },
     {
      "plate": 21,
@@ -3434,7 +3434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl21_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl21_fig10.png"
     }
    ],
    "extra": {},
@@ -3460,7 +3460,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig1.png"
     },
     {
      "plate": 22,
@@ -3471,7 +3471,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig2.png"
     },
     {
      "plate": 22,
@@ -3482,7 +3482,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig3.png"
     },
     {
      "plate": 22,
@@ -3493,7 +3493,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig4.png"
     },
     {
      "plate": 22,
@@ -3504,7 +3504,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig5.png"
     },
     {
      "plate": 22,
@@ -3515,7 +3515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig6.png"
     }
    ],
    "extra": {},
@@ -3541,7 +3541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig7.png"
     },
     {
      "plate": 22,
@@ -3552,7 +3552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl22_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl22_fig8.png"
     }
    ],
    "extra": {},
@@ -3578,7 +3578,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig2.png"
     },
     {
      "plate": 23,
@@ -3589,7 +3589,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig3.png"
     }
    ],
    "extra": {},
@@ -3615,7 +3615,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig4.png"
     },
     {
      "plate": 23,
@@ -3626,7 +3626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig5.png"
     },
     {
      "plate": 23,
@@ -3637,7 +3637,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig6.png"
     },
     {
      "plate": 23,
@@ -3648,7 +3648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig7.png"
     },
     {
      "plate": 23,
@@ -3659,7 +3659,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig8.png"
     },
     {
      "plate": 23,
@@ -3670,7 +3670,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl23_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl23_fig9.png"
     }
    ],
    "extra": {},
@@ -3696,7 +3696,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig01.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig1.png"
     },
     {
      "plate": 24,
@@ -3707,7 +3707,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig02.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig2.png"
     }
    ],
    "extra": {},
@@ -3733,7 +3733,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig3.png"
     },
     {
      "plate": 24,
@@ -3744,7 +3744,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig4.png"
     },
     {
      "plate": 24,
@@ -3755,7 +3755,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig5.png"
     },
     {
      "plate": 24,
@@ -3766,7 +3766,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig8.png"
     },
     {
      "plate": 24,
@@ -3777,7 +3777,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl24_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl24_fig9.png"
     }
    ],
    "extra": {},
@@ -3803,7 +3803,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig03.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig3.png"
     },
     {
      "plate": 25,
@@ -3814,7 +3814,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig04.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig4.png"
     }
    ],
    "extra": {},
@@ -3840,7 +3840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig05.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig5.png"
     },
     {
      "plate": 25,
@@ -3851,7 +3851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig06.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig6.png"
     },
     {
      "plate": 25,
@@ -3862,7 +3862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig07.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig7.png"
     },
     {
      "plate": 25,
@@ -3873,7 +3873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig08.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig8.png"
     },
     {
      "plate": 25,
@@ -3884,7 +3884,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig09.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig9.png"
     },
     {
      "plate": 25,
@@ -3895,7 +3895,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig14.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig14.png"
     }
    ],
    "extra": {},
@@ -3921,7 +3921,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig10.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig10.png"
     },
     {
      "plate": 25,
@@ -3932,7 +3932,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig11.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig11.png"
     },
     {
      "plate": 25,
@@ -3943,7 +3943,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig12.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig12.png"
     },
     {
      "plate": 25,
@@ -3954,7 +3954,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1976-hajos-tasman/crops/pl25_fig13.png"
+     "crop_image": "atlas/1976-hajos-tasman/pm/pl25_fig13.png"
     }
    ],
    "extra": {},

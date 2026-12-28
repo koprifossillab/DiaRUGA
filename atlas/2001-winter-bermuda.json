@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig1a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -65,7 +65,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -91,7 +91,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -117,7 +117,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -143,7 +143,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl1_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -169,7 +169,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl2_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -195,7 +195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl2_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -206,7 +206,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl2_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl2_fig3.png"
     }
    ],
    "extra": {},
@@ -232,7 +232,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl3_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -243,7 +243,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl3_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -269,7 +269,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl3_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl3_fig3.png"
     }
    ],
    "extra": {},
@@ -295,7 +295,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl3_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -306,7 +306,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl3_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl3_fig5.png"
     },
     {
      "plate": 4,
@@ -317,7 +317,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -343,7 +343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -354,7 +354,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -380,7 +380,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -406,7 +406,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -432,7 +432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl4_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl4_fig6.png"
     },
     {
      "plate": 5,
@@ -443,7 +443,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig1.png"
     }
    ],
    "extra": {},
@@ -469,7 +469,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig2a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -495,7 +495,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -521,7 +521,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -547,7 +547,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig5.png"
     },
     {
      "plate": 5,
@@ -558,7 +558,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -584,7 +584,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl5_fig7a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -610,7 +610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -621,7 +621,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -632,7 +632,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -658,7 +658,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -684,7 +684,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -695,7 +695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -721,7 +721,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl6_fig07.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -747,7 +747,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig1a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig1.png"
     }
    ],
    "extra": {},
@@ -773,7 +773,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig2a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -784,7 +784,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig3.png"
     },
     {
      "plate": 7,
@@ -795,7 +795,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -806,7 +806,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -832,7 +832,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -858,7 +858,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig7a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig7.png"
     },
     {
      "plate": 7,
@@ -869,7 +869,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig08.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig8.png"
     },
     {
      "plate": 7,
@@ -880,7 +880,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig09.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -906,7 +906,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig10.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig10.png"
     },
     {
      "plate": 7,
@@ -917,7 +917,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig11.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig11.png"
     }
    ],
    "extra": {},
@@ -943,7 +943,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig12a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig12.png"
     }
    ],
    "extra": {},
@@ -969,7 +969,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl7_fig13a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl7_fig13.png"
     }
    ],
    "extra": {},
@@ -995,7 +995,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig1.png"
     }
    ],
    "extra": {},
@@ -1021,7 +1021,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig2.png"
     }
    ],
    "extra": {},
@@ -1047,7 +1047,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig3a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig3.png"
     }
    ],
    "extra": {},
@@ -1073,7 +1073,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -1099,7 +1099,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -1125,7 +1125,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig6a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig6.png"
     }
    ],
    "extra": {},
@@ -1151,7 +1151,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig07.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig7.png"
     }
    ],
    "extra": {},
@@ -1177,7 +1177,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig08.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -1203,7 +1203,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig09.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig9.png"
     }
    ],
    "extra": {},
@@ -1229,7 +1229,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig10.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig10.png"
     }
    ],
    "extra": {},
@@ -1255,7 +1255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig11.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig11.png"
     }
    ],
    "extra": {},
@@ -1281,7 +1281,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig12.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig12.png"
     }
    ],
    "extra": {},
@@ -1307,7 +1307,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig13.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig13.png"
     }
    ],
    "extra": {},
@@ -1333,7 +1333,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl8_fig14a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl8_fig14.png"
     },
     {
      "plate": 14,
@@ -1344,7 +1344,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig1a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -1355,7 +1355,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -1366,7 +1366,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig4.png"
     }
    ],
    "extra": {},
@@ -1392,7 +1392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig1a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig1.png"
     }
    ],
    "extra": {},
@@ -1418,7 +1418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig2a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -1444,7 +1444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -1470,7 +1470,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -1496,7 +1496,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig5.png"
     }
    ],
    "extra": {},
@@ -1522,7 +1522,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig6.png"
     },
     {
      "plate": 9,
@@ -1533,7 +1533,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl9_fig07.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl9_fig7.png"
     }
    ],
    "extra": {},
@@ -1559,7 +1559,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl10_fig1a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl10_fig1.png"
     },
     {
      "plate": 10,
@@ -1570,7 +1570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl10_fig2a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -1581,7 +1581,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl10_fig3a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl10_fig3.png"
     }
    ],
    "extra": {},
@@ -1607,7 +1607,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl10_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl10_fig4.png"
     },
     {
      "plate": 10,
@@ -1618,7 +1618,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl10_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl10_fig5.png"
     }
    ],
    "extra": {},
@@ -1644,7 +1644,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl11_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl11_fig1.png"
     },
     {
      "plate": 11,
@@ -1655,7 +1655,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl11_fig2a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl11_fig2.png"
     },
     {
      "plate": 11,
@@ -1666,7 +1666,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl11_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl11_fig3.png"
     }
    ],
    "extra": {},
@@ -1692,7 +1692,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl11_fig04.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl11_fig4.png"
     },
     {
      "plate": 11,
@@ -1703,7 +1703,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl11_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl11_fig5.png"
     }
    ],
    "extra": {},
@@ -1729,7 +1729,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -1740,7 +1740,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig2.png"
     }
    ],
    "extra": {},
@@ -1766,7 +1766,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig03.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig3.png"
     },
     {
      "plate": 12,
@@ -1777,7 +1777,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig4.png"
     },
     {
      "plate": 12,
@@ -1788,7 +1788,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig5a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig5.png"
     }
    ],
    "extra": {},
@@ -1814,7 +1814,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl12_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl12_fig6.png"
     }
    ],
    "extra": {},
@@ -1840,7 +1840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl13_fig01.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -1851,7 +1851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl13_fig02.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl13_fig2.png"
     }
    ],
    "extra": {},
@@ -1877,7 +1877,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl13_fig3a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl13_fig3.png"
     }
    ],
    "extra": {},
@@ -1903,7 +1903,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl13_fig4a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl13_fig4.png"
     }
    ],
    "extra": {},
@@ -1929,7 +1929,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig3a.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig3.png"
     }
    ],
    "extra": {},
@@ -1955,7 +1955,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig05.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -1981,7 +1981,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-winter-bermuda/crops/pl14_fig06.png"
+     "crop_image": "atlas/2001-winter-bermuda/pm/pl14_fig6.png"
     }
    ],
    "extra": {},

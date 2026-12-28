@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -98,7 +98,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl1_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -124,7 +124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -150,7 +150,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -176,7 +176,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -187,7 +187,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -213,7 +213,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -239,7 +239,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig6.png"
     },
     {
      "plate": 2,
@@ -250,7 +250,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig7.png"
     },
     {
      "plate": 3,
@@ -261,7 +261,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig6.png"
     }
    ],
    "extra": {},
@@ -287,7 +287,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl2_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -313,7 +313,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -324,7 +324,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -335,7 +335,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -346,7 +346,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -357,7 +357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl3_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -383,7 +383,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -394,7 +394,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -405,7 +405,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -416,7 +416,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -442,7 +442,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -453,7 +453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -464,7 +464,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -490,7 +490,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -501,7 +501,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig9.png"
     },
     {
      "plate": 4,
@@ -512,7 +512,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig10.png"
     }
    ],
    "extra": {},
@@ -538,7 +538,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -549,7 +549,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -575,7 +575,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl4_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl4_fig13.png"
     }
    ],
    "extra": {},
@@ -601,7 +601,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -612,7 +612,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig2.png"
     },
     {
      "plate": 5,
@@ -623,7 +623,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -634,7 +634,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig4.png"
     },
     {
      "plate": 5,
@@ -645,7 +645,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig5.png"
     },
     {
      "plate": 5,
@@ -656,7 +656,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -682,7 +682,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig7.png"
     },
     {
      "plate": 6,
@@ -693,7 +693,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -704,7 +704,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -715,7 +715,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -741,7 +741,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -767,7 +767,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl5_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -793,7 +793,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig4.png"
     },
     {
      "plate": 6,
@@ -804,7 +804,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -815,7 +815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig6.png"
     },
     {
      "plate": 6,
@@ -826,7 +826,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -852,7 +852,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig8.png"
     },
     {
      "plate": 6,
@@ -863,7 +863,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig9.png"
     },
     {
      "plate": 6,
@@ -874,7 +874,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl6_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl6_fig10.png"
     }
    ],
    "extra": {},
@@ -900,7 +900,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig1a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -911,7 +911,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -922,7 +922,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig3a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -948,7 +948,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig4.png"
     }
    ],
    "extra": {},
@@ -974,7 +974,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig5.png"
     },
     {
      "plate": 7,
@@ -985,7 +985,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl7_fig6a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -1011,7 +1011,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig1.png"
     }
    ],
    "extra": {},
@@ -1037,7 +1037,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig2.png"
     },
     {
      "plate": 8,
@@ -1048,7 +1048,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig3.png"
     }
    ],
    "extra": {},
@@ -1074,7 +1074,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -1100,7 +1100,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -1126,7 +1126,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -1137,7 +1137,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig7.png"
     },
     {
      "plate": 8,
@@ -1148,7 +1148,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -1159,7 +1159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig10.png"
     }
    ],
    "extra": {},
@@ -1185,7 +1185,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -1211,7 +1211,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig11.png"
     }
    ],
    "extra": {},
@@ -1237,7 +1237,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig12.png"
     },
     {
      "plate": 8,
@@ -1248,7 +1248,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl8_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl8_fig13.png"
     }
    ],
    "extra": {},
@@ -1274,7 +1274,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -1285,7 +1285,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig2.png"
     },
     {
      "plate": 9,
@@ -1296,7 +1296,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -1322,7 +1322,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig4a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -1348,7 +1348,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig5.png"
     },
     {
      "plate": 9,
@@ -1359,7 +1359,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl9_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -1385,7 +1385,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig1.png"
     },
     {
      "plate": 10,
@@ -1396,7 +1396,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -1407,7 +1407,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig3.png"
     },
     {
      "plate": 10,
@@ -1418,7 +1418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig4.png"
     }
    ],
    "extra": {},
@@ -1444,7 +1444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig5.png"
     },
     {
      "plate": 10,
@@ -1455,7 +1455,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig6.png"
     },
     {
      "plate": 10,
@@ -1466,7 +1466,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl10_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl10_fig7.png"
     }
    ],
    "extra": {},
@@ -1492,7 +1492,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig1.png"
     },
     {
      "plate": 11,
@@ -1503,7 +1503,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig5.png"
     }
    ],
    "extra": {},
@@ -1529,7 +1529,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig2.png"
     }
    ],
    "extra": {},
@@ -1555,7 +1555,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig3a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig3.png"
     },
     {
      "plate": 11,
@@ -1566,7 +1566,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig4.png"
     }
    ],
    "extra": {},
@@ -1592,7 +1592,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig6.png"
     },
     {
      "plate": 11,
@@ -1603,7 +1603,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig9a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig9.png"
     }
    ],
    "extra": {},
@@ -1629,7 +1629,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig7.png"
     }
    ],
    "extra": {},
@@ -1655,7 +1655,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl11_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl11_fig8.png"
     }
    ],
    "extra": {},
@@ -1681,7 +1681,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -1692,7 +1692,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig3.png"
     },
     {
      "plate": 12,
@@ -1703,7 +1703,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig4.png"
     }
    ],
    "extra": {},
@@ -1729,7 +1729,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig2.png"
     }
    ],
    "extra": {},
@@ -1755,7 +1755,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig5.png"
     }
    ],
    "extra": {},
@@ -1781,7 +1781,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig6.png"
     },
     {
      "plate": 12,
@@ -1792,7 +1792,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig7.png"
     },
     {
      "plate": 12,
@@ -1803,7 +1803,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl12_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl12_fig8.png"
     }
    ],
    "extra": {},
@@ -1829,7 +1829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -1840,7 +1840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -1851,7 +1851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -1862,7 +1862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig4a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig4.png"
     },
     {
      "plate": 13,
@@ -1873,7 +1873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig5.png"
     },
     {
      "plate": 13,
@@ -1884,7 +1884,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig6a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig6.png"
     },
     {
      "plate": 13,
@@ -1895,7 +1895,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig7.png"
     }
    ],
    "extra": {},
@@ -1921,7 +1921,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig8.png"
     },
     {
      "plate": 13,
@@ -1932,7 +1932,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig9.png"
     },
     {
      "plate": 13,
@@ -1943,7 +1943,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig10.png"
     },
     {
      "plate": 13,
@@ -1954,7 +1954,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl13_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl13_fig11.png"
     }
    ],
    "extra": {},
@@ -1980,7 +1980,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -1991,7 +1991,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -2002,7 +2002,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig3.png"
     },
     {
      "plate": 14,
@@ -2013,7 +2013,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig4.png"
     },
     {
      "plate": 14,
@@ -2024,7 +2024,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig5.png"
     },
     {
      "plate": 14,
@@ -2035,7 +2035,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig6.png"
     }
    ],
    "extra": {},
@@ -2061,7 +2061,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig7.png"
     },
     {
      "plate": 14,
@@ -2072,7 +2072,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig9.png"
     }
    ],
    "extra": {},
@@ -2098,7 +2098,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig8.png"
     }
    ],
    "extra": {},
@@ -2124,7 +2124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig10a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig10.png"
     },
     {
      "plate": 14,
@@ -2135,7 +2135,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig11.png"
     }
    ],
    "extra": {},
@@ -2161,7 +2161,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig12.png"
     }
    ],
    "extra": {},
@@ -2187,7 +2187,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl14_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl14_fig13.png"
     }
    ],
    "extra": {},
@@ -2213,7 +2213,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig1.png"
     }
    ],
    "extra": {},
@@ -2239,7 +2239,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig2.png"
     }
    ],
    "extra": {},
@@ -2265,7 +2265,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig3.png"
     },
     {
      "plate": 15,
@@ -2276,7 +2276,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig4a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig4.png"
     }
    ],
    "extra": {},
@@ -2302,7 +2302,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig5.png"
     },
     {
      "plate": 15,
@@ -2313,7 +2313,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig6.png"
     }
    ],
    "extra": {},
@@ -2339,7 +2339,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig7.png"
     }
    ],
    "extra": {},
@@ -2365,7 +2365,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl15_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl15_fig8.png"
     }
    ],
    "extra": {},
@@ -2391,7 +2391,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -2402,7 +2402,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig2.png"
     }
    ],
    "extra": {},
@@ -2428,7 +2428,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig3.png"
     },
     {
      "plate": 16,
@@ -2439,7 +2439,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig4.png"
     }
    ],
    "extra": {},
@@ -2465,7 +2465,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig5.png"
     }
    ],
    "extra": {},
@@ -2491,7 +2491,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -2502,7 +2502,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig9.png"
     }
    ],
    "extra": {},
@@ -2528,7 +2528,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig7.png"
     }
    ],
    "extra": {},
@@ -2554,7 +2554,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig8.png"
     }
    ],
    "extra": {},
@@ -2580,7 +2580,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig10.png"
     }
    ],
    "extra": {},
@@ -2606,7 +2606,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl16_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl16_fig11.png"
     }
    ],
    "extra": {},
@@ -2632,7 +2632,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig1.png"
     }
    ],
    "extra": {},
@@ -2658,7 +2658,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig2.png"
     },
     {
      "plate": 17,
@@ -2669,7 +2669,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig3.png"
     }
    ],
    "extra": {},
@@ -2695,7 +2695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig4.png"
     },
     {
      "plate": 17,
@@ -2706,7 +2706,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -2717,7 +2717,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig6.png"
     },
     {
      "plate": 17,
@@ -2728,7 +2728,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig13.png"
     }
    ],
    "extra": {},
@@ -2754,7 +2754,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig7.png"
     }
    ],
    "extra": {},
@@ -2780,7 +2780,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig8.png"
     },
     {
      "plate": 17,
@@ -2791,7 +2791,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig9.png"
     },
     {
      "plate": 18,
@@ -2802,7 +2802,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig11.png"
     }
    ],
    "extra": {},
@@ -2828,7 +2828,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig10.png"
     },
     {
      "plate": 17,
@@ -2839,7 +2839,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig11.png"
     }
    ],
    "extra": {},
@@ -2865,7 +2865,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig12.png"
     }
    ],
    "extra": {},
@@ -2891,7 +2891,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig14.png"
     },
     {
      "plate": 17,
@@ -2902,7 +2902,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig15.png"
     },
     {
      "plate": 17,
@@ -2913,7 +2913,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl17_fig16.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl17_fig16.png"
     }
    ],
    "extra": {},
@@ -2939,7 +2939,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig1.png"
     }
    ],
    "extra": {},
@@ -2965,7 +2965,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig2.png"
     }
    ],
    "extra": {},
@@ -2991,7 +2991,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig3.png"
     }
    ],
    "extra": {},
@@ -3017,7 +3017,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig4.png"
     }
    ],
    "extra": {},
@@ -3043,7 +3043,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig5.png"
     }
    ],
    "extra": {},
@@ -3069,7 +3069,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig6.png"
     }
    ],
    "extra": {},
@@ -3095,7 +3095,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig7.png"
     }
    ],
    "extra": {},
@@ -3121,7 +3121,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig8.png"
     }
    ],
    "extra": {},
@@ -3147,7 +3147,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig9.png"
     },
     {
      "plate": 18,
@@ -3158,7 +3158,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl18_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl18_fig10.png"
     }
    ],
    "extra": {},
@@ -3184,7 +3184,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -3195,7 +3195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig2.png"
     },
     {
      "plate": 19,
@@ -3206,7 +3206,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig3.png"
     },
     {
      "plate": 19,
@@ -3217,7 +3217,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig4.png"
     },
     {
      "plate": 19,
@@ -3228,7 +3228,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig5.png"
     }
    ],
    "extra": {},
@@ -3254,7 +3254,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig6.png"
     }
    ],
    "extra": {},
@@ -3280,7 +3280,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig7.png"
     },
     {
      "plate": 19,
@@ -3291,7 +3291,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig8a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig8.png"
     },
     {
      "plate": 19,
@@ -3302,7 +3302,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig9.png"
     }
    ],
    "extra": {},
@@ -3328,7 +3328,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig10.png"
     },
     {
      "plate": 19,
@@ -3339,7 +3339,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig11.png"
     },
     {
      "plate": 19,
@@ -3350,7 +3350,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig12.png"
     }
    ],
    "extra": {},
@@ -3376,7 +3376,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig13.png"
     },
     {
      "plate": 19,
@@ -3387,7 +3387,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig14.png"
     },
     {
      "plate": 19,
@@ -3398,7 +3398,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig15a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig15.png"
     },
     {
      "plate": 19,
@@ -3409,7 +3409,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig16a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig16.png"
     }
    ],
    "extra": {},
@@ -3435,7 +3435,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig17.png"
     },
     {
      "plate": 19,
@@ -3446,7 +3446,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig18.png"
     }
    ],
    "extra": {},
@@ -3472,7 +3472,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig19.png"
     },
     {
      "plate": 19,
@@ -3483,7 +3483,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl19_fig20.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl19_fig20.png"
     }
    ],
    "extra": {},
@@ -3509,7 +3509,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig1.png"
     }
    ],
    "extra": {},
@@ -3535,7 +3535,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig2.png"
     },
     {
      "plate": 20,
@@ -3546,7 +3546,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig3.png"
     }
    ],
    "extra": {},
@@ -3572,7 +3572,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig4a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig4.png"
     },
     {
      "plate": 20,
@@ -3583,7 +3583,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig5.png"
     },
     {
      "plate": 20,
@@ -3594,7 +3594,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig6a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig6.png"
     },
     {
      "plate": 20,
@@ -3605,7 +3605,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig7.png"
     }
    ],
    "extra": {},
@@ -3631,7 +3631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig8a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig8.png"
     },
     {
      "plate": 20,
@@ -3642,7 +3642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig9.png"
     },
     {
      "plate": 20,
@@ -3653,7 +3653,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig10a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig10.png"
     },
     {
      "plate": 20,
@@ -3664,7 +3664,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig11.png"
     }
    ],
    "extra": {},
@@ -3690,7 +3690,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig12.png"
     },
     {
      "plate": 20,
@@ -3701,7 +3701,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig13a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig13.png"
     }
    ],
    "extra": {},
@@ -3727,7 +3727,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig14.png"
     },
     {
      "plate": 20,
@@ -3738,7 +3738,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig15.png"
     }
    ],
    "extra": {},
@@ -3764,7 +3764,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig16.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig16.png"
     },
     {
      "plate": 20,
@@ -3775,7 +3775,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig17a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig17.png"
     }
    ],
    "extra": {},
@@ -3801,7 +3801,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig18a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig18.png"
     }
    ],
    "extra": {},
@@ -3827,7 +3827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl20_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl20_fig19.png"
     }
    ],
    "extra": {},
@@ -3853,7 +3853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig1a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig1.png"
     },
     {
      "plate": 21,
@@ -3864,7 +3864,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig2.png"
     },
     {
      "plate": 21,
@@ -3875,7 +3875,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig3.png"
     }
    ],
    "extra": {},
@@ -3901,7 +3901,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig4.png"
     }
    ],
    "extra": {},
@@ -3927,7 +3927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig5.png"
     },
     {
      "plate": 21,
@@ -3938,7 +3938,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig6.png"
     }
    ],
    "extra": {},
@@ -3964,7 +3964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig7.png"
     }
    ],
    "extra": {},
@@ -3990,7 +3990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig8.png"
     }
    ],
    "extra": {},
@@ -4016,7 +4016,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig9.png"
     }
    ],
    "extra": {},
@@ -4042,7 +4042,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig10.png"
     }
    ],
    "extra": {},
@@ -4068,7 +4068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig11.png"
     }
    ],
    "extra": {},
@@ -4094,7 +4094,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig12.png"
     }
    ],
    "extra": {},
@@ -4120,7 +4120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig13.png"
     },
     {
      "plate": 21,
@@ -4131,7 +4131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig14.png"
     },
     {
      "plate": 21,
@@ -4142,7 +4142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig15.png"
     },
     {
      "plate": 21,
@@ -4153,7 +4153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig16.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig16.png"
     }
    ],
    "extra": {},
@@ -4179,7 +4179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig17.png"
     }
    ],
    "extra": {},
@@ -4205,7 +4205,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig18.png"
     }
    ],
    "extra": {},
@@ -4231,7 +4231,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl21_fig19a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl21_fig19.png"
     }
    ],
    "extra": {},
@@ -4257,7 +4257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig1.png"
     },
     {
      "plate": 22,
@@ -4268,7 +4268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig2.png"
     }
    ],
    "extra": {},
@@ -4294,7 +4294,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig3a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig3.png"
     }
    ],
    "extra": {},
@@ -4320,7 +4320,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig4a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig4.png"
     },
     {
      "plate": 22,
@@ -4331,7 +4331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig5.png"
     }
    ],
    "extra": {},
@@ -4357,7 +4357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig6.png"
     },
     {
      "plate": 22,
@@ -4368,7 +4368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig7.png"
     },
     {
      "plate": 22,
@@ -4379,7 +4379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig8.png"
     }
    ],
    "extra": {},
@@ -4405,7 +4405,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig9a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig9.png"
     },
     {
      "plate": 23,
@@ -4416,7 +4416,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig12.png"
     },
     {
      "plate": 23,
@@ -4427,7 +4427,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig13.png"
     }
    ],
    "extra": {},
@@ -4453,7 +4453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig10a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig10.png"
     },
     {
      "plate": 22,
@@ -4464,7 +4464,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig11.png"
     }
    ],
    "extra": {},
@@ -4490,7 +4490,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl22_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl22_fig12.png"
     }
    ],
    "extra": {},
@@ -4516,7 +4516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig1a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig1.png"
     },
     {
      "plate": 23,
@@ -4527,7 +4527,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig2.png"
     }
    ],
    "extra": {},
@@ -4553,7 +4553,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig3.png"
     }
    ],
    "extra": {},
@@ -4579,7 +4579,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig4.png"
     },
     {
      "plate": 23,
@@ -4590,7 +4590,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig5.png"
     },
     {
      "plate": 23,
@@ -4601,7 +4601,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig11.png"
     }
    ],
    "extra": {},
@@ -4627,7 +4627,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig6a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig6.png"
     },
     {
      "plate": 23,
@@ -4638,7 +4638,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig7.png"
     },
     {
      "plate": 23,
@@ -4649,7 +4649,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig8.png"
     },
     {
      "plate": 23,
@@ -4660,7 +4660,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig9a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig9.png"
     }
    ],
    "extra": {},
@@ -4686,7 +4686,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig10a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig10.png"
     },
     {
      "plate": 23,
@@ -4697,7 +4697,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl23_fig14a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl23_fig14.png"
     }
    ],
    "extra": {},
@@ -4723,7 +4723,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig1.png"
     }
    ],
    "extra": {},
@@ -4749,7 +4749,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig2.png"
     }
    ],
    "extra": {},
@@ -4775,7 +4775,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig3.png"
     }
    ],
    "extra": {},
@@ -4801,7 +4801,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig4.png"
     }
    ],
    "extra": {},
@@ -4827,7 +4827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig5.png"
     }
    ],
    "extra": {},
@@ -4853,7 +4853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig6.png"
     },
     {
      "plate": 24,
@@ -4864,7 +4864,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig7.png"
     },
     {
      "plate": 24,
@@ -4875,7 +4875,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig8.png"
     },
     {
      "plate": 24,
@@ -4886,7 +4886,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig9.png"
     },
     {
      "plate": 24,
@@ -4897,7 +4897,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig10.png"
     },
     {
      "plate": 24,
@@ -4908,7 +4908,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig11.png"
     }
    ],
    "extra": {},
@@ -4934,7 +4934,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig12.png"
     }
    ],
    "extra": {},
@@ -4960,7 +4960,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig13.png"
     }
    ],
    "extra": {},
@@ -4986,7 +4986,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig14.png"
     },
     {
      "plate": 24,
@@ -4997,7 +4997,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig15.png"
     },
     {
      "plate": 24,
@@ -5008,7 +5008,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig16.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig16.png"
     }
    ],
    "extra": {},
@@ -5034,7 +5034,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig17a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig17.png"
     },
     {
      "plate": 24,
@@ -5045,7 +5045,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig18.png"
     }
    ],
    "extra": {},
@@ -5071,7 +5071,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig19.png"
     },
     {
      "plate": 24,
@@ -5082,7 +5082,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig20a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig20.png"
     },
     {
      "plate": 24,
@@ -5093,7 +5093,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl24_fig21.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl24_fig21.png"
     }
    ],
    "extra": {},
@@ -5119,7 +5119,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig1.png"
     },
     {
      "plate": 25,
@@ -5130,7 +5130,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig2.png"
     },
     {
      "plate": 25,
@@ -5141,7 +5141,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig3a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig3.png"
     },
     {
      "plate": 25,
@@ -5152,7 +5152,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig4.png"
     },
     {
      "plate": 25,
@@ -5163,7 +5163,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig5.png"
     },
     {
      "plate": 25,
@@ -5174,7 +5174,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig6.png"
     }
    ],
    "extra": {},
@@ -5200,7 +5200,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig7.png"
     },
     {
      "plate": 25,
@@ -5211,7 +5211,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig8.png"
     },
     {
      "plate": 25,
@@ -5222,7 +5222,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig9.png"
     },
     {
      "plate": 25,
@@ -5233,7 +5233,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig10.png"
     },
     {
      "plate": 25,
@@ -5244,7 +5244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig11.png"
     },
     {
      "plate": 25,
@@ -5255,7 +5255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig12.png"
     },
     {
      "plate": 25,
@@ -5266,7 +5266,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig13.png"
     },
     {
      "plate": 25,
@@ -5277,7 +5277,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig14.png"
     },
     {
      "plate": 25,
@@ -5288,7 +5288,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig15a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig15.png"
     },
     {
      "plate": 25,
@@ -5299,7 +5299,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig16a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig16.png"
     },
     {
      "plate": 25,
@@ -5310,7 +5310,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig17.png"
     },
     {
      "plate": 25,
@@ -5321,7 +5321,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig18.png"
     },
     {
      "plate": 25,
@@ -5332,7 +5332,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig19.png"
     },
     {
      "plate": 25,
@@ -5343,7 +5343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig20.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig20.png"
     },
     {
      "plate": 25,
@@ -5354,7 +5354,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig21.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig21.png"
     },
     {
      "plate": 25,
@@ -5365,7 +5365,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig22.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig22.png"
     },
     {
      "plate": 25,
@@ -5376,7 +5376,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig23.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig23.png"
     },
     {
      "plate": 25,
@@ -5387,7 +5387,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig24.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig24.png"
     },
     {
      "plate": 25,
@@ -5398,7 +5398,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig25.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig25.png"
     },
     {
      "plate": 25,
@@ -5409,7 +5409,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig26.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig26.png"
     },
     {
      "plate": 25,
@@ -5420,7 +5420,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig27.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig27.png"
     }
    ],
    "extra": {},
@@ -5446,7 +5446,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig28a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig28.png"
     },
     {
      "plate": 25,
@@ -5457,7 +5457,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig29a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig29.png"
     },
     {
      "plate": 25,
@@ -5468,7 +5468,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig30a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig30.png"
     },
     {
      "plate": 25,
@@ -5479,7 +5479,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig31.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig31.png"
     },
     {
      "plate": 25,
@@ -5490,7 +5490,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl25_fig32.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl25_fig32.png"
     }
    ],
    "extra": {},
@@ -5516,7 +5516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig1.png"
     },
     {
      "plate": 26,
@@ -5527,7 +5527,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig2.png"
     },
     {
      "plate": 26,
@@ -5538,7 +5538,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig3.png"
     },
     {
      "plate": 26,
@@ -5549,7 +5549,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig4.png"
     }
    ],
    "extra": {},
@@ -5575,7 +5575,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig5.png"
     },
     {
      "plate": 26,
@@ -5586,7 +5586,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig6.png"
     }
    ],
    "extra": {},
@@ -5612,7 +5612,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig7.png"
     }
    ],
    "extra": {},
@@ -5638,7 +5638,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig8.png"
     },
     {
      "plate": 27,
@@ -5649,7 +5649,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig14a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig14.png"
     },
     {
      "plate": 27,
@@ -5660,7 +5660,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig15a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig15.png"
     },
     {
      "plate": 27,
@@ -5671,7 +5671,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig16.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig16.png"
     },
     {
      "plate": 27,
@@ -5682,7 +5682,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig17.png"
     },
     {
      "plate": 27,
@@ -5693,7 +5693,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig18.png"
     },
     {
      "plate": 27,
@@ -5704,7 +5704,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig19.png"
     },
     {
      "plate": 27,
@@ -5715,7 +5715,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig20.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig20.png"
     },
     {
      "plate": 27,
@@ -5726,7 +5726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig21.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig21.png"
     },
     {
      "plate": 27,
@@ -5737,7 +5737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig22.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig22.png"
     },
     {
      "plate": 27,
@@ -5748,7 +5748,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig23a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig23.png"
     },
     {
      "plate": 27,
@@ -5759,7 +5759,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig24.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig24.png"
     },
     {
      "plate": 27,
@@ -5770,7 +5770,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig25a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig25.png"
     },
     {
      "plate": 27,
@@ -5781,7 +5781,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig26a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig26.png"
     }
    ],
    "extra": {},
@@ -5807,7 +5807,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig9.png"
     },
     {
      "plate": 27,
@@ -5818,7 +5818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig1.png"
     },
     {
      "plate": 27,
@@ -5829,7 +5829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig2.png"
     },
     {
      "plate": 27,
@@ -5840,7 +5840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig3.png"
     },
     {
      "plate": 27,
@@ -5851,7 +5851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig4.png"
     },
     {
      "plate": 27,
@@ -5862,7 +5862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig5.png"
     },
     {
      "plate": 27,
@@ -5873,7 +5873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig6a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig6.png"
     },
     {
      "plate": 27,
@@ -5884,7 +5884,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig7.png"
     },
     {
      "plate": 27,
@@ -5895,7 +5895,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig8.png"
     },
     {
      "plate": 27,
@@ -5906,7 +5906,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig9a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig9.png"
     },
     {
      "plate": 27,
@@ -5917,7 +5917,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig10.png"
     },
     {
      "plate": 27,
@@ -5928,7 +5928,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig11.png"
     },
     {
      "plate": 27,
@@ -5939,7 +5939,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig12.png"
     },
     {
      "plate": 27,
@@ -5950,7 +5950,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl27_fig13a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl27_fig13.png"
     }
    ],
    "extra": {},
@@ -5976,7 +5976,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig10a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig10.png"
     },
     {
      "plate": 26,
@@ -5987,7 +5987,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig11.png"
     },
     {
      "plate": 26,
@@ -5998,7 +5998,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig12.png"
     },
     {
      "plate": 26,
@@ -6009,7 +6009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig13a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig13.png"
     },
     {
      "plate": 26,
@@ -6020,7 +6020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig14a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig14.png"
     }
    ],
    "extra": {},
@@ -6046,7 +6046,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig15a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig15.png"
     },
     {
      "plate": 26,
@@ -6057,7 +6057,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig16a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig16.png"
     },
     {
      "plate": 26,
@@ -6068,7 +6068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig17.png"
     },
     {
      "plate": 26,
@@ -6079,7 +6079,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig18.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig18.png"
     },
     {
      "plate": 26,
@@ -6090,7 +6090,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig19.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig19.png"
     }
    ],
    "extra": {},
@@ -6116,7 +6116,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig20.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig20.png"
     },
     {
      "plate": 26,
@@ -6127,7 +6127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig21.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig21.png"
     },
     {
      "plate": 26,
@@ -6138,7 +6138,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig22.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig22.png"
     },
     {
      "plate": 26,
@@ -6149,7 +6149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig23.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig23.png"
     },
     {
      "plate": 26,
@@ -6160,7 +6160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig24.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig24.png"
     },
     {
      "plate": 26,
@@ -6171,7 +6171,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig25.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig25.png"
     }
    ],
    "extra": {},
@@ -6197,7 +6197,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig26a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig26.png"
     },
     {
      "plate": 26,
@@ -6208,7 +6208,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl26_fig27a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl26_fig27.png"
     }
    ],
    "extra": {},
@@ -6234,7 +6234,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig1a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig1.png"
     },
     {
      "plate": 28,
@@ -6245,7 +6245,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig2a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig2.png"
     },
     {
      "plate": 28,
@@ -6256,7 +6256,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig3.png"
     },
     {
      "plate": 28,
@@ -6267,7 +6267,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig4.png"
     }
    ],
    "extra": {},
@@ -6293,7 +6293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig5a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig5.png"
     },
     {
      "plate": 28,
@@ -6304,7 +6304,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig6.png"
     },
     {
      "plate": 28,
@@ -6315,7 +6315,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig7a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig7.png"
     },
     {
      "plate": 28,
@@ -6326,7 +6326,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig8.png"
     },
     {
      "plate": 28,
@@ -6337,7 +6337,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig9a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig9.png"
     },
     {
      "plate": 28,
@@ -6348,7 +6348,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig10.png"
     },
     {
      "plate": 28,
@@ -6359,7 +6359,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig11.png"
     },
     {
      "plate": 28,
@@ -6370,7 +6370,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig12a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig12.png"
     },
     {
      "plate": 28,
@@ -6381,7 +6381,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig13a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig13.png"
     },
     {
      "plate": 28,
@@ -6392,7 +6392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig14.png"
     },
     {
      "plate": 28,
@@ -6403,7 +6403,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig15.png"
     },
     {
      "plate": 28,
@@ -6414,7 +6414,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig16a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig16.png"
     },
     {
      "plate": 28,
@@ -6425,7 +6425,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig17a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig17.png"
     },
     {
      "plate": 28,
@@ -6436,7 +6436,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl28_fig18a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl28_fig18.png"
     }
    ],
    "extra": {},
@@ -6462,7 +6462,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig1.png"
     }
    ],
    "extra": {},
@@ -6488,7 +6488,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig2.png"
     }
    ],
    "extra": {},
@@ -6514,7 +6514,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig4.png"
     },
     {
      "plate": 29,
@@ -6525,7 +6525,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig5.png"
     }
    ],
    "extra": {},
@@ -6551,7 +6551,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig6.png"
     },
     {
      "plate": 29,
@@ -6562,7 +6562,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig7.png"
     },
     {
      "plate": 29,
@@ -6573,7 +6573,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig8.png"
     },
     {
      "plate": 29,
@@ -6584,7 +6584,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig9.png"
     }
    ],
    "extra": {},
@@ -6610,7 +6610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig10.png"
     }
    ],
    "extra": {},
@@ -6636,7 +6636,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig11a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig11.png"
     }
    ],
    "extra": {},
@@ -6662,7 +6662,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig12.png"
     }
    ],
    "extra": {},
@@ -6688,7 +6688,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig13.png"
     },
     {
      "plate": 29,
@@ -6699,7 +6699,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig14.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig14.png"
     }
    ],
    "extra": {},
@@ -6725,7 +6725,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig15.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig15.png"
     }
    ],
    "extra": {},
@@ -6751,7 +6751,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig16a.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig16.png"
     },
     {
      "plate": 29,
@@ -6762,7 +6762,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl29_fig17.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl29_fig17.png"
     }
    ],
    "extra": {},
@@ -6788,7 +6788,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig01.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig1.png"
     }
    ],
    "extra": {},
@@ -6814,7 +6814,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig02.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig2.png"
     }
    ],
    "extra": {},
@@ -6840,7 +6840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig03.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig3.png"
     },
     {
      "plate": 30,
@@ -6851,7 +6851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig11.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig11.png"
     }
    ],
    "extra": {},
@@ -6877,7 +6877,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig04.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig4.png"
     }
    ],
    "extra": {},
@@ -6903,7 +6903,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig05.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig5.png"
     }
    ],
    "extra": {},
@@ -6929,7 +6929,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig06.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig6.png"
     }
    ],
    "extra": {},
@@ -6955,7 +6955,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig07.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig7.png"
     }
    ],
    "extra": {},
@@ -6981,7 +6981,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig08.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig8.png"
     }
    ],
    "extra": {},
@@ -7007,7 +7007,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig09.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig9.png"
     },
     {
      "plate": 30,
@@ -7018,7 +7018,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig10.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig10.png"
     }
    ],
    "extra": {},
@@ -7044,7 +7044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig12.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig12.png"
     }
    ],
    "extra": {},
@@ -7070,7 +7070,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1986-akiba-northpacific/crops/pl30_fig13.png"
+     "crop_image": "atlas/1986-akiba-northpacific/pm/pl30_fig13.png"
     }
    ],
    "extra": {},

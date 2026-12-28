@@ -99,6 +99,7 @@ PROFILE = {
     "1975-koizumi-westmargin": ("korea", "DSDP 31", "N", "신제3기"),  # 도판 시료가 전부 동해 Site 299·301·302
     "1986-lee-sekorea": ("korea", "", "N", "신제3기"),
     "1991-lee-yeonil": ("korea", "", "N", "마이오세"),          # 연일층군
+    "1988-koizumi-protojapansea": ("korea", "", "N", "전기 마이오세"),   # 포항·감포 일대 + 일본 쪽 동해 연안
     "1992-lee-galmal": ("korea", "", "Q", "제4기"),
     "1993-bae-southsea": ("korea", "", "R", "현생 표층"),
     "1993-lee-chaetoceros": ("korea", "", "N", "마이오세"),     # 연일층군
@@ -117,6 +118,7 @@ PROFILE = {
     "1995-fenner-guyots": ("npacific", "ODP 144", "N", "후기 신제3기"),
     "1995-gladenkov-detroit": ("npacific", "ODP 145", "Pg", "올리고세~중기 마이오세"),
     "1995-hemphill-santabarbara": ("npacific", "ODP 146", "Q", "후기 플라이스토세~홀로세"),
+    "2013-shiomi-kesennuma": ("npacific", "", "R", "현생 표층"),
     "2002-olschesky-nwpacific": ("npacific", "ODP 185", "N", "플라이오세~후기 플라이스토세"),
     "2003-maruyama-sanriku": ("npacific", "ODP 186", "N", "중기 마이오세~플라이스토세"),
     "2005-winter-nwpacific": ("npacific", "ODP 191", "N", "후기 마이오세~플라이스토세"),
@@ -141,6 +143,7 @@ PROFILE = {
     "1983-gombos-eocene": ("antarctic", "DSDP 71", "Pg", "중기 에오세"),
     "1983-gombos-oligocene": ("antarctic", "DSDP 71", "Pg", "후기 에오세~전기 마이오세"),
     "1986-ciesielski-chatham": ("antarctic", "DSDP 90", "N", "중기 마이오세~제4기"),  # 남위 45°31′ · 남극해 대비
+    "1988-kim-mariancove": ("antarctic", "", "Q", "후기 제4기"),    # 킹조지섬
     "1990-gersonde-cretaceous": ("antarctic", "ODP 113", "K", "전기 백악기"),
     "1990-gersonde-taxonomy": ("antarctic", "ODP 113", "N", "신제3기"),
     "1990-gersonde-weddell": ("antarctic", "ODP 113", "N", "신제3기"),
@@ -193,6 +196,7 @@ PROFILE = {
     "1978-schrader-messinian": ("medblack", "DSDP 42A", "N", "메시니안(후기 마이오세)"),
     # ── 전역
     "schmidt": ("global", "", "", "현생·화석"),
+    "2014-shimada-mesozoic": ("global", "", "K", "백악기"),    # 웨델해 ODP 693 · 홋카이도 나카가와
     "1984-fenner-paleogene": ("global", "DSDP 75 외", "Pg", "중기 에오세~올리고세"),
     # `working-names`(작업 이름)는 도감이 아니라 쪽도 카드도 없다 —
     # 권역이 없는 것이 맞다. `test_atlas_area` 7번이 그것만 봐준다

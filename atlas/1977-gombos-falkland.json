@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -72,7 +72,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig5.png"
     },
     {
      "plate": 11,
@@ -109,7 +109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -120,7 +120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig7.png"
     },
     {
      "plate": 12,
@@ -131,7 +131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -142,7 +142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig2.png"
     },
     {
      "plate": 12,
@@ -153,7 +153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig3.png"
     },
     {
      "plate": 12,
@@ -164,7 +164,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig4.png"
     }
    ],
    "extra": {},
@@ -190,7 +190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl1_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -216,7 +216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -227,7 +227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -253,7 +253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -264,7 +264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig4.png"
     },
     {
      "plate": 10,
@@ -275,7 +275,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl10_fig1.png"
     },
     {
      "plate": 10,
@@ -286,7 +286,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -297,7 +297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl10_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl10_fig3.png"
     }
    ],
    "extra": {},
@@ -323,7 +323,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -349,7 +349,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig6.png"
     },
     {
      "plate": 2,
@@ -360,7 +360,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl2_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl2_fig7.png"
     },
     {
      "plate": 5,
@@ -371,7 +371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -397,7 +397,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -408,7 +408,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -419,7 +419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -430,7 +430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig6.png"
     },
     {
      "plate": 9,
@@ -441,7 +441,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -467,7 +467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -478,7 +478,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl3_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -504,7 +504,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -515,7 +515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -526,7 +526,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig3.png"
     },
     {
      "plate": 42,
@@ -537,7 +537,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl42_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl42_fig1.png"
     },
     {
      "plate": 42,
@@ -548,7 +548,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl42_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl42_fig2.png"
     }
    ],
    "extra": {},
@@ -574,7 +574,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig4.png"
     },
     {
      "plate": 4,
@@ -585,7 +585,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -611,7 +611,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -622,7 +622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -648,7 +648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl4_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl4_fig8.png"
     }
    ],
    "extra": {},
@@ -674,7 +674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -685,7 +685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -711,7 +711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -737,7 +737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -763,7 +763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig6.png"
     },
     {
      "plate": 5,
@@ -774,7 +774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -800,7 +800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl5_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -826,7 +826,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl6_fig1.png"
     },
     {
      "plate": 26,
@@ -837,7 +837,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig4.png"
     }
    ],
    "extra": {},
@@ -863,7 +863,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl6_fig2.png"
     }
    ],
    "extra": {},
@@ -889,7 +889,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -915,7 +915,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl6_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -941,7 +941,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -952,7 +952,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig2.png"
     }
    ],
    "extra": {},
@@ -978,7 +978,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -1004,7 +1004,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -1015,7 +1015,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -1041,7 +1041,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig6.png"
     },
     {
      "plate": 8,
@@ -1052,7 +1052,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig21.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig21.png"
     }
    ],
    "extra": {},
@@ -1078,7 +1078,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig7.png"
     },
     {
      "plate": 7,
@@ -1089,7 +1089,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig8.png"
     }
    ],
    "extra": {},
@@ -1115,7 +1115,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -1141,7 +1141,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig10.png"
     },
     {
      "plate": 7,
@@ -1152,7 +1152,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig11.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig11.png"
     }
    ],
    "extra": {},
@@ -1178,7 +1178,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig12.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig12.png"
     }
    ],
    "extra": {},
@@ -1204,7 +1204,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig13.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig13.png"
     }
    ],
    "extra": {},
@@ -1230,7 +1230,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig14.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig14.png"
     },
     {
      "plate": 7,
@@ -1241,7 +1241,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl7_fig15.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl7_fig15.png"
     },
     {
      "plate": 9,
@@ -1252,7 +1252,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl9_fig1.png"
     }
    ],
    "extra": {},
@@ -1278,7 +1278,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -1289,7 +1289,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig2.png"
     },
     {
      "plate": 8,
@@ -1300,7 +1300,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -1311,7 +1311,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -1337,7 +1337,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -1363,7 +1363,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -1374,7 +1374,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig7.png"
     },
     {
      "plate": 8,
@@ -1385,7 +1385,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig12.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig12.png"
     }
    ],
    "extra": {},
@@ -1411,7 +1411,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -1437,7 +1437,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -1448,7 +1448,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig10.png"
     }
    ],
    "extra": {},
@@ -1474,7 +1474,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig11.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig11.png"
     }
    ],
    "extra": {},
@@ -1500,7 +1500,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig13.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig13.png"
     },
     {
      "plate": 8,
@@ -1511,7 +1511,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig14.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig14.png"
     },
     {
      "plate": 9,
@@ -1522,7 +1522,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl9_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -1548,7 +1548,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig15.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig15.png"
     }
    ],
    "extra": {},
@@ -1574,7 +1574,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig16.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig16.png"
     }
    ],
    "extra": {},
@@ -1600,7 +1600,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig17.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig17.png"
     }
    ],
    "extra": {},
@@ -1626,7 +1626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig18.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig18.png"
     },
     {
      "plate": 8,
@@ -1637,7 +1637,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig19.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig19.png"
     },
     {
      "plate": 8,
@@ -1648,7 +1648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl8_fig20.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl8_fig20.png"
     }
    ],
    "extra": {},
@@ -1674,7 +1674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig5.png"
     },
     {
      "plate": 12,
@@ -1685,7 +1685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig7.png"
     }
    ],
    "extra": {},
@@ -1711,7 +1711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig6.png"
     }
    ],
    "extra": {},
@@ -1737,7 +1737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig8.png"
     }
    ],
    "extra": {},
@@ -1763,7 +1763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig9.png"
     },
     {
      "plate": 12,
@@ -1774,7 +1774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl12_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl12_fig10.png"
     }
    ],
    "extra": {},
@@ -2011,7 +2011,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -2022,7 +2022,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -2033,7 +2033,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig3.png"
     },
     {
      "plate": 14,
@@ -2044,7 +2044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig4.png"
     },
     {
      "plate": 14,
@@ -2055,7 +2055,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig6.png"
     }
    ],
    "extra": {},
@@ -2081,7 +2081,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -2107,7 +2107,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig7.png"
     }
    ],
    "extra": {},
@@ -2133,7 +2133,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig8.png"
     }
    ],
    "extra": {},
@@ -2159,7 +2159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl14_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl14_fig9.png"
     }
    ],
    "extra": {},
@@ -2185,7 +2185,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig1.png"
     },
     {
      "plate": 15,
@@ -2196,7 +2196,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig2.png"
     },
     {
      "plate": 18,
@@ -2207,7 +2207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl18_fig1.png"
     },
     {
      "plate": 18,
@@ -2218,7 +2218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl18_fig2.png"
     },
     {
      "plate": 18,
@@ -2229,7 +2229,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl18_fig3.png"
     },
     {
      "plate": 18,
@@ -2240,7 +2240,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl18_fig4.png"
     }
    ],
    "extra": {},
@@ -2266,7 +2266,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig3.png"
     }
    ],
    "extra": {},
@@ -2292,7 +2292,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig4.png"
     },
     {
      "plate": 15,
@@ -2303,7 +2303,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig5.png"
     },
     {
      "plate": 15,
@@ -2314,7 +2314,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig6.png"
     }
    ],
    "extra": {},
@@ -2340,7 +2340,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl15_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl15_fig7.png"
     }
    ],
    "extra": {},
@@ -2366,7 +2366,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -2377,7 +2377,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig2.png"
     },
     {
      "plate": 16,
@@ -2388,7 +2388,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig3.png"
     },
     {
      "plate": 16,
@@ -2399,7 +2399,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig4.png"
     },
     {
      "plate": 16,
@@ -2410,7 +2410,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig5.png"
     },
     {
      "plate": 16,
@@ -2421,7 +2421,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -2432,7 +2432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl16_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl16_fig7.png"
     },
     {
      "plate": 17,
@@ -2443,7 +2443,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig1.png"
     },
     {
      "plate": 17,
@@ -2454,7 +2454,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig2.png"
     },
     {
      "plate": 17,
@@ -2465,7 +2465,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig3.png"
     }
    ],
    "extra": {},
@@ -2491,7 +2491,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig4.png"
     }
    ],
    "extra": {},
@@ -2517,7 +2517,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -2528,7 +2528,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig6.png"
     },
     {
      "plate": 17,
@@ -2539,7 +2539,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig7.png"
     },
     {
      "plate": 17,
@@ -2550,7 +2550,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl17_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl17_fig8.png"
     }
    ],
    "extra": {},
@@ -2576,7 +2576,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl18_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl18_fig5.png"
     }
    ],
    "extra": {},
@@ -2602,7 +2602,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -2613,7 +2613,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig2.png"
     }
    ],
    "extra": {},
@@ -2639,7 +2639,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig3.png"
     }
    ],
    "extra": {},
@@ -2665,7 +2665,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig4.png"
     }
    ],
    "extra": {},
@@ -2691,7 +2691,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig5.png"
     }
    ],
    "extra": {},
@@ -2717,7 +2717,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig6.png"
     },
     {
      "plate": 19,
@@ -2728,7 +2728,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl19_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl19_fig7.png"
     }
    ],
    "extra": {},
@@ -2754,7 +2754,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig1.png"
     },
     {
      "plate": 20,
@@ -2765,7 +2765,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig2.png"
     }
    ],
    "extra": {},
@@ -2791,7 +2791,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig3.png"
     },
     {
      "plate": 20,
@@ -2802,7 +2802,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig4.png"
     }
    ],
    "extra": {},
@@ -2828,7 +2828,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig5.png"
     },
     {
      "plate": 20,
@@ -2839,7 +2839,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig6.png"
     },
     {
      "plate": 20,
@@ -2850,7 +2850,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl20_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl20_fig7.png"
     }
    ],
    "extra": {},
@@ -2876,7 +2876,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig1.png"
     },
     {
      "plate": 21,
@@ -2887,7 +2887,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig2.png"
     },
     {
      "plate": 21,
@@ -2898,7 +2898,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig3.png"
     },
     {
      "plate": 21,
@@ -2909,7 +2909,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig4.png"
     },
     {
      "plate": 21,
@@ -2920,7 +2920,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig5.png"
     },
     {
      "plate": 21,
@@ -2931,7 +2931,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig6.png"
     },
     {
      "plate": 21,
@@ -2942,7 +2942,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig7.png"
     },
     {
      "plate": 22,
@@ -2953,7 +2953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig11.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig11.png"
     }
    ],
    "extra": {},
@@ -2979,7 +2979,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig8.png"
     },
     {
      "plate": 21,
@@ -2990,7 +2990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig9.png"
     },
     {
      "plate": 21,
@@ -3001,7 +3001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig10.png"
     }
    ],
    "extra": {},
@@ -3027,7 +3027,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl21_fig11.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl21_fig11.png"
     },
     {
      "plate": 22,
@@ -3038,7 +3038,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig9.png"
     },
     {
      "plate": 22,
@@ -3049,7 +3049,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig10.png"
     }
    ],
    "extra": {},
@@ -3075,7 +3075,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig1.png"
     },
     {
      "plate": 22,
@@ -3086,7 +3086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig2.png"
     }
    ],
    "extra": {},
@@ -3112,7 +3112,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig3.png"
     }
    ],
    "extra": {},
@@ -3138,7 +3138,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig4.png"
     },
     {
      "plate": 22,
@@ -3149,7 +3149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig5.png"
     },
     {
      "plate": 22,
@@ -3160,7 +3160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig8.png"
     }
    ],
    "extra": {},
@@ -3186,7 +3186,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig6.png"
     },
     {
      "plate": 22,
@@ -3197,7 +3197,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl22_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl22_fig7.png"
     }
    ],
    "extra": {},
@@ -3223,7 +3223,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig1.png"
     },
     {
      "plate": 23,
@@ -3234,7 +3234,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig2.png"
     }
    ],
    "extra": {},
@@ -3260,7 +3260,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig3.png"
     },
     {
      "plate": 23,
@@ -3271,7 +3271,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig4.png"
     }
    ],
    "extra": {},
@@ -3297,7 +3297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig5.png"
     }
    ],
    "extra": {},
@@ -3323,7 +3323,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig6.png"
     }
    ],
    "extra": {},
@@ -3349,7 +3349,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl23_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl23_fig7.png"
     }
    ],
    "extra": {},
@@ -3375,7 +3375,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig1.png"
     },
     {
      "plate": 24,
@@ -3386,7 +3386,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig2.png"
     },
     {
      "plate": 24,
@@ -3397,7 +3397,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig3.png"
     },
     {
      "plate": 24,
@@ -3408,7 +3408,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig4.png"
     },
     {
      "plate": 24,
@@ -3419,7 +3419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig5.png"
     },
     {
      "plate": 24,
@@ -3430,7 +3430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl24_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl24_fig6.png"
     }
    ],
    "extra": {},
@@ -3456,7 +3456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig1.png"
     },
     {
      "plate": 25,
@@ -3467,7 +3467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig3.png"
     },
     {
      "plate": 25,
@@ -3478,7 +3478,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig5.png"
     }
    ],
    "extra": {},
@@ -3504,7 +3504,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig2.png"
     },
     {
      "plate": 25,
@@ -3515,7 +3515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig4.png"
     }
    ],
    "extra": {},
@@ -3541,7 +3541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig6.png"
     },
     {
      "plate": 25,
@@ -3552,7 +3552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl25_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl25_fig7.png"
     }
    ],
    "extra": {},
@@ -3578,7 +3578,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig1.png"
     },
     {
      "plate": 26,
@@ -3589,7 +3589,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig2.png"
     },
     {
      "plate": 26,
@@ -3600,7 +3600,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig3.png"
     }
    ],
    "extra": {},
@@ -3626,7 +3626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig5.png"
     },
     {
      "plate": 26,
@@ -3637,7 +3637,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig6.png"
     },
     {
      "plate": 26,
@@ -3648,7 +3648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl26_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl26_fig7.png"
     }
    ],
    "extra": {},
@@ -3674,7 +3674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig1.png"
     }
    ],
    "extra": {},
@@ -3700,7 +3700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig2.png"
     }
    ],
    "extra": {},
@@ -3726,7 +3726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig3.png"
     },
     {
      "plate": 27,
@@ -3737,7 +3737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig4.png"
     }
    ],
    "extra": {},
@@ -3763,7 +3763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig5.png"
     }
    ],
    "extra": {},
@@ -3789,7 +3789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl27_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl27_fig6.png"
     }
    ],
    "extra": {},
@@ -3815,7 +3815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig1.png"
     },
     {
      "plate": 28,
@@ -3826,7 +3826,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig2.png"
     }
    ],
    "extra": {},
@@ -3852,7 +3852,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig3.png"
     },
     {
      "plate": 28,
@@ -3863,7 +3863,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig4.png"
     },
     {
      "plate": 28,
@@ -3874,7 +3874,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig5.png"
     },
     {
      "plate": 31,
@@ -3885,7 +3885,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig1.png"
     },
     {
      "plate": 31,
@@ -3896,7 +3896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig2.png"
     },
     {
      "plate": 31,
@@ -3907,7 +3907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig7.png"
     },
     {
      "plate": 32,
@@ -3918,7 +3918,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl32_fig1.png"
     },
     {
      "plate": 32,
@@ -3929,7 +3929,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl32_fig2.png"
     },
     {
      "plate": 32,
@@ -3940,7 +3940,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl32_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl32_fig3.png"
     }
    ],
    "extra": {},
@@ -3966,7 +3966,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl28_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl28_fig6.png"
     }
    ],
    "extra": {},
@@ -3992,7 +3992,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl29_fig1.png"
     },
     {
      "plate": 29,
@@ -4003,7 +4003,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl29_fig2.png"
     },
     {
      "plate": 29,
@@ -4014,7 +4014,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl29_fig3.png"
     },
     {
      "plate": 29,
@@ -4025,7 +4025,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl29_fig4.png"
     }
    ],
    "extra": {},
@@ -4051,7 +4051,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl29_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl29_fig5.png"
     }
    ],
    "extra": {},
@@ -4077,7 +4077,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig1.png"
     },
     {
      "plate": 30,
@@ -4088,7 +4088,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig2.png"
     },
     {
      "plate": 30,
@@ -4099,7 +4099,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig8.png"
     }
    ],
    "extra": {},
@@ -4125,7 +4125,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig3.png"
     },
     {
      "plate": 30,
@@ -4136,7 +4136,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig4.png"
     },
     {
      "plate": 30,
@@ -4147,7 +4147,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig5.png"
     },
     {
      "plate": 30,
@@ -4158,7 +4158,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig6.png"
     },
     {
      "plate": 30,
@@ -4169,7 +4169,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig9.png"
     }
    ],
    "extra": {},
@@ -4195,7 +4195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl30_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl30_fig7.png"
     }
    ],
    "extra": {},
@@ -4221,7 +4221,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig3.png"
     },
     {
      "plate": 31,
@@ -4232,7 +4232,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig4.png"
     }
    ],
    "extra": {},
@@ -4258,7 +4258,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig5.png"
     }
    ],
    "extra": {},
@@ -4284,7 +4284,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl31_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl31_fig6.png"
     }
    ],
    "extra": {},
@@ -4310,7 +4310,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl33_fig1.png"
     },
     {
      "plate": 33,
@@ -4321,7 +4321,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl33_fig3.png"
     },
     {
      "plate": 34,
@@ -4332,7 +4332,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig1.png"
     },
     {
      "plate": 34,
@@ -4343,7 +4343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig2.png"
     },
     {
      "plate": 34,
@@ -4354,7 +4354,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig3.png"
     },
     {
      "plate": 34,
@@ -4365,7 +4365,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig4.png"
     },
     {
      "plate": 34,
@@ -4376,7 +4376,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig5.png"
     },
     {
      "plate": 34,
@@ -4387,7 +4387,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl34_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl34_fig6.png"
     }
    ],
    "extra": {},
@@ -4413,7 +4413,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl33_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl33_fig2.png"
     }
    ],
    "extra": {},
@@ -4439,7 +4439,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl35_fig1.png"
     },
     {
      "plate": 35,
@@ -4450,7 +4450,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl35_fig2.png"
     },
     {
      "plate": 35,
@@ -4461,7 +4461,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl35_fig3.png"
     },
     {
      "plate": 35,
@@ -4472,7 +4472,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl35_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl35_fig4.png"
     },
     {
      "plate": 36,
@@ -4483,7 +4483,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl36_fig1.png"
     },
     {
      "plate": 36,
@@ -4494,7 +4494,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl36_fig2.png"
     },
     {
      "plate": 36,
@@ -4505,7 +4505,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl36_fig3.png"
     },
     {
      "plate": 36,
@@ -4516,7 +4516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl36_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl36_fig4.png"
     }
    ],
    "extra": {},
@@ -4542,7 +4542,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig1.png"
     },
     {
      "plate": 37,
@@ -4553,7 +4553,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig2.png"
     }
    ],
    "extra": {},
@@ -4579,7 +4579,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig3.png"
     },
     {
      "plate": 37,
@@ -4590,7 +4590,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig4.png"
     }
    ],
    "extra": {},
@@ -4616,7 +4616,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig5.png"
     }
    ],
    "extra": {},
@@ -4642,7 +4642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl37_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl37_fig6.png"
     }
    ],
    "extra": {},
@@ -4668,7 +4668,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig1.png"
     }
    ],
    "extra": {},
@@ -4694,7 +4694,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig2.png"
     }
    ],
    "extra": {},
@@ -4720,7 +4720,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig3.png"
     },
     {
      "plate": 38,
@@ -4731,7 +4731,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig4.png"
     },
     {
      "plate": 38,
@@ -4742,7 +4742,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig6.png"
     }
    ],
    "extra": {},
@@ -4768,7 +4768,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl38_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl38_fig5.png"
     }
    ],
    "extra": {},
@@ -4794,7 +4794,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl39_fig1.png"
     },
     {
      "plate": 39,
@@ -4805,7 +4805,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl39_fig2.png"
     },
     {
      "plate": 39,
@@ -4816,7 +4816,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl39_fig3.png"
     },
     {
      "plate": 39,
@@ -4827,7 +4827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl39_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl39_fig4.png"
     }
    ],
    "extra": {},
@@ -4853,7 +4853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig01.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig1.png"
     }
    ],
    "extra": {},
@@ -4879,7 +4879,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig02.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig2.png"
     },
     {
      "plate": 40,
@@ -4890,7 +4890,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig03.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig3.png"
     }
    ],
    "extra": {},
@@ -4916,7 +4916,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig04.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig4.png"
     },
     {
      "plate": 40,
@@ -4927,7 +4927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig08.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig8.png"
     }
    ],
    "extra": {},
@@ -4953,7 +4953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig05.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig5.png"
     },
     {
      "plate": 40,
@@ -4964,7 +4964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig06.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig6.png"
     }
    ],
    "extra": {},
@@ -4990,7 +4990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig07.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig7.png"
     }
    ],
    "extra": {},
@@ -5016,7 +5016,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig09.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig9.png"
     }
    ],
    "extra": {},
@@ -5042,7 +5042,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-gombos-falkland/crops/pl40_fig10.png"
+     "crop_image": "atlas/1977-gombos-falkland/pm/pl40_fig10.png"
     }
    ],
    "extra": {},

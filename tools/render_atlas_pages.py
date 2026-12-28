@@ -87,6 +87,10 @@ PAPERS_NAS = Path("/nfs/temp-share/DiaRUGA/Diadiction/papers")
 # `left_parity()` 의 "모르면 odd로 본다" 는 기본값과 같다). **도판을 읽을
 # 때는 격자(`volume()`, 쪽 하나씩)를 쓴다** — 펼침은 장식이지 근거가 아니다.
 LEFT_PARITY = {
+    "1988-kim-mariancove": "odd",           # 365 · 도판 이미지만 (PM)
+    "1988-koizumi-protojapansea": "odd",
+    "2013-shiomi-kesennuma": "odd",
+    "2014-shimada-mesozoic": "odd",
     "korean": "odd",
     "schmidt": "even",
     "east-antarctic": "odd",
@@ -506,6 +510,10 @@ def main() -> int:
         plan.append((atlas, atlas_name, vol, vol_name, fname, n))
         print(f"  {atlas}/{vol:6} {n:4d}쪽  굽을 것 {len(miss):4d}")
         todo += [(str(pdf), p, str(d / f"p{p:04d}.png")) for p in miss]
+
+    # PDF 없이 도판 이미지만 있는 문헌 (365) — 구울 것은 없고 목록에만 얹는다
+    from pm_figures import page_plan
+    plan += [r for r in page_plan() if not a.only or r[0] == a.only]
 
     if a.dry_run:
         print(f"\n마른 실행 — 굽을 쪽 {len(todo)}개")

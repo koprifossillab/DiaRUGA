@@ -1,0 +1,428 @@
+{
+ "atlas": {
+  "key": "2013-shiomi-kesennuma",
+  "title": "塩見良三 외 (2013) 게센누마만과 주변 표층 퇴적물의 규조 유해 군집 (化石)",
+  "short": "2013 塩見 게센누마만",
+  "source": "PaperMeister 의 도판 이미지 · tools/plate_figs.py 의 CAPTIONS",
+  "source_sha256": "c6f6cb5ff941bc04fcf8f97bebb0678baeec80f318891a33ee1c9a768c656dfe",
+  "note": "도판 2장 · 그림 16개 · 종 항목 16개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Thalassiosira sp. 1",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "a",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figa.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Thalassiosira sp. 2",
+   "genus": "Thalassiosira",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "b",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figb.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Thalassionema nitzschioides",
+   "genus": "Thalassionema",
+   "binomial": "Thalassionema nitzschioides",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "c",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figc.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Amphora ventricosa",
+   "genus": "Amphora",
+   "binomial": "Amphora ventricosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "d",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figd.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Cocconeis scutellum",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis scutellum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "e",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_fige.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Cocconeis pseudomarginata",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis pseudomarginata",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "f",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figf.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Cocconeis pellucida",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis pellucida",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 19,
+     "plate_label": null,
+     "figures": "g",
+     "book_page": 14,
+     "pdf_page": 14,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl19_figg.png"
+    }
+   ],
+   "extra": {},
+   "line": 19
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Nitzschia littoralis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia littoralis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "a",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figa.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Nitzschia panduriformis",
+   "genus": "Nitzschia",
+   "binomial": "Nitzschia panduriformis",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "b",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figb.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 10,
+   "item_no": null,
+   "name": "Achnanthes brevipes",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes brevipes",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "c",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figc.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 11,
+   "item_no": null,
+   "name": "Achnanthes hauckiana",
+   "genus": "Achnanthes",
+   "binomial": "Achnanthes hauckiana",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "d",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figd.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 12,
+   "item_no": null,
+   "name": "Bacillaria paradoxa",
+   "genus": "Bacillaria",
+   "binomial": "Bacillaria paradoxa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "e",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_fige.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 13,
+   "item_no": null,
+   "name": "Cocconeis placentula",
+   "genus": "Cocconeis",
+   "binomial": "Cocconeis placentula",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "f",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figf.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 14,
+   "item_no": null,
+   "name": "Gomphonema parvulum",
+   "genus": "Gomphonema",
+   "binomial": "Gomphonema parvulum",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "g",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figg.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 15,
+   "item_no": null,
+   "name": "Navicula radiosa",
+   "genus": "Navicula",
+   "binomial": "Navicula radiosa",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "h",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figh.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  },
+  {
+   "seq": 16,
+   "item_no": null,
+   "name": "Synedra ulna",
+   "genus": "Synedra",
+   "binomial": "Synedra ulna",
+   "rank": "species",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 20,
+     "plate_label": null,
+     "figures": "i",
+     "book_page": 15,
+     "pdf_page": 15,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2013-shiomi-kesennuma/pm/pl20_figi.png"
+    }
+   ],
+   "extra": {},
+   "line": 20
+  }
+ ]
+}

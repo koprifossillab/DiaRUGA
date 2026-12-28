@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig01.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig02.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -80,7 +80,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig03.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -91,7 +91,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig04.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -102,7 +102,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig05.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -113,7 +113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig06.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -124,7 +124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl1_fig07.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl1_fig7.png"
     },
     {
      "plate": 2,
@@ -135,7 +135,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl2_fig01.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -146,7 +146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl2_fig02.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -157,7 +157,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl2_fig03.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -168,7 +168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl2_fig04.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -194,7 +194,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl3_fig01.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -205,7 +205,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl3_fig02.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -216,7 +216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl3_fig03.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -227,7 +227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-sancetta-benguela/crops/pl3_fig04.png"
+     "crop_image": "atlas/1984-sancetta-benguela/pm/pl3_fig4.png"
     }
    ],
    "extra": {},

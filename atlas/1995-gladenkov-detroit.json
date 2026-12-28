@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -65,7 +65,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -102,7 +102,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -113,7 +113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -139,7 +139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -150,7 +150,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -161,7 +161,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig9.png"
     },
     {
      "plate": 1,
@@ -172,7 +172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig10.png"
     },
     {
      "plate": 1,
@@ -183,7 +183,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig12.png"
     }
    ],
    "extra": {},
@@ -209,7 +209,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig11.png"
     }
    ],
    "extra": {},
@@ -235,7 +235,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig13.png"
     },
     {
      "plate": 1,
@@ -246,7 +246,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig20.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig20.png"
     }
    ],
    "extra": {},
@@ -272,7 +272,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig14a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -298,7 +298,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig15a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig15.png"
     },
     {
      "plate": 1,
@@ -309,7 +309,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig16.png"
     },
     {
      "plate": 1,
@@ -320,7 +320,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig17.png"
     },
     {
      "plate": 1,
@@ -331,7 +331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig18.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig18.png"
     }
    ],
    "extra": {},
@@ -357,7 +357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl1_fig19.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl1_fig19.png"
     }
    ],
    "extra": {},
@@ -383,7 +383,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -409,7 +409,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -435,7 +435,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -446,7 +446,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig4.png"
     },
     {
      "plate": 2,
@@ -457,7 +457,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -468,7 +468,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig6.png"
     },
     {
      "plate": 2,
@@ -479,7 +479,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig9a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig9.png"
     }
    ],
    "extra": {},
@@ -505,7 +505,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig7a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -531,7 +531,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -557,7 +557,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig10a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig10.png"
     },
     {
      "plate": 2,
@@ -568,7 +568,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig11a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig11.png"
     }
    ],
    "extra": {},
@@ -594,7 +594,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig12.png"
     },
     {
      "plate": 2,
@@ -605,7 +605,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig13a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig13.png"
     }
    ],
    "extra": {},
@@ -631,7 +631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig14.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig14.png"
     },
     {
      "plate": 2,
@@ -642,7 +642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig15a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig15.png"
     },
     {
      "plate": 2,
@@ -653,7 +653,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig18.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig18.png"
     }
    ],
    "extra": {},
@@ -679,7 +679,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig16.png"
     }
    ],
    "extra": {},
@@ -705,7 +705,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig17.png"
     },
     {
      "plate": 9,
@@ -716,7 +716,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig8.png"
     }
    ],
    "extra": {},
@@ -742,7 +742,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig19.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig19.png"
     },
     {
      "plate": 4,
@@ -753,7 +753,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig10.png"
     }
    ],
    "extra": {},
@@ -779,7 +779,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig20.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig20.png"
     }
    ],
    "extra": {},
@@ -805,7 +805,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl2_fig21.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl2_fig21.png"
     }
    ],
    "extra": {},
@@ -831,7 +831,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig1.png"
     }
    ],
    "extra": {},
@@ -857,7 +857,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -868,7 +868,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig3a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -879,7 +879,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig4a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -890,7 +890,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -901,7 +901,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig6.png"
     }
    ],
    "extra": {},
@@ -927,7 +927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -953,7 +953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig8.png"
     },
     {
      "plate": 3,
@@ -964,7 +964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig10.png"
     }
    ],
    "extra": {},
@@ -990,7 +990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig9.png"
     },
     {
      "plate": 3,
@@ -1001,7 +1001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig11.png"
     }
    ],
    "extra": {},
@@ -1027,7 +1027,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig12.png"
     }
    ],
    "extra": {},
@@ -1053,7 +1053,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl3_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl3_fig13.png"
     }
    ],
    "extra": {},
@@ -1079,7 +1079,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -1090,7 +1090,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -1116,7 +1116,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -1127,7 +1127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -1153,7 +1153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -1164,7 +1164,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig16.png"
     }
    ],
    "extra": {},
@@ -1190,7 +1190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -1201,7 +1201,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig15.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig15.png"
     },
     {
      "plate": 4,
@@ -1212,7 +1212,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig17.png"
     }
    ],
    "extra": {},
@@ -1238,7 +1238,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig7.png"
     },
     {
      "plate": 4,
@@ -1249,7 +1249,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig13.png"
     },
     {
      "plate": 4,
@@ -1260,7 +1260,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig14.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig14.png"
     }
    ],
    "extra": {},
@@ -1286,7 +1286,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -1297,7 +1297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig9.png"
     }
    ],
    "extra": {},
@@ -1323,7 +1323,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -1334,7 +1334,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl4_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -1360,7 +1360,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -1371,7 +1371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig2.png"
     },
     {
      "plate": 5,
@@ -1382,7 +1382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig27.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig27.png"
     }
    ],
    "extra": {},
@@ -1408,7 +1408,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -1419,7 +1419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig15.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig15.png"
     },
     {
      "plate": 5,
@@ -1430,7 +1430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig18.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig18.png"
     },
     {
      "plate": 5,
@@ -1441,7 +1441,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig19.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig19.png"
     },
     {
      "plate": 5,
@@ -1452,7 +1452,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig22.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig22.png"
     },
     {
      "plate": 5,
@@ -1463,7 +1463,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig23.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig23.png"
     }
    ],
    "extra": {},
@@ -1489,7 +1489,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -1515,7 +1515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig5.png"
     },
     {
      "plate": 5,
@@ -1526,7 +1526,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -1552,7 +1552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -1563,7 +1563,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig8.png"
     },
     {
      "plate": 5,
@@ -1574,7 +1574,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig9.png"
     },
     {
      "plate": 5,
@@ -1585,7 +1585,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig10.png"
     }
    ],
    "extra": {},
@@ -1611,7 +1611,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig11.png"
     },
     {
      "plate": 5,
@@ -1622,7 +1622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -1648,7 +1648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig13.png"
     }
    ],
    "extra": {},
@@ -1674,7 +1674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig14.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig14.png"
     },
     {
      "plate": 5,
@@ -1685,7 +1685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig20.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig20.png"
     },
     {
      "plate": 5,
@@ -1696,7 +1696,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig21.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig21.png"
     }
    ],
    "extra": {},
@@ -1722,7 +1722,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig16.png"
     },
     {
      "plate": 5,
@@ -1733,7 +1733,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig17.png"
     },
     {
      "plate": 5,
@@ -1744,7 +1744,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig25.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig25.png"
     }
    ],
    "extra": {},
@@ -1770,7 +1770,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig24.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig24.png"
     },
     {
      "plate": 5,
@@ -1781,7 +1781,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig26.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig26.png"
     }
    ],
    "extra": {},
@@ -1807,7 +1807,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl5_fig28.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl5_fig28.png"
     }
    ],
    "extra": {},
@@ -1833,7 +1833,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -1844,7 +1844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig2.png"
     }
    ],
    "extra": {},
@@ -1870,7 +1870,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -1881,7 +1881,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -1907,7 +1907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig5.png"
     }
    ],
    "extra": {},
@@ -1933,7 +1933,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig6.png"
     },
     {
      "plate": 6,
@@ -1944,7 +1944,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -1970,7 +1970,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -1996,7 +1996,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig9.png"
     },
     {
      "plate": 6,
@@ -2007,7 +2007,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig19.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig19.png"
     },
     {
      "plate": 6,
@@ -2018,7 +2018,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig20.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig20.png"
     }
    ],
    "extra": {},
@@ -2044,7 +2044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig10.png"
     },
     {
      "plate": 6,
@@ -2055,7 +2055,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig11.png"
     },
     {
      "plate": 6,
@@ -2066,7 +2066,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig12.png"
     }
    ],
    "extra": {},
@@ -2092,7 +2092,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig13.png"
     },
     {
      "plate": 6,
@@ -2103,7 +2103,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig14.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig14.png"
     }
    ],
    "extra": {},
@@ -2129,7 +2129,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig15.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig15.png"
     }
    ],
    "extra": {},
@@ -2155,7 +2155,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig16.png"
     },
     {
      "plate": 6,
@@ -2166,7 +2166,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig17.png"
     }
    ],
    "extra": {},
@@ -2192,7 +2192,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig18.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig18.png"
     },
     {
      "plate": 6,
@@ -2203,7 +2203,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig21.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig21.png"
     }
    ],
    "extra": {},
@@ -2229,7 +2229,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig22.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig22.png"
     }
    ],
    "extra": {},
@@ -2255,7 +2255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl6_fig23a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl6_fig23.png"
     }
    ],
    "extra": {},
@@ -2281,7 +2281,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -2292,7 +2292,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig2.png"
     }
    ],
    "extra": {},
@@ -2318,7 +2318,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig3.png"
     },
     {
      "plate": 7,
@@ -2329,7 +2329,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -2355,7 +2355,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -2366,7 +2366,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -2392,7 +2392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl7_fig7a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl7_fig7.png"
     }
    ],
    "extra": {},
@@ -2418,7 +2418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -2429,7 +2429,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig2.png"
     }
    ],
    "extra": {},
@@ -2455,7 +2455,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -2466,7 +2466,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig4.png"
     },
     {
      "plate": 8,
@@ -2477,7 +2477,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig5.png"
     },
     {
      "plate": 8,
@@ -2488,7 +2488,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig6.png"
     },
     {
      "plate": 8,
@@ -2499,7 +2499,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig7.png"
     },
     {
      "plate": 8,
@@ -2510,7 +2510,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig08.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -2536,7 +2536,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig09.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -2547,7 +2547,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig10.png"
     },
     {
      "plate": 8,
@@ -2558,7 +2558,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig11.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig11.png"
     },
     {
      "plate": 8,
@@ -2569,7 +2569,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig12.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig12.png"
     },
     {
      "plate": 8,
@@ -2580,7 +2580,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig13.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig13.png"
     },
     {
      "plate": 8,
@@ -2591,7 +2591,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig14.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig14.png"
     },
     {
      "plate": 8,
@@ -2602,7 +2602,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig15.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig15.png"
     },
     {
      "plate": 8,
@@ -2613,7 +2613,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig16.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig16.png"
     },
     {
      "plate": 8,
@@ -2624,7 +2624,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig17.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig17.png"
     },
     {
      "plate": 8,
@@ -2635,7 +2635,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig18.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig18.png"
     },
     {
      "plate": 8,
@@ -2646,7 +2646,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig19.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig19.png"
     }
    ],
    "extra": {},
@@ -2672,7 +2672,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig20.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig20.png"
     },
     {
      "plate": 8,
@@ -2683,7 +2683,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig21.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig21.png"
     },
     {
      "plate": 8,
@@ -2694,7 +2694,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig22.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig22.png"
     },
     {
      "plate": 8,
@@ -2705,7 +2705,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig23.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig23.png"
     },
     {
      "plate": 8,
@@ -2716,7 +2716,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig24.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig24.png"
     },
     {
      "plate": 8,
@@ -2727,7 +2727,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig25.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig25.png"
     },
     {
      "plate": 8,
@@ -2738,7 +2738,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig26.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig26.png"
     }
    ],
    "extra": {},
@@ -2764,7 +2764,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig27.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig27.png"
     }
    ],
    "extra": {},
@@ -2790,7 +2790,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig28.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig28.png"
     },
     {
      "plate": 8,
@@ -2801,7 +2801,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig29.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig29.png"
     },
     {
      "plate": 8,
@@ -2812,7 +2812,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig30a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig30.png"
     }
    ],
    "extra": {},
@@ -2838,7 +2838,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig31.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig31.png"
     },
     {
      "plate": 8,
@@ -2849,7 +2849,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig32.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig32.png"
     },
     {
      "plate": 8,
@@ -2860,7 +2860,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig33.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig33.png"
     },
     {
      "plate": 8,
@@ -2871,7 +2871,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig36.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig36.png"
     },
     {
      "plate": 8,
@@ -2882,7 +2882,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig41.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig41.png"
     },
     {
      "plate": 8,
@@ -2893,7 +2893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig42.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig42.png"
     }
    ],
    "extra": {},
@@ -2919,7 +2919,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig34.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig34.png"
     },
     {
      "plate": 8,
@@ -2930,7 +2930,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig35.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig35.png"
     }
    ],
    "extra": {},
@@ -2956,7 +2956,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig37.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig37.png"
     },
     {
      "plate": 8,
@@ -2967,7 +2967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig38.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig38.png"
     },
     {
      "plate": 8,
@@ -2978,7 +2978,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig39.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig39.png"
     },
     {
      "plate": 8,
@@ -2989,7 +2989,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig40.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig40.png"
     },
     {
      "plate": 8,
@@ -3000,7 +3000,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig44.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig44.png"
     },
     {
      "plate": 8,
@@ -3011,7 +3011,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig45.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig45.png"
     },
     {
      "plate": 8,
@@ -3022,7 +3022,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig46.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig46.png"
     },
     {
      "plate": 8,
@@ -3033,7 +3033,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig47.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig47.png"
     }
    ],
    "extra": {},
@@ -3059,7 +3059,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl8_fig43.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl8_fig43.png"
     }
    ],
    "extra": {},
@@ -3085,7 +3085,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig01.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -3096,7 +3096,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig06.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -3122,7 +3122,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig02.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -3148,7 +3148,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig03.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig3.png"
     },
     {
      "plate": 9,
@@ -3159,7 +3159,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig07.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig7.png"
     }
    ],
    "extra": {},
@@ -3185,7 +3185,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig04.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig4.png"
     },
     {
      "plate": 9,
@@ -3196,7 +3196,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig05.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig5.png"
     }
    ],
    "extra": {},
@@ -3222,7 +3222,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig9a.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig9.png"
     },
     {
      "plate": 9,
@@ -3233,7 +3233,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1995-gladenkov-detroit/crops/pl9_fig10.png"
+     "crop_image": "atlas/1995-gladenkov-detroit/pm/pl9_fig10.png"
     }
    ],
    "extra": {},

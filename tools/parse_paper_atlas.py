@@ -45,6 +45,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from harvest_worms import DIADICTION  # noqa: E402
 from parse_atlas import entry, place  # noqa: E402
+from pm_figures import boxes as pm_boxes, norm as pm_norm, rel as pm_rel  # noqa: E402
 from plate_figs import CAPTIONS, SOURCE  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "atlas"
@@ -854,6 +855,38 @@ PAPER_META = {
         short="1999 Koç 가더 드리프트",
         crop_prefix="1999koc",
     ),
+    # ── PaperMeister 에만 있는 문헌 (365) — PDF 가 없어 도판 이미지로 자른다.
+    # `pm_figures` 는 도판 번호 → PM 의 그림 번호다
+    "1988_kim_park_marian_cove": dict(
+        atlas_key="1988-kim-mariancove",
+        title="Kim, W.H. & Park, B.-K. (1988) 킹조지섬 마리안 소만 후기 제4기 해양 규조 "
+              "(J. Paleont. Soc. Korea)",
+        short="1988 Kim & Park 마리안 소만", crop_prefix="1988kim",
+        pm_sha256="bbced463f78951d213518be08a82dfc9f3b90cebe15424f1608378f83142e5fa",
+        pm_figures={1: 75735, 2: 75736, 3: 75737, 4: 75738, 5: 75739},
+    ),
+    "1988_koizumi_proto_japan_sea": dict(
+        atlas_key="1988-koizumi-protojapansea",
+        title="Koizumi, I. (1988) 전기 마이오세 원시 동해의 규조 "
+              "(J. Paleont. Soc. Korea)",
+        short="1988 Koizumi 원시 동해", crop_prefix="1988koi",
+        pm_sha256="dddbe2318d197708ae77dd60723b59d328dd3377602e045ad8ae20dfc35c9aa8",
+        pm_figures={1: 91388, 2: 91389},
+    ),
+    "2013_shiomi_kesennuma_bay": dict(
+        atlas_key="2013-shiomi-kesennuma",
+        title="塩見良三 외 (2013) 게센누마만과 주변 표층 퇴적물의 규조 유해 군집 (化石)",
+        short="2013 塩見 게센누마만", crop_prefix="2013shi",
+        pm_sha256="4089d2af0db50ac1c7e33552b9a22c79d17863eeb87bf5f907b23429e8e61180",
+        pm_figures={19: 26622, 20: 26623},
+    ),
+    "2014_shimada_mesozoic_diatoms": dict(
+        atlas_key="2014-shimada-mesozoic",
+        title="嶋田智恵子 외 (2014) 중생대 규조 화석 연구의 여러 모습 (化石)",
+        short="2014 嶋田 중생대 규조", crop_prefix="2014shi",
+        pm_sha256="a269426d952ac71c72493f3eb9d045e70e4c649a3b569639fbf71cd3ac14bbd4",
+        pm_figures={4: 66322},
+    ),
 }
 
 # 크롭 파일 이름 (`sync_paper_plate_images.NAME_RE` 와 같다)
@@ -1026,6 +1059,10 @@ def build(paper: str) -> dict:
         여러 상자로 잘라 둘째부터 소문자를 붙였고(`crop_plates.caption_lookup`),
         첫 장이 없는 그림이 있다. 그때는 둘째 장을 쓴다.
         """
+        # PaperMeister 가 나눈 상자가 있으면 그쪽 크롭이다 (365) — 옆 그림·캡션이
+        # 안 들어온다. 없는 자리(PM 이 도판을 못 짚은 것)는 옛 크롭 그대로다
+        if (plate, pm_norm(fig)) in pm_box:
+            return pm_rel(meta["atlas_key"], plate, fig)
         fig_s = f"{fig:02d}" if isinstance(fig, int) else str(fig)
         if (plate, fig_s) in crop_tags:
             return crop_rel(plate, fig_s)
@@ -1037,6 +1074,7 @@ def build(paper: str) -> dict:
         missing_crops.append(f"pl{plate} fig{fig_s}")
         return None
 
+    pm_box = pm_boxes(meta["atlas_key"])
     crop_tags: set[tuple[int, str]] = set()
     # `<첫 그림>p<순번>` — 상자가 너무 많아 그림 번호를 안 짚고 "이 종의 사진
     # 중 하나" 로 자른 것(1985 · `crop_plates.caption_lookup`). 첫 그림의
@@ -1122,6 +1160,8 @@ def build(paper: str) -> dict:
     source_note = ("tools/data/ak85_captions.json (자동 파싱, "
                     "parse_dsdp87_captions.py)" if paper.startswith("1985_akiba")
                     else "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)")
+    if meta.get("pm_sha256"):
+        source_note = "PaperMeister 의 도판 이미지 · tools/plate_figs.py 의 CAPTIONS"
     # `caps` 는 도판마다 정수·글자 딸린 키가 섞여 `sort_keys` 가 못 견딘다 —
     # 키를 문자열로 내려 우리가 직접 정렬한 튜플로 해시한다
     flat = sorted((plate, str(fig), name)

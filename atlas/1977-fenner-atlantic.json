@@ -4,7 +4,7 @@
   "title": "Fenner, J. (1977) 적도·남대서양 DSDP Leg 39 신생대 규조 생층서 (Init. Rep. DSDP Suppl. 38–41, ch.1)",
   "short": "1977 Fenner 대서양",
   "source": "tools/plate_figs.py 의 CAPTIONS (손으로 짚었다)",
-  "source_sha256": "8d74aef5f3fb0f1b1e5c97bca3e2a0acccff72d4ddbe560fe0f7cad0c9e6c457",
+  "source_sha256": "da0f93111d9d6ffe3e58d2841e0949996e312347330e03fa4784d7f5df2ba1dc",
   "note": "도판 37장 · 그림 570개 · 종 항목 260개"
  },
  "entries": [
@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig2.png"
     },
     {
      "plate": 5,
@@ -65,7 +65,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig5a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig5.png"
     },
     {
      "plate": 18,
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig6.png"
     },
     {
      "plate": 25,
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig7.png"
     },
     {
      "plate": 32,
@@ -98,7 +98,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig12.png"
     },
     {
      "plate": 33,
@@ -109,7 +109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig8.png"
     },
     {
      "plate": 34,
@@ -120,7 +120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig31.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig31.png"
     },
     {
      "plate": 36,
@@ -131,7 +131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig13.png"
     },
     {
      "plate": 36,
@@ -142,7 +142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig14.png"
     },
     {
      "plate": 36,
@@ -153,7 +153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig15.png"
     },
     {
      "plate": 36,
@@ -164,7 +164,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig16.png"
     }
    ],
    "extra": {},
@@ -190,7 +190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -216,7 +216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -227,7 +227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -253,7 +253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -264,7 +264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig9.png"
     },
     {
      "plate": 1,
@@ -275,7 +275,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig15.png"
     },
     {
      "plate": 3,
@@ -286,7 +286,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig3.png"
     }
    ],
    "extra": {},
@@ -312,7 +312,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -338,7 +338,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig8.png"
     },
     {
      "plate": 1,
@@ -349,7 +349,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig11.png"
     },
     {
      "plate": 1,
@@ -360,7 +360,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig12.png"
     },
     {
      "plate": 1,
@@ -371,7 +371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig13.png"
     },
     {
      "plate": 9,
@@ -382,7 +382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig7.png"
     },
     {
      "plate": 9,
@@ -393,7 +393,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig8.png"
     }
    ],
    "extra": {},
@@ -419,7 +419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig10.png"
     }
    ],
    "extra": {},
@@ -445,7 +445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl1_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl1_fig14.png"
     },
     {
      "plate": 3,
@@ -456,7 +456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -482,7 +482,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl2_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -508,7 +508,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl2_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -519,7 +519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl2_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl2_fig3.png"
     }
    ],
    "extra": {},
@@ -545,7 +545,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl2_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -571,7 +571,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl2_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl2_fig5.png"
     },
     {
      "plate": 3,
@@ -582,7 +582,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig1.png"
     }
    ],
    "extra": {},
@@ -608,7 +608,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -634,7 +634,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig4.png"
     }
    ],
    "extra": {},
@@ -660,7 +660,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -671,7 +671,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig9.png"
     }
    ],
    "extra": {},
@@ -697,7 +697,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig7.png"
     },
     {
      "plate": 3,
@@ -708,7 +708,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -734,7 +734,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl3_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl3_fig10.png"
     },
     {
      "plate": 6,
@@ -745,7 +745,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig10.png"
     },
     {
      "plate": 6,
@@ -756,7 +756,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig11.png"
     },
     {
      "plate": 13,
@@ -767,7 +767,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig6.png"
     },
     {
      "plate": 14,
@@ -778,7 +778,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig7.png"
     },
     {
      "plate": 16,
@@ -789,7 +789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig13.png"
     },
     {
      "plate": 16,
@@ -800,7 +800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig14.png"
     },
     {
      "plate": 16,
@@ -811,7 +811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig15.png"
     },
     {
      "plate": 16,
@@ -822,7 +822,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig16.png"
     },
     {
      "plate": 16,
@@ -833,7 +833,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig17.png"
     }
    ],
    "extra": {},
@@ -859,7 +859,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -870,7 +870,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -881,7 +881,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -907,7 +907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -933,7 +933,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -944,7 +944,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -955,7 +955,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig7.png"
     },
     {
      "plate": 4,
@@ -966,7 +966,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -977,7 +977,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig9.png"
     },
     {
      "plate": 4,
@@ -988,7 +988,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig10.png"
     }
    ],
    "extra": {},
@@ -1014,7 +1014,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig11.png"
     }
    ],
    "extra": {},
@@ -1040,7 +1040,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl4_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -1066,7 +1066,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig1.png"
     }
    ],
    "extra": {},
@@ -1092,7 +1092,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -1118,7 +1118,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig3a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -1129,7 +1129,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig4a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -1155,7 +1155,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -1181,7 +1181,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl5_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -1207,7 +1207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -1218,7 +1218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig2.png"
     }
    ],
    "extra": {},
@@ -1244,7 +1244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -1255,7 +1255,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -1264,7 +1264,7 @@
   {
    "seq": 31,
    "item_no": null,
-   "name": "Coscinodiscus gorbunowi?",
+   "name": "Coscinodiscus gorbunowii?",
    "genus": "Coscinodiscus",
    "binomial": null,
    "rank": "unreadable",
@@ -1281,7 +1281,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig5.png"
     }
    ],
    "extra": {},
@@ -1307,7 +1307,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -1333,7 +1333,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig7.png"
     },
     {
      "plate": 6,
@@ -1344,7 +1344,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -1370,7 +1370,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl6_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl6_fig9.png"
     }
    ],
    "extra": {},
@@ -1396,7 +1396,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -1407,7 +1407,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig2.png"
     },
     {
      "plate": 8,
@@ -1418,7 +1418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig1.png"
     }
    ],
    "extra": {},
@@ -1444,7 +1444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -1470,7 +1470,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig4.png"
     }
    ],
    "extra": {},
@@ -1496,7 +1496,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -1522,7 +1522,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -1548,7 +1548,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig7.png"
     },
     {
      "plate": 7,
@@ -1559,7 +1559,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig8.png"
     },
     {
      "plate": 7,
@@ -1570,7 +1570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl7_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -1596,7 +1596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig2.png"
     }
    ],
    "extra": {},
@@ -1622,7 +1622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -1633,7 +1633,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig7.png"
     }
    ],
    "extra": {},
@@ -1659,7 +1659,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig4.png"
     },
     {
      "plate": 8,
@@ -1670,7 +1670,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig5.png"
     },
     {
      "plate": 8,
@@ -1681,7 +1681,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl8_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl8_fig6.png"
     }
    ],
    "extra": {},
@@ -1707,7 +1707,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -1718,7 +1718,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -1744,7 +1744,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig2.png"
     },
     {
      "plate": 9,
@@ -1755,7 +1755,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig5.png"
     }
    ],
    "extra": {},
@@ -1781,7 +1781,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig3.png"
     },
     {
      "plate": 37,
@@ -1792,7 +1792,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig6.png"
     }
    ],
    "extra": {},
@@ -1818,7 +1818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -1844,7 +1844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl9_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl9_fig9.png"
     }
    ],
    "extra": {},
@@ -1870,7 +1870,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig1.png"
     }
    ],
    "extra": {},
@@ -1896,7 +1896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig2.png"
     },
     {
      "plate": 10,
@@ -1907,7 +1907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig3.png"
     },
     {
      "plate": 10,
@@ -1918,7 +1918,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig6.png"
     },
     {
      "plate": 10,
@@ -1929,7 +1929,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig7.png"
     },
     {
      "plate": 10,
@@ -1940,7 +1940,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig8.png"
     }
    ],
    "extra": {},
@@ -1966,7 +1966,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig4.png"
     },
     {
      "plate": 10,
@@ -1977,7 +1977,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig5.png"
     }
    ],
    "extra": {},
@@ -2003,7 +2003,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig9.png"
     }
    ],
    "extra": {},
@@ -2029,7 +2029,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig10.png"
     }
    ],
    "extra": {},
@@ -2055,7 +2055,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig11.png"
     },
     {
      "plate": 10,
@@ -2066,7 +2066,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig12.png"
     }
    ],
    "extra": {},
@@ -2092,7 +2092,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig13.png"
     },
     {
      "plate": 10,
@@ -2103,7 +2103,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl10_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl10_fig14.png"
     }
    ],
    "extra": {},
@@ -2129,7 +2129,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig1.png"
     },
     {
      "plate": 11,
@@ -2140,7 +2140,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig2.png"
     },
     {
      "plate": 11,
@@ -2151,7 +2151,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig3.png"
     }
    ],
    "extra": {},
@@ -2177,7 +2177,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig4.png"
     },
     {
      "plate": 37,
@@ -2188,7 +2188,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig16.png"
     }
    ],
    "extra": {},
@@ -2214,7 +2214,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig5.png"
     }
    ],
    "extra": {},
@@ -2240,7 +2240,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig6.png"
     },
     {
      "plate": 11,
@@ -2251,7 +2251,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl11_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl11_fig7.png"
     },
     {
      "plate": 14,
@@ -2262,7 +2262,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -2288,7 +2288,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig1.png"
     }
    ],
    "extra": {},
@@ -2314,7 +2314,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig2.png"
     }
    ],
    "extra": {},
@@ -2340,7 +2340,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -2366,7 +2366,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig4.png"
     }
    ],
    "extra": {},
@@ -2392,7 +2392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig5.png"
     },
     {
      "plate": 12,
@@ -2403,7 +2403,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig6.png"
     }
    ],
    "extra": {},
@@ -2429,7 +2429,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig7.png"
     },
     {
      "plate": 12,
@@ -2440,7 +2440,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig8.png"
     },
     {
      "plate": 12,
@@ -2451,7 +2451,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig9.png"
     }
    ],
    "extra": {},
@@ -2477,7 +2477,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig10.png"
     },
     {
      "plate": 12,
@@ -2488,7 +2488,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig13.png"
     }
    ],
    "extra": {},
@@ -2514,7 +2514,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig11.png"
     }
    ],
    "extra": {},
@@ -2540,7 +2540,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl12_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl12_fig12.png"
     }
    ],
    "extra": {},
@@ -2566,7 +2566,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -2577,7 +2577,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -2588,7 +2588,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -2599,7 +2599,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig4.png"
     },
     {
      "plate": 13,
@@ -2610,7 +2610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig5.png"
     },
     {
      "plate": 14,
@@ -2621,7 +2621,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -2632,7 +2632,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig2.png"
     },
     {
      "plate": 14,
@@ -2643,7 +2643,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig3.png"
     },
     {
      "plate": 14,
@@ -2654,7 +2654,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig4.png"
     }
    ],
    "extra": {},
@@ -2680,7 +2680,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig7.png"
     },
     {
      "plate": 13,
@@ -2691,7 +2691,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig8.png"
     },
     {
      "plate": 13,
@@ -2702,7 +2702,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl13_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl13_fig9.png"
     }
    ],
    "extra": {},
@@ -2728,7 +2728,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig6.png"
     },
     {
      "plate": 15,
@@ -2739,7 +2739,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig11.png"
     },
     {
      "plate": 18,
@@ -2750,7 +2750,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig11.png"
     }
    ],
    "extra": {},
@@ -2776,7 +2776,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig8.png"
     }
    ],
    "extra": {},
@@ -2802,7 +2802,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl14_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl14_fig9.png"
     },
     {
      "plate": 17,
@@ -2813,7 +2813,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig1.png"
     },
     {
      "plate": 17,
@@ -2824,7 +2824,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig2.png"
     },
     {
      "plate": 17,
@@ -2835,7 +2835,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig3.png"
     },
     {
      "plate": 17,
@@ -2846,7 +2846,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig4.png"
     },
     {
      "plate": 17,
@@ -2857,7 +2857,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -2868,7 +2868,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig6.png"
     }
    ],
    "extra": {},
@@ -2894,7 +2894,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig1.png"
     }
    ],
    "extra": {},
@@ -2920,7 +2920,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig2.png"
     },
     {
      "plate": 15,
@@ -2931,7 +2931,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig3.png"
     }
    ],
    "extra": {},
@@ -2957,7 +2957,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig4.png"
     }
    ],
    "extra": {},
@@ -2983,7 +2983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig5.png"
     }
    ],
    "extra": {},
@@ -3009,7 +3009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig6.png"
     },
     {
      "plate": 15,
@@ -3020,7 +3020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig10.png"
     }
    ],
    "extra": {},
@@ -3046,7 +3046,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig7.png"
     },
     {
      "plate": 15,
@@ -3057,7 +3057,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig8.png"
     }
    ],
    "extra": {},
@@ -3083,7 +3083,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl15_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl15_fig9.png"
     }
    ],
    "extra": {},
@@ -3109,7 +3109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -3120,7 +3120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig2.png"
     }
    ],
    "extra": {},
@@ -3146,7 +3146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig3.png"
     }
    ],
    "extra": {},
@@ -3172,7 +3172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig4.png"
     }
    ],
    "extra": {},
@@ -3198,7 +3198,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig5.png"
     },
     {
      "plate": 18,
@@ -3209,7 +3209,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig4.png"
     },
     {
      "plate": 18,
@@ -3220,7 +3220,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig8.png"
     },
     {
      "plate": 18,
@@ -3231,7 +3231,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig12.png"
     }
    ],
    "extra": {},
@@ -3257,7 +3257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig6.png"
     }
    ],
    "extra": {},
@@ -3283,7 +3283,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig7.png"
     },
     {
      "plate": 16,
@@ -3294,7 +3294,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig8.png"
     },
     {
      "plate": 16,
@@ -3305,7 +3305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig9.png"
     },
     {
      "plate": 16,
@@ -3316,7 +3316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig10.png"
     },
     {
      "plate": 16,
@@ -3327,7 +3327,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig11.png"
     },
     {
      "plate": 16,
@@ -3338,7 +3338,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig12.png"
     }
    ],
    "extra": {},
@@ -3364,7 +3364,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig18.png"
     }
    ],
    "extra": {},
@@ -3390,7 +3390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl16_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl16_fig19.png"
     },
     {
      "plate": 18,
@@ -3401,7 +3401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig2.png"
     },
     {
      "plate": 18,
@@ -3412,7 +3412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig7.png"
     }
    ],
    "extra": {},
@@ -3438,7 +3438,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig7.png"
     }
    ],
    "extra": {},
@@ -3464,7 +3464,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig8.png"
     },
     {
      "plate": 17,
@@ -3475,7 +3475,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig9.png"
     },
     {
      "plate": 17,
@@ -3486,7 +3486,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig10.png"
     },
     {
      "plate": 17,
@@ -3497,7 +3497,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig11.png"
     },
     {
      "plate": 17,
@@ -3508,7 +3508,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig12.png"
     },
     {
      "plate": 17,
@@ -3519,7 +3519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig13.png"
     },
     {
      "plate": 17,
@@ -3530,7 +3530,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig14.png"
     },
     {
      "plate": 17,
@@ -3541,7 +3541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig15.png"
     },
     {
      "plate": 17,
@@ -3552,7 +3552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig16.png"
     },
     {
      "plate": 17,
@@ -3563,7 +3563,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig17.png"
     },
     {
      "plate": 17,
@@ -3574,7 +3574,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig18.png"
     },
     {
      "plate": 17,
@@ -3585,7 +3585,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig19.png"
     },
     {
      "plate": 17,
@@ -3596,7 +3596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig20.png"
     },
     {
      "plate": 17,
@@ -3607,7 +3607,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig21.png"
     }
    ],
    "extra": {},
@@ -3633,7 +3633,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig22.png"
     }
    ],
    "extra": {},
@@ -3659,7 +3659,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig23.png"
     }
    ],
    "extra": {},
@@ -3685,7 +3685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl17_fig24.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl17_fig24.png"
     }
    ],
    "extra": {},
@@ -3711,7 +3711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig1.png"
     }
    ],
    "extra": {},
@@ -3737,7 +3737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig3.png"
     }
    ],
    "extra": {},
@@ -3763,7 +3763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig5.png"
     },
     {
      "plate": 18,
@@ -3774,7 +3774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig10.png"
     },
     {
      "plate": 18,
@@ -3785,7 +3785,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig13.png"
     }
    ],
    "extra": {},
@@ -3811,7 +3811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl18_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl18_fig9.png"
     }
    ],
    "extra": {},
@@ -3837,7 +3837,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -3848,7 +3848,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig2.png"
     },
     {
      "plate": 19,
@@ -3859,7 +3859,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig3.png"
     }
    ],
    "extra": {},
@@ -3885,7 +3885,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig4.png"
     },
     {
      "plate": 19,
@@ -3896,7 +3896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig5.png"
     },
     {
      "plate": 19,
@@ -3907,7 +3907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig6.png"
     },
     {
      "plate": 19,
@@ -3918,7 +3918,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig7.png"
     },
     {
      "plate": 37,
@@ -3929,7 +3929,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig19.png"
     },
     {
      "plate": 37,
@@ -3940,7 +3940,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig20.png"
     }
    ],
    "extra": {},
@@ -3966,7 +3966,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig8.png"
     }
    ],
    "extra": {},
@@ -3992,7 +3992,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig9.png"
     }
    ],
    "extra": {},
@@ -4018,7 +4018,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig10.png"
     },
     {
      "plate": 20,
@@ -4029,7 +4029,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig8.png"
     },
     {
      "plate": 33,
@@ -4040,7 +4040,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig5.png"
     }
    ],
    "extra": {},
@@ -4066,7 +4066,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig11.png"
     },
     {
      "plate": 20,
@@ -4077,7 +4077,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig1.png"
     },
     {
      "plate": 20,
@@ -4088,7 +4088,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig18.png"
     },
     {
      "plate": 37,
@@ -4099,7 +4099,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig18.png"
     }
    ],
    "extra": {},
@@ -4125,7 +4125,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig12.png"
     },
     {
      "plate": 19,
@@ -4136,7 +4136,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig13.png"
     },
     {
      "plate": 19,
@@ -4147,7 +4147,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig18.png"
     }
    ],
    "extra": {},
@@ -4173,7 +4173,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig14.png"
     },
     {
      "plate": 19,
@@ -4184,7 +4184,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig15.png"
     },
     {
      "plate": 19,
@@ -4195,7 +4195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig16.png"
     }
    ],
    "extra": {},
@@ -4221,7 +4221,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl19_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl19_fig17.png"
     }
    ],
    "extra": {},
@@ -4247,7 +4247,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig2.png"
     },
     {
      "plate": 20,
@@ -4258,7 +4258,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig3.png"
     }
    ],
    "extra": {},
@@ -4284,7 +4284,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig4.png"
     }
    ],
    "extra": {},
@@ -4310,7 +4310,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig5.png"
     }
    ],
    "extra": {},
@@ -4336,7 +4336,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig6.png"
     },
     {
      "plate": 21,
@@ -4347,7 +4347,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig5.png"
     },
     {
      "plate": 24,
@@ -4358,7 +4358,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig10.png"
     }
    ],
    "extra": {},
@@ -4384,7 +4384,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig7.png"
     }
    ],
    "extra": {},
@@ -4410,7 +4410,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig9.png"
     }
    ],
    "extra": {},
@@ -4436,7 +4436,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig10.png"
     },
     {
      "plate": 20,
@@ -4447,7 +4447,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig11.png"
     }
    ],
    "extra": {},
@@ -4473,7 +4473,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig12.png"
     }
    ],
    "extra": {},
@@ -4499,7 +4499,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig13.png"
     }
    ],
    "extra": {},
@@ -4525,7 +4525,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig14.png"
     }
    ],
    "extra": {},
@@ -4551,7 +4551,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig15.png"
     }
    ],
    "extra": {},
@@ -4577,7 +4577,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig16.png"
     }
    ],
    "extra": {},
@@ -4603,7 +4603,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig17.png"
     }
    ],
    "extra": {},
@@ -4629,7 +4629,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl20_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl20_fig19.png"
     }
    ],
    "extra": {},
@@ -4655,7 +4655,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig1.png"
     }
    ],
    "extra": {},
@@ -4681,7 +4681,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig2a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig2.png"
     }
    ],
    "extra": {},
@@ -4707,7 +4707,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig3.png"
     },
     {
      "plate": 21,
@@ -4718,7 +4718,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig4.png"
     }
    ],
    "extra": {},
@@ -4744,7 +4744,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig6.png"
     },
     {
      "plate": 21,
@@ -4755,7 +4755,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig7.png"
     },
     {
      "plate": 21,
@@ -4766,7 +4766,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig8.png"
     },
     {
      "plate": 21,
@@ -4777,7 +4777,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig10a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig10.png"
     }
    ],
    "extra": {},
@@ -4803,7 +4803,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig9.png"
     }
    ],
    "extra": {},
@@ -4829,7 +4829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig11.png"
     },
     {
      "plate": 22,
@@ -4840,7 +4840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig13.png"
     },
     {
      "plate": 23,
@@ -4851,7 +4851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig10.png"
     },
     {
      "plate": 23,
@@ -4862,7 +4862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig11.png"
     }
    ],
    "extra": {},
@@ -4888,7 +4888,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig12.png"
     },
     {
      "plate": 24,
@@ -4899,7 +4899,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig9.png"
     }
    ],
    "extra": {},
@@ -4925,7 +4925,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig13.png"
     },
     {
      "plate": 21,
@@ -4936,7 +4936,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig14.png"
     },
     {
      "plate": 22,
@@ -4947,7 +4947,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig4.png"
     },
     {
      "plate": 22,
@@ -4958,7 +4958,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig5.png"
     },
     {
      "plate": 22,
@@ -4969,7 +4969,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig7.png"
     },
     {
      "plate": 22,
@@ -4980,7 +4980,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig8.png"
     },
     {
      "plate": 22,
@@ -4991,7 +4991,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig9.png"
     },
     {
      "plate": 22,
@@ -5002,7 +5002,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig10.png"
     },
     {
      "plate": 23,
@@ -5013,7 +5013,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig1.png"
     },
     {
      "plate": 23,
@@ -5024,7 +5024,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig2.png"
     },
     {
      "plate": 23,
@@ -5035,7 +5035,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig3.png"
     },
     {
      "plate": 23,
@@ -5046,7 +5046,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig4.png"
     }
    ],
    "extra": {},
@@ -5072,7 +5072,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig15.png"
     }
    ],
    "extra": {},
@@ -5098,7 +5098,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig16.png"
     },
     {
      "plate": 21,
@@ -5109,7 +5109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl21_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl21_fig17.png"
     }
    ],
    "extra": {},
@@ -5135,7 +5135,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig1.png"
     },
     {
      "plate": 22,
@@ -5146,7 +5146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig2.png"
     },
     {
      "plate": 22,
@@ -5157,7 +5157,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig3.png"
     },
     {
      "plate": 23,
@@ -5168,7 +5168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig13.png"
     },
     {
      "plate": 23,
@@ -5179,7 +5179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig14.png"
     },
     {
      "plate": 23,
@@ -5190,7 +5190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig15.png"
     },
     {
      "plate": 23,
@@ -5201,7 +5201,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig16.png"
     }
    ],
    "extra": {},
@@ -5227,7 +5227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig6.png"
     },
     {
      "plate": 24,
@@ -5238,7 +5238,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig13.png"
     }
    ],
    "extra": {},
@@ -5264,7 +5264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig11.png"
     },
     {
      "plate": 22,
@@ -5275,7 +5275,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig12.png"
     }
    ],
    "extra": {},
@@ -5301,7 +5301,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig14a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig14.png"
     },
     {
      "plate": 22,
@@ -5312,7 +5312,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig15.png"
     },
     {
      "plate": 22,
@@ -5323,7 +5323,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl22_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl22_fig16.png"
     }
    ],
    "extra": {},
@@ -5349,7 +5349,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig5.png"
     },
     {
      "plate": 23,
@@ -5360,7 +5360,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig6.png"
     },
     {
      "plate": 23,
@@ -5371,7 +5371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig7.png"
     },
     {
      "plate": 23,
@@ -5382,7 +5382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig8.png"
     },
     {
      "plate": 23,
@@ -5393,7 +5393,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig9.png"
     },
     {
      "plate": 24,
@@ -5404,7 +5404,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig7.png"
     }
    ],
    "extra": {},
@@ -5430,7 +5430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl23_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl23_fig12.png"
     }
    ],
    "extra": {},
@@ -5456,7 +5456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig1.png"
     },
     {
      "plate": 24,
@@ -5467,7 +5467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig2.png"
     },
     {
      "plate": 24,
@@ -5478,7 +5478,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig3.png"
     },
     {
      "plate": 24,
@@ -5489,7 +5489,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig4.png"
     },
     {
      "plate": 24,
@@ -5500,7 +5500,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig5.png"
     }
    ],
    "extra": {},
@@ -5526,7 +5526,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig6.png"
     }
    ],
    "extra": {},
@@ -5552,7 +5552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig8.png"
     },
     {
      "plate": 24,
@@ -5563,7 +5563,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig14.png"
     }
    ],
    "extra": {},
@@ -5589,7 +5589,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig11.png"
     },
     {
      "plate": 24,
@@ -5600,7 +5600,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig18.png"
     }
    ],
    "extra": {},
@@ -5626,7 +5626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig12.png"
     }
    ],
    "extra": {},
@@ -5652,7 +5652,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig15.png"
     }
    ],
    "extra": {},
@@ -5678,7 +5678,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig16.png"
     },
     {
      "plate": 24,
@@ -5689,7 +5689,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl24_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl24_fig17.png"
     }
    ],
    "extra": {},
@@ -5715,7 +5715,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig1.png"
     },
     {
      "plate": 25,
@@ -5726,7 +5726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig4.png"
     },
     {
      "plate": 25,
@@ -5737,7 +5737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig10.png"
     }
    ],
    "extra": {},
@@ -5763,7 +5763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig2.png"
     },
     {
      "plate": 25,
@@ -5774,7 +5774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig9.png"
     }
    ],
    "extra": {},
@@ -5800,7 +5800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig3.png"
     },
     {
      "plate": 25,
@@ -5811,7 +5811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig13.png"
     }
    ],
    "extra": {},
@@ -5837,7 +5837,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig5.png"
     }
    ],
    "extra": {},
@@ -5863,7 +5863,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig6.png"
     },
     {
      "plate": 25,
@@ -5874,7 +5874,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig8.png"
     }
    ],
    "extra": {},
@@ -5900,7 +5900,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig11a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig11.png"
     },
     {
      "plate": 37,
@@ -5911,7 +5911,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig17.png"
     }
    ],
    "extra": {},
@@ -5937,7 +5937,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig12.png"
     },
     {
      "plate": 25,
@@ -5948,7 +5948,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig14.png"
     },
     {
      "plate": 25,
@@ -5959,7 +5959,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl25_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl25_fig15.png"
     }
    ],
    "extra": {},
@@ -5985,7 +5985,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig1.png"
     },
     {
      "plate": 26,
@@ -5996,7 +5996,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig2.png"
     }
    ],
    "extra": {},
@@ -6022,7 +6022,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig3.png"
     },
     {
      "plate": 26,
@@ -6033,7 +6033,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig4.png"
     },
     {
      "plate": 26,
@@ -6044,7 +6044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig5.png"
     },
     {
      "plate": 26,
@@ -6055,7 +6055,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig15.png"
     }
    ],
    "extra": {},
@@ -6081,7 +6081,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig6.png"
     },
     {
      "plate": 26,
@@ -6092,7 +6092,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig8.png"
     }
    ],
    "extra": {},
@@ -6118,7 +6118,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig7.png"
     },
     {
      "plate": 27,
@@ -6129,7 +6129,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig1.png"
     }
    ],
    "extra": {},
@@ -6155,7 +6155,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig9.png"
     }
    ],
    "extra": {},
@@ -6181,7 +6181,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig10.png"
     }
    ],
    "extra": {},
@@ -6207,7 +6207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig11.png"
     }
    ],
    "extra": {},
@@ -6233,7 +6233,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig12.png"
     },
     {
      "plate": 26,
@@ -6244,7 +6244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig18.png"
     }
    ],
    "extra": {},
@@ -6270,7 +6270,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig13.png"
     },
     {
      "plate": 26,
@@ -6281,7 +6281,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig14.png"
     }
    ],
    "extra": {},
@@ -6307,7 +6307,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig16.png"
     },
     {
      "plate": 27,
@@ -6318,7 +6318,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig16.png"
     }
    ],
    "extra": {},
@@ -6344,7 +6344,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl26_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl26_fig17.png"
     }
    ],
    "extra": {},
@@ -6370,7 +6370,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig2.png"
     },
     {
      "plate": 27,
@@ -6381,7 +6381,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig7.png"
     },
     {
      "plate": 27,
@@ -6392,7 +6392,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig8.png"
     }
    ],
    "extra": {},
@@ -6418,7 +6418,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig3.png"
     },
     {
      "plate": 27,
@@ -6429,7 +6429,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig4.png"
     },
     {
      "plate": 27,
@@ -6440,7 +6440,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig5.png"
     }
    ],
    "extra": {},
@@ -6466,7 +6466,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig6.png"
     }
    ],
    "extra": {},
@@ -6492,7 +6492,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig9.png"
     },
     {
      "plate": 27,
@@ -6503,7 +6503,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig10.png"
     },
     {
      "plate": 27,
@@ -6514,7 +6514,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig11.png"
     }
    ],
    "extra": {},
@@ -6540,7 +6540,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig12.png"
     },
     {
      "plate": 27,
@@ -6551,7 +6551,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig13a.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig13.png"
     },
     {
      "plate": 27,
@@ -6562,7 +6562,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig14.png"
     },
     {
      "plate": 27,
@@ -6573,7 +6573,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl27_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl27_fig15.png"
     }
    ],
    "extra": {},
@@ -6599,7 +6599,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig1.png"
     },
     {
      "plate": 28,
@@ -6610,7 +6610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig2.png"
     }
    ],
    "extra": {},
@@ -6636,7 +6636,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig3.png"
     },
     {
      "plate": 28,
@@ -6647,7 +6647,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig4.png"
     },
     {
      "plate": 28,
@@ -6658,7 +6658,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig9.png"
     },
     {
      "plate": 28,
@@ -6669,7 +6669,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig10.png"
     }
    ],
    "extra": {},
@@ -6695,7 +6695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig5.png"
     }
    ],
    "extra": {},
@@ -6721,7 +6721,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig6.png"
     }
    ],
    "extra": {},
@@ -6747,7 +6747,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig7.png"
     },
     {
      "plate": 29,
@@ -6758,7 +6758,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig1.png"
     }
    ],
    "extra": {},
@@ -6784,7 +6784,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig8.png"
     }
    ],
    "extra": {},
@@ -6810,7 +6810,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl28_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl28_fig11.png"
     }
    ],
    "extra": {},
@@ -6836,7 +6836,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig2.png"
     },
     {
      "plate": 31,
@@ -6847,7 +6847,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig2.png"
     }
    ],
    "extra": {},
@@ -6873,7 +6873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig3.png"
     }
    ],
    "extra": {},
@@ -6899,7 +6899,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig4.png"
     }
    ],
    "extra": {},
@@ -6925,7 +6925,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig5.png"
     },
     {
      "plate": 29,
@@ -6936,7 +6936,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig7.png"
     }
    ],
    "extra": {},
@@ -6962,7 +6962,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig6.png"
     }
    ],
    "extra": {},
@@ -6988,7 +6988,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig8.png"
     }
    ],
    "extra": {},
@@ -7014,7 +7014,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl29_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl29_fig9.png"
     }
    ],
    "extra": {},
@@ -7040,7 +7040,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig1.png"
     },
     {
      "plate": 30,
@@ -7051,7 +7051,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig2.png"
     },
     {
      "plate": 30,
@@ -7062,7 +7062,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig3.png"
     },
     {
      "plate": 30,
@@ -7073,7 +7073,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig4.png"
     },
     {
      "plate": 30,
@@ -7084,7 +7084,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig5.png"
     },
     {
      "plate": 30,
@@ -7095,7 +7095,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig6.png"
     },
     {
      "plate": 30,
@@ -7106,7 +7106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig7.png"
     },
     {
      "plate": 30,
@@ -7117,7 +7117,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig8.png"
     },
     {
      "plate": 30,
@@ -7128,7 +7128,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig9.png"
     },
     {
      "plate": 30,
@@ -7139,7 +7139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig10.png"
     },
     {
      "plate": 30,
@@ -7150,7 +7150,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig11.png"
     }
    ],
    "extra": {},
@@ -7176,7 +7176,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig12.png"
     },
     {
      "plate": 30,
@@ -7187,7 +7187,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig13.png"
     },
     {
      "plate": 30,
@@ -7198,7 +7198,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig14.png"
     }
    ],
    "extra": {},
@@ -7224,7 +7224,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig15.png"
     },
     {
      "plate": 30,
@@ -7235,7 +7235,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig16.png"
     },
     {
      "plate": 30,
@@ -7246,7 +7246,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig17.png"
     },
     {
      "plate": 30,
@@ -7257,7 +7257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig18.png"
     },
     {
      "plate": 30,
@@ -7268,7 +7268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig19.png"
     },
     {
      "plate": 30,
@@ -7279,7 +7279,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig20.png"
     }
    ],
    "extra": {},
@@ -7305,7 +7305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig21.png"
     },
     {
      "plate": 30,
@@ -7316,7 +7316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig22.png"
     }
    ],
    "extra": {},
@@ -7342,7 +7342,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig23.png"
     },
     {
      "plate": 30,
@@ -7353,7 +7353,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig24.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig24.png"
     },
     {
      "plate": 30,
@@ -7364,7 +7364,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig25.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig25.png"
     },
     {
      "plate": 30,
@@ -7375,7 +7375,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig26.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig26.png"
     }
    ],
    "extra": {},
@@ -7401,7 +7401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig27.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig27.png"
     },
     {
      "plate": 30,
@@ -7412,7 +7412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig28.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig28.png"
     },
     {
      "plate": 30,
@@ -7423,7 +7423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig29.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig29.png"
     },
     {
      "plate": 30,
@@ -7434,7 +7434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig30.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig30.png"
     },
     {
      "plate": 30,
@@ -7445,7 +7445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl30_fig31.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl30_fig31.png"
     }
    ],
    "extra": {},
@@ -7471,7 +7471,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig1.png"
     }
    ],
    "extra": {},
@@ -7497,7 +7497,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig3.png"
     },
     {
      "plate": 31,
@@ -7508,7 +7508,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig4.png"
     },
     {
      "plate": 31,
@@ -7519,7 +7519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig5.png"
     },
     {
      "plate": 31,
@@ -7530,7 +7530,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig11.png"
     },
     {
      "plate": 31,
@@ -7541,7 +7541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig12.png"
     }
    ],
    "extra": {},
@@ -7567,7 +7567,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig6.png"
     }
    ],
    "extra": {},
@@ -7593,7 +7593,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig7.png"
     },
     {
      "plate": 31,
@@ -7604,7 +7604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig15.png"
     },
     {
      "plate": 31,
@@ -7615,7 +7615,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig16.png"
     },
     {
      "plate": 33,
@@ -7626,7 +7626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig7.png"
     }
    ],
    "extra": {},
@@ -7652,7 +7652,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig8.png"
     },
     {
      "plate": 31,
@@ -7663,7 +7663,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig9.png"
     },
     {
      "plate": 31,
@@ -7674,7 +7674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig10.png"
     }
    ],
    "extra": {},
@@ -7700,7 +7700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig13.png"
     },
     {
      "plate": 31,
@@ -7711,7 +7711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl31_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl31_fig14.png"
     }
    ],
    "extra": {},
@@ -7737,7 +7737,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig1.png"
     }
    ],
    "extra": {},
@@ -7763,7 +7763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig2.png"
     },
     {
      "plate": 32,
@@ -7774,7 +7774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig3.png"
     },
     {
      "plate": 32,
@@ -7785,7 +7785,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig4.png"
     },
     {
      "plate": 32,
@@ -7796,7 +7796,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig5.png"
     }
    ],
    "extra": {},
@@ -7822,7 +7822,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig6.png"
     },
     {
      "plate": 32,
@@ -7833,7 +7833,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig15.png"
     }
    ],
    "extra": {},
@@ -7859,7 +7859,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig7.png"
     }
    ],
    "extra": {},
@@ -7885,7 +7885,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig8.png"
     }
    ],
    "extra": {},
@@ -7911,7 +7911,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig9.png"
     }
    ],
    "extra": {},
@@ -7937,7 +7937,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig10.png"
     }
    ],
    "extra": {},
@@ -7963,7 +7963,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig11.png"
     }
    ],
    "extra": {},
@@ -7989,7 +7989,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig13.png"
     },
     {
      "plate": 32,
@@ -8000,7 +8000,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig17.png"
     }
    ],
    "extra": {},
@@ -8026,7 +8026,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig14.png"
     }
    ],
    "extra": {},
@@ -8052,7 +8052,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig16.png"
     }
    ],
    "extra": {},
@@ -8078,7 +8078,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig18.png"
     }
    ],
    "extra": {},
@@ -8104,7 +8104,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig19.png"
     }
    ],
    "extra": {},
@@ -8130,7 +8130,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig20.png"
     }
    ],
    "extra": {},
@@ -8156,7 +8156,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig21.png"
     }
    ],
    "extra": {},
@@ -8182,7 +8182,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig22.png"
     },
     {
      "plate": 32,
@@ -8193,7 +8193,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig23.png"
     }
    ],
    "extra": {},
@@ -8219,7 +8219,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig24.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig24.png"
     }
    ],
    "extra": {},
@@ -8245,7 +8245,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig25.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig25.png"
     }
    ],
    "extra": {},
@@ -8271,7 +8271,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig26.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig26.png"
     }
    ],
    "extra": {},
@@ -8297,7 +8297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig27.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig27.png"
     },
     {
      "plate": 32,
@@ -8308,7 +8308,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig28.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig28.png"
     },
     {
      "plate": 32,
@@ -8319,7 +8319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig29.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig29.png"
     }
    ],
    "extra": {},
@@ -8345,7 +8345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig30.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig30.png"
     },
     {
      "plate": 32,
@@ -8356,7 +8356,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl32_fig31.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl32_fig31.png"
     }
    ],
    "extra": {},
@@ -8382,7 +8382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig1.png"
     }
    ],
    "extra": {},
@@ -8408,7 +8408,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig2.png"
     }
    ],
    "extra": {},
@@ -8434,7 +8434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig3.png"
     }
    ],
    "extra": {},
@@ -8460,7 +8460,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig4.png"
     }
    ],
    "extra": {},
@@ -8486,7 +8486,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig6.png"
     }
    ],
    "extra": {},
@@ -8512,7 +8512,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig13.png"
     },
     {
      "plate": 33,
@@ -8523,7 +8523,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig14.png"
     }
    ],
    "extra": {},
@@ -8549,7 +8549,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig15.png"
     },
     {
      "plate": 33,
@@ -8560,7 +8560,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig16.png"
     },
     {
      "plate": 33,
@@ -8571,7 +8571,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig17.png"
     },
     {
      "plate": 33,
@@ -8582,7 +8582,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig18.png"
     },
     {
      "plate": 33,
@@ -8593,7 +8593,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig19.png"
     },
     {
      "plate": 33,
@@ -8604,7 +8604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig20.png"
     }
    ],
    "extra": {},
@@ -8630,7 +8630,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig21.png"
     },
     {
      "plate": 33,
@@ -8641,7 +8641,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig22.png"
     }
    ],
    "extra": {},
@@ -8667,7 +8667,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl33_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl33_fig23.png"
     }
    ],
    "extra": {},
@@ -8693,7 +8693,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig1.png"
     },
     {
      "plate": 34,
@@ -8704,7 +8704,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig2.png"
     }
    ],
    "extra": {},
@@ -8730,7 +8730,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig3.png"
     },
     {
      "plate": 34,
@@ -8741,7 +8741,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig4.png"
     },
     {
      "plate": 34,
@@ -8752,7 +8752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig5.png"
     },
     {
      "plate": 34,
@@ -8763,7 +8763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig6.png"
     }
    ],
    "extra": {},
@@ -8789,7 +8789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig7.png"
     },
     {
      "plate": 34,
@@ -8800,7 +8800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig10.png"
     },
     {
      "plate": 34,
@@ -8811,7 +8811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig26.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig26.png"
     },
     {
      "plate": 34,
@@ -8822,7 +8822,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig29.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig29.png"
     },
     {
      "plate": 34,
@@ -8833,7 +8833,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig30.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig30.png"
     },
     {
      "plate": 37,
@@ -8844,7 +8844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig8.png"
     }
    ],
    "extra": {},
@@ -8870,7 +8870,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig8.png"
     }
    ],
    "extra": {},
@@ -8896,7 +8896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig9.png"
     }
    ],
    "extra": {},
@@ -8922,7 +8922,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig11.png"
     },
     {
      "plate": 36,
@@ -8933,7 +8933,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig9.png"
     },
     {
      "plate": 36,
@@ -8944,7 +8944,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig10.png"
     }
    ],
    "extra": {},
@@ -8970,7 +8970,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig12.png"
     },
     {
      "plate": 35,
@@ -8981,7 +8981,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig6.png"
     }
    ],
    "extra": {},
@@ -9007,7 +9007,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig13.png"
     },
     {
      "plate": 34,
@@ -9018,7 +9018,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig14.png"
     }
    ],
    "extra": {},
@@ -9044,7 +9044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig15.png"
     }
    ],
    "extra": {},
@@ -9070,7 +9070,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig16.png"
     },
     {
      "plate": 34,
@@ -9081,7 +9081,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig17.png"
     },
     {
      "plate": 34,
@@ -9092,7 +9092,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig18.png"
     }
    ],
    "extra": {},
@@ -9118,7 +9118,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig19.png"
     }
    ],
    "extra": {},
@@ -9144,7 +9144,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig20.png"
     },
     {
      "plate": 34,
@@ -9155,7 +9155,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig21.png"
     },
     {
      "plate": 35,
@@ -9166,7 +9166,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig1.png"
     }
    ],
    "extra": {},
@@ -9192,7 +9192,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig22.png"
     }
    ],
    "extra": {},
@@ -9218,7 +9218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig23.png"
     },
     {
      "plate": 34,
@@ -9229,7 +9229,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig27.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig27.png"
     },
     {
      "plate": 34,
@@ -9240,7 +9240,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig28.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig28.png"
     },
     {
      "plate": 34,
@@ -9251,7 +9251,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig32.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig32.png"
     },
     {
      "plate": 34,
@@ -9262,7 +9262,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig33.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig33.png"
     },
     {
      "plate": 37,
@@ -9273,7 +9273,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig4.png"
     },
     {
      "plate": 37,
@@ -9284,7 +9284,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig5.png"
     },
     {
      "plate": 37,
@@ -9295,7 +9295,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig9.png"
     }
    ],
    "extra": {},
@@ -9321,7 +9321,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig24.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig24.png"
     },
     {
      "plate": 34,
@@ -9332,7 +9332,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig25.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig25.png"
     }
    ],
    "extra": {},
@@ -9358,7 +9358,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl34_fig34.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl34_fig34.png"
     }
    ],
    "extra": {},
@@ -9384,7 +9384,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig2.png"
     },
     {
      "plate": 35,
@@ -9395,7 +9395,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig3.png"
     }
    ],
    "extra": {},
@@ -9421,7 +9421,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig4.png"
     },
     {
      "plate": 35,
@@ -9432,7 +9432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig5.png"
     }
    ],
    "extra": {},
@@ -9458,7 +9458,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig7.png"
     },
     {
      "plate": 35,
@@ -9469,7 +9469,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig8.png"
     }
    ],
    "extra": {},
@@ -9495,7 +9495,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig09.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig9.png"
     }
    ],
    "extra": {},
@@ -9521,7 +9521,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig10.png"
     },
     {
      "plate": 35,
@@ -9532,7 +9532,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig11.png"
     },
     {
      "plate": 35,
@@ -9543,7 +9543,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig12.png"
     },
     {
      "plate": 35,
@@ -9554,7 +9554,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig13.png"
     },
     {
      "plate": 35,
@@ -9565,7 +9565,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig14.png"
     }
    ],
    "extra": {},
@@ -9591,7 +9591,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig15.png"
     },
     {
      "plate": 35,
@@ -9602,7 +9602,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig16.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig16.png"
     }
    ],
    "extra": {},
@@ -9628,7 +9628,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig17.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig17.png"
     },
     {
      "plate": 36,
@@ -9639,7 +9639,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig11.png"
     }
    ],
    "extra": {},
@@ -9665,7 +9665,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig18.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig18.png"
     }
    ],
    "extra": {},
@@ -9691,7 +9691,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig19.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig19.png"
     },
     {
      "plate": 36,
@@ -9702,7 +9702,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig3.png"
     },
     {
      "plate": 36,
@@ -9713,7 +9713,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig04.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig4.png"
     }
    ],
    "extra": {},
@@ -9739,7 +9739,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig20.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig20.png"
     },
     {
      "plate": 35,
@@ -9750,7 +9750,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig21.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig21.png"
     },
     {
      "plate": 35,
@@ -9761,7 +9761,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig22.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig22.png"
     }
    ],
    "extra": {},
@@ -9787,7 +9787,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig23.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig23.png"
     },
     {
      "plate": 35,
@@ -9798,7 +9798,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig24.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig24.png"
     }
    ],
    "extra": {},
@@ -9824,7 +9824,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig25.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig25.png"
     },
     {
      "plate": 35,
@@ -9835,7 +9835,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl35_fig26.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl35_fig26.png"
     }
    ],
    "extra": {},
@@ -9861,7 +9861,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig1.png"
     },
     {
      "plate": 36,
@@ -9872,7 +9872,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig2.png"
     }
    ],
    "extra": {},
@@ -9898,7 +9898,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig05.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig5.png"
     },
     {
      "plate": 36,
@@ -9909,7 +9909,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig06.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig6.png"
     }
    ],
    "extra": {},
@@ -9935,7 +9935,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig7.png"
     },
     {
      "plate": 36,
@@ -9946,7 +9946,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig08.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig8.png"
     },
     {
      "plate": 36,
@@ -9957,7 +9957,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl36_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl36_fig12.png"
     }
    ],
    "extra": {},
@@ -9983,7 +9983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig01.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig1.png"
     },
     {
      "plate": 37,
@@ -9994,7 +9994,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig02.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig2.png"
     }
    ],
    "extra": {},
@@ -10020,7 +10020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig03.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig3.png"
     }
    ],
    "extra": {},
@@ -10046,7 +10046,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig07.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig7.png"
     }
    ],
    "extra": {},
@@ -10072,7 +10072,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig10.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig10.png"
     },
     {
      "plate": 37,
@@ -10083,7 +10083,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig11.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig11.png"
     }
    ],
    "extra": {},
@@ -10109,7 +10109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig12.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig12.png"
     }
    ],
    "extra": {},
@@ -10135,7 +10135,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig13.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig13.png"
     },
     {
      "plate": 37,
@@ -10146,7 +10146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig14.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig14.png"
     }
    ],
    "extra": {},
@@ -10172,7 +10172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1977-fenner-atlantic/crops/pl37_fig15.png"
+     "crop_image": "atlas/1977-fenner-atlantic/pm/pl37_fig15.png"
     }
    ],
    "extra": {},

@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig01.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig02.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig03.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig04.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -72,7 +72,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig05.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -83,7 +83,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig06.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -109,7 +109,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig07.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig7.png"
     },
     {
      "plate": 1,
@@ -120,7 +120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig08.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig8.png"
     },
     {
      "plate": 1,
@@ -131,7 +131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig09.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig9.png"
     },
     {
      "plate": 1,
@@ -142,7 +142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig10.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig10.png"
     }
    ],
    "extra": {},
@@ -168,7 +168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig11.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig11.png"
     },
     {
      "plate": 1,
@@ -179,7 +179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig12.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig12.png"
     },
     {
      "plate": 1,
@@ -190,7 +190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig13.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig13.png"
     },
     {
      "plate": 1,
@@ -201,7 +201,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig14.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -227,7 +227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig15.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig15.png"
     },
     {
      "plate": 1,
@@ -238,7 +238,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig16.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig16.png"
     },
     {
      "plate": 1,
@@ -249,7 +249,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig17.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig17.png"
     }
    ],
    "extra": {},
@@ -275,7 +275,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig18.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig18.png"
     }
    ],
    "extra": {},
@@ -301,7 +301,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig19.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig19.png"
     }
    ],
    "extra": {},
@@ -327,7 +327,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig20.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig20.png"
     }
    ],
    "extra": {},
@@ -353,7 +353,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl1_fig21.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl1_fig21.png"
     }
    ],
    "extra": {},
@@ -379,7 +379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig01.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -390,7 +390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig02.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -401,7 +401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig03.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -412,7 +412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig04.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig4.png"
     },
     {
      "plate": 2,
@@ -423,7 +423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig05.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -434,7 +434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig06.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig6.png"
     },
     {
      "plate": 2,
@@ -445,7 +445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig07.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig7.png"
     },
     {
      "plate": 2,
@@ -456,7 +456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig08.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig8.png"
     },
     {
      "plate": 2,
@@ -467,7 +467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig09.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig9.png"
     },
     {
      "plate": 2,
@@ -478,7 +478,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig10.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig10.png"
     }
    ],
    "extra": {},
@@ -504,7 +504,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig11.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig11.png"
     },
     {
      "plate": 2,
@@ -515,7 +515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig12.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -541,7 +541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig13.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig13.png"
     },
     {
      "plate": 2,
@@ -552,7 +552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig14.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig14.png"
     }
    ],
    "extra": {},
@@ -578,7 +578,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig15.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig15.png"
     },
     {
      "plate": 2,
@@ -589,7 +589,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig16.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig16.png"
     },
     {
      "plate": 2,
@@ -600,7 +600,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig17.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig17.png"
     },
     {
      "plate": 2,
@@ -611,7 +611,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig18.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig18.png"
     },
     {
      "plate": 2,
@@ -622,7 +622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig19.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig19.png"
     },
     {
      "plate": 2,
@@ -633,7 +633,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig20.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig20.png"
     }
    ],
    "extra": {},
@@ -659,7 +659,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig21.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig21.png"
     },
     {
      "plate": 2,
@@ -670,7 +670,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig22.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig22.png"
     }
    ],
    "extra": {},
@@ -696,7 +696,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig23.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig23.png"
     }
    ],
    "extra": {},
@@ -722,7 +722,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig24.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig24.png"
     }
    ],
    "extra": {},
@@ -748,7 +748,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig25.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig25.png"
     }
    ],
    "extra": {},
@@ -774,7 +774,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl2_fig26.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl2_fig26.png"
     }
    ],
    "extra": {},
@@ -800,7 +800,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig01.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -811,7 +811,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig02.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -822,7 +822,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig03.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -833,7 +833,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig04.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -844,7 +844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig05.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -855,7 +855,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig06.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -866,7 +866,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig07.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig7.png"
     },
     {
      "plate": 3,
@@ -877,7 +877,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig08.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -903,7 +903,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig09.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig9.png"
     },
     {
      "plate": 3,
@@ -914,7 +914,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig10.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig10.png"
     }
    ],
    "extra": {},
@@ -940,7 +940,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig11.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig11.png"
     },
     {
      "plate": 3,
@@ -951,7 +951,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig12.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig12.png"
     },
     {
      "plate": 3,
@@ -962,7 +962,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig13.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig13.png"
     },
     {
      "plate": 3,
@@ -973,7 +973,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig14.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig14.png"
     }
    ],
    "extra": {},
@@ -999,7 +999,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig15.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig15.png"
     },
     {
      "plate": 3,
@@ -1010,7 +1010,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig16.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig16.png"
     },
     {
      "plate": 3,
@@ -1021,7 +1021,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig17.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig17.png"
     },
     {
      "plate": 3,
@@ -1032,7 +1032,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig18.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig18.png"
     }
    ],
    "extra": {},
@@ -1058,7 +1058,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig19.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig19.png"
     },
     {
      "plate": 3,
@@ -1069,7 +1069,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig20.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig20.png"
     },
     {
      "plate": 3,
@@ -1080,7 +1080,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig21.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig21.png"
     }
    ],
    "extra": {},
@@ -1106,7 +1106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig22.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig22.png"
     },
     {
      "plate": 3,
@@ -1117,7 +1117,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig23.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig23.png"
     },
     {
      "plate": 3,
@@ -1128,7 +1128,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig24.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig24.png"
     },
     {
      "plate": 3,
@@ -1139,7 +1139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig25.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig25.png"
     }
    ],
    "extra": {},
@@ -1165,7 +1165,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig26.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig26.png"
     },
     {
      "plate": 3,
@@ -1176,7 +1176,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig27.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig27.png"
     },
     {
      "plate": 3,
@@ -1187,7 +1187,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig28.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig28.png"
     },
     {
      "plate": 3,
@@ -1198,7 +1198,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1980-koizumi-emperor/crops/pl3_fig29.png"
+     "crop_image": "atlas/1980-koizumi-emperor/pm/pl3_fig29.png"
     }
    ],
    "extra": {},

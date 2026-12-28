@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -65,7 +65,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -91,7 +91,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -117,7 +117,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -143,7 +143,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -154,7 +154,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -180,7 +180,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig8.png"
     },
     {
      "plate": 9,
@@ -191,7 +191,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig5.png"
     }
    ],
    "extra": {},
@@ -217,7 +217,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig9.png"
     },
     {
      "plate": 2,
@@ -228,7 +228,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -254,7 +254,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig10.png"
     },
     {
      "plate": 2,
@@ -265,7 +265,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -291,7 +291,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig11.png"
     }
    ],
    "extra": {},
@@ -317,7 +317,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl1_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl1_fig12.png"
     }
    ],
    "extra": {},
@@ -343,7 +343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -354,7 +354,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -365,7 +365,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -391,7 +391,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig3.png"
     }
    ],
    "extra": {},
@@ -417,7 +417,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -443,7 +443,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig7.png"
     },
     {
      "plate": 9,
@@ -454,7 +454,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -480,7 +480,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig9.png"
     },
     {
      "plate": 8,
@@ -491,7 +491,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -517,7 +517,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig10.png"
     }
    ],
    "extra": {},
@@ -543,7 +543,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig11.png"
     },
     {
      "plate": 2,
@@ -554,7 +554,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -580,7 +580,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl2_fig13.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl2_fig13.png"
     }
    ],
    "extra": {},
@@ -606,7 +606,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -617,7 +617,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig15.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig15.png"
     }
    ],
    "extra": {},
@@ -643,7 +643,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -654,7 +654,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -665,7 +665,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig7.png"
     },
     {
      "plate": 3,
@@ -676,7 +676,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -702,7 +702,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig3.png"
     },
     {
      "plate": 3,
@@ -713,7 +713,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -724,7 +724,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -750,7 +750,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig9.png"
     }
    ],
    "extra": {},
@@ -776,7 +776,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig10.png"
     }
    ],
    "extra": {},
@@ -802,7 +802,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig11.png"
     }
    ],
    "extra": {},
@@ -828,7 +828,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig12.png"
     },
     {
      "plate": 3,
@@ -839,7 +839,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig13.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig13.png"
     },
     {
      "plate": 3,
@@ -850,7 +850,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig14.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig14.png"
     }
    ],
    "extra": {},
@@ -876,7 +876,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig16.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig16.png"
     },
     {
      "plate": 8,
@@ -887,7 +887,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig6.png"
     }
    ],
    "extra": {},
@@ -913,7 +913,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig17.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig17.png"
     },
     {
      "plate": 3,
@@ -924,7 +924,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl3_fig18.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl3_fig18.png"
     }
    ],
    "extra": {},
@@ -950,7 +950,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -961,7 +961,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -972,7 +972,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -983,7 +983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -1009,7 +1009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -1020,7 +1020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -1031,7 +1031,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -1057,7 +1057,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -1068,7 +1068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig10.png"
     },
     {
      "plate": 4,
@@ -1079,7 +1079,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -1090,7 +1090,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig14.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig14.png"
     },
     {
      "plate": 4,
@@ -1101,7 +1101,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig15.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig15.png"
     }
    ],
    "extra": {},
@@ -1127,7 +1127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig9.png"
     }
    ],
    "extra": {},
@@ -1153,7 +1153,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig12.png"
     }
    ],
    "extra": {},
@@ -1179,7 +1179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig13.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig13.png"
     },
     {
      "plate": 4,
@@ -1190,7 +1190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig18.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig18.png"
     }
    ],
    "extra": {},
@@ -1216,7 +1216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig16.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig16.png"
     },
     {
      "plate": 4,
@@ -1227,7 +1227,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl4_fig17.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl4_fig17.png"
     }
    ],
    "extra": {},
@@ -1253,7 +1253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -1264,7 +1264,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -1290,7 +1290,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -1316,7 +1316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig4.png"
     }
    ],
    "extra": {},
@@ -1342,7 +1342,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig5.png"
     },
     {
      "plate": 5,
@@ -1353,7 +1353,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig6.png"
     },
     {
      "plate": 5,
@@ -1364,7 +1364,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -1390,7 +1390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -1416,7 +1416,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -1442,7 +1442,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig10.png"
     },
     {
      "plate": 7,
@@ -1453,7 +1453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -1464,7 +1464,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig8.png"
     }
    ],
    "extra": {},
@@ -1490,7 +1490,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig11.png"
     }
    ],
    "extra": {},
@@ -1516,7 +1516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl5_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -1542,7 +1542,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig1.png"
     }
    ],
    "extra": {},
@@ -1568,7 +1568,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -1579,7 +1579,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -1605,7 +1605,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig4.png"
     },
     {
      "plate": 6,
@@ -1616,7 +1616,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -1642,7 +1642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig5.png"
     },
     {
      "plate": 6,
@@ -1653,7 +1653,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -1679,7 +1679,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -1705,7 +1705,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig9.png"
     }
    ],
    "extra": {},
@@ -1731,7 +1731,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig10.png"
     }
    ],
    "extra": {},
@@ -1757,7 +1757,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig11.png"
     }
    ],
    "extra": {},
@@ -1783,7 +1783,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig12.png"
     }
    ],
    "extra": {},
@@ -1809,7 +1809,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig13.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig13.png"
     },
     {
      "plate": 6,
@@ -1820,7 +1820,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig14.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig14.png"
     }
    ],
    "extra": {},
@@ -1846,7 +1846,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig15.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig15.png"
     }
    ],
    "extra": {},
@@ -1872,7 +1872,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl6_fig16.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl6_fig16.png"
     }
    ],
    "extra": {},
@@ -1898,7 +1898,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -1909,7 +1909,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -1920,7 +1920,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig5.png"
     },
     {
      "plate": 7,
@@ -1931,7 +1931,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig7.png"
     }
    ],
    "extra": {},
@@ -1957,7 +1957,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -1983,7 +1983,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig6.png"
     },
     {
      "plate": 7,
@@ -1994,7 +1994,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl7_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -2020,7 +2020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig1.png"
     },
     {
      "plate": 8,
@@ -2031,7 +2031,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig2.png"
     },
     {
      "plate": 8,
@@ -2042,7 +2042,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig3.png"
     }
    ],
    "extra": {},
@@ -2068,7 +2068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -2094,7 +2094,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig7.png"
     }
    ],
    "extra": {},
@@ -2120,7 +2120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl8_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -2146,7 +2146,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -2157,7 +2157,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig4.png"
     }
    ],
    "extra": {},
@@ -2183,7 +2183,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig2.png"
     }
    ],
    "extra": {},
@@ -2209,7 +2209,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig6.png"
     }
    ],
    "extra": {},
@@ -2235,7 +2235,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig7.png"
     },
     {
      "plate": 9,
@@ -2246,7 +2246,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl9_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl9_fig8.png"
     }
    ],
    "extra": {},
@@ -2272,7 +2272,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig1.png"
     }
    ],
    "extra": {},
@@ -2298,7 +2298,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig2.png"
     }
    ],
    "extra": {},
@@ -2324,7 +2324,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig3.png"
     },
     {
      "plate": 10,
@@ -2335,7 +2335,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig13.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig13.png"
     }
    ],
    "extra": {},
@@ -2361,7 +2361,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig4.png"
     }
    ],
    "extra": {},
@@ -2387,7 +2387,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig5.png"
     }
    ],
    "extra": {},
@@ -2413,7 +2413,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig6.png"
     }
    ],
    "extra": {},
@@ -2439,7 +2439,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig7.png"
     },
     {
      "plate": 12,
@@ -2450,7 +2450,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig7.png"
     }
    ],
    "extra": {},
@@ -2476,7 +2476,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig8.png"
     }
    ],
    "extra": {},
@@ -2502,7 +2502,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig9.png"
     }
    ],
    "extra": {},
@@ -2528,7 +2528,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig10.png"
     }
    ],
    "extra": {},
@@ -2554,7 +2554,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig11.png"
     },
     {
      "plate": 10,
@@ -2565,7 +2565,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl10_fig12.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl10_fig12.png"
     }
    ],
    "extra": {},
@@ -2591,7 +2591,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig1.png"
     }
    ],
    "extra": {},
@@ -2617,7 +2617,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig2.png"
     }
    ],
    "extra": {},
@@ -2643,7 +2643,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig3.png"
     }
    ],
    "extra": {},
@@ -2669,7 +2669,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig4.png"
     }
    ],
    "extra": {},
@@ -2695,7 +2695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig5.png"
     }
    ],
    "extra": {},
@@ -2721,7 +2721,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig6.png"
     },
     {
      "plate": 11,
@@ -2732,7 +2732,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig8.png"
     },
     {
      "plate": 11,
@@ -2743,7 +2743,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig9.png"
     },
     {
      "plate": 12,
@@ -2754,7 +2754,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig1.png"
     },
     {
      "plate": 12,
@@ -2765,7 +2765,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig4.png"
     },
     {
      "plate": 12,
@@ -2776,7 +2776,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig6.png"
     },
     {
      "plate": 13,
@@ -2787,7 +2787,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig5.png"
     },
     {
      "plate": 13,
@@ -2798,7 +2798,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig7.png"
     },
     {
      "plate": 13,
@@ -2809,7 +2809,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig8.png"
     }
    ],
    "extra": {},
@@ -2835,7 +2835,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig07.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig7.png"
     }
    ],
    "extra": {},
@@ -2861,7 +2861,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl11_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl11_fig10.png"
     },
     {
      "plate": 13,
@@ -2872,7 +2872,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig11.png"
     }
    ],
    "extra": {},
@@ -2898,7 +2898,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig2.png"
     }
    ],
    "extra": {},
@@ -2924,7 +2924,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -2950,7 +2950,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig05.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig5.png"
     },
     {
      "plate": 12,
@@ -2961,7 +2961,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig11.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig11.png"
     }
    ],
    "extra": {},
@@ -2987,7 +2987,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig08.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig8.png"
     },
     {
      "plate": 12,
@@ -2998,7 +2998,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig9.png"
     }
    ],
    "extra": {},
@@ -3024,7 +3024,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl12_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl12_fig10.png"
     }
    ],
    "extra": {},
@@ -3050,7 +3050,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig01.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig1.png"
     }
    ],
    "extra": {},
@@ -3076,7 +3076,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig02.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -3087,7 +3087,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig10.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig10.png"
     }
    ],
    "extra": {},
@@ -3113,7 +3113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig03.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig3.png"
     }
    ],
    "extra": {},
@@ -3139,7 +3139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig04.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig4.png"
     }
    ],
    "extra": {},
@@ -3165,7 +3165,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig06.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig6.png"
     }
    ],
    "extra": {},
@@ -3191,7 +3191,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1984-baldauf-rockall/crops/pl13_fig09.png"
+     "crop_image": "atlas/1984-baldauf-rockall/pm/pl13_fig9.png"
     }
    ],
    "extra": {},

@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -80,7 +80,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -91,7 +91,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -102,7 +102,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -113,7 +113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -124,7 +124,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig15.png"
     }
    ],
    "extra": {},
@@ -150,7 +150,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig7.png"
     },
     {
      "plate": 1,
@@ -161,7 +161,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig8.png"
     },
     {
      "plate": 1,
@@ -172,7 +172,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig9.png"
     }
    ],
    "extra": {},
@@ -198,7 +198,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig10.png"
     },
     {
      "plate": 1,
@@ -209,7 +209,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig11.png"
     },
     {
      "plate": 1,
@@ -220,7 +220,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig16.png"
     },
     {
      "plate": 1,
@@ -231,7 +231,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig17.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig17.png"
     }
    ],
    "extra": {},
@@ -257,7 +257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig12.png"
     },
     {
      "plate": 1,
@@ -268,7 +268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig24.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig24.png"
     },
     {
      "plate": 2,
@@ -279,7 +279,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig16.png"
     }
    ],
    "extra": {},
@@ -305,7 +305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig13.png"
     }
    ],
    "extra": {},
@@ -331,7 +331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -357,7 +357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig18.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig18.png"
     },
     {
      "plate": 1,
@@ -368,7 +368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig19.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig19.png"
     },
     {
      "plate": 1,
@@ -379,7 +379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig20.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig20.png"
     },
     {
      "plate": 1,
@@ -390,7 +390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig21.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig21.png"
     }
    ],
    "extra": {},
@@ -416,7 +416,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig22.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig22.png"
     },
     {
      "plate": 1,
@@ -427,7 +427,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig23.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig23.png"
     }
    ],
    "extra": {},
@@ -453,7 +453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig25.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig25.png"
     },
     {
      "plate": 1,
@@ -464,7 +464,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig26.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig26.png"
     }
    ],
    "extra": {},
@@ -490,7 +490,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl1_fig27.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl1_fig27.png"
     }
    ],
    "extra": {},
@@ -516,7 +516,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -527,7 +527,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -538,7 +538,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -549,7 +549,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig4.png"
     },
     {
      "plate": 2,
@@ -560,7 +560,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -586,7 +586,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -612,7 +612,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig7.png"
     },
     {
      "plate": 2,
@@ -623,7 +623,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -649,7 +649,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig9.png"
     }
    ],
    "extra": {},
@@ -675,7 +675,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig10.png"
     },
     {
      "plate": 2,
@@ -686,7 +686,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig11.png"
     }
    ],
    "extra": {},
@@ -712,7 +712,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig12a.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig12a.png"
     },
     {
      "plate": 2,
@@ -723,7 +723,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig12b.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig12b.png"
     }
    ],
    "extra": {},
@@ -749,7 +749,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig13.png"
     }
    ],
    "extra": {},
@@ -775,7 +775,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig14.png"
     }
    ],
    "extra": {},
@@ -801,7 +801,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig15.png"
     }
    ],
    "extra": {},
@@ -827,7 +827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig17.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig17.png"
     }
    ],
    "extra": {},
@@ -853,7 +853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig18.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig18.png"
     },
     {
      "plate": 2,
@@ -864,7 +864,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig19.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig19.png"
     },
     {
      "plate": 2,
@@ -875,7 +875,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig20.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig20.png"
     }
    ],
    "extra": {},
@@ -901,7 +901,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig21.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig21.png"
     }
    ],
    "extra": {},
@@ -927,7 +927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig22.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig22.png"
     }
    ],
    "extra": {},
@@ -953,7 +953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig23.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig23.png"
     },
     {
      "plate": 2,
@@ -964,7 +964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig24.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig24.png"
     }
    ],
    "extra": {},
@@ -990,7 +990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig25.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig25.png"
     }
    ],
    "extra": {},
@@ -1016,7 +1016,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig26.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig26.png"
     }
    ],
    "extra": {},
@@ -1042,7 +1042,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl2_fig27.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl2_fig27.png"
     }
    ],
    "extra": {},
@@ -1068,7 +1068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig1.png"
     }
    ],
    "extra": {},
@@ -1094,7 +1094,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -1105,7 +1105,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig3a.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig3a.png"
     },
     {
      "plate": 3,
@@ -1116,7 +1116,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig3b.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig3b.png"
     },
     {
      "plate": 3,
@@ -1127,7 +1127,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig3c.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig3c.png"
     },
     {
      "plate": 3,
@@ -1138,7 +1138,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig4.png"
     },
     {
      "plate": 3,
@@ -1149,7 +1149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -1160,7 +1160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig6.png"
     },
     {
      "plate": 3,
@@ -1171,7 +1171,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig9.png"
     },
     {
      "plate": 3,
@@ -1182,7 +1182,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig10.png"
     },
     {
      "plate": 3,
@@ -1193,7 +1193,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig11.png"
     },
     {
      "plate": 3,
@@ -1204,7 +1204,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig12.png"
     },
     {
      "plate": 3,
@@ -1215,7 +1215,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig13.png"
     }
    ],
    "extra": {},
@@ -1241,7 +1241,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -1267,7 +1267,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -1293,7 +1293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig14.png"
     },
     {
      "plate": 3,
@@ -1304,7 +1304,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig15.png"
     },
     {
      "plate": 3,
@@ -1315,7 +1315,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig16.png"
     }
    ],
    "extra": {},
@@ -1341,7 +1341,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig17.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig17.png"
     }
    ],
    "extra": {},
@@ -1367,7 +1367,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig18.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig18.png"
     }
    ],
    "extra": {},
@@ -1393,7 +1393,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig19.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig19.png"
     }
    ],
    "extra": {},
@@ -1419,7 +1419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig20.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig20.png"
     },
     {
      "plate": 3,
@@ -1430,7 +1430,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig30.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig30.png"
     }
    ],
    "extra": {},
@@ -1456,7 +1456,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig21.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig21.png"
     },
     {
      "plate": 3,
@@ -1467,7 +1467,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig22.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig22.png"
     }
    ],
    "extra": {},
@@ -1493,7 +1493,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig23.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig23.png"
     }
    ],
    "extra": {},
@@ -1519,7 +1519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig24.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig24.png"
     },
     {
      "plate": 3,
@@ -1530,7 +1530,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig25.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig25.png"
     },
     {
      "plate": 3,
@@ -1541,7 +1541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig26.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig26.png"
     }
    ],
    "extra": {},
@@ -1567,7 +1567,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig27.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig27.png"
     }
    ],
    "extra": {},
@@ -1593,7 +1593,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig28.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig28.png"
     },
     {
      "plate": 3,
@@ -1604,7 +1604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig29.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig29.png"
     }
    ],
    "extra": {},
@@ -1630,7 +1630,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl3_fig31.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl3_fig31.png"
     }
    ],
    "extra": {},
@@ -1656,7 +1656,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -1667,7 +1667,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -1678,7 +1678,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig3.png"
     },
     {
      "plate": 4,
@@ -1689,7 +1689,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig4.png"
     },
     {
      "plate": 4,
@@ -1700,7 +1700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -1726,7 +1726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig6.png"
     }
    ],
    "extra": {},
@@ -1752,7 +1752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -1778,7 +1778,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig8.png"
     },
     {
      "plate": 4,
@@ -1789,7 +1789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig9.png"
     }
    ],
    "extra": {},
@@ -1815,7 +1815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig10.png"
     },
     {
      "plate": 4,
@@ -1826,7 +1826,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -1837,7 +1837,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig12.png"
     },
     {
      "plate": 4,
@@ -1848,7 +1848,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig13.png"
     }
    ],
    "extra": {},
@@ -1874,7 +1874,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig14.png"
     },
     {
      "plate": 4,
@@ -1885,7 +1885,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig15.png"
     },
     {
      "plate": 4,
@@ -1896,7 +1896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig16.png"
     },
     {
      "plate": 4,
@@ -1907,7 +1907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig17.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig17.png"
     }
    ],
    "extra": {},
@@ -1933,7 +1933,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig18.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig18.png"
     },
     {
      "plate": 4,
@@ -1944,7 +1944,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig19.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig19.png"
     },
     {
      "plate": 4,
@@ -1955,7 +1955,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig20.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig20.png"
     }
    ],
    "extra": {},
@@ -1981,7 +1981,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig21.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig21.png"
     }
    ],
    "extra": {},
@@ -2007,7 +2007,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig22.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig22.png"
     },
     {
      "plate": 4,
@@ -2018,7 +2018,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig25.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig25.png"
     }
    ],
    "extra": {},
@@ -2044,7 +2044,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig23.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig23.png"
     },
     {
      "plate": 4,
@@ -2055,7 +2055,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig24.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig24.png"
     }
    ],
    "extra": {},
@@ -2081,7 +2081,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl4_fig26.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl4_fig26.png"
     }
    ],
    "extra": {},
@@ -2107,7 +2107,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig1.png"
     }
    ],
    "extra": {},
@@ -2133,7 +2133,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig2.png"
     },
     {
      "plate": 5,
@@ -2144,7 +2144,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig8.png"
     },
     {
      "plate": 5,
@@ -2155,7 +2155,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig13.png"
     }
    ],
    "extra": {},
@@ -2181,7 +2181,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig3.png"
     }
    ],
    "extra": {},
@@ -2207,7 +2207,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig4.png"
     },
     {
      "plate": 5,
@@ -2218,7 +2218,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig5.png"
     }
    ],
    "extra": {},
@@ -2244,7 +2244,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig6.png"
     }
    ],
    "extra": {},
@@ -2270,7 +2270,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig7.png"
     },
     {
      "plate": 5,
@@ -2281,7 +2281,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig11.png"
     }
    ],
    "extra": {},
@@ -2307,7 +2307,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -2333,7 +2333,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig10.png"
     }
    ],
    "extra": {},
@@ -2359,7 +2359,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -2385,7 +2385,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig14.png"
     }
    ],
    "extra": {},
@@ -2411,7 +2411,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig15.png"
     }
    ],
    "extra": {},
@@ -2437,7 +2437,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl5_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl5_fig16.png"
     }
    ],
    "extra": {},
@@ -2463,7 +2463,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig1.png"
     }
    ],
    "extra": {},
@@ -2489,7 +2489,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig2.png"
     }
    ],
    "extra": {},
@@ -2515,7 +2515,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig3.png"
     }
    ],
    "extra": {},
@@ -2541,7 +2541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig4.png"
     },
     {
      "plate": 6,
@@ -2552,7 +2552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig20.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig20.png"
     }
    ],
    "extra": {},
@@ -2578,7 +2578,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig5.png"
     }
    ],
    "extra": {},
@@ -2604,7 +2604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig6.png"
     }
    ],
    "extra": {},
@@ -2630,7 +2630,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -2656,7 +2656,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -2682,7 +2682,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig9.png"
     },
     {
      "plate": 6,
@@ -2693,7 +2693,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig17.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig17.png"
     },
     {
      "plate": 6,
@@ -2704,7 +2704,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig18.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig18.png"
     }
    ],
    "extra": {},
@@ -2730,7 +2730,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig10.png"
     },
     {
      "plate": 6,
@@ -2741,7 +2741,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig11.png"
     },
     {
      "plate": 6,
@@ -2752,7 +2752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig12.png"
     },
     {
      "plate": 6,
@@ -2763,7 +2763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig13.png"
     }
    ],
    "extra": {},
@@ -2789,7 +2789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig14.png"
     }
    ],
    "extra": {},
@@ -2815,7 +2815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig15.png"
     }
    ],
    "extra": {},
@@ -2841,7 +2841,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig16.png"
     }
    ],
    "extra": {},
@@ -2867,7 +2867,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl6_fig19.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl6_fig19.png"
     }
    ],
    "extra": {},
@@ -2893,7 +2893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig1.png"
     }
    ],
    "extra": {},
@@ -2919,7 +2919,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -2930,7 +2930,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig3.png"
     }
    ],
    "extra": {},
@@ -2956,7 +2956,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -2967,7 +2967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig5.png"
     }
    ],
    "extra": {},
@@ -2993,7 +2993,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig6.png"
     }
    ],
    "extra": {},
@@ -3019,7 +3019,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig7.png"
     },
     {
      "plate": 7,
@@ -3030,7 +3030,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig12.png"
     }
    ],
    "extra": {},
@@ -3056,7 +3056,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig8.png"
     },
     {
      "plate": 7,
@@ -3067,7 +3067,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig14.png"
     }
    ],
    "extra": {},
@@ -3093,7 +3093,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig9.png"
     },
     {
      "plate": 7,
@@ -3104,7 +3104,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig10.png"
     },
     {
      "plate": 7,
@@ -3115,7 +3115,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig11.png"
     }
    ],
    "extra": {},
@@ -3141,7 +3141,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig13.png"
     }
    ],
    "extra": {},
@@ -3167,7 +3167,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig15.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig15.png"
     },
     {
      "plate": 7,
@@ -3178,7 +3178,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl7_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl7_fig16.png"
     }
    ],
    "extra": {},
@@ -3204,7 +3204,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig01.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig1.png"
     }
    ],
    "extra": {},
@@ -3230,7 +3230,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig02.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig2.png"
     },
     {
      "plate": 8,
@@ -3241,7 +3241,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig03.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig3.png"
     }
    ],
    "extra": {},
@@ -3267,7 +3267,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig04.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -3293,7 +3293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig05.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig5.png"
     }
    ],
    "extra": {},
@@ -3319,7 +3319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig06.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig6.png"
     }
    ],
    "extra": {},
@@ -3345,7 +3345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig07.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig7.png"
     }
    ],
    "extra": {},
@@ -3371,7 +3371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig08.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig8.png"
     },
     {
      "plate": 8,
@@ -3382,7 +3382,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig09.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig9.png"
     },
     {
      "plate": 8,
@@ -3393,7 +3393,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig10.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig10.png"
     }
    ],
    "extra": {},
@@ -3419,7 +3419,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig11.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig11.png"
     }
    ],
    "extra": {},
@@ -3445,7 +3445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig12.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig12.png"
     }
    ],
    "extra": {},
@@ -3471,7 +3471,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig13.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig13.png"
     }
    ],
    "extra": {},
@@ -3497,7 +3497,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig14.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig14.png"
     }
    ],
    "extra": {},
@@ -3560,7 +3560,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/1996-scherer-greenland/crops/pl8_fig16.png"
+     "crop_image": "atlas/1996-scherer-greenland/pm/pl8_fig16.png"
     }
    ],
    "extra": {},

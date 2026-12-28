@@ -1,0 +1,268 @@
+{
+ "atlas": {
+  "key": "2014-shimada-mesozoic",
+  "title": "嶋田智恵子 외 (2014) 중생대 규조 화석 연구의 여러 모습 (化石)",
+  "short": "2014 嶋田 중생대 규조",
+  "source": "PaperMeister 의 도판 이미지 · tools/plate_figs.py 의 CAPTIONS",
+  "source_sha256": "3775630d93ce343c42f6f3321c51f06fbd6898cb71ab473ee5ee676fae4ffaa3",
+  "note": "도판 1장 · 그림 11개 · 종 항목 9개"
+ },
+ "entries": [
+  {
+   "seq": 1,
+   "item_no": null,
+   "name": "Praethalassiosiropsis sp.",
+   "genus": "Praethalassiosiropsis",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1a",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig1a.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "1b",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig1b.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 2,
+   "item_no": null,
+   "name": "Amblypyrgus sp.",
+   "genus": "Amblypyrgus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "2",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig2.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 3,
+   "item_no": null,
+   "name": "Kreagra sp.",
+   "genus": "Kreagra",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "3",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig3.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 4,
+   "item_no": null,
+   "name": "Basilicostephanus sp.",
+   "genus": "Basilicostephanus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "4",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig4.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 5,
+   "item_no": null,
+   "name": "Anuloplicata sp.",
+   "genus": "Anuloplicata",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "5",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig5.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 6,
+   "item_no": null,
+   "name": "Triceratium sp.",
+   "genus": "Triceratium",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "6",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig6.png"
+    },
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "7",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig7.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 7,
+   "item_no": null,
+   "name": "Paralia sp.",
+   "genus": "Paralia",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "8",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig8.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 8,
+   "item_no": null,
+   "name": "Cortinocornus sp.",
+   "genus": "Cortinocornus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "9",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig9.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  },
+  {
+   "seq": 9,
+   "item_no": null,
+   "name": "Hemiaulus? sp.",
+   "genus": "Hemiaulus",
+   "binomial": null,
+   "rank": "genus_only",
+   "infra": null,
+   "authority": null,
+   "genus_guess": false,
+   "placements": [
+    {
+     "plate": 4,
+     "plate_label": null,
+     "figures": "10",
+     "book_page": 6,
+     "pdf_page": 6,
+     "pdf_plate_page": null,
+     "volume": null,
+     "note": null,
+     "crop_image": "atlas/2014-shimada-mesozoic/pm/pl4_fig10.png"
+    }
+   ],
+   "extra": {},
+   "line": 4
+  }
+ ]
+}

@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig2.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -61,7 +61,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig4.png"
     },
     {
      "plate": 1,
@@ -72,7 +72,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig5.png"
     },
     {
      "plate": 1,
@@ -83,7 +83,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig6a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig6.png"
     },
     {
      "plate": 28,
@@ -94,7 +94,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig1.png"
     },
     {
      "plate": 28,
@@ -105,7 +105,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig2.png"
     }
    ],
    "extra": {},
@@ -131,7 +131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig7a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig7.png"
     },
     {
      "plate": 1,
@@ -142,7 +142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig8a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -168,7 +168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig9a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig9.png"
     },
     {
      "plate": 1,
@@ -179,7 +179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig13.png"
     },
     {
      "plate": 1,
@@ -190,7 +190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig14a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -216,7 +216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig10a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig10.png"
     }
    ],
    "extra": {},
@@ -242,7 +242,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig11.png"
     },
     {
      "plate": 1,
@@ -253,7 +253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig12a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig12.png"
     }
    ],
    "extra": {},
@@ -279,7 +279,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig15.png"
     },
     {
      "plate": 1,
@@ -290,7 +290,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig16.png"
     },
     {
      "plate": 1,
@@ -301,7 +301,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig17.png"
     },
     {
      "plate": 1,
@@ -312,7 +312,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig18.png"
     }
    ],
    "extra": {},
@@ -338,7 +338,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig19.png"
     }
    ],
    "extra": {},
@@ -364,7 +364,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl1_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl1_fig20.png"
     }
    ],
    "extra": {},
@@ -390,7 +390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig1.png"
     },
     {
      "plate": 2,
@@ -401,7 +401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -412,7 +412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig3a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig3.png"
     },
     {
      "plate": 2,
@@ -423,7 +423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -449,7 +449,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -460,7 +460,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -486,7 +486,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -512,7 +512,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -538,7 +538,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig9.png"
     },
     {
      "plate": 2,
@@ -549,7 +549,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig10.png"
     },
     {
      "plate": 2,
@@ -560,7 +560,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig11.png"
     },
     {
      "plate": 2,
@@ -571,7 +571,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig12.png"
     },
     {
      "plate": 2,
@@ -582,7 +582,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig13.png"
     },
     {
      "plate": 2,
@@ -593,7 +593,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig14.png"
     },
     {
      "plate": 2,
@@ -604,7 +604,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig15.png"
     },
     {
      "plate": 2,
@@ -615,7 +615,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig16.png"
     },
     {
      "plate": 28,
@@ -626,7 +626,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig3.png"
     },
     {
      "plate": 28,
@@ -637,7 +637,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig4.png"
     },
     {
      "plate": 28,
@@ -648,7 +648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig5.png"
     }
    ],
    "extra": {},
@@ -674,7 +674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl2_fig17a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl2_fig17.png"
     }
    ],
    "extra": {},
@@ -700,7 +700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig1.png"
     },
     {
      "plate": 3,
@@ -711,7 +711,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig2.png"
     },
     {
      "plate": 3,
@@ -722,7 +722,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig3.png"
     },
     {
      "plate": 24,
@@ -733,7 +733,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig3.png"
     },
     {
      "plate": 25,
@@ -744,7 +744,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig1.png"
     }
    ],
    "extra": {},
@@ -770,7 +770,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig4.png"
     }
    ],
    "extra": {},
@@ -796,7 +796,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig5.png"
     },
     {
      "plate": 3,
@@ -807,7 +807,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig9.png"
     },
     {
      "plate": 4,
@@ -818,7 +818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig4.png"
     },
     {
      "plate": 4,
@@ -829,7 +829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig9.png"
     },
     {
      "plate": 4,
@@ -840,7 +840,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig10.png"
     },
     {
      "plate": 4,
@@ -851,7 +851,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig11.png"
     },
     {
      "plate": 4,
@@ -862,7 +862,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig14.png"
     },
     {
      "plate": 4,
@@ -873,7 +873,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig15.png"
     },
     {
      "plate": 4,
@@ -884,7 +884,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig16.png"
     },
     {
      "plate": 4,
@@ -895,7 +895,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig17.png"
     },
     {
      "plate": 25,
@@ -906,7 +906,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig5.png"
     },
     {
      "plate": 28,
@@ -917,7 +917,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig6.png"
     }
    ],
    "extra": {},
@@ -943,7 +943,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig6.png"
     }
    ],
    "extra": {},
@@ -969,7 +969,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig7.png"
     }
    ],
    "extra": {},
@@ -995,7 +995,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig8.png"
     }
    ],
    "extra": {},
@@ -1021,7 +1021,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig10.png"
     }
    ],
    "extra": {},
@@ -1047,7 +1047,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig11.png"
     },
     {
      "plate": 3,
@@ -1058,7 +1058,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig12.png"
     }
    ],
    "extra": {},
@@ -1084,7 +1084,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig13.png"
     },
     {
      "plate": 3,
@@ -1095,7 +1095,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig14.png"
     },
     {
      "plate": 3,
@@ -1106,7 +1106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig15.png"
     }
    ],
    "extra": {},
@@ -1132,7 +1132,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig16.png"
     }
    ],
    "extra": {},
@@ -1158,7 +1158,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig17.png"
     }
    ],
    "extra": {},
@@ -1184,7 +1184,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig18.png"
     },
     {
      "plate": 3,
@@ -1195,7 +1195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig19.png"
     },
     {
      "plate": 3,
@@ -1206,7 +1206,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl3_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl3_fig20.png"
     }
    ],
    "extra": {},
@@ -1232,7 +1232,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig1.png"
     },
     {
      "plate": 4,
@@ -1243,7 +1243,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig2.png"
     }
    ],
    "extra": {},
@@ -1269,7 +1269,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -1295,7 +1295,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig5.png"
     },
     {
      "plate": 4,
@@ -1306,7 +1306,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig6.png"
     },
     {
      "plate": 4,
@@ -1317,7 +1317,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -1343,7 +1343,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig8.png"
     }
    ],
    "extra": {},
@@ -1369,7 +1369,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig12.png"
     },
     {
      "plate": 4,
@@ -1380,7 +1380,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig13.png"
     }
    ],
    "extra": {},
@@ -1406,7 +1406,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig18.png"
     }
    ],
    "extra": {},
@@ -1432,7 +1432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig19.png"
     },
     {
      "plate": 4,
@@ -1443,7 +1443,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig20.png"
     },
     {
      "plate": 4,
@@ -1454,7 +1454,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig21.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig21.png"
     },
     {
      "plate": 4,
@@ -1465,7 +1465,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig22.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig22.png"
     },
     {
      "plate": 4,
@@ -1476,7 +1476,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig23.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig23.png"
     },
     {
      "plate": 28,
@@ -1487,7 +1487,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig8.png"
     }
    ],
    "extra": {},
@@ -1513,7 +1513,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig24.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig24.png"
     }
    ],
    "extra": {},
@@ -1539,7 +1539,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig25.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig25.png"
     },
     {
      "plate": 4,
@@ -1550,7 +1550,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig26.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig26.png"
     },
     {
      "plate": 4,
@@ -1561,7 +1561,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig27.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig27.png"
     },
     {
      "plate": 4,
@@ -1572,7 +1572,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl4_fig28.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl4_fig28.png"
     },
     {
      "plate": 25,
@@ -1583,7 +1583,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig2.png"
     },
     {
      "plate": 28,
@@ -1594,7 +1594,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig7.png"
     }
    ],
    "extra": {},
@@ -1620,7 +1620,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig1.png"
     },
     {
      "plate": 5,
@@ -1631,7 +1631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig2.png"
     }
    ],
    "extra": {},
@@ -1657,7 +1657,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig3.png"
     },
     {
      "plate": 5,
@@ -1668,7 +1668,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig4.png"
     },
     {
      "plate": 5,
@@ -1679,7 +1679,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig5.png"
     },
     {
      "plate": 5,
@@ -1690,7 +1690,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig6.png"
     },
     {
      "plate": 5,
@@ -1701,7 +1701,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig7.png"
     }
    ],
    "extra": {},
@@ -1727,7 +1727,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig8.png"
     }
    ],
    "extra": {},
@@ -1753,7 +1753,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig9.png"
     }
    ],
    "extra": {},
@@ -1779,7 +1779,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig10.png"
     },
     {
      "plate": 5,
@@ -1790,7 +1790,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig11.png"
     }
    ],
    "extra": {},
@@ -1816,7 +1816,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig12.png"
     }
    ],
    "extra": {},
@@ -1842,7 +1842,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig13.png"
     },
     {
      "plate": 5,
@@ -1853,7 +1853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig14.png"
     },
     {
      "plate": 28,
@@ -1864,7 +1864,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig15.png"
     }
    ],
    "extra": {},
@@ -1890,7 +1890,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig15.png"
     },
     {
      "plate": 5,
@@ -1901,7 +1901,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig16.png"
     }
    ],
    "extra": {},
@@ -1927,7 +1927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig17.png"
     }
    ],
    "extra": {},
@@ -1953,7 +1953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig18.png"
     }
    ],
    "extra": {},
@@ -1979,7 +1979,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig19.png"
     },
     {
      "plate": 24,
@@ -1990,7 +1990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig9.png"
     },
     {
      "plate": 28,
@@ -2001,7 +2001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig16.png"
     }
    ],
    "extra": {},
@@ -2027,7 +2027,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig20.png"
     }
    ],
    "extra": {},
@@ -2053,7 +2053,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig21.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig21.png"
     }
    ],
    "extra": {},
@@ -2079,7 +2079,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig22.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig22.png"
     }
    ],
    "extra": {},
@@ -2105,7 +2105,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig23.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig23.png"
     }
    ],
    "extra": {},
@@ -2131,7 +2131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl5_fig24.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl5_fig24.png"
     }
    ],
    "extra": {},
@@ -2157,7 +2157,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig1.png"
     },
     {
      "plate": 6,
@@ -2168,7 +2168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig2.png"
     },
     {
      "plate": 6,
@@ -2179,7 +2179,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig3.png"
     },
     {
      "plate": 6,
@@ -2190,7 +2190,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig4.png"
     }
    ],
    "extra": {},
@@ -2216,7 +2216,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig5.png"
     }
    ],
    "extra": {},
@@ -2242,7 +2242,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig6.png"
     },
     {
      "plate": 6,
@@ -2253,7 +2253,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig7.png"
     }
    ],
    "extra": {},
@@ -2279,7 +2279,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig8.png"
     }
    ],
    "extra": {},
@@ -2305,7 +2305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig9.png"
     },
     {
      "plate": 6,
@@ -2316,7 +2316,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig10.png"
     }
    ],
    "extra": {},
@@ -2342,7 +2342,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig11.png"
     }
    ],
    "extra": {},
@@ -2368,7 +2368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig12.png"
     },
     {
      "plate": 27,
@@ -2379,7 +2379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig12.png"
     }
    ],
    "extra": {},
@@ -2405,7 +2405,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig13.png"
     },
     {
      "plate": 6,
@@ -2416,7 +2416,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig14.png"
     }
    ],
    "extra": {},
@@ -2442,7 +2442,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig15.png"
     },
     {
      "plate": 6,
@@ -2453,7 +2453,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig19.png"
     }
    ],
    "extra": {},
@@ -2479,7 +2479,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig16.png"
     }
    ],
    "extra": {},
@@ -2505,7 +2505,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig17.png"
     }
    ],
    "extra": {},
@@ -2531,7 +2531,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig18.png"
     },
     {
      "plate": 6,
@@ -2542,7 +2542,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig22.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig22.png"
     }
    ],
    "extra": {},
@@ -2568,7 +2568,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig20.png"
     }
    ],
    "extra": {},
@@ -2594,7 +2594,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl6_fig21.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl6_fig21.png"
     }
    ],
    "extra": {},
@@ -2620,7 +2620,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig1.png"
     },
     {
      "plate": 7,
@@ -2631,7 +2631,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig2.png"
     },
     {
      "plate": 7,
@@ -2642,7 +2642,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig3.png"
     },
     {
      "plate": 28,
@@ -2653,7 +2653,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig18.png"
     },
     {
      "plate": 28,
@@ -2664,7 +2664,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig19.png"
     }
    ],
    "extra": {},
@@ -2690,7 +2690,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig4.png"
     },
     {
      "plate": 7,
@@ -2701,7 +2701,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig5.png"
     },
     {
      "plate": 25,
@@ -2712,7 +2712,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig12.png"
     },
     {
      "plate": 32,
@@ -2723,7 +2723,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig4.png"
     }
    ],
    "extra": {},
@@ -2749,7 +2749,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig6.png"
     },
     {
      "plate": 32,
@@ -2760,7 +2760,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig5.png"
     }
    ],
    "extra": {},
@@ -2786,7 +2786,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig7.png"
     }
    ],
    "extra": {},
@@ -2812,7 +2812,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig8.png"
     }
    ],
    "extra": {},
@@ -2838,7 +2838,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig9.png"
     }
    ],
    "extra": {},
@@ -2864,7 +2864,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig10.png"
     }
    ],
    "extra": {},
@@ -2890,7 +2890,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig11.png"
     }
    ],
    "extra": {},
@@ -2916,7 +2916,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig12.png"
     },
     {
      "plate": 27,
@@ -2927,7 +2927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig6.png"
     }
    ],
    "extra": {},
@@ -2953,7 +2953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig13.png"
     },
     {
      "plate": 32,
@@ -2964,7 +2964,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig6.png"
     },
     {
      "plate": 32,
@@ -2975,7 +2975,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig7.png"
     }
    ],
    "extra": {},
@@ -3001,7 +3001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl7_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl7_fig14.png"
     }
    ],
    "extra": {},
@@ -3027,7 +3027,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig1.png"
     }
    ],
    "extra": {},
@@ -3053,7 +3053,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig2.png"
     },
     {
      "plate": 28,
@@ -3064,7 +3064,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig17.png"
     },
     {
      "plate": 29,
@@ -3075,7 +3075,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig10.png"
     },
     {
      "plate": 30,
@@ -3086,7 +3086,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig1.png"
     },
     {
      "plate": 30,
@@ -3097,7 +3097,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig6.png"
     }
    ],
    "extra": {},
@@ -3123,7 +3123,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig3.png"
     },
     {
      "plate": 8,
@@ -3134,7 +3134,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig4.png"
     }
    ],
    "extra": {},
@@ -3160,7 +3160,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig5.png"
     },
     {
      "plate": 8,
@@ -3171,7 +3171,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig6.png"
     },
     {
      "plate": 31,
@@ -3182,7 +3182,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig6.png"
     }
    ],
    "extra": {},
@@ -3208,7 +3208,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig7.png"
     },
     {
      "plate": 25,
@@ -3219,7 +3219,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig17.png"
     },
     {
      "plate": 29,
@@ -3230,7 +3230,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig9.png"
     },
     {
      "plate": 32,
@@ -3241,7 +3241,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig2.png"
     }
    ],
    "extra": {},
@@ -3267,7 +3267,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl8_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl8_fig8.png"
     }
    ],
    "extra": {},
@@ -3293,7 +3293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl9_fig1.png"
     },
     {
      "plate": 9,
@@ -3304,7 +3304,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl9_fig2.png"
     },
     {
      "plate": 9,
@@ -3315,7 +3315,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl9_fig4.png"
     },
     {
      "plate": 25,
@@ -3326,7 +3326,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig14.png"
     },
     {
      "plate": 25,
@@ -3337,7 +3337,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig15.png"
     },
     {
      "plate": 25,
@@ -3348,7 +3348,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig16.png"
     }
    ],
    "extra": {},
@@ -3374,7 +3374,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl9_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl9_fig3.png"
     }
    ],
    "extra": {},
@@ -3400,7 +3400,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl10_fig1.png"
     },
     {
      "plate": 15,
@@ -3411,7 +3411,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig6.png"
     },
     {
      "plate": 15,
@@ -3422,7 +3422,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig7.png"
     },
     {
      "plate": 24,
@@ -3433,7 +3433,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig6.png"
     }
    ],
    "extra": {},
@@ -3459,7 +3459,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl10_fig2.png"
     },
     {
      "plate": 14,
@@ -3470,7 +3470,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig11a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig11.png"
     }
    ],
    "extra": {},
@@ -3496,7 +3496,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl10_fig3.png"
     }
    ],
    "extra": {},
@@ -3522,7 +3522,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl10_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl10_fig4.png"
     }
    ],
    "extra": {},
@@ -3548,7 +3548,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig1.png"
     },
     {
      "plate": 11,
@@ -3559,7 +3559,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig2.png"
     },
     {
      "plate": 11,
@@ -3570,7 +3570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig3.png"
     },
     {
      "plate": 11,
@@ -3581,7 +3581,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig4.png"
     },
     {
      "plate": 11,
@@ -3592,7 +3592,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig6.png"
     },
     {
      "plate": 11,
@@ -3603,7 +3603,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig7.png"
     },
     {
      "plate": 11,
@@ -3614,7 +3614,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig8.png"
     },
     {
      "plate": 11,
@@ -3625,7 +3625,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig9.png"
     },
     {
      "plate": 12,
@@ -3636,7 +3636,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig1.png"
     }
    ],
    "extra": {},
@@ -3662,7 +3662,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl11_fig5a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl11_fig5.png"
     },
     {
      "plate": 26,
@@ -3673,7 +3673,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig3.png"
     }
    ],
    "extra": {},
@@ -3699,7 +3699,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig2.png"
     },
     {
      "plate": 12,
@@ -3710,7 +3710,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig3.png"
     }
    ],
    "extra": {},
@@ -3736,7 +3736,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig4a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig4.png"
     }
    ],
    "extra": {},
@@ -3762,7 +3762,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig5.png"
     },
     {
      "plate": 12,
@@ -3773,7 +3773,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig6.png"
     },
     {
      "plate": 14,
@@ -3784,7 +3784,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig8.png"
     },
     {
      "plate": 14,
@@ -3795,7 +3795,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig9.png"
     }
    ],
    "extra": {},
@@ -3821,7 +3821,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig7.png"
     },
     {
      "plate": 12,
@@ -3832,7 +3832,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig8.png"
     },
     {
      "plate": 12,
@@ -3843,7 +3843,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig9.png"
     },
     {
      "plate": 12,
@@ -3854,7 +3854,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl12_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl12_fig10.png"
     }
    ],
    "extra": {},
@@ -3880,7 +3880,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl13_fig1.png"
     },
     {
      "plate": 13,
@@ -3891,7 +3891,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl13_fig2.png"
     },
     {
      "plate": 13,
@@ -3902,7 +3902,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig3a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl13_fig3.png"
     },
     {
      "plate": 13,
@@ -3913,7 +3913,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl13_fig4a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl13_fig4.png"
     }
    ],
    "extra": {},
@@ -3939,7 +3939,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig1.png"
     },
     {
      "plate": 14,
@@ -3950,7 +3950,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig2.png"
     },
     {
      "plate": 33,
@@ -3961,7 +3961,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig8.png"
     }
    ],
    "extra": {},
@@ -3987,7 +3987,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig3.png"
     },
     {
      "plate": 23,
@@ -3998,7 +3998,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig3.png"
     },
     {
      "plate": 23,
@@ -4009,7 +4009,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig4a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig4.png"
     },
     {
      "plate": 24,
@@ -4020,7 +4020,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig5.png"
     },
     {
      "plate": 31,
@@ -4031,7 +4031,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig4.png"
     }
    ],
    "extra": {},
@@ -4057,7 +4057,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig4.png"
     },
     {
      "plate": 26,
@@ -4068,7 +4068,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig7.png"
     }
    ],
    "extra": {},
@@ -4094,7 +4094,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig5.png"
     }
    ],
    "extra": {},
@@ -4120,7 +4120,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig6.png"
     },
     {
      "plate": 14,
@@ -4131,7 +4131,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig7.png"
     },
     {
      "plate": 33,
@@ -4142,7 +4142,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig9.png"
     }
    ],
    "extra": {},
@@ -4168,7 +4168,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl14_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl14_fig10.png"
     }
    ],
    "extra": {},
@@ -4194,7 +4194,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig1.png"
     },
     {
      "plate": 27,
@@ -4205,7 +4205,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig4.png"
     }
    ],
    "extra": {},
@@ -4231,7 +4231,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig2.png"
     }
    ],
    "extra": {},
@@ -4257,7 +4257,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig3.png"
     },
     {
      "plate": 29,
@@ -4268,7 +4268,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig1.png"
     }
    ],
    "extra": {},
@@ -4294,7 +4294,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig4.png"
     },
     {
      "plate": 27,
@@ -4305,7 +4305,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig2.png"
     }
    ],
    "extra": {},
@@ -4331,7 +4331,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl15_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl15_fig5.png"
     }
    ],
    "extra": {},
@@ -4357,7 +4357,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig1.png"
     },
     {
      "plate": 16,
@@ -4368,7 +4368,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig2.png"
     },
     {
      "plate": 16,
@@ -4379,7 +4379,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig3.png"
     },
     {
      "plate": 16,
@@ -4390,7 +4390,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig4.png"
     },
     {
      "plate": 16,
@@ -4401,7 +4401,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig5.png"
     },
     {
      "plate": 16,
@@ -4412,7 +4412,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig6.png"
     },
     {
      "plate": 16,
@@ -4423,7 +4423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig7.png"
     },
     {
      "plate": 16,
@@ -4434,7 +4434,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig10.png"
     },
     {
      "plate": 27,
@@ -4445,7 +4445,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig8.png"
     }
    ],
    "extra": {},
@@ -4471,7 +4471,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig8.png"
     },
     {
      "plate": 16,
@@ -4482,7 +4482,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig9.png"
     },
     {
      "plate": 27,
@@ -4493,7 +4493,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig7.png"
     }
    ],
    "extra": {},
@@ -4519,7 +4519,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig11.png"
     },
     {
      "plate": 16,
@@ -4530,7 +4530,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig12.png"
     },
     {
      "plate": 16,
@@ -4541,7 +4541,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig14.png"
     },
     {
      "plate": 17,
@@ -4552,7 +4552,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig3.png"
     },
     {
      "plate": 17,
@@ -4563,7 +4563,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig4.png"
     },
     {
      "plate": 17,
@@ -4574,7 +4574,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig5.png"
     },
     {
      "plate": 17,
@@ -4585,7 +4585,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig6.png"
     },
     {
      "plate": 17,
@@ -4596,7 +4596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig7.png"
     },
     {
      "plate": 17,
@@ -4607,7 +4607,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig8.png"
     },
     {
      "plate": 17,
@@ -4618,7 +4618,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig14a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig14.png"
     },
     {
      "plate": 17,
@@ -4629,7 +4629,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig15.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig15.png"
     },
     {
      "plate": 17,
@@ -4640,7 +4640,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig16.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig16.png"
     },
     {
      "plate": 17,
@@ -4651,7 +4651,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig17.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig17.png"
     },
     {
      "plate": 17,
@@ -4662,7 +4662,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig18.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig18.png"
     },
     {
      "plate": 17,
@@ -4673,7 +4673,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig19.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig19.png"
     },
     {
      "plate": 18,
@@ -4684,7 +4684,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig1.png"
     },
     {
      "plate": 18,
@@ -4695,7 +4695,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig2.png"
     },
     {
      "plate": 18,
@@ -4706,7 +4706,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig4.png"
     },
     {
      "plate": 18,
@@ -4717,7 +4717,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig7.png"
     },
     {
      "plate": 22,
@@ -4728,7 +4728,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig5.png"
     },
     {
      "plate": 22,
@@ -4739,7 +4739,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig8.png"
     },
     {
      "plate": 24,
@@ -4750,7 +4750,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig7.png"
     },
     {
      "plate": 26,
@@ -4761,7 +4761,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig4.png"
     },
     {
      "plate": 29,
@@ -4772,7 +4772,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig5.png"
     },
     {
      "plate": 30,
@@ -4783,7 +4783,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig8.png"
     },
     {
      "plate": 30,
@@ -4794,7 +4794,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig11.png"
     },
     {
      "plate": 30,
@@ -4805,7 +4805,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig12.png"
     },
     {
      "plate": 33,
@@ -4816,7 +4816,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig4.png"
     },
     {
      "plate": 33,
@@ -4827,7 +4827,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig5.png"
     }
    ],
    "extra": {},
@@ -4853,7 +4853,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl16_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl16_fig13.png"
     }
    ],
    "extra": {},
@@ -4879,7 +4879,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig1.png"
     },
     {
      "plate": 17,
@@ -4890,7 +4890,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig2.png"
     }
    ],
    "extra": {},
@@ -4916,7 +4916,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig9.png"
     },
     {
      "plate": 17,
@@ -4927,7 +4927,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig10.png"
     }
    ],
    "extra": {},
@@ -4953,7 +4953,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig11.png"
     }
    ],
    "extra": {},
@@ -4979,7 +4979,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig12.png"
     },
     {
      "plate": 17,
@@ -4990,7 +4990,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig13.png"
     },
     {
      "plate": 19,
@@ -5001,7 +5001,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig1.png"
     },
     {
      "plate": 19,
@@ -5012,7 +5012,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig2.png"
     },
     {
      "plate": 19,
@@ -5023,7 +5023,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig3.png"
     },
     {
      "plate": 19,
@@ -5034,7 +5034,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig4.png"
     },
     {
      "plate": 19,
@@ -5045,7 +5045,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig5.png"
     },
     {
      "plate": 19,
@@ -5056,7 +5056,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig6.png"
     },
     {
      "plate": 19,
@@ -5067,7 +5067,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig8.png"
     },
     {
      "plate": 30,
@@ -5078,7 +5078,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig3.png"
     },
     {
      "plate": 30,
@@ -5089,7 +5089,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig4.png"
     },
     {
      "plate": 30,
@@ -5100,7 +5100,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig9.png"
     }
    ],
    "extra": {},
@@ -5126,7 +5126,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig20.png"
     },
     {
      "plate": 29,
@@ -5137,7 +5137,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig4.png"
     }
    ],
    "extra": {},
@@ -5163,7 +5163,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig21.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig21.png"
     },
     {
      "plate": 17,
@@ -5174,7 +5174,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl17_fig22.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl17_fig22.png"
     }
    ],
    "extra": {},
@@ -5200,7 +5200,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig3a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig3.png"
     },
     {
      "plate": 18,
@@ -5211,7 +5211,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig9.png"
     }
    ],
    "extra": {},
@@ -5237,7 +5237,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig5.png"
     },
     {
      "plate": 18,
@@ -5248,7 +5248,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig6.png"
     },
     {
      "plate": 18,
@@ -5259,7 +5259,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl18_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl18_fig8.png"
     }
    ],
    "extra": {},
@@ -5285,7 +5285,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl19_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl19_fig7.png"
     }
    ],
    "extra": {},
@@ -5311,7 +5311,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig1.png"
     },
     {
      "plate": 20,
@@ -5322,7 +5322,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig4.png"
     },
     {
      "plate": 24,
@@ -5333,7 +5333,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig4.png"
     }
    ],
    "extra": {},
@@ -5359,7 +5359,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig2.png"
     }
    ],
    "extra": {},
@@ -5385,7 +5385,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig3.png"
     }
    ],
    "extra": {},
@@ -5411,7 +5411,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig5.png"
     },
     {
      "plate": 20,
@@ -5422,7 +5422,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig6.png"
     },
     {
      "plate": 20,
@@ -5433,7 +5433,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig7.png"
     },
     {
      "plate": 20,
@@ -5444,7 +5444,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl20_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl20_fig8.png"
     },
     {
      "plate": 24,
@@ -5455,7 +5455,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig8.png"
     },
     {
      "plate": 26,
@@ -5466,7 +5466,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig1.png"
     },
     {
      "plate": 27,
@@ -5477,7 +5477,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig5.png"
     },
     {
      "plate": 27,
@@ -5488,7 +5488,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig9.png"
     }
    ],
    "extra": {},
@@ -5514,7 +5514,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig1.png"
     },
     {
      "plate": 21,
@@ -5525,7 +5525,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig3.png"
     },
     {
      "plate": 29,
@@ -5536,7 +5536,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig3a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig3.png"
     }
    ],
    "extra": {},
@@ -5562,7 +5562,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig2.png"
     }
    ],
    "extra": {},
@@ -5588,7 +5588,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig4.png"
     }
    ],
    "extra": {},
@@ -5614,7 +5614,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig5.png"
     }
    ],
    "extra": {},
@@ -5640,7 +5640,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig6.png"
     },
     {
      "plate": 21,
@@ -5651,7 +5651,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig7.png"
     }
    ],
    "extra": {},
@@ -5677,7 +5677,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig8.png"
     },
     {
      "plate": 26,
@@ -5688,7 +5688,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig2.png"
     }
    ],
    "extra": {},
@@ -5714,7 +5714,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl21_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl21_fig9.png"
     },
     {
      "plate": 33,
@@ -5725,7 +5725,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig2.png"
     }
    ],
    "extra": {},
@@ -5751,7 +5751,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig1.png"
     }
    ],
    "extra": {},
@@ -5777,7 +5777,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig2.png"
     }
    ],
    "extra": {},
@@ -5803,7 +5803,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig3.png"
     }
    ],
    "extra": {},
@@ -5829,7 +5829,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig4.png"
     }
    ],
    "extra": {},
@@ -5855,7 +5855,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig6.png"
     }
    ],
    "extra": {},
@@ -5881,7 +5881,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl22_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl22_fig7.png"
     }
    ],
    "extra": {},
@@ -5907,7 +5907,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig1.png"
     },
     {
      "plate": 23,
@@ -5918,7 +5918,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig2.png"
     }
    ],
    "extra": {},
@@ -5944,7 +5944,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig5.png"
     }
    ],
    "extra": {},
@@ -5970,7 +5970,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig6.png"
     },
     {
      "plate": 23,
@@ -5981,7 +5981,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl23_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl23_fig7.png"
     },
     {
      "plate": 28,
@@ -5992,7 +5992,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig22.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig22.png"
     },
     {
      "plate": 28,
@@ -6003,7 +6003,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig23.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig23.png"
     },
     {
      "plate": 28,
@@ -6014,7 +6014,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig24.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig24.png"
     },
     {
      "plate": 28,
@@ -6025,7 +6025,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig25.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig25.png"
     },
     {
      "plate": 28,
@@ -6036,7 +6036,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig26.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig26.png"
     },
     {
      "plate": 28,
@@ -6047,7 +6047,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig27.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig27.png"
     },
     {
      "plate": 28,
@@ -6058,7 +6058,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig28.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig28.png"
     }
    ],
    "extra": {},
@@ -6084,7 +6084,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig1.png"
     }
    ],
    "extra": {},
@@ -6110,7 +6110,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl24_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl24_fig2.png"
     }
    ],
    "extra": {},
@@ -6136,7 +6136,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig3.png"
     }
    ],
    "extra": {},
@@ -6162,7 +6162,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig04.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig4.png"
     }
    ],
    "extra": {},
@@ -6188,7 +6188,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig6.png"
     },
     {
      "plate": 25,
@@ -6199,7 +6199,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig7.png"
     },
     {
      "plate": 25,
@@ -6210,7 +6210,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig8.png"
     }
    ],
    "extra": {},
@@ -6236,7 +6236,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig9.png"
     },
     {
      "plate": 25,
@@ -6247,7 +6247,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig10.png"
     }
    ],
    "extra": {},
@@ -6273,7 +6273,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig11.png"
     }
    ],
    "extra": {},
@@ -6299,7 +6299,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl25_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl25_fig13.png"
     }
    ],
    "extra": {},
@@ -6325,7 +6325,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig5.png"
     }
    ],
    "extra": {},
@@ -6351,7 +6351,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig6a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig6.png"
     }
    ],
    "extra": {},
@@ -6377,7 +6377,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig8.png"
     },
     {
      "plate": 26,
@@ -6388,7 +6388,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl26_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl26_fig9.png"
     }
    ],
    "extra": {},
@@ -6414,7 +6414,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig1.png"
     }
    ],
    "extra": {},
@@ -6440,7 +6440,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig3.png"
     }
    ],
    "extra": {},
@@ -6466,7 +6466,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig10.png"
     }
    ],
    "extra": {},
@@ -6492,7 +6492,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl27_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl27_fig11.png"
     }
    ],
    "extra": {},
@@ -6518,7 +6518,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig09.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig9.png"
     }
    ],
    "extra": {},
@@ -6544,7 +6544,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig10.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig10.png"
     }
    ],
    "extra": {},
@@ -6570,7 +6570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig11.png"
     }
    ],
    "extra": {},
@@ -6596,7 +6596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig12.png"
     }
    ],
    "extra": {},
@@ -6622,7 +6622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig13.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig13.png"
     }
    ],
    "extra": {},
@@ -6648,7 +6648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig14.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig14.png"
     }
    ],
    "extra": {},
@@ -6674,7 +6674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig20.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig20.png"
     }
    ],
    "extra": {},
@@ -6700,7 +6700,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl28_fig21.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl28_fig21.png"
     }
    ],
    "extra": {},
@@ -6726,7 +6726,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig02.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig2.png"
     }
    ],
    "extra": {},
@@ -6752,7 +6752,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig6.png"
     },
     {
      "plate": 31,
@@ -6763,7 +6763,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig1a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig1.png"
     }
    ],
    "extra": {},
@@ -6789,7 +6789,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig7.png"
     }
    ],
    "extra": {},
@@ -6815,7 +6815,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig08.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig8.png"
     }
    ],
    "extra": {},
@@ -6841,7 +6841,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig11.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig11.png"
     }
    ],
    "extra": {},
@@ -6867,7 +6867,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl29_fig12.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl29_fig12.png"
     }
    ],
    "extra": {},
@@ -6893,7 +6893,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig2.png"
     },
     {
      "plate": 31,
@@ -6904,7 +6904,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig5.png"
     }
    ],
    "extra": {},
@@ -6930,7 +6930,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig05.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig5.png"
     },
     {
      "plate": 30,
@@ -6941,7 +6941,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig10a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig10.png"
     }
    ],
    "extra": {},
@@ -6967,7 +6967,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl30_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl30_fig7.png"
     }
    ],
    "extra": {},
@@ -6993,7 +6993,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig2a.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig2.png"
     }
    ],
    "extra": {},
@@ -7019,7 +7019,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl31_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl31_fig3.png"
     }
    ],
    "extra": {},
@@ -7045,7 +7045,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig1.png"
     }
    ],
    "extra": {},
@@ -7071,7 +7071,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl32_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl32_fig3.png"
     }
    ],
    "extra": {},
@@ -7097,7 +7097,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig01.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig1.png"
     }
    ],
    "extra": {},
@@ -7123,7 +7123,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig03.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig3.png"
     }
    ],
    "extra": {},
@@ -7149,7 +7149,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig06.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig6.png"
     }
    ],
    "extra": {},
@@ -7175,7 +7175,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2002-iwai-peninsula/crops/pl33_fig07.png"
+     "crop_image": "atlas/2002-iwai-peninsula/pm/pl33_fig7.png"
     }
    ],
    "extra": {},
