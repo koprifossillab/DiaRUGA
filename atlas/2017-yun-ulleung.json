@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figA.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figa.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figB.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figb.png"
     },
     {
      "plate": 1,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figC.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figc.png"
     }
    ],
    "extra": {},
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figD.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figd.png"
     },
     {
      "plate": 1,
@@ -87,7 +87,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figE.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_fige.png"
     }
    ],
    "extra": {
@@ -115,7 +115,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figF.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figf.png"
     },
     {
      "plate": 1,
@@ -126,7 +126,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figG.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figg.png"
     }
    ],
    "extra": {},
@@ -152,7 +152,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figH.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figh.png"
     }
    ],
    "extra": {},
@@ -178,7 +178,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figI.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figi.png"
     },
     {
      "plate": 1,
@@ -189,7 +189,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figJ.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figj.png"
     }
    ],
    "extra": {
@@ -217,7 +217,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figK.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figk.png"
     }
    ],
    "extra": {},
@@ -243,7 +243,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figL.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figl.png"
     }
    ],
    "extra": {},
@@ -269,7 +269,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figM.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figm.png"
     }
    ],
    "extra": {
@@ -297,7 +297,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figN.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_fign.png"
     }
    ],
    "extra": {
@@ -325,7 +325,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figO.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figo.png"
     },
     {
      "plate": 1,
@@ -336,7 +336,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figP.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figp.png"
     },
     {
      "plate": 1,
@@ -347,7 +347,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figQ.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figq.png"
     }
    ],
    "extra": {},
@@ -373,7 +373,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figR.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figr.png"
     }
    ],
    "extra": {},
@@ -399,7 +399,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figS.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figs.png"
     }
    ],
    "extra": {},
@@ -425,7 +425,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2017-yun-ulleung/crops/pl1_figT.png"
+     "crop_image": "atlas/2017-yun-ulleung/pm/pl1_figt.png"
     }
    ],
    "extra": {

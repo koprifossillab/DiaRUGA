@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig01.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig1.png"
     },
     {
      "plate": 1,
@@ -39,7 +39,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig20.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig20.png"
     },
     {
      "plate": 2,
@@ -50,7 +50,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig02.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig2.png"
     }
    ],
    "extra": {},
@@ -76,7 +76,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig02.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -102,7 +102,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig03.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig3.png"
     },
     {
      "plate": 1,
@@ -113,7 +113,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig04.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -139,7 +139,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig05.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -165,7 +165,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig06.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig6.png"
     },
     {
      "plate": 1,
@@ -176,7 +176,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig32.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig32.png"
     }
    ],
    "extra": {
@@ -204,7 +204,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig07.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig7.png"
     }
    ],
    "extra": {},
@@ -230,7 +230,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig08.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig8.png"
     }
    ],
    "extra": {},
@@ -256,7 +256,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig09.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig9.png"
     },
     {
      "plate": 2,
@@ -267,7 +267,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig06.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -293,7 +293,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig10.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig10.png"
     }
    ],
    "extra": {},
@@ -319,7 +319,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig11.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig11.png"
     }
    ],
    "extra": {},
@@ -345,7 +345,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig12.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig12.png"
     }
    ],
    "extra": {},
@@ -371,7 +371,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig13.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig13.png"
     }
    ],
    "extra": {},
@@ -397,7 +397,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig14.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -423,7 +423,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig15.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig15.png"
     }
    ],
    "extra": {},
@@ -449,7 +449,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig16.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig16.png"
     }
    ],
    "extra": {},
@@ -475,7 +475,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig17.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig17.png"
     }
    ],
    "extra": {
@@ -503,7 +503,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig18.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig18.png"
     }
    ],
    "extra": {
@@ -531,7 +531,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig19.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig19.png"
     },
     {
      "plate": 2,
@@ -542,7 +542,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig01.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig1.png"
     }
    ],
    "extra": {
@@ -570,7 +570,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig21.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig21.png"
     }
    ],
    "extra": {},
@@ -596,7 +596,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig22.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig22.png"
     }
    ],
    "extra": {},
@@ -622,7 +622,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig23.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig23.png"
     }
    ],
    "extra": {},
@@ -648,7 +648,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig24.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig24.png"
     }
    ],
    "extra": {},
@@ -674,7 +674,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig25.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig25.png"
     },
     {
      "plate": 2,
@@ -685,7 +685,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig11.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig11.png"
     }
    ],
    "extra": {
@@ -713,7 +713,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig26.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig26.png"
     }
    ],
    "extra": {},
@@ -739,7 +739,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig27.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig27.png"
     }
    ],
    "extra": {},
@@ -765,7 +765,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig28.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig28.png"
     }
    ],
    "extra": {
@@ -793,7 +793,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig29.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig29.png"
     }
    ],
    "extra": {},
@@ -819,7 +819,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig30.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig30.png"
     }
    ],
    "extra": {},
@@ -845,7 +845,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl1_fig31.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl1_fig31.png"
     }
    ],
    "extra": {},
@@ -871,7 +871,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig03.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig3.png"
     }
    ],
    "extra": {},
@@ -897,7 +897,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig04.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -923,7 +923,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig05.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig5.png"
     }
    ],
    "extra": {},
@@ -949,7 +949,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig07.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -975,7 +975,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig08.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig8.png"
     }
    ],
    "extra": {
@@ -1003,7 +1003,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig09.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig9.png"
     }
    ],
    "extra": {
@@ -1031,7 +1031,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig10.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig10.png"
     }
    ],
    "extra": {
@@ -1059,7 +1059,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig12.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -1085,7 +1085,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2001-park-bransfield/crops/pl2_fig13.png"
+     "crop_image": "atlas/2001-park-bransfield/pm/pl2_fig13.png"
     }
    ],
    "extra": {},
