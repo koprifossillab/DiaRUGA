@@ -10,7 +10,7 @@
   점의 벌어짐으로 보인다. 자리는 `viewer/biodatum.layout` 이 잡고 여기서는
   그린다(`core.html` 의 깊이 축과 같은 식 · JS 없이도 선다).
 
-  **색은 사건 종류(FO·LO·그 밖)이지 문헌이 아니다** — 문헌은 열다섯이라 색으로
+  **색은 사건 종류(FO·LO·그 밖)이지 문헌이 아니다** — 문헌은 스물이 넘어 색으로
   못 가른다. 문헌은 점에 마우스를 올리면 뜨고 아래 표에 전부 있다.
   세 색은 dataviz 팔레트의 1·2·3 슬롯이고 밝은·어두운 면 둘 다 검증했다.
 {% endcomment %}
@@ -45,6 +45,18 @@
      값은 같은 색상을 그 면에 맞춰 밟은 것이라 둘 다 검증했다 */
   :root { --bd-fo: #3987e5; --bd-lo: #d95926; --bd-x: #199e70; }
   :root[data-theme="light"] { --bd-fo: #2a78d6; --bd-lo: #eb6834; --bd-x: #1baf7a; }
+  /* 머리줄과 왼쪽 축은 굴려도 남는다 (372) */
+  .bdwrap { display: grid; grid-template-columns: max-content max-content;
+            overflow: auto; max-height: calc(100vh - 80px); padding: 0; }
+  .bdwrap .bdsvg { display: block; background: var(--panel); }
+  .bdwrap .bd-corner { position: sticky; top: 0; left: 0; z-index: 3; }
+  .bdwrap .bd-head { position: sticky; top: 0; z-index: 2; }
+  .bdwrap .bd-left { position: sticky; left: 0; z-index: 1; }
+  .bdhl { margin: 0 0 8px; font-size: .92rem; }
+  .bdmerge ul { margin: 6px 0; padding-left: 1.2em; }
+  .bdsvg .bd-sp text { font-size: 12px; }
+  .bdsvg.hl .bd-ptg { opacity: .13; }
+  .bdsvg.hl .bd-ptg.on { opacity: 1; }
   .bdsvg .bd-grid { stroke: var(--line); stroke-width: 1; }
   .bdsvg .bd-axis text, .bdsvg .bd-mis text { fill: var(--dim); }
   .bdsvg rect.bd-band { stroke: var(--panel); stroke-width: 1; }
@@ -148,6 +160,11 @@
   </fieldset>
   <label title="원문 행과 값이 같은 재인용 41행도 그린다 (Warnock 2025 Table 2 경유)">
     <input type="checkbox" name="via" value="1" {% if include_via %}checked{% endif %}> 재인용 겹침도</label>
+  <label title="같은 종을 한 열로 합치지 않고 논문에 적힌 이름마다 열을 둔다">
+    <input type="checkbox" name="split" value="1" {% if split %}checked{% endif %}> 논문 이름대로 가르기</label>
+  <select name="sort" aria-label="정렬" onchange="document.getElementById('bdq').requestSubmit()">
+    {% for key, label in sorts %}<option value="{{ key }}"{% if key == sort %} selected{% endif %}>{{ label }}</option>{% endfor %}
+  </select>
   <button type="submit">그린다</button>
 </form>
 {% comment %}속은 체크박스다(210) — 여럿을 한 축에 놓고 비교한다. 고르면 바로 그린다
@@ -183,7 +200,7 @@
   <p class="bdnote">그런 슬라이드가 없습니다 — <code>{{ slide.slug }}</code>.</p>
 {% elif not searched %}
   <p class="bdnote">속을 고르거나 이름을 넣으면(또는 슬라이드를 고르면) 그 종들의 FO·LO 범위를 그립니다.
-    문헌 열다섯 · 세로축은 아래가 오래된 쪽입니다. 같은 사건을 여러 문헌이 다르게
+    문헌 {{ references|length }}편 · 세로축은 아래가 오래된 쪽입니다. 같은 사건을 여러 문헌이 다르게
     본 것은 점의 흩어짐으로 보입니다 — <b>연령은 시간척도에 종속되므로</b>(문헌마다
     Berggren 1995 · Gradstein 2004 · GTS2012 · 궤도조율) 점에 마우스를 올려 어느
     척도인지 함께 읽습니다.</p>
@@ -216,25 +233,58 @@
       {% endfor %}
     </div>
   </details>
+  {% if chart.merged or chart.apart %}
+  <details class="bdrefs bdmerge">
+    <summary>이름을 합친 종 · {{ chart.merged|length }}{% if chart.apart %} · 따로 둔 이름 {{ chart.apart|length }}{% endif %}</summary>
+    <ul>
+      {% for s in chart.merged %}<li><i>{{ s.name }}</i> <span class="dim">←</span> {% for n in s.old %}<i>{{ n }}</i>{% if not forloop.last %}, {% endif %}{% endfor %}</li>{% endfor %}
+      {% if chart.apart %}<li class="dim">AlgaeBase 는 이명으로 보지만 한 논문이 따로 재어 안 합쳤다: {% for n in chart.apart %}<i>{{ n }}</i>{% if not forloop.last %}, {% endif %}{% endfor %}</li>{% endif %}
+    </ul>
+  </details>
+  {% endif %}
+  <div class="bdhl"><label>출처 강조
+    <select id="bdhl"><option value="">없음</option>
+      {% for r in chart.references %}<option value="{{ r.key }}">{{ r.label }} ({{ r.n }})</option>{% endfor %}
+    </select></label></div>
   <div class="bdwrap">
-  <svg class="bdsvg" width="{{ L.width }}" height="{{ L.height }}"
-       viewBox="0 0 {{ L.width }} {{ L.height }}" role="img"
-       aria-label="생층서 기준면 범위 그림">
-    {% comment %}연령 축 — 숫자(Ma){% endcomment %}
+  {% comment %}네 조각 — 모서리 · 머리줄(종 이름) · 왼쪽 축 · 본문. **같은 좌표를 `viewBox` 로
+     나눠 보일 뿐이다**(372) — 굴려도 이름과 연령이 남는다. JS 없이 선다{% endcomment %}
+  <svg class="bdsvg bd-corner" width="{{ L.cut_x }}" height="{{ L.cut_y }}"
+       viewBox="0 0 {{ L.cut_x }} {{ L.cut_y }}" aria-hidden="true">
+    <g class="bd-axis"><text x="2" y="{{ L.top|add:-14 }}" class="dim">Ma</text></g>
+    <g class="bd-gts head">
+      {% for c in L.gts_cols %}
+        <text x="{{ c.x|add:2 }}" y="{{ L.top|add:-14 }}">{{ c.label }}</text>
+      {% endfor %}
+    </g>
+    {% if L.mis_bands %}
+      <g class="bd-mis head"><text x="{{ L.mis_x|add:1 }}" y="{{ L.top|add:-14 }}">MIS</text></g>
+    {% endif %}
+  </svg>
+  <svg class="bdsvg bd-head" width="{{ L.body_w }}" height="{{ L.cut_y }}"
+       viewBox="{{ L.cut_x }} 0 {{ L.body_w }} {{ L.cut_y }}">
+    {% for s in L.schemes %}
+      <text x="{{ s.x|add:4 }}" y="{{ L.top|add:-14 }}" fill="var(--dim)" font-size="8"
+            transform="rotate(-60 {{ s.x|add:4 }} {{ L.top|add:-14 }})">{{ s.label }}</text>
+    {% endfor %}
+    {% for c in L.cols %}
+      <g class="bd-sp{% if not c.in_atlas %} noatlas{% endif %}">
+        {% if c.binomial %}<a href="{% taxon_url c.binomial %}">{% endif %}
+        <text x="{{ c.x|add:4 }}" y="{{ L.top|add:-14 }}"
+              transform="rotate(-{{ L.label_deg }} {{ c.x|add:4 }} {{ L.top|add:-14 }})">{{ c.label }}<title>{{ c.name }}{% if c.old %} · 논문의 이름: {{ c.old|join:", " }}{% endif %}{% if not c.in_atlas %} · 도감에 없다{% endif %}</title></text>
+        {% if c.binomial %}</a>{% endif %}
+      </g>
+    {% endfor %}
+  </svg>
+  <svg class="bdsvg bd-left" width="{{ L.cut_x }}" height="{{ L.body_h }}"
+       viewBox="0 {{ L.cut_y }} {{ L.cut_x }} {{ L.body_h }}">
     <g class="bd-axis">
       {% for t in L.ticks %}
-        <line class="bd-grid" x1="{{ L.x0 }}" x2="{{ L.x_right }}" y1="{{ t.y }}" y2="{{ t.y }}"/>
         <text x="38" y="{{ t.y }}" text-anchor="end" dominant-baseline="middle">{{ t.ma }}</text>
       {% endfor %}
-      <text x="2" y="{{ L.top|add:-12 }}" class="dim">Ma</text>
     </g>
     {% comment %}기·세·절 — ICS 국제 층서 연대표 (gts.py · 209). 글자는 세로로 눕히고
        띠에 안 들면 약자·빈 칸. 마우스 설명(title)에는 늘 전체 이름이 있다{% endcomment %}
-    <g class="bd-gts head">
-      {% for c in L.gts_cols %}
-        <text x="{{ c.x|add:2 }}" y="{{ L.top|add:-4 }}">{{ c.label }}</text>
-      {% endfor %}
-    </g>
     <g class="bd-gts">
       {% for b in L.gts_bands %}
         <a href="{% url 'biodatum' %}?{{ qs_base }}&amp;from={{ b.top_ma }}&amp;to={{ b.full_base_ma }}">
@@ -252,7 +302,6 @@
     {% comment %}MIS 기둥 — LR04 단계 (mis.py). 빙기(짝수)를 칠하고 번호·종결면은 축이
        1.5 Ma 이하일 때만 적는다. **값이 아니라 눈금이다**{% endcomment %}
     {% if L.mis_bands %}
-      <g class="bd-mis head"><text x="{{ L.mis_x|add:1 }}" y="{{ L.top|add:-4 }}">MIS</text></g>
       <g class="bd-mis">
         {% for b in L.mis_bands %}
           <a href="{% url 'biodatum' %}?{{ qs_base }}&amp;from={{ b.top_ma }}&amp;to={{ b.full_base_ma }}">
@@ -269,11 +318,14 @@
         {% endfor %}
       </g>
     {% endif %}
-    {% comment %}대 띠 — 권역의 체계마다 한 기둥{% endcomment %}
-    {% for s in L.schemes %}
-      <text x="{{ s.x|add:4 }}" y="{{ L.top|add:-6 }}" fill="var(--dim)" font-size="8"
-            transform="rotate(-40 {{ s.x|add:4 }} {{ L.top|add:-6 }})">{{ s.label }}</text>
+  </svg>
+  <svg class="bdsvg bd-main" width="{{ L.body_w }}" height="{{ L.body_h }}"
+       viewBox="{{ L.cut_x }} {{ L.cut_y }} {{ L.body_w }} {{ L.body_h }}" role="img"
+       aria-label="생층서 기준면 범위 그림">
+    {% for t in L.ticks %}
+      <line class="bd-grid" x1="{{ L.x0 }}" x2="{{ L.x_right }}" y1="{{ t.y }}" y2="{{ t.y }}"/>
     {% endfor %}
+    {% comment %}대 띠 — 권역의 체계마다 한 기둥{% endcomment %}
     {% for b in L.bands %}
       <g class="bd-band s{{ b.shade }}">
         <a href="{% url 'biodatum' %}?{{ qs_base }}&amp;from={{ b.top_ma }}&amp;to={{ b.base_ma }}">
@@ -294,7 +346,7 @@
         {% endif %}
         {% for p in c.points %}
           {% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{% endif %}
-          <g class="bd-ptg" data-tip="{{ p.datum }} <i>{{ p.name }}</i> · <b>{{ p.age }} Ma</b>{% if p.age_differs %} (원문 {{ p.age_text }}){% endif %}{% if p.variant %} · {{ p.variant_label }}{% endif %}&#10;{{ p.ref_label }}{% if p.via_label %} — {{ p.via_label }} 경유{% endif %}{% if p.timescale %}&#10;시간척도 {{ p.timescale }}{% endif %}{% if p.zone %}&#10;{{ p.zone }}{% endif %}{% if p.code %} {{ p.code }}{% endif %}{% if p.chron %} · {{ p.chron }}{% endif %}&#10;신뢰도 {{ p.confidence }}{% if p.primary %} · 주요{% endif %}{% if p.mis_stated %}&#10;{{ p.mis_stated }}{% endif %}{% if p.note %}&#10;{{ p.note }}{% endif %}{% if p.link %}&#10;누르면 문헌{% if p.page %} p.{{ p.page }}{% endif %} 을 연다{% endif %}">
+          <g class="bd-ptg" data-ref="{{ p.ref }}" data-via="{{ p.via }}" data-tip="{{ p.datum }} <i>{{ p.name }}</i> · <b>{{ p.age }} Ma</b>{% if p.age_differs %} (원문 {{ p.age_text }}){% endif %}{% if p.variant %} · {{ p.variant_label }}{% endif %}&#10;{{ p.ref_label }}{% if p.via_label %} — {{ p.via_label }} 경유{% endif %}{% if p.timescale %}&#10;시간척도 {{ p.timescale }}{% endif %}{% if p.zone %}&#10;{{ p.zone }}{% endif %}{% if p.code %} {{ p.code }}{% endif %}{% if p.chron %} · {{ p.chron }}{% endif %}&#10;신뢰도 {{ p.confidence }}{% if p.primary %} · 주요{% endif %}{% if p.mis_stated %}&#10;{{ p.mis_stated }}{% endif %}{% if p.note %}&#10;{{ p.note }}{% endif %}{% if p.link %}&#10;누르면 문헌{% if p.page %} p.{{ p.page }}{% endif %} 을 연다{% endif %}">
             {% if p.y1 != p.y2 %}
               <line class="bd-err {% if p.datum == 'FO' or p.datum == 'LO' %}{{ p.datum }}{% else %}X{% endif %}"
                     x1="{{ c.x }}" x2="{{ c.x }}" y1="{{ p.y1 }}" y2="{{ p.y2 }}"/>
@@ -311,15 +363,6 @@
           </g>
           {% if p.link %}</a>{% endif %}
         {% endfor %}
-        {% if c.binomial %}
-          <a href="{% taxon_url c.binomial %}">
-            <text x="{{ c.x|add:4 }}" y="{{ L.axis_bottom|add:10 }}"
-                  transform="rotate({{ L.label_deg }} {{ c.x|add:4 }} {{ L.axis_bottom|add:10 }})">{{ c.label }}{% if not c.in_atlas %} ⁽도감에 없다⁾{% endif %}</text>
-          </a>
-        {% else %}
-          <text x="{{ c.x|add:4 }}" y="{{ L.axis_bottom|add:10 }}"
-                transform="rotate({{ L.label_deg }} {{ c.x|add:4 }} {{ L.axis_bottom|add:10 }})">{{ c.label }}</text>
-        {% endif %}
       </g>
     {% endfor %}
   </svg>
@@ -343,7 +386,7 @@
     <tbody>
     {% for s in chart.layout.cols %}{% for p in s.points %}
       <tr{% if p.confidence == 'low' %} class="low"{% endif %}>
-        <td>{% if s.binomial %}<a href="{% taxon_url s.binomial %}"><i>{{ p.name }}</i></a>{% else %}<i>{{ p.name }}</i>{% endif %}{% if not s.in_atlas and s.binomial %} <span class="pnote">도감에 없다</span>{% endif %}{% if s.taxon.status == 'synonym' %} <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다{% if s.taxon.note %} · {{ s.taxon.note }}{% endif %}">이명</span> <i class="dim">{{ s.taxon.valid_name }}</i>{% elif s.taxon.status == 'absent' %} <span class="pnote" title="{{ s.taxon.note }}">AlgaeBase 에 없다</span>{% endif %}</td>
+        <td>{% if s.binomial %}<a href="{% taxon_url s.binomial %}"><i>{{ s.name }}</i></a>{% else %}<i>{{ s.name }}</i>{% endif %}{% if p.name != s.name %} <span class="dim">← <i>{{ p.name }}</i></span>{% endif %}{% if not s.in_atlas and s.binomial %} <span class="pnote">도감에 없다</span>{% endif %}{% if s.taxon.status == 'synonym' %} <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다{% if s.taxon.note %} · {{ s.taxon.note }}{% endif %}">이명</span> <i class="dim">{{ s.taxon.valid_name }}</i>{% elif s.taxon.status == 'absent' %} <span class="pnote" title="{{ s.taxon.note }}">AlgaeBase 에 없다</span>{% endif %}</td>
         <td>{{ p.datum }}{% if p.primary %} <b title="원문이 주요 지시종·기준면으로 표시">+</b>{% endif %}</td>
         <td class="num">{{ p.age }}{% if p.uncertainty %} ± {{ p.uncertainty }}{% endif %}</td>
         <td>{{ p.age_text }}{% if p.name_printed != p.name %} <span class="dim">{{ p.name_printed }}</span>{% endif %}</td>
@@ -391,6 +434,14 @@
     g.addEventListener('mouseenter', show);
     g.addEventListener('mousemove', move);
     g.addEventListener('mouseleave', function () { tip.hidden = true; });
+  });
+  // 출처 강조(372) — 거르는 것이 아니라 나머지를 흐리게 한다
+  var hl = document.getElementById('bdhl');
+  if (hl) hl.addEventListener('change', function () {
+    var svg = document.querySelector('.bd-main');
+    svg.classList.toggle('hl', !!hl.value);
+    svg.querySelectorAll('.bd-ptg').forEach(function (g) {
+      g.classList.toggle('on', !!hl.value && (g.dataset.ref === hl.value || g.dataset.via === hl.value)); });
   });
   // 종 체크박스(210) — 끄면 옆의 숨은 칸(`hide`)을 살려 보내고 바로 그린다
   document.querySelectorAll('.bdsp-cb').forEach(function (cb) {

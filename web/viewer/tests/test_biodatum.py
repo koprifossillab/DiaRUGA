@@ -232,6 +232,56 @@ class BiodatumChartTests(DiaRUGATestCase):
         self.assertIn("종 1 숨김", body)
         self.assertNotIn("Rouxia antarctica</i>{% if", body)
 
+    def test_같은_종은_이름이_달라도_한_열이다(self):
+        """372. 옛 이름으로 골라도 현재 이름으로 골라도 그 종의 점이 다 온다 —
+        반쪽만 오면 막대가 짧아진 채 멀쩡해 보인다."""
+        TaxonName.objects.create(binomial="Nitzschia curta", status="synonym",
+                                 valid_name="Fragilariopsis curta (Van Heurck) Hustedt")
+        datum(self.cody, "Fragilariopsis curta", "FO", 3.5, variant="average")
+        datum(self.warnock, "Nitzschia curta", "FO", 4.2)
+        for kw in ({"genus": "Nitzschia"}, {"genus": "Fragilariopsis"}, {"q": "nitzschia cu"},
+                   {"binomials": {"Nitzschia curta"}}):
+            sp = data.biodatum_chart(areas=["antarctic"], **kw)["species"]
+            self.assertEqual([(s["name"], len(s["points"]), s["old"]) for s in sp],
+                             [("Fragilariopsis curta", 2, ["Nitzschia curta"])], kw)
+        self.assertIn("Fragilariopsis", [g["genus"] for g in data.biodatum_genera(["antarctic"])])
+        # 옛 주소의 숨김도 듣는다 · 가르면 적힌 이름대로
+        self.assertEqual(data.biodatum_chart(areas=["antarctic"], genus="Nitzschia",
+                                             hide=["Nitzschia curta"])["n_hidden"], 1)
+        sp = data.biodatum_chart(areas=["antarctic"], q="curta", split=True)["species"]
+        self.assertEqual({s["name"] for s in sp}, {"Fragilariopsis curta", "Nitzschia curta"})
+
+    def test_한_논문이_따로_잰_이름은_안_합친다(self):
+        """372. 이명 판정만 믿고 합치면 Cody 의 두 범위가 한 막대로 붙는다."""
+        TaxonName.objects.create(binomial="Rouxia antarctica", status="synonym",
+                                 valid_name="Rouxia peragalloi")
+        TaxonName.objects.create(binomial="Rouxia peragalli", status="synonym",
+                                 valid_name="Rouxia peragalloi")
+        datum(self.cody, "Rouxia peragalli", "LO", 4.665, variant="average")
+        got = data.biodatum_chart(areas=["antarctic"], genus="Rouxia")
+        names = {s["name"] for s in got["species"]}
+        self.assertLessEqual({"Rouxia antarctica", "Rouxia peragalli"}, names)
+        self.assertEqual(got["apart"], ["Rouxia antarctica", "Rouxia peragalli"])
+
+    def test_재인용은_따로_잰_것이_아니다(self):
+        """372. Warnock 이 Cody 의 *T. gracilis* 를 새 이름으로 옮겨 적었다 —
+        출처키가 같다고 "한 논문이 따로 쟀다" 로 세면 합쳐야 할 것이 갈린다."""
+        TaxonName.objects.create(binomial="Thalassiosira gracilis", status="synonym",
+                                 valid_name="Shionodiscus gracilis")
+        datum(self.cody, "Thalassiosira gracilis", "LO", 1.0, variant="average")
+        datum(self.cody, "Shionodiscus gracilis", "LO", 1.1, variant="average",
+              via="warnock2025", confidence="recite")
+        got = data.biodatum_chart(areas=["antarctic"], q="gracilis")
+        self.assertEqual([s["name"] for s in got["species"]], ["Shionodiscus gracilis"])
+
+    def test_정렬(self):
+        got = data.biodatum_chart(areas=["antarctic"], genus="Rouxia", sort="lo")
+        self.assertEqual([s["name"] for s in got["species"]],
+                         ["Rouxia constricta", "Rouxia antarctica"])
+        got = data.biodatum_chart(areas=["antarctic"], genus="Rouxia", sort="name")
+        self.assertEqual([s["name"] for s in got["species"]],
+                         ["Rouxia antarctica", "Rouxia constricta"])
+
     def test_슬라이드의_종만(self):
         """210. 슬라이드에서 사람이 적은 종명(`DiatomObject.species`)의 이명법만
         남긴다. `sp.`·명명자 붙은 것은 못 맞춘 표기로 말한다."""

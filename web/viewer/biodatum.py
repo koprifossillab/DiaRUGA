@@ -103,16 +103,19 @@ def area_keys(areas) -> set[str]:
 # (`gts.py`)과 LR04 MIS 단계(`mis.py`)가 기둥으로 나란히 선다. 숫자 하나로는
 # "이 기준면이 어느 절에 드는가" 를 사람이 매번 환산해야 했다.
 
-TOP = 70          # 위 여백 (연령 축 머리 · 대 체계 이름이 비스듬히 선다)
+LABEL_H = 150     # 위의 종 이름 자리(기울인 글자) — 대 체계 이름도 여기 놓인다
+TOP = LABEL_H + 14
+HEAD_GAP = 10     # 축 0 눈금의 글자가 머리줄에 안 잘리게 띄우는 자리
 BOTTOM = 16
 HEIGHT = 640      # 축 길이(px) — 5 Ma 까지. 그보다 길면 `axis_height` 가 늘린다
 HEIGHT_MAX = 1040
-COL = 26          # 종 한 열의 폭
+COL = 26          # 종 한 열의 폭 — 종이 적으면 COL_MAX 까지 넓힌다(372)
+COL_MAX = 56
+CHART_W = 1400    # 이 폭을 채울 만큼만 넓힌다
 AXIS_W = 44       # 왼쪽 연령 축(숫자)
 GTS_W = {"period": 14, "epoch": 18, "stage": 28}   # 기·세·절 기둥
 MIS_W = 24        # MIS 기둥 — 절 오른쪽
 ZONE_W = 26       # 대 띠 한 체계의 폭
-LABEL_H = 175     # 아래 종 이름 자리(회전 글자)
 LABEL_DEG = 60    # 종 이름 기울기 — 템플릿의 rotate() 와 같은 값이어야 한다
 LEFT_W = AXIS_W + sum(GTS_W.values()) + MIS_W + 6   # 대 띠가 시작하는 x
 # 오른쪽 여백 — 마지막 열의 이름이 기울어 오른쪽으로 뻗는 만큼(210). 이름
@@ -217,6 +220,7 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
             schemes.append(z["scheme"])
     x0 = LEFT_W + ZONE_W * len(schemes) + 8
 
+    col = max(COL, min(COL_MAX, (CHART_W - x0 - RIGHT_PAD) // max(len(species), 1)))
     cols = []
     for s in species:
         fo = [p for p in s["points"] if p["datum"] == "FO"]
@@ -237,12 +241,12 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
                for p in s["points"] if hits(p["age_min"], p["age_max"])]
         if not pts and bar is None:
             continue
-        x = x0 + COL * len(cols) + COL / 2
-        # 열 아래 이름은 속을 머리글자로 줄인다 — 한 그림이 대개 한 속이고
+        x = x0 + col * len(cols) + col / 2
+        # 열 머리의 이름은 속을 머리글자로 줄인다 — 한 그림이 대개 한 속이고
         # 긴 이름(`Denticulopsis praedimorpha var. minor`)이 자리를 넘는다.
         # 전체 이름은 표와 마우스 설명에 있다
-        cols.append(dict(s, x=round(x, 1), bar=bar, points=pts, label=_short_name(s["name"])))
-    x_end = x0 + COL * max(len(cols), 1)
+        cols.append(dict(s, x=round(x, 1), bar=bar, points=pts, label=_col_label(s)))
+    x_end = x0 + col * max(len(cols), 1)
     width = x_end + RIGHT_PAD
 
     bands = []
@@ -304,10 +308,13 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
              for n, ka in mis.TERMINATIONS_KA
              if y_min <= ka / 1000.0 <= y_max] if span <= 2.5 else []
     return {
-        "width": int(width), "height": int(TOP + height + BOTTOM + LABEL_H),
+        "width": int(width), "height": int(TOP + height + BOTTOM),
+        # 머리줄과 왼쪽 축을 따로 떼어 굴려도 남긴다 — 네 조각이 같은 좌표를 쓴다
+        "cut_x": LEFT_W - 3, "cut_y": TOP - HEAD_GAP,
+        "body_w": int(width) - LEFT_W + 3, "body_h": int(height + HEAD_GAP + BOTTOM),
         "axis_bottom": y(y_max), "top": TOP, "y_max": y_max, "y_min": y_min,
         "axis_h": height, "label_deg": LABEL_DEG,
-        "x0": x0, "col": COL, "x_right": int(x_end) + 4,
+        "x0": x0, "col": col, "x_right": int(x_end) + 4,
         "ticks": ticks,
         "gts_cols": gts_cols, "gts_bands": gts_bands,
         "mis_x": mis_x, "mis_w": MIS_W, "mis_bands": mis_bands,
@@ -317,6 +324,17 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
         "bands": bands, "cols": cols,
         "n_species": len(cols), "n_points": sum(len(c["points"]) for c in cols),
     }
+
+
+def _col_label(s: dict) -> str:
+    """열 머리의 이름. 아무 논문도 현재 이름으로 안 적었으면 옛 종소명을 붙인다
+    — `F. kanayae` 만 보고는 *reinholdii* 를 못 찾는다."""
+    text = _short_name(s["name"])
+    if s.get("renamed"):
+        old = sorted({n.split()[1] for n in s["old"]} - {s["name"].split()[-1]})
+        if old:
+            text += f" (← {', '.join(old)})"
+    return text if len(text) <= 30 else text[:29] + "…"
 
 
 def _short_name(name: str) -> str:

@@ -6514,16 +6514,75 @@ def _biodatums_by_binomial(binomials) -> dict[str, list[dict]]:
     return out
 
 
+class BiodatumNames:
+    """논문마다 다른 이름으로 적힌 같은 종을 한 열로 잇는다 (372).
+
+    잇는 근거는 도감과 같은 `TaxonName`(AlgaeBase)이고 여기서 새로 판단하지
+    않는다. 다만 **한 논문이 두 이름을 같은 사건으로 따로 재었으면 안 합친다**
+    — *Rouxia antarctica* 와 *R. peragalli* 는 지금 분류로는 이명이지만 Cody
+    (2008) 는 두 범위를 따로 냈다. 합치면 없는 범위가 생긴다. 변종은
+    종과 섞지 않고 `var.` 을 적고 안 적은 차이만 잇는다(`ingens nodus`).
+
+    `merged` 는 적힌 이름 → 현재 이름, `apart` 는 그래서 안 합친 이름이다.
+    거르개와 상관없이 표 전체로 정한다 — 권역을 끈다고 열이 갈리면 안 된다.
+    """
+
+    def __init__(self):
+        from . import taxa
+        from .models import Biodatum
+        self._taxa, self._syn = taxa, taxa._synonyms()
+        groups: dict[str, dict[str, set]] = {}
+        for name, binom, infra, *event in Biodatum.objects.values_list(
+                "name", "binomial", "infra", "reference_id", "via", "variant", "datum"):
+            if not binom:
+                continue
+            cur = re.sub(r" (var|f|subsp)\. ", " ", name) if infra else self.current(binom)
+            groups.setdefault((bool(infra), cur), {}).setdefault(
+                name, set()).add(tuple(event))
+        self.merged: dict[str, str] = {}
+        self.apart: set[str] = set()
+        for (infra, cur), names in groups.items():
+            if len(names) < 2:
+                continue
+            seen = [ev for evs in names.values() for ev in evs]
+            if len(seen) != len(set(seen)):
+                self.apart |= set(names)
+            else:
+                if infra:                     # `var.` 을 적은 쪽을 낸다
+                    cur = max(names, key=len)
+                self.merged.update({n: cur for n in names})
+
+    def current(self, binomial: str) -> str:
+        return self._taxa._resolve(binomial, self._syn)
+
+    def key(self, name: str) -> str:
+        return self.merged.get(name, name)
+
+    def aliases(self, name: str, binomial: str, infra: str) -> set[str]:
+        """찾을 때 맞는 이름들 — 적힌 이름과 현재 이름. 안 합친 것은 적힌 대로만."""
+        if not binomial or infra or name in self.apart:
+            return {name, self.key(name)}
+        return {name, self.current(binomial)}
+
+
+BIODATUM_SORTS = (("fo", "FO 오래된 순"), ("lo", "LO 젊은 순"), ("name", "이름순"))
+
+
 def biodatum_genera(areas=()) -> list[dict]:
     """기준면이 있는 속 — 이름순, 전부 (`atlas_genera` 와 같은 모양).
+    합친 종은 옛 속과 현재 속 양쪽에서 센다 — 어느 쪽을 골라도 나온다 (372).
     `in_atlas` 가 거짓이면 도감에 아직 없는 속이다 — 화면이 그렇게 말한다."""
-    from django.db.models import Count
     from . import biodatum as bd
     from .models import AtlasEntry, Biodatum
     qs = Biodatum.objects.all()
     if areas:
         qs = qs.filter(reference__key__in=bd.area_keys(areas))
-    rows = list(qs.values("genus").annotate(n=Count("id")).order_by("genus"))
+    names, count = BiodatumNames(), {}
+    for genus, name in qs.values_list("genus", "name"):
+        cur = names.merged.get(name)
+        for g in {genus, cur.split()[0] if cur else genus}:
+            count[g] = count.get(g, 0) + 1
+    rows = [{"genus": g, "n": count[g]} for g in sorted(count)]
     have = set(AtlasEntry.objects.filter(genus__in=[r["genus"] for r in rows])
                .values_list("genus", flat=True))
     for r in rows:
@@ -6541,7 +6600,8 @@ def biodatum_counts_by_genus() -> dict[str, int]:
 
 def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
                    refs=(), include_via: bool = False, model: str = "average",
-                   hide=(), binomials=None) -> dict:
+                   hide=(), binomials=None, split: bool = False,
+                   sort: str = "fo") -> dict:
     """범위 그림에 그릴 것 — 종 열 · 점 · 대 띠 · 문헌 (P28 §4.2).
 
     **무엇을 그릴지는 여기서 정하고 자리는 `biodatum.layout` 이 잡는다.**
@@ -6555,8 +6615,11 @@ def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
     체크박스가 그것을 그린다 — 숨긴 것도 다시 켤 수 있어야 한다).
     `binomials` 가 오면(슬라이드의 종 목록) 그 이명법만 남긴다 — 빈 집합은
     "아무것도 없다" 이지 "거르지 않는다" 가 아니다.
+
+    **같은 종은 이름이 달라도 한 열이다**(372 · `BiodatumNames`). 거르개에 이름
+    하나만 걸려도 그 종의 점은 전부 온다 — 반쪽짜리 막대를 그리지 않는다.
+    `split` 이면 논문에 적힌 이름대로 가른다. `sort` 는 `BIODATUM_SORTS`.
     """
-    from django.db.models import Q
     from . import biodatum as bd
     from .models import AtlasEntry, Biodatum, Biozone, Reference
     areas = [a for a in areas if a in bd.AREA_LABEL]
@@ -6565,25 +6628,35 @@ def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
         keys &= set(refs)
     qs = Biodatum.objects.filter(reference__key__in=keys).select_related("reference")
     genera = [genus] if isinstance(genus, str) else list(genus)
-    genera = [g for g in genera if g]
-    if genera:
-        cond = Q()
-        for g in genera:
-            cond |= Q(genus__iexact=g)
-        qs = qs.filter(cond)
-    if q:
-        qs = qs.filter(name__icontains=q)
-    if binomials is not None:
-        qs = qs.filter(binomial__in=list(binomials))
+    genera = {g.lower() for g in genera if g}
     if model in ("average", "total"):
         qs = qs.exclude(variant="total" if model == "average" else "average")
+    names = BiodatumNames()
+    key_of = (lambda n: n) if split else names.key
+    want = None if binomials is None else (
+        set(binomials) | {names.current(b) for b in binomials})
+
+    def match(r) -> bool:
+        also = names.aliases(r.name, r.binomial, r.infra)
+        if genera and not ({r.genus.lower()} | {a.split()[0].lower() for a in also}) & genera:
+            return False
+        if q and not any(q.lower() in a.lower() for a in also):
+            return False
+        return want is None or r.binomial in want or bool(also & want)
+
     rows = list(qs.order_by("genus", "name", "datum", "age"))
+    if genera or q or want is not None:
+        keep = {key_of(r.name) for r in rows if match(r)}
+        rows = [r for r in rows if key_of(r.name) in keep]
+    shown = _dedupe_via(rows)
+    n_via = len(rows) - len(shown)
     if not include_via:
-        rows = _dedupe_via(rows)
+        rows = shown
     ref_keys = {r.reference.key for r in rows} | {r.via for r in rows if r.via}
     ref_objs = {r.key: r for r in Reference.objects.filter(key__in=ref_keys)}
 
-    binomials = {r.binomial for r in rows if r.binomial}
+    binomials = {r.binomial for r in rows if r.binomial} | {
+        key_of(r.name) for r in rows if key_of(r.name) != r.name and not r.infra}
     in_atlas = set(AtlasEntry.objects.filter(
         binomial__in=binomials).values_list("binomial", flat=True))
     # 학명 판정(P24) — 도감 카드와 같은 자리에서 한 번 묻는다. 그림은 종마다
@@ -6591,26 +6664,44 @@ def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
     taxa = _taxon_names_by_binomial(binomials)
     by_name: dict[str, dict] = {}
     for r in rows:
-        t = taxa.get(r.binomial)
-        s = by_name.setdefault(r.name, {
-            "name": r.name, "binomial": r.binomial, "genus": r.genus, "infra": r.infra,
-            "in_atlas": bool(r.binomial) and r.binomial in in_atlas,
+        key = key_of(r.name)
+        # 합친 열의 이름은 현재 이름이다 — 논문의 이름은 점과 표가 들고 있다
+        binom = key if r.name in names.merged and not split and not r.infra else r.binomial
+        t = taxa.get(binom)
+        s = by_name.setdefault(key, {
+            "name": key, "binomial": binom, "genus": key.split()[0], "infra": r.infra,
+            "in_atlas": False, "old": set(),
             "taxon": t if t and t["status"] in ("synonym", "absent") else None,
             "points": []})
+        s["in_atlas"] |= bool(r.binomial) and bool({r.binomial, binom} & in_atlas)
+        if r.name != key:
+            s["old"].add(r.name)
         s["points"].append(_biodatum_dict(r, ref_objs))
     species = list(by_name.values())
+    for s in species:
+        s["old"] = sorted(s["old"])
+        # 아무 논문도 현재 이름으로 안 적은 종 — 열 이름에 옛 이름을 함께 낸다
+        s["renamed"] = bool(s["old"]) and all(p["name"] != s["name"] for p in s["points"])
+        s["points"].sort(key=lambda p: (p["datum"], p["age"]))
 
     # 오래된 FO 부터 — 범위도가 읽히는 순서. FO 가 없으면 가장 오래된 점
     def oldest(s):
         fo = [p["age_max"] for p in s["points"] if p["datum"] == "FO"]
         return -(max(fo) if fo else max(p["age_max"] for p in s["points"]))
-    species.sort(key=lambda s: (oldest(s), s["name"]))
+
+    def youngest(s):
+        lo = [p["age_min"] for p in s["points"] if p["datum"] == "LO"]
+        return min(lo) if lo else min(p["age_min"] for p in s["points"])
+    species.sort(key={"name": lambda s: s["name"],
+                      "lo": lambda s: (youngest(s), s["name"])}.get(
+                          sort, lambda s: (oldest(s), s["name"])))
     # 종 숨기기(210) — 정렬한 뒤에 뺀다. 체크박스 목록은 그림의 열 순서다
-    hidden = {h for h in hide if h in by_name}
+    # 옛 주소의 `hide` 는 합치기 전 이름일 수 있다
+    hidden = {key_of(h) for h in hide if key_of(h) in by_name}
     all_species = [{"name": s["name"], "hidden": s["name"] in hidden} for s in species]
     if hidden:
         species = [s for s in species if s["name"] not in hidden]
-        rows = [r for r in rows if r.name not in hidden]
+        rows = [r for r in rows if key_of(r.name) not in hidden]
 
     schemes = {sc for sc, a in bd.AREA_OF_SCHEME.items() if a in areas}
     zones = list(Biozone.objects.filter(scheme__in=schemes).values(
@@ -6629,7 +6720,9 @@ def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
     return {"species": species, "zones": zones, "references": references,
             "all_species": all_species, "n_hidden": len(hidden),
             "n_points": len(rows), "n_species": len(species),
-            "n_hidden_via": 0 if include_via else _n_hidden_via(qs)}
+            "merged": [s for s in species if s["old"]],
+            "apart": sorted({r.name for r in rows} & names.apart),
+            "n_hidden_via": 0 if include_via else n_via}
 
 
 _BINOMIAL_RX = re.compile(r"^([A-Z][a-z]+)\s+([a-z][a-z\-]{2,})")
@@ -6661,12 +6754,6 @@ def biodatum_slide_species(slug: str) -> dict:
             unmatched.append(n)
     return {"slug": slug, "label": slide.name, "names": names,
             "binomials": binomials, "unmatched": unmatched}
-
-
-def _n_hidden_via(qs) -> int:
-    """거르개 안에서 뺀 재인용 수 — 화면이 "재인용 N건 숨김" 이라 말한다."""
-    rows = list(qs)
-    return len(rows) - len(_dedupe_via(rows))
 
 
 def biodatum_references() -> list[dict]:

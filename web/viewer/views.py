@@ -2761,6 +2761,8 @@ def biodatum_chart(request):
     if model not in dict(bd_mod.MODELS):
         model = "average"
     hide = [h for h in g.getlist("hide") if h]
+    split = g.get("split") == "1"         # 논문에 적힌 이름대로 가른다 (372)
+    sort = g.get("sort") if g.get("sort") in dict(data.BIODATUM_SORTS) else "fo"
     # 슬라이드 하나로 좁힌다(210) — 그 슬라이드에서 사람이 적은 종명만.
     # 속·검색어 없이도 그린다(슬라이드가 곧 거르개다)
     slide = None
@@ -2774,6 +2776,7 @@ def biodatum_chart(request):
     if searched and areas:
         got = data.biodatum_chart(areas=areas, genus=genus, q=q, refs=refs,
                                   include_via=include_via, model=model, hide=hide,
+                                  split=split, sort=sort,
                                   binomials=slide["binomials"] if slide else None)
         got["layout"] = bd_mod.layout(got["species"], got["zones"],
                                       y_max=y_max, y_min=y_min or 0.0)
@@ -2790,6 +2793,7 @@ def biodatum_chart(request):
         "areas": bd_mod.AREAS, "area_on": areas, "genus": genus, "q": q,
         "refs_on": refs, "include_via": include_via, "model": model,
         "models": bd_mod.MODELS,
+        "split": split, "sort": sort, "sorts": data.BIODATUM_SORTS,
         "genera": genera, "hide": hide, "slide": slide,
         "slide_groups": data.compare_picker([slide["slug"]] if slide else []),
         "y_from": g.get("from", ""), "y_to": g.get("to", ""),
