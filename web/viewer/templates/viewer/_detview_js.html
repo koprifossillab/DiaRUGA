@@ -1329,8 +1329,9 @@ window.initDetView = function (uid) {
       location.href = url;
       return true;
     }
-    // 둘 다 밀어낸다. 카탈로그는 자기 문으로 가므로 약속도 따로다.
-    return Promise.all([flushSave(true), flushCat(true)]).then(go, go);
+    // 둘 다 밀어낸다. 카탈로그는 자기 문으로 가므로 약속도 따로다. **유형이
+    // 닿은 뒤에 보낸다** (370) — 나란히 보내면 판 위치가 옛 유형을 보고 거절된다.
+    return flushSave(true).then(function () { return flushCat(true); }).then(go, go);
   }
 
   // 왼쪽 칸의 시야 바둑판 (229). **떠나는 자리는 전부 `leave` 로** (116) —
@@ -1798,7 +1799,20 @@ window.initDetView = function (uid) {
   // 규격의 keepalive 상한은 64 KiB 다. 헤더·인코딩 여유를 두고 잡는다.
   var KEEPALIVE_MAX = 60000;
 
+  // **전송 중인 저장을 들고 있는다** (370). `savePending` 은 보내는 순간 꺼져서,
+  // 그것만 보면 아직 안 닿은 저장을 "할 일 없음" 으로 읽는다 — `flushSave` 가
+  // 그 틈에 곧바로 돌아와 뒤에 서야 할 것(판 위치·묶기·시야 이동)이 먼저 갔다.
+  var saveSending = null;
+
   function postReview(keepalive) {
+    var p = sendReview(keepalive);
+    function clear() { if (saveSending === p) saveSending = null; }
+    saveSending = p;
+    p.then(clear, clear);
+    return p;
+  }
+
+  function sendReview(keepalive) {
     savePending = false;
     if (readOnly) {
       saveState.textContent = '읽기 전용 화면 — 저장하지 않습니다';
@@ -2068,8 +2082,9 @@ window.initDetView = function (uid) {
       return Promise.resolve();
     }
     // **유형이 먼저 닿아야 한다.** 유형을 Eucampia 로 바꾸고 곧바로 위치를
-    // 매기면, 유형(`/review`)이 아직 안 나가 서버가 옛 유형을 보고 거절한다
-    if (!keepalive && savePending && q.fields.valve_pos) {
+    // 매기면, 유형(`/review`)이 아직 안 닿아 서버가 옛 유형을 보고 거절한다.
+    // 아직 안 나간 것과 **전송 중인 것** 둘 다 기다린다 (370)
+    if (!keepalive && (savePending || saveSending) && q.fields.valve_pos) {
       return flushSave().then(function () { return sendCat(q, false); });
     }
     return sendCat(q, keepalive);
@@ -2424,7 +2439,7 @@ window.initDetView = function (uid) {
 
   // 지연 저장이 걸려 있는 채로 시야를 옮기면 그 교정이 사라진다. 떠나기 전에 밀어낸다.
   function flushSave(leaving) {
-    if (!savePending) return Promise.resolve();
+    if (!savePending) return saveSending || Promise.resolve();   // 전송 중이면 그것을 기다린다 (370)
     clearTimeout(saveTimer);
     // **약속을 돌려준다** — 묶기(P11)가 이 저장 뒤에 서야 한다. 지연 저장이
     // 나가기 전에 묶기 POST 가 먼저 닿으면, 방금 그린 마스크를 서버가 몰라
