@@ -304,6 +304,22 @@ class BiodatumChartTests(DiaRUGATestCase):
         self.assertIn("그런 슬라이드가 없습니다",
                       self.client.get("/atlas/datums/?slide=nope").content.decode())
 
+    def test_슬라이드의_연령을_추정한다(self):
+        """373. 슬라이드의 권역 자료만 쓰고, 화면의 권역 거르개를 안 탄다."""
+        w = fx.make_world(slug="rs23-est", site_code="RSES")
+        for sp in ("Rouxia antarctica", "Rouxia antarctica", "Rouxia constricta"):
+            DiatomObject.objects.create(viewpoint=w.vp, species=sp)
+        datum(self.yan, "Rouxia constricta", "FO", 0.9)      # 태평양 값 — 안 쓴다
+        got = data.biodatum_age_estimate("rs23-est")
+        self.assertEqual((got["top"], got["base"], got["n_all"]), (1.31, 4.57, 2))
+        self.assertEqual([(r["name"], r["n"]) for r in got["old"]["who"]],
+                         [("Rouxia antarctica", 2)])
+        body = self.client.get("/atlas/datums/?slide=rs23-est&f=1&area=npacific").content.decode()
+        self.assertIn("연령 추정 1.31–4.57 Ma", body)
+        self.assertIn('class="bd-est"', self.client.get(
+            "/atlas/datums/?slide=rs23-est").content.decode())
+        self.assertIsNone(data.biodatum_age_estimate("nope"))
+
     def test_점이_문헌의_쪽을_연다(self):
         """210. 쪽을 아는 행은 `url#page=N`, 모르는 행은 문헌 주소, 주소가 없으면
         링크가 없다."""
@@ -332,6 +348,39 @@ class BiodatumChartTests(DiaRUGATestCase):
         self.assertIn(">전체</a>", body)
         # 띠 링크는 지금 거르개를 그대로 든다
         self.assertRegex(body, r'href="/atlas/datums/\?[^"]*genus=Rouxia[^"]*&amp;from=0\.0?&amp;to=')
+
+
+class EstimateTests(DiaRUGATestCase):
+    """373 — 함께 나온 종의 범위가 겹치는 구간."""
+
+    def sp(self, name, lo=None, fo=None, n=5, conf="high"):
+        return {"name": name, "n": n, "points": [
+            {"datum": k, "age_min": v, "age_max": v, "confidence": conf}
+            for k, v in (("LO", lo), ("FO", fo)) if v is not None]}
+
+    def test_겹치는_구간과_한계를_정한_종(self):
+        got = bd.estimate([self.sp("A", fo=0.64), self.sp("B", fo=1.73),
+                           self.sp("C", lo=0.3, n=2), self.sp("D", 4.5, 14.2, n=1)])
+        self.assertEqual((got["top"], got["base"], got["n_fit"], got["n_all"]),
+                         (0.3, 0.64, 3, 4))
+        self.assertEqual(([r["name"] for r in got["old"]["who"]], got["old"]["without"]),
+                         (["A"], 1.73))
+        self.assertEqual((got["young"]["who"][0]["n"], got["young"]["without"]), (2, 0.0))
+        self.assertEqual([(r["name"], r["base"]) for r in got["off"]], [("D", 14.2)])
+
+    def test_원문을_못_본_재인용은_안_쓴다(self):
+        """지금도 사는 종이 그런 행 하나로 LO 3.47 Ma 가 되어 벗어난다."""
+        self.assertIsNone(bd.estimate([self.sp("A", lo=3.47, conf="mid")]))
+
+    def test_한쪽이_열린_구간(self):
+        got = bd.estimate([self.sp("A", lo=2.0)])
+        self.assertEqual((got["top"], got["base"], got["old"]), (2.0, None, None))
+        self.assertIsNone(bd.estimate([]))
+
+    def test_맞는_수가_같으면_젊은_쪽이_앞이다(self):
+        got = bd.estimate([self.sp("A", 0.0, 1.0), self.sp("B", 5.0, 6.0)])
+        self.assertEqual((got["top"], got["base"], got["others"]),
+                         (0.0, 1.0, [{"top": 5.0, "base": 6.0}]))
 
 
 class LayoutTests(DiaRUGATestCase):

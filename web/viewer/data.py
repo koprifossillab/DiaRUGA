@@ -6756,6 +6756,41 @@ def biodatum_slide_species(slug: str) -> dict:
             "binomials": binomials, "unmatched": unmatched}
 
 
+def biodatum_age_estimate(slug: str) -> dict | None:
+    """슬라이드에서 사람이 적은 종명으로 연령 구간을 추정한다 (373 ·
+    `biodatum.estimate`). **그 슬라이드의 권역 자료만** 쓴다 — 같은 종도 해역마다
+    나타나고 사라진 때가 다르다. 화면의 권역·출처 거르개와 상관없는 값이다."""
+    from collections import Counter
+    from . import biodatum as bd
+    from .models import DiatomObject, Slide
+    slide = Slide.objects.select_related("sample__locality__site").filter(slug=slug).first()
+    if slide is None or slide.locality is None or slide.locality.site is None:
+        return None
+    area = bd.AREA_OF_SITE.get(slide.locality.site.area)
+    if not area:
+        return None
+    counts: Counter = Counter()
+    for sp in (DiatomObject.objects.filter(viewpoint__slide=slide)
+               .exclude(species="").values_list("species", flat=True)):
+        m = _BINOMIAL_RX.match(sp.strip())
+        if m and m.group(2) not in _NOT_EPITHET:
+            counts[f"{m.group(1)} {m.group(2)}"] += 1
+    names = BiodatumNames()
+    species = []
+    for s in biodatum_chart(areas=[area], binomials=set(counts))["species"]:
+        if s["infra"]:           # 종만 적었는데 변종의 범위를 갖다 대지 않는다
+            continue
+        also = {s["name"], *s["old"]}
+        if s["name"] not in names.apart:
+            also.add(names.current(s["binomial"]))
+        n = sum(k for b, k in counts.items() if b in also
+                or (s["name"] not in names.apart and names.current(b) in also))
+        if n:
+            species.append(dict(s, n=n))
+    got = bd.estimate(species)
+    return got and dict(got, area=bd.AREA_LABEL[area])
+
+
 def biodatum_references() -> list[dict]:
     """기준면 출처 전부 — 거르개의 출처 체크박스."""
     from . import biodatum as bd

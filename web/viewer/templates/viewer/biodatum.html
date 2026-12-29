@@ -52,6 +52,11 @@
   .bdwrap .bd-corner { position: sticky; top: 0; left: 0; z-index: 3; }
   .bdwrap .bd-head { position: sticky; top: 0; z-index: 2; }
   .bdwrap .bd-left { position: sticky; left: 0; z-index: 1; }
+  .bdest { border: 1px solid var(--line); border-left: 4px solid var(--bd-x);
+           border-radius: 6px; padding: 8px 14px; margin: 8px 0; line-height: 1.6; }
+  .bdest ul { margin: 2px 0; padding-left: 1.2em; }
+  .bdest .off { color: var(--warn); }
+  .bdsvg .bd-est { fill: var(--bd-x); opacity: .16; }
   .bdhl { margin: 0 0 8px; font-size: .92rem; }
   .bdmerge ul { margin: 6px 0; padding-left: 1.2em; }
   .bdsvg .bd-sp text { font-size: 12px; }
@@ -169,7 +174,7 @@
 </form>
 {% comment %}속은 체크박스다(210) — 여럿을 한 축에 놓고 비교한다. 고르면 바로 그린다
    (예전의 셀렉트와 같은 버릇). 접어 두면 고른 것만 이름으로 남는다{% endcomment %}
-<details class="bdrefs bdgen"{% if not genus %} open{% endif %}>
+<details class="bdrefs bdgen"{% if not genus and not slide %} open{% endif %}>
   <summary>속을 고른다{% if genus %} · {{ genus|join:" · " }}{% endif %}</summary>
   <div class="list">
     {% for g in genera %}
@@ -214,6 +219,18 @@
     <p class="bdnote">슬라이드 <b>{{ slide.label }}</b> 에서 적은 종명 {{ slide.names|length }} ·
       이명법으로 맞춘 것 {{ slide.binomials|length }} · 기준면이 있는 것 {{ chart.all_species|length }}
       {% if slide.unmatched %}· 못 맞춘 표기: {% for n in slide.unmatched %}<i>{{ n }}</i>{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}</p>
+  {% endif %}
+  {% if est %}
+  <div class="bdest">
+    <b>연령 추정 {% if est.base is None %}{{ est.top|floatformat:"-2" }} Ma 이전{% else %}{{ est.top|floatformat:"-2" }}–{{ est.base|floatformat:"-2" }} Ma{% endif %}</b>{% for o in est.others %} 또는 {{ o.top|floatformat:"-2" }}{% if o.base is None %} Ma 이전{% else %}–{{ o.base|floatformat:"-2" }} Ma{% endif %}{% endfor %}
+    <span class="dim">— 기준면이 있는 종 {{ est.n_all }} 가운데 {{ est.n_fit }}종의 범위가 겹치는 구간 · {{ est.area }} 자료{% if est.n_all < 3 %} · <b>종이 적어 참고만 한다</b>{% endif %}</span>
+    <ul>
+      {% if est.old %}<li>오래된 쪽 한계 — {% for r in est.old.who %}<i>{{ r.name }}</i> 의 FO ({{ r.n }}개체){% if not forloop.last %}, {% endif %}{% endfor %}. 빼면 {% if est.old.without is None %}한계가 없다{% else %}{{ est.old.without|floatformat:"-2" }} Ma 까지{% endif %}</li>{% endif %}
+      {% if est.young %}<li>젊은 쪽 한계 — {% for r in est.young.who %}<i>{{ r.name }}</i> 의 LO ({{ r.n }}개체){% if not forloop.last %}, {% endif %}{% endfor %}. 재퇴적이라 빼면 {{ est.young.without|floatformat:"-2" }} Ma 까지</li>{% endif %}
+      {% for r in est.off %}<li class="off">벗어나는 종 — <i>{{ r.name }}</i> {{ r.n }}개체 ({{ r.top|floatformat:"-2" }}{% if r.base is None %} Ma 이전{% else %}–{{ r.base|floatformat:"-2" }} Ma{% endif %}). 재퇴적이거나 동정을 다시 볼 자리다</li>{% endfor %}
+    </ul>
+    <span class="dim">종마다 문헌이 본 가장 넓은 범위를 쓴다 · 시간척도는 환산하지 않았다 · 원문을 확인하지 못한 재인용은 뺐다</span>
+  </div>
   {% endif %}
   {% with L=chart.layout %}
   <div class="bdsum">이름 {{ chart.n_species }} · 점 {{ chart.n_points }}
@@ -322,6 +339,7 @@
   <svg class="bdsvg bd-main" width="{{ L.body_w }}" height="{{ L.body_h }}"
        viewBox="{{ L.cut_x }} {{ L.cut_y }} {{ L.body_w }} {{ L.body_h }}" role="img"
        aria-label="생층서 기준면 범위 그림">
+    {% if L.est %}<rect class="bd-est" x="{{ L.x0 }}" width="{{ L.body_w }}" y="{{ L.est.y }}" height="{{ L.est.h }}"><title>연령 추정 구간</title></rect>{% endif %}
     {% for t in L.ticks %}
       <line class="bd-grid" x1="{{ L.x0 }}" x2="{{ L.x_right }}" y1="{{ t.y }}" y2="{{ t.y }}"/>
     {% endfor %}

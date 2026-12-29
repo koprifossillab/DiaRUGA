@@ -24,6 +24,8 @@ AREAS = (
     ("npacific", "북서태평양·일본"),
 )
 AREA_LABEL = dict(AREAS)
+# 슬라이드의 권역(`Site.area`) → 기준면 권역. 한국은 동해·북서태평양 자료를 본다
+AREA_OF_SITE = {"ant": "antarctic", "kr": "npacific"}
 AREA_OF_REF = {
     "warnock2025": "antarctic", "cody2008": "antarctic", "crampton2016": "antarctic",
     "censarek2002": "antarctic", "censarek704B": "antarctic",
@@ -187,8 +189,64 @@ def window(from_text: str, to_text: str) -> tuple[float | None, float | None]:
     return lo, hi
 
 
+# 연령 추정에 쓰는 신뢰도 — 원문을 못 본 재인용(`mid`)은 뺀다 (373). *Thalassiosira
+# lentiginosa* 는 지금도 사는데 그런 행 하나가 LO 3.47 Ma 라고 적는다
+CHECKED = ("high", "recite")
+
+
+def estimate(species: list[dict]) -> dict | None:
+    """함께 나온 종들의 범위가 가장 많이 겹치는 연령 구간 (373).
+
+    `species[i]` = {name, n, points}. 종마다 **문헌이 본 가장 넓은 범위**(가장
+    젊은 LO – 가장 오래된 FO)를 쓴다. LO 가 없으면 0 Ma 까지, FO 가 없으면
+    끝없이 열린 것으로 본다. 어느 종이 한계를 정했고 **그 종이 재퇴적이거나
+    잘못 동정한 것이면 한계가 어디로 가는지**(`without`)를 함께 낸다 — 한계는
+    대개 종 하나가 정하고, 그 종이 몇 개체뿐인 일이 흔하다.
+    """
+    inf = float("inf")
+    rng = []
+    for s in species:
+        ok = [p for p in s["points"] if p["confidence"] in CHECKED]
+        lo = [p["age_min"] for p in ok if p["datum"] == "LO"]
+        fo = [p["age_max"] for p in ok if p["datum"] == "FO"]
+        if lo or fo:
+            rng.append({"name": s["name"], "n": s["n"], "top": min(lo, default=0.0),
+                        "base": max(fo, default=inf), "has_lo": bool(lo)})
+    if not rng:
+        return None
+    edges = sorted({0.0} | {r["top"] for r in rng} | {r["base"] for r in rng})
+    segs = []
+    for a, b in zip(edges, edges[1:]):
+        n = sum(r["top"] <= a and r["base"] >= b for r in rng)
+        if segs and segs[-1]["n"] == n and segs[-1]["base"] == a:
+            segs[-1]["base"] = b
+        else:
+            segs.append({"top": a, "base": b, "n": n})
+    best = max(s["n"] for s in segs)
+    spans = [s for s in segs if s["n"] == best]
+    # 맞는 종 수가 같은 구간이 여럿이면 젊은 쪽을 앞에 낸다 — 재퇴적은 늘 오래된
+    # 것이 젊은 층에 섞이는 쪽이다
+    top, base = spans[0]["top"], spans[0]["base"]
+    fit = [r for r in rng if r["top"] <= top and r["base"] >= base]
+
+    def bound(side, at, pick, empty):
+        who = [r for r in fit if r[side] == at]
+        rest = [r[side] for r in fit if r[side] != at]
+        return {"who": who, "without": pick(rest, default=empty)}
+    num = {inf: None}
+    out = {"top": top, "base": num.get(base, base), "n_fit": len(fit), "n_all": len(rng),
+           "young": bound("top", top, max, 0.0) if top > 0 else None,
+           "old": bound("base", base, min, inf) if base < inf else None,
+           "others": [{"top": s["top"], "base": num.get(s["base"], s["base"])}
+                      for s in spans[1:]],
+           "off": [dict(r, base=num.get(r["base"], r["base"])) for r in rng if r not in fit]}
+    if out["old"]:
+        out["old"]["without"] = num.get(out["old"]["without"], out["old"]["without"])
+    return out
+
+
 def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
-           y_min: float = 0.0) -> dict:
+           y_min: float = 0.0, est: dict | None = None) -> dict:
     """종 열과 대 띠를 좌표로.
 
     `species[i]` = {name, binomial, genus, in_atlas, points: [{datum, age,
@@ -272,6 +330,11 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
                 })
             prev_base = base
 
+    band = None
+    if est:
+        b = est["base"] if est["base"] is not None else y_max
+        if hits(est["top"], b):
+            band = {"y": y(est["top"]), "h": max(2.0, round(y(b) - y(est["top"]), 1))}
     ticks = [{"ma": t, "y": y(t)} for t in axis_ticks(y_max, y_min)]
 
     # 기·세·절 기둥 — ICS 표(`gts.py`). 글자는 띠에 들어갈 때만, 약자로도 안
@@ -321,7 +384,7 @@ def layout(species: list[dict], zones: list[dict], y_max: float | None = None,
         "mis_ticks": mis_ticks, "terminations": terms,
         "schemes": [{"key": s, "label": SCHEME_LABEL.get(s, s),
                      "x": LEFT_W + ZONE_W * i} for i, s in enumerate(schemes)],
-        "bands": bands, "cols": cols,
+        "bands": bands, "cols": cols, "est": band,
         "n_species": len(cols), "n_points": sum(len(c["points"]) for c in cols),
     }
 

@@ -2772,6 +2772,7 @@ def biodatum_chart(request):
     y_min, y_max = bd_mod.window(g.get("from", ""), g.get("to", ""))
     searched = bool(genus or q or (slide and slide["label"]))
 
+    est = data.biodatum_age_estimate(slide["slug"]) if slide and slide["label"] else None
     chart = None
     if searched and areas:
         got = data.biodatum_chart(areas=areas, genus=genus, q=q, refs=refs,
@@ -2779,7 +2780,7 @@ def biodatum_chart(request):
                                   split=split, sort=sort,
                                   binomials=slide["binomials"] if slide else None)
         got["layout"] = bd_mod.layout(got["species"], got["zones"],
-                                      y_max=y_max, y_min=y_min or 0.0)
+                                      y_max=y_max, y_min=y_min or 0.0, est=est)
         # 창 밖의 종·점은 그림에도 표에도 없다 — 요약 수도 그림을 따른다
         got["n_species"] = got["layout"]["n_species"]
         got["n_points"] = got["layout"]["n_points"]
@@ -2800,7 +2801,7 @@ def biodatum_chart(request):
         "windowed": y_min is not None or y_max is not None,
         "qs_base": base.urlencode(),
         "references": references,
-        "searched": searched, "chart": chart,
+        "searched": searched, "chart": chart, "est": est,
         # 반입 전이면 거르개도 그림도 빈다 — 화면이 그 사실을 말한다
         "no_data": not references,
     }
