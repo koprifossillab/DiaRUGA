@@ -29,6 +29,7 @@
 
   <nav class="txjump" aria-label="이 쪽의 절">
     {% if n_figs %}<a href="#figs"><span data-en="Figures">도판</span> <span class="n">{{ n_figs }}</span></a>{% endif %}
+    <a href="#class"><span data-en="Classification">분류</span></a>
     {% if n_texts %}<a href="#desc"><span data-en="Descriptions">기재</span> <span class="n">{{ n_texts }}</span></a>{% endif %}
     {% if datums %}<a href="#datums"><span data-en="Datums">기준면</span> <span class="n">{{ datums|length }}</span></a>{% endif %}
     {% if occurrences %}<a href="#occ"><span data-en="Occurrences">산출 기록</span> <span class="n">{{ occurrences|length }}</span></a>{% endif %}
@@ -56,6 +57,8 @@
     {% endfor %}
   </section>
   {% endif %}
+
+  {% include "viewer/_atlasclasses.html" %}
 
   {% if n_texts %}
   <section class="txsec" id="desc">

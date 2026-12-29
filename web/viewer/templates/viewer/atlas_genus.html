@@ -37,6 +37,7 @@
     <div><dt data-en="Figures">그림</dt><dd>{{ n_figs }}</dd></div>
     <div><dt data-en="Datums">기준면</dt><dd>{% if n_datum %}{{ n_datum }}종<small><a href="{% url 'biodatum' %}?genus={{ genus|urlencode }}" data-en="Range chart →">범위 그림 →</a></small>{% else %}—{% endif %}</dd></div>
   </dl>
+  {% include "viewer/_atlasclasses.html" %}
   {% if species %}
   <section class="txsec" id="species">
     <h2><span data-en="Species">종</span><span class="n">{{ species|length }}</span></h2>

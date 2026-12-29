@@ -117,6 +117,7 @@ urlpatterns = [
     path("atlas/taxon/<str:name>/", views.atlas_taxon, name="atlas_taxon"),
     path("api/atlas/species", views.atlas_species, name="atlas_species"),
     path("api/atlas/taxa", views.atlas_taxa, name="atlas_taxa"),
+    path("api/atlas/classes", views.atlas_classes, name="atlas_classes"),
     path("atlas/compare/", views.atlas_compare, name="atlas_compare"),
     path("atlas/<slug:atlas>/<slug:vol>/", views.atlas_volume,
          name="atlas_volume"),

@@ -33,6 +33,18 @@
   .dxdrop label:hover, .dxdrop button.none:hover { background: var(--panel); }
   .dxdrop button.none { min-height: 0; color: var(--dim); }
   .dxside .pick .dxdrop input { width: auto; height: auto; margin: 0; grid-column: auto; }
+  .dxside .pick > select { grid-column: 1 / -1; width: 100%; min-width: 0; height: 29px; padding: 0 6px; font: inherit;
+    color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+  .dxside .pick > select.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  /* 분류 칸 (369) — 속보다 위의 층. 한글 옆에 영문을 작게 */
+  .dxtree .c > button { display: flex; gap: 5px; align-items: baseline; width: 100%; min-height: 0; padding: 4px 6px 4px 2px;
+    font: inherit; text-align: left; color: var(--fg2); background: none; border: 0; border-radius: 5px; cursor: pointer; }
+  .dxtree .c > button:hover { background: var(--panel); }
+  .dxtree .c > button::before { content: "▸"; flex: 0 0 14px; font-size: 10px; color: var(--dim); text-align: center; }
+  .dxtree .c.open > button::before { content: "▾"; }
+  .dxtree .c .lb { min-width: 0; overflow-wrap: anywhere; }
+  .dxtree .c .lb small { font-size: 11px; color: var(--dim); }
+  .dxtree .c > .in { margin-left: 8px; padding-left: 6px; border-left: 1px solid var(--line); }
   .dxside .say { padding: 0 14px 6px; font-size: 12px; color: var(--dim); }
   .dxtree { overflow-y: auto; flex: 1 1 auto; padding: 0 8px 30px; }
   .dxtree .g { display: flex; align-items: stretch; }
@@ -57,7 +69,8 @@
     .dxside { display: none; position: static; height: 60vh; border-right: 0;
               border-bottom: 1px solid var(--line); }
     .dxside.show { display: flex; }
-    .dxside .pick > input { height: 36px; font-size: 16px; }
+    .dxside .pick > input, .dxside .pick > select { height: 36px; font-size: 16px; }
+    .dxtree .c > button { padding: 8px 6px; }
     .dxdrop > summary { height: 36px; line-height: 34px; }
     .dxdrop .opts { top: 40px; }
     .dxdrop label, .dxdrop button.none { padding: 9px 8px; }
@@ -70,6 +83,12 @@
   <div class="pick">
     <input type="search" id="dxfind" placeholder="목록에서 찾기 (옛 이름도)" data-en-placeholder="Filter (old names too)"
            aria-label="목록에서 찾기" data-en-aria-label="Filter the list" autocomplete="off">
+    <select id="dxby" aria-label="묶는 기준" data-en-aria-label="Group by">
+      <option value="" data-en="Group by: genus name">묶는 기준: 속 이름순</option>
+      <option value="korean" data-en="Group by: Korean flora (1968)">한국동식물도감 Korean flora (1968)</option>
+      <option value="modern" data-en="Group by: current classification">오늘날 분류 Current classification</option>
+      <option value="engine" data-en="Group by: detector class">엔진 유형 Detector class</option>
+    </select>
     <details class="dxdrop" id="dxarea" data-any="모든 권역" data-any-en="Any area">
       <summary aria-label="권역 고르기" data-en-aria-label="Pick Area"></summary>
       <div class="opts" role="group" aria-label="권역" data-en-aria-label="Area">
@@ -95,6 +114,7 @@
       area = document.getElementById('dxarea'), era = document.getElementById('dxera'),
       btn = document.getElementById('dxsidebtn');
   var API = '{% url "atlas_taxa" %}', TAXON = '{% url "atlas_taxon" "NAME" %}';
+  var CAPI = '{% url "atlas_classes" %}';
   var KEY = 'diadiction.side', cur = side.dataset.cur, data = [], ask = 0;
 
   // 머리줄이 한 줄인지 두 줄인지에 따라 목록이 붙을 자리가 다르다
@@ -125,6 +145,107 @@
     s.textContent = !on.length ? (en ? d.dataset.anyEn : d.dataset.any)
       : names[0] + (on.length > 1 ? ' +' + (on.length - 1) : '');
     s.title = names.join(' · ');
+  }
+  function isEn() { try { return localStorage.getItem('diaruga.atlas.lang') === 'en'; } catch (e) { return false; } }
+
+  // --- 분류로 묶기 (369). 기준은 한 화면에 하나이고 다음 쪽에서도 남는다. 첫
+  // 화면의 바둑판도 이것을 쓴다(`dxClass`)
+  var BYKEY = 'diadiction.by', bySel = document.getElementById('dxby'), schemes = null, opened = {};
+  try { bySel.value = localStorage.getItem(BYKEY) || ''; } catch (e) { /* 사생활 모드 */ }
+  if (bySel.selectedIndex < 0) bySel.value = '';
+  var asked = new URLSearchParams(location.search).get('by');
+  if (asked !== null && [].some.call(bySel.options, function (o) { return o.value === asked; })) {
+    bySel.value = asked;
+    try { localStorage.setItem(BYKEY, asked); } catch (e) { /* 사생활 모드 */ }
+  }
+  function scheme() { return schemes && bySel.value ? schemes[bySel.value] : null; }
+  window.dxClass = {
+    by: function () { return bySel.value; },
+    ready: function () { return !bySel.value || !!schemes; },
+    order: function () { var s = scheme(); return s ? s.nodes.map(function (n) { return n[0]; }) : []; },
+    // 종 하나가 놓이는 칸. 속과 다른 칸에 놓이는 종만 따로 적혀 온다
+    leaf: function (name) {
+      var s = scheme();
+      if (!s) return '';
+      return s.species[name] || s.genus[name.split(' ')[0]] || s.nodes[s.nodes.length - 1][0];
+    },
+    path: function (id) { var s = scheme(), out = []; while (s && s.node[id]) { out.unshift(id); id = s.node[id][1]; } return out; },
+    // 한글 옆에 영문을 함께. 영문 화면이면 영문만
+    label: function (id, box) {
+      var n = scheme().node[id];
+      if (isEn() || n[2] === n[3]) { box.appendChild(document.createTextNode(n[3])); return box; }
+      box.appendChild(document.createTextNode(n[2] + ' '));
+      box.appendChild(el('small', '', n[3]));
+      return box;
+    }
+  };
+  function byChanged() {
+    bySel.classList.toggle('on', !!bySel.value);
+    if (!dxClass.ready()) {
+      fetch(CAPI, {credentials: 'same-origin'})
+        .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+        .then(function (j) {
+          schemes = {};
+          j.schemes.forEach(function (s) {
+            s.node = {}; s.nodes.forEach(function (n) { s.node[n[0]] = n; });
+            schemes[s.key] = s;
+          });
+          byChanged();
+        })
+        .catch(function () { say.textContent = isEn() ? 'Could not load the classification — reload the page' : '분류를 못 불러왔습니다 — 새로고침해 보세요'; });
+      return;
+    }
+    if (data.length) draw();
+    document.dispatchEvent(new CustomEvent('dxclass'));
+  }
+  bySel.addEventListener('change', function () {
+    try { localStorage.setItem(BYKEY, bySel.value); } catch (e) { /* 사생활 모드 */ }
+    opened = {};
+    byChanged();
+  });
+  function branch(id, kids, leaves, open) {
+    // 칸 하나 — 아래 칸이나 속은 **펼 때** 만든다
+    var box = el('div', 'c'), b = el('button'), inner = null, n = 0;
+    (function count(k) {
+      (leaves[k] || []).forEach(function (g) { n += g[1].length; });
+      (kids[k] || []).forEach(count);
+    })(id);
+    if (!n) return null;
+    b.type = 'button';
+    b.dataset.node = id;
+    b.appendChild(dxClass.label(id, el('span', 'lb')));
+    b.appendChild(el('span', 'n', n));
+    box.appendChild(b);
+    function set(on) {
+      box.classList.toggle('open', on);
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (on && !inner) {
+        inner = el('div', 'in');
+        (kids[id] || []).forEach(function (k) { var x = branch(k, kids, leaves, open); if (x) inner.appendChild(x); });
+        (leaves[id] || []).forEach(function (g) { inner.appendChild(group(g[0], g[1], open.genus(g[0]))); });
+        box.appendChild(inner);
+      }
+      if (inner) inner.style.display = on ? '' : 'none';
+    }
+    b.addEventListener('click', function () { var on = !box.classList.contains('open'); opened[id] = on; set(on); });
+    set(open.node(id));
+    return box;
+  }
+  function byClass(shown, q, n, mine) {
+    var kids = {}, leaves = {}, here = cur ? dxClass.path(dxClass.leaf(cur)) : [];
+    scheme().nodes.forEach(function (x) { (kids[x[1]] = kids[x[1]] || []).push(x[0]); });
+    shown.forEach(function (g) {
+      var by = {};
+      g[1].forEach(function (x) { var k = dxClass.leaf(g[0] + ' ' + x.s[0]); (by[k] = by[k] || []).push(x); });
+      Object.keys(by).forEach(function (k) { (leaves[k] = leaves[k] || []).push([g[0], by[k]]); });
+    });
+    var open = {
+      node: function (id) { return q ? n <= 60 : id in opened ? opened[id] : here.indexOf(id) >= 0; },
+      genus: function (g) { return q ? n <= 60 : g === mine; }
+    };
+    var frag = document.createDocumentFragment();
+    kids[''].forEach(function (id) { var x = branch(id, kids, leaves, open); if (x) frag.appendChild(x); });
+    return frag;
   }
   function species(genus, s, via) {
     var name = genus + ' ' + s[0], a = el('a');
@@ -174,7 +295,9 @@
     });
     tree.textContent = '';
     var frag = document.createDocumentFragment(), mine = cur.split(' ')[0];
-    shown.forEach(function (g) {
+    if (bySel.value && !schemes) return;         // 분류를 받는 중이다 — 받으면 다시 그린다
+    if (bySel.value) frag.appendChild(byClass(shown, q, n, mine));
+    else shown.forEach(function (g) {
       frag.appendChild(group(g[0], g[1], q ? n <= 60 : g[0] === mine));
     });
     tree.appendChild(frag);
@@ -224,8 +347,9 @@
     if (e.key !== 'Escape') return;
     [area, era].forEach(function (d) { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
   });
-  document.addEventListener('dxlang', function () { label(area); label(era); });
+  document.addEventListener('dxlang', function () { label(area); label(era); if (bySel.value && data.length) draw(); });
   find.addEventListener('input', draw);
+  byChanged();
   load();
 })();
 </script>

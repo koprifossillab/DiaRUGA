@@ -45,6 +45,12 @@
   .hc img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
   .hc .nm { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; font-style: italic; overflow-wrap: anywhere; }
   .hc .sub { display: block; font-size: 12px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* 분류로 묶을 때의 머리 (369) */
+  .hg { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 14px 0 -6px;
+        padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 17px; font-weight: 650; }
+  .hg small { font-size: 13px; font-weight: 400; color: var(--dim); }
+  .hg .up { font-size: 13px; font-weight: 400; color: var(--dim); flex-basis: 100%; }
+  .hg .n { font-size: 13px; font-weight: 400; color: var(--dim); }
   @media (max-width: 900px) {
     .hm h1 { font-size: 27px; }
     .hmf > b { flex-basis: 28px; padding-top: 8px; }
@@ -72,6 +78,7 @@
     <button type="button" data-v="datum"><span data-en="With datum">기준면 있음</span> <span class="n"></span></button></div></div>
   <div class="hmbar"><span id="hmsay" role="status">불러오는 중</span>
     <button type="button" id="hmclear" hidden data-en="Clear filters">거르개 지우기</button>
+    <button type="button" id="hmgrp" hidden></button>
     <select id="hmsort" aria-label="정렬" data-en-aria-label="Sort">
       <option value="name" data-en="By name">이름순</option>
       <option value="works" data-en="Most figured first">실린 문헌이 많은 순</option></select></div>
@@ -84,7 +91,7 @@
   var grid = document.getElementById('hmgrid'), say = document.getElementById('hmsay'),
       find = document.getElementById('hmq'), sort = document.getElementById('hmsort'),
       clear = document.getElementById('hmclear');
-  var works = [], all = [], nodes = {}, st = {area: [], era: [], has: []};
+  var works = [], all = [], nodes = {}, st = {area: [], era: [], has: []}, grp = '';
   var HAS = {fig: 1, text: 2, datum: 4};
   var url = new URLSearchParams(location.search);
   function en() { try { return localStorage.getItem('diaruga.atlas.lang') === 'en'; } catch (e) { return false; } }
@@ -166,25 +173,54 @@
     ['area', 'era', 'has'].forEach(function (k) { st[k].forEach(function (v) { p.append(k, v); }); });
     if (find.value.trim()) p.set('name', find.value.trim());
     if (sort.value !== 'name') p.set('sort', sort.value);
+    if (dxClass.by()) p.set('by', dxClass.by());
+    if (grp) p.set('grp', grp);
     var s = p.toString();
     history.replaceState(history.state, '', location.pathname + (s ? '?' + s : ''));
   }
+  function head(id, n) {
+    var h = el('h2', 'hg'), up = dxClass.path(id).slice(0, -1);
+    if (up.length) {
+      var u = h.appendChild(el('span', 'up'));
+      up.forEach(function (x, i) { if (i) u.appendChild(document.createTextNode(' › ')); dxClass.label(x, u); });
+    }
+    dxClass.label(id, h.appendChild(el('span')));
+    h.appendChild(el('span', 'n', n + (en() ? ' species' : '종')));
+    return h;
+  }
+  // 종 쪽의 분류 줄에서 오면 그 칸만 놓는다
+  function chip() {
+    var b = document.getElementById('hmgrp');
+    b.hidden = !grp;
+    b.textContent = '';
+    if (grp) { dxClass.label(grp, b); b.appendChild(document.createTextNode(' ✕')); }
+  }
   function draw() {
-    if (!all.length) return;
+    if (!all.length || !dxClass.ready()) return;
     var q = find.value.trim().toLowerCase(), frag = document.createDocumentFragment(), got = [];
     all.forEach(function (s) {
       var mine = pass(s, q, st.area, st.era, st.has);
-      if (mine) got.push([s, mine]);
+      if (mine && (!grp || dxClass.path(dxClass.leaf(s.n)).indexOf(grp) >= 0)) got.push([s, mine]);
     });
     if (sort.value === 'works') got.sort(function (a, b) { return b[1].length - a[1].length; });
+    var heads = {};
+    if (dxClass.by()) {
+      var rank = {};
+      dxClass.order().forEach(function (id, i) { rank[id] = i; });
+      got.forEach(function (g) { g[2] = dxClass.leaf(g[0].n); heads[g[2]] = (heads[g[2]] || 0) + 1; });
+      got.sort(function (a, b) { return rank[a[2]] - rank[b[2]]; });   // 칸 안의 차례는 그대로다
+    }
+    var at = null;
     got.forEach(function (g) {
+      if (g[2] && g[2] !== at) frag.appendChild(head(at = g[2], heads[at]));
       var a = nodes[g[0].n] || (nodes[g[0].n] = card(g[0]));
       dress(a, g[0], g[1]);
       frag.appendChild(a);
     });
     grid.textContent = '';
     grid.appendChild(frag);
-    var some = q || st.area.length || st.era.length || st.has.length;
+    chip();
+    var some = grp || q || st.area.length || st.era.length || st.has.length;
     say.textContent = !got.length ? (en() ? 'No species match these filters' : '이 거르개에 맞는 종이 없습니다')
       : (some ? got.length + ' / ' + all.length : all.length) + (en() ? ' species' : '종');
     clear.hidden = !some;
@@ -205,13 +241,20 @@
   });
   document.addEventListener('dxscope', function (e) { st.area = e.detail.area; st.era = e.detail.era; draw(); });
   document.addEventListener('dxlang', function () { draw(); });
-  clear.addEventListener('click', function () { find.value = ''; st.has = []; dxScope.set([], []); });
+  document.addEventListener('dxclass', function () {
+    if (!dxClass.path(grp).length) grp = '';     // 기준이 바뀌면 그 칸은 없다
+    draw();
+  });
+  document.getElementById('hmgrp').addEventListener('click', function () { grp = ''; draw(); });
+  clear.addEventListener('click', function () { grp = ''; find.value = ''; st.has = []; dxScope.set([], []); });
   sort.addEventListener('change', draw);
   var timer = null;
   find.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(draw, 120); });
 
   // 주소에 적힌 것이 먼저이고, 없으면 왼쪽 목록에서 고르던 것을 잇는다
   find.value = url.get('name') || '';
+  grp = url.get('grp') || '';
+  if (grp && dxClass.ready() && !dxClass.path(grp).length) grp = '';
   if (url.get('sort') === 'works') sort.value = 'works';
   st.has = url.getAll('has').filter(function (h) { return HAS[h]; });
   if (url.has('area') || url.has('era')) dxScope.set(url.getAll('area'), url.getAll('era'));

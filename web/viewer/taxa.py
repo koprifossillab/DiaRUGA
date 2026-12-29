@@ -17,6 +17,7 @@ from django.db.models import Count
 from django.urls import reverse
 
 from . import atlas as atlas_mod
+from . import classify
 from . import data
 from .models import AtlasEntry, AtlasPlacement, Biodatum, TaxonName
 
@@ -88,6 +89,51 @@ def tree(area=(), era=(), atlas_key=()) -> list[dict]:
         g["species"].append({"epithet": epithet, "n": by[name]["n"],
                              "old": sorted(by[name]["old"])})
     return list(out.values())
+
+
+def _korean() -> classify.Korean:
+    return classify.Korean(AtlasEntry.objects.filter(atlas__key="korean")
+                           .order_by("seq").values_list("item_no", "binomial", "genus"))
+
+
+def classes() -> dict:
+    """분류로 묶기 (369) — 기준마다 칸과, 속·종이 놓이는 칸.
+
+    `{schemes: [{key, ko, en, nodes, genus: {속: 칸}, species: {종: 칸}}]}`.
+    칸은 속마다 하나이고, **속과 다른 칸에 놓이는 종만** `species` 에 적는다
+    (한국 도감뿐이다 — 옮겨 간 종은 옛 속의 과에 놓인다). 거르개와 상관없이
+    같은 값이라 목록과 따로 준다."""
+    korean, genera = _korean(), tree()
+    own = {"modern": classify.modern_of, "engine": classify.engine_of,
+           "korean": lambda g: korean.genus.get(g, "none")}
+    out = []
+    for key, ko, en in classify.SCHEMES:
+        of = {g["genus"]: own[key](g["genus"]) for g in genera}
+        odd = {}
+        if key == "korean":
+            for g in genera:
+                for s in g["species"]:
+                    name = f"{g['genus']} {s['epithet']}"
+                    leaf = korean.place(name, s["old"])[0]
+                    if leaf != of[g["genus"]]:
+                        odd[name] = leaf
+        out.append({"key": key, "ko": ko, "en": en, "nodes": classify.nodes(key),
+                    "genus": of, "species": odd})
+    return {"schemes": out}
+
+
+def _class_rows(genus: str, name: str = "", old=()) -> list[dict]:
+    """종 쪽·속 쪽의 분류 줄 — 기준 셋마다 어느 칸인가와 그 근거."""
+    if name:
+        leaf, why, via = _korean().place(name, old)
+    else:
+        leaf = _korean().genus.get(genus, "none")
+        why, via = "", ""
+    leaves = {"korean": leaf, "modern": classify.modern_of(genus),
+              "engine": classify.engine_of(genus)}
+    return [{"key": k, "ko": ko, "en": en, "path": classify.path(k, leaves[k]),
+             "why": why if k == "korean" else "", "via": via if k == "korean" else ""}
+            for k, ko, en in classify.SCHEMES]
 
 
 def match(q: str = "", genus: str = "", limit: int = 24, **scope) -> dict:
@@ -236,6 +282,7 @@ def genus_page(genus: str) -> dict | None:
     dated = {of[n] for n, rows in data._biodatums_by_binomial(set(of)).items() if rows}
     return {
         "genus": genus, "moved": moved, "n_loose": loose,
+        "classes": _class_rows(genus),
         "n_entries": n_entries, "n_works": len(works),
         "n_figs": sum(g["figs"] for g in got.values()), "n_datum": len(dated),
         "species": [{
@@ -313,6 +360,7 @@ def page(name: str) -> dict | None:
         "status": st, "status_ko": STATUS_LABEL[st][0], "status_en": STATUS_LABEL[st][1],
         "status_note": head.note if head else "",
         "old": old,
+        "classes": _class_rows(genus, cur, old),
         "works": ordered,
         "text_works": [w for w in ordered if w["texts"]],
         "n_texts": sum(len(w["texts"]) for w in ordered),

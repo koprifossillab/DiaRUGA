@@ -2850,6 +2850,13 @@ def atlas_taxa(request):
     return r
 
 
+def atlas_classes(request):
+    """분류로 묶기 — 기준 셋의 칸과 속·종이 놓이는 자리 (369)."""
+    r = JsonResponse(taxa.classes())
+    r["Cache-Control"] = "private, max-age=600"
+    return r
+
+
 def atlas_suggest(request):
     """종명 칸의 자동완성 (149). **읽기만 한다.**
 

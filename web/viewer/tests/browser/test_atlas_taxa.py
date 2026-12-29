@@ -95,3 +95,32 @@ class AtlasTaxaTest(BrowserTestCase):
         page.click(".cdrop")
         page.wait_for_selector("#cmp", state="detached")
         self.assertEqual(page.evaluate(stored), 0)
+
+    def test_분류로_묶으면_목록과_바둑판이_함께_묶인다(self):
+        """369. 기준을 안 남기거나, 바둑판이 왼쪽 목록과 따로 묶으면 실패한다."""
+        for i, (name, no) in enumerate((("Paralia sulcata", "181"), ("Synedra ulna", "399"))):
+            AtlasEntry.objects.create(atlas=Atlas.objects.get(key="korean"), seq=9100 + i,
+                                      name=name, binomial=name, genus=name.split()[0],
+                                      item_no=no, rank="species")
+        page = self.open(reverse("atlas"))
+        page.wait_for_selector("#hmgrid .nm")
+        page.select_option("#dxby", "engine")
+        page.wait_for_selector("#hmgrid .hg")
+        heads = [h.split("\n")[0] for h in page.locator("#hmgrid .hg").all_inner_texts()]
+        self.assertTrue(heads[0].startswith("원형 Round"), heads)
+        self.assertTrue(heads[1].startswith("봉상 Rod"), heads)
+        page.click('.dxtree [data-node=round]')
+        self.assertEqual(page.locator(".dxtree .c.open i.gn").all_inner_texts(), ["Paralia"])
+        # 다음 쪽에서도 같은 기준이고, 지금 종까지 펴져 있다
+        page.goto(self.live_server_url + reverse("atlas_taxon", args=["Synedra_ulna"]))
+        page.wait_for_selector(".dxtree [aria-current]")
+        self.assertEqual(page.locator(".dxtree .c.open > button").first.get_attribute("data-node"), "rod")
+        # 종 쪽의 칸을 누르면 그 칸만 놓인다
+        page.click('#class a:has-text("띠돌말 과")')
+        page.wait_for_selector("#hmgrid .nm")
+        self.assertEqual(page.locator("#hmgrid .nm").all_inner_texts(), ["Synedra ulna"])
+        self.assertIn("띠돌말 과 Fragilariaceae", page.inner_text("#hmgrp"))
+        page.click("#hmgrp")
+        page.wait_for_function("document.querySelectorAll('#hmgrid .nm').length === 5")
+        page.select_option("#dxby", "")
+        page.wait_for_selector("#hmgrid .hg", state="detached")

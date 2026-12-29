@@ -1,0 +1,14 @@
+{% comment %}
+  종 쪽·속 쪽의 분류 — 기준 셋마다 어느 칸인가 (369 · `taxa._class_rows`).
+  칸을 누르면 첫 화면이 그 칸만 놓는다. 한글 옆에 영문을 함께 적는다.
+{% endcomment %}
+  <section class="txsec" id="class">
+    <h2><span data-en="Classification">분류</span></h2>
+    <div class="tscroll"><table class="txclass"><tbody>
+      {% for c in classes %}<tr><th scope="row"><span data-en="{{ c.en }}">{{ c.ko }} {{ c.en }}</span></th>
+        <td>{% for p in c.path %}{% if not forloop.first %} › {% endif %}<a href="{% url 'atlas' %}?by={{ c.key }}&amp;grp={{ p.id|urlencode:'' }}"><span data-en="{{ p.en }}">{{ p.ko }}{% if p.both %} {{ p.en }}{% endif %}</span></a>{% endfor %}
+          {% if c.why == "genus" %}<small data-en="the book places this genus, not this species">이 종은 책에 없고, 속의 자리입니다</small>
+          {% elif c.why == "old" %}<small><span data-en="placed by the old genus ">옛 속 </span><i>{{ c.via }}</i><span data-en="">의 자리입니다</span></small>{% endif %}</td></tr>
+      {% endfor %}
+    </tbody></table></div>
+  </section>
