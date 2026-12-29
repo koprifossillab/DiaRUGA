@@ -93,7 +93,8 @@ _REVIEW_ORDER = {
 # 속마다 정한 것. **각면(위에서 본 모양)으로 정했다** — 검토자가 유형을 붙인 속
 # (*Paralia*·*Stephanopyxis* 원형, *Fragilariopsis* 봉상 …)은 그 유형과 같고,
 # 목이 없는 화석속은 도감의 크롭을 보고 적었다. 도감에 그림이 없거나 모양을
-# 모르는 것은 `unset` 이다
+# 모르는 것은 `unset` 이다. 타원 가운데 *Cocconeis*·*Diploneis* 등 일곱은 봉상,
+# *Anorthoneis*·*Cymatotheca* 는 원형으로 사용자가 정했다 (2026-12-29)
 _REVIEW_GENUS = {
     "round": """Auliscus Campylodiscus Eupodiscus Pseudauliscus Psammodiscus
         Pyxidicula Acanthodiscus Actinocylcus Actinostephanos Annellus Anuloplicata
@@ -102,19 +103,19 @@ _REVIEW_GENUS = {
         Hyalotrochus Kozloviella Macrora Microorbis Moisseevia Monopsia Muelleriopsis
         Omphalopelta Omphalophortron Poretzkia Porodiscus Pseudoporosira Pyrgodiscus
         Rattrayella Stepanodiscus Stephanogonia Stephanonycites Trochosira Trochus
-        Tryblioptychus Tschestnovia Xanthiopsis""",
+        Tryblioptychus Tschestnovia Xanthiopsis Anorthoneis Cymatotheca""",
     "rod": """Dimeregramma Glyphodesmis Plagiogramma Talaroneis Acanthes Amblyamphora
         Bogorovia Cavitatus Craspedopleura Crucidenticula Cussia Dickieia Drepanotheca
         Epithema Fricker Gogorevia Gomphadelpha Gomphonella Grunoviella Grunowiella
         Helminthopsis Huttonia Ikebea Incisoria Katathiraia Lancineis Liriogramma
         Longinata Mediaria Myriactis Navivla Odontidium Paraplanothidium Playaensis
         Praecymatosira Pseudodimerogramma Pseudoplanothidium Rossiella Rouxia
-        Rutilariopsis Schizostauron Tetramphora Vallithidium""",
-    "between": """Amphicocconeis Anorthoneis Campyloneis Cocconeis Diploneis
-        Eunotogramma Euodia Hemidiscus Lyrella Petroneis Raphidodiscus Rhaphoneis
-        Tetracyclus Ammodchium Chasea Cocconeiopsis Cymatotheca Goniothecium
-        Liradiscus Mastodiscus Mastogloria Monoalveoneis Orthoneis
-        Praethalassiosiropsis Xanthiopyxis""",
+        Rutilariopsis Schizostauron Tetramphora Vallithidium
+        Ammodchium Amphicocconeis Campyloneis Cocconeiopsis Cocconeis
+        Diploneis Tetracyclus""",
+    "between": """Eunotogramma Euodia Hemidiscus Lyrella Petroneis Raphidodiscus
+        Rhaphoneis Chasea Goniothecium Liradiscus Mastodiscus Mastogloria
+        Monoalveoneis Orthoneis Praethalassiosiropsis Xanthiopyxis""",
     "shape": """Bacteriastrum Peripteropsis Amblypyrgus Ancylopyrgus Archepyrgus
         Basilicostephanus Baxteria Biddulphiella Bilingua Calyptosporium Ceratangula
         Costopyxis Cypellachaetes Dasyangea Denticella Dextradonator Dicladia Entogonia
