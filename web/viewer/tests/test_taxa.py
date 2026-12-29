@@ -79,6 +79,13 @@ class TaxaTest(DiaRUGATestCase):
         self.assertEqual(self.c.get(reverse("atlas_taxon", args=["x"])).status_code, 404)
         self.assertEqual(taxa._resolve("Aaa bbb", taxa._synonyms()), "Aaa bbb")
 
+    # 이름에 악센트가 들어도 쪽이 있다 (374 — `ë` 만 받아 다섯 종이 404 였다)
+    def test_악센트가_든_종명(self):
+        AtlasEntry.objects.create(
+            atlas=Atlas.objects.get(key="korean"), seq=9, name="Cyclotella kützingiana",
+            binomial="Cyclotella kützingiana", genus="Cyclotella", rank="species", extra={})
+        self.assertEqual(self.c.get(taxa.url_of("Cyclotella kützingiana")).status_code, 200)
+
     # 6) 분류 목록 — 속마다 종, 옛 이름을 달고, 거르개를 따른다
     def test_분류_목록(self):
         def names(**q):

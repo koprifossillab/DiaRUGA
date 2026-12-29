@@ -470,8 +470,10 @@ def spread(atlas: str, vol: str, n: int) -> dict | None:
     first = (l or r)["n"]
     last = (r or l)["n"]
     # 앞뒤로 **펼침 단위**로 옮긴다. 한 쪽씩 가면 같은 펼침을 두 번 본다.
-    prev_n = first - 1 if first - 1 >= lo else None
-    next_n = last + 1 if last + 1 <= hi else None
+    # **구워 둔 쪽 가운데서** 고른다 — 도판 쪽만 뜬 논문은 번호가 건너뛰어
+    # `last + 1` 이 없는 쪽이다(404 로 갔다 · 374)
+    prev_n = max((x for x in nums if x < first), default=None)
+    next_n = min((x for x in nums if x > last), default=None)
     return {
         "atlas": at, "volume": v, "left": l, "right": r, "n": n,
         "prev": prev_n, "next": next_n,

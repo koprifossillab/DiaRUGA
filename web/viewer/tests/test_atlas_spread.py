@@ -110,6 +110,13 @@ class SpreadTests(DiaRUGATestCase):
         self.assertIsNone(nxt["right"])
         self.assertEqual(A.spread("schmidt", "band1", 4)["prev"], 3)
 
+    # 6-2) 도판 쪽만 뜬 논문은 번호가 건너뛴다 — **있는 쪽으로** 넘긴다 (374)
+    def test_skips_pages_that_are_not_rendered(self):
+        from viewer import atlas as A
+        seed_book("odd", pages=[8, 10, 12])
+        s = A.spread("schmidt", "band1", 10)
+        self.assertEqual((s["prev"], s["next"]), (8, 12))
+
     # 7) 목록에 값이 없으면 홀수-왼쪽으로 본다 (굽는 쪽이 표에 없는 도감을 거절한다)
     def test_default_parity(self):
         from viewer import atlas as A

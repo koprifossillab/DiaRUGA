@@ -21,7 +21,8 @@ from . import classify
 from . import data
 from .models import AtlasEntry, AtlasPlacement, Biodatum, TaxonName
 
-_BINOMIAL = re.compile(r"^([A-Z][a-zë-]+) ([a-zë-]{3,})(?=\s|$)")
+# 로마자의 악센트까지 — `ë` 만 두었더니 *Cyclotella kützingiana* 들이 404 였다 (374)
+_BINOMIAL = re.compile(r"^([A-Z][a-zß-öø-ÿ-]+) ([a-zß-öø-ÿ-]{3,})(?=\s|$)")
 
 STATUS_LABEL = {
     "accepted": ("유효", "Accepted"),

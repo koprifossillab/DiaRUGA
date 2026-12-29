@@ -108,3 +108,18 @@ python tools/build_offline_atlas.py --version 1.0.0 --no-images # 글자만
   안 띄운다**(`data._row_figure` 의 두 벌이라 규칙을 고치면 둘 다 고친다).
   크롭은 `--crops-root`(기본 `/data3/DiaRUGA`) 밑에서 찾고, 디스크에 없는
   것은 세어서 말한다. 완전판 1.5 GB · 4분
+
+## `bake_offline_site.py` · `check_offline_site.py` — 오프라인 Diadiction v2 (374)
+
+**뷰어가 낸 화면을 그대로 담는다.** 위의 `build_offline_atlas.py`(v1.x)는 화면을 따로 짠
+것이라 지금 뷰어와 다르다 — 새로 굽는다면 이쪽이다. 갱신은 사용자가 말할 때만 한다.
+
+```bash
+cp <백업 사본> /tmp/…/off.db          # 운영 DB 를 가리키면 멈춘다
+python tools/bake_offline_site.py  --db off.db --out <폴더> --version 2.0.0 --viewer v0.51.0   # 화면 3분 + 처음 한 번 그림 3분
+python tools/check_offline_site.py --db off.db --out <폴더>   # 끊긴 링크 · 검색이 뷰어와 같은가
+```
+
+- `--out` 은 **로컬 디스크**에 두고 zip 으로 옮긴다 — 파일이 3만 8천 개다
+- 뷰어 화면이 바뀌어 고칠 자리를 못 찾으면 **조용히 넘어가지 않고 실패한다**
+- 검색·비교 규칙은 `offline_assets/dx.js` 가 두 벌로 든다. 규칙을 고쳤으면 검사부터 돌린다
