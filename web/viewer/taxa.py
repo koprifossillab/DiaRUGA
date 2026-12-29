@@ -104,7 +104,9 @@ def classes() -> dict:
     (한국 도감뿐이다 — 옮겨 간 종은 옛 속의 과에 놓인다). 거르개와 상관없이
     같은 값이라 목록과 따로 준다."""
     korean, genera = _korean(), tree()
-    own = {"modern": classify.modern_of, "engine": classify.engine_of,
+    typed = classify.review_classes()
+    own = {"modern": classify.modern_of,
+           "review": lambda g: classify.review_of(g, typed),
            "korean": lambda g: korean.genus.get(g, "none")}
     out = []
     for key, ko, en in classify.SCHEMES:
@@ -130,7 +132,7 @@ def _class_rows(genus: str, name: str = "", old=()) -> list[dict]:
         leaf = _korean().genus.get(genus, "none")
         why, via = "", ""
     leaves = {"korean": leaf, "modern": classify.modern_of(genus),
-              "engine": classify.engine_of(genus)}
+              "review": classify.review_of(genus)}
     return [{"key": k, "ko": ko, "en": en, "path": classify.path(k, leaves[k]),
              "why": why if k == "korean" else "", "via": via if k == "korean" else ""}
             for k, ko, en in classify.SCHEMES]

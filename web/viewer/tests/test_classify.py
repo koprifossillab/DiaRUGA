@@ -8,7 +8,7 @@ from django.test import Client
 from django.urls import reverse
 
 from viewer import classify, taxa
-from viewer.models import Atlas, AtlasEntry, TaxonName
+from viewer.models import Atlas, AtlasEntry, ClassDef, TaxonName
 
 from .base import DiaRUGATestCase
 
@@ -17,6 +17,11 @@ class ClassifyTest(DiaRUGATestCase):
 
     @classmethod
     def setUpTestData(cls):
+        for i, (k, label, taxon, counted) in enumerate((
+                ("round", "원형", False, True), ("rod", "봉상", False, True),
+                ("rod_frag", "봉상 파편", False, False), ("eucampia", "Eucampia", True, True))):
+            ClassDef.objects.update_or_create(key=k, defaults={
+                "label": label, "is_taxon": taxon, "counted": counted, "sort_order": i})
         book = Atlas.objects.create(key="korean", title="한국 도감", short="한국 도감")
         other = Atlas.objects.create(key="1991-fryxell-eucampia", title="F", short="F")
 
@@ -60,7 +65,7 @@ class ClassifyTest(DiaRUGATestCase):
         self.assertEqual(self.korean("Mixta mixta"), "none")
         self.assertEqual(self.korean("Rouxia antarctica"), "none")
         self.assertEqual(classify.modern_of("Mixta"), "unchecked")
-        self.assertEqual(classify.engine_of("Mixta"), "unset")
+        self.assertEqual(classify.review_of("Mixta"), "unset")
 
     # 4) 항목 번호 169–680 이 빠짐도 겹침도 없이 과에 든다
     def test_항목_번호가_빈틈없다(self):
@@ -72,11 +77,11 @@ class ClassifyTest(DiaRUGATestCase):
 
     # 5) 속 하나가 유형 둘에 적히지 않고, 모든 속·종의 칸이 실제로 있는 칸이다
     def test_칸이_겹치지도_비지도_않는다(self):
-        for table in (classify._ENGINE_GENUS, classify._ENGINE_ORDER):
+        for table in (classify._REVIEW_GENUS, classify._REVIEW_ORDER):
             words = " ".join(table.values()).split()
             self.assertEqual(len(words), len(set(words)))
-        for key in ("modern", "engine"):
-            of = {"modern": classify.modern_of, "engine": classify.engine_of}[key]
+        for key in ("modern", "review"):
+            of = {"modern": classify.modern_of, "review": classify.review_of}[key]
             ids = [n[0] for n in classify.nodes(key)]
             self.assertEqual(len(ids), len(set(ids)))
             for g in classify.worms()["genera"]:
@@ -96,7 +101,7 @@ class ClassifyTest(DiaRUGATestCase):
                 "rhizosolenia": "Rhizosolenia", "dactyliosolen": "Dactyliosolen",
                 "corethron": "Corethron"}.items():
             for g in genera.split():
-                self.assertEqual(classify.engine_of(g), cls, g)
+                self.assertEqual(classify.review_of(g), cls, g)
 
     # 7) 종 쪽·속 쪽이 한글과 영문을 함께 낸다
     def test_쪽에_한글과_영문이_함께_나온다(self):
@@ -105,3 +110,23 @@ class ClassifyTest(DiaRUGATestCase):
             self.assertContains(r, "체모양원반 과 Coscinodiscaceae")
             self.assertContains(r, "원형 Round")
             self.assertContains(r, "한국동식물도감 Korean flora (1968)")
+
+    # 8) 칸은 검토 화면의 유형이다 — 이름·묶음이 같고, 파편은 없고, 유형을 더하면
+    #    같은 이름의 속이 그리로 간다
+    def test_검토_화면의_유형을_따라간다(self):
+        ids = {n[0]: n for n in classify.nodes("review")}
+        want = ClassDef.objects.filter(active=True)
+        for c in want:
+            self.assertEqual(c.key in ids, c.counted, c.key)
+        self.assertEqual(ids["rhizosolenia"][1], "cylinder")
+        self.assertEqual(ids["cylinder"][2], "원통상")
+        self.assertEqual(classify.review_of("Rouxia"), "rod")
+        ClassDef.objects.create(key="rouxia", label="Rouxia", is_taxon=True, sort_order=20)
+        self.assertEqual(classify.review_of("Rouxia"), "rouxia")
+        self.assertIn("rouxia", [n[0] for n in classify.nodes("review")])
+
+    # 9) 유형을 꺼도 종 쪽이 죽지 않는다
+    def test_꺼진_유형은_미분류로_간다(self):
+        ClassDef.objects.filter(key="rod").update(active=False)
+        r = Client().get(reverse("atlas_taxon", args=["Synedra_ulna"]))
+        self.assertContains(r, "미분류 Unclassified")

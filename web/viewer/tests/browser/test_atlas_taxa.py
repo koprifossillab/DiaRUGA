@@ -10,7 +10,7 @@ import json
 from django.urls import reverse
 
 from .base import BrowserTestCase
-from ...models import Atlas, AtlasEntry
+from ...models import Atlas, AtlasEntry, ClassDef
 
 
 class AtlasTaxaTest(BrowserTestCase):
@@ -102,9 +102,11 @@ class AtlasTaxaTest(BrowserTestCase):
             AtlasEntry.objects.create(atlas=Atlas.objects.get(key="korean"), seq=9100 + i,
                                       name=name, binomial=name, genus=name.split()[0],
                                       item_no=no, rank="species")
+        for i, (k, label) in enumerate((("round", "원형"), ("rod", "봉상"))):
+            ClassDef.objects.update_or_create(key=k, defaults={"label": label, "sort_order": i})
         page = self.open(reverse("atlas"))
         page.wait_for_selector("#hmgrid .nm")
-        page.select_option("#dxby", "engine")
+        page.select_option("#dxby", "review")
         page.wait_for_selector("#hmgrid .hg")
         heads = [h.split("\n")[0] for h in page.locator("#hmgrid .hg").all_inner_texts()]
         self.assertTrue(heads[0].startswith("원형 Round"), heads)
