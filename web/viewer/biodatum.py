@@ -7,7 +7,7 @@
 
 ## 권역 — `Site.area` 와 다른 축이다
 
-출처 열다섯은 남극해(12)와 북서태평양·일본(3)으로 갈린다. 북서태평양은 한국
+출처 스물일곱은 남극해(20)와 북서태평양·일본(7)으로 갈린다(371). 북서태평양은 한국
 도감 권역(`atlas.AREAS` 의 `korea`)이 아니라 이름을 섞지 않는다. **거르개는
 체크박스다** — 태평양 자료를 남극과 한 축에 놓고 볼 때가 있다(사용자,
 09-18). 둘 다 끄면 아무것도 안 그린다 — 조용히 전체를 내면 거르개가 죽은
@@ -35,7 +35,13 @@ AREA_OF_REF = {
     "harwood_maruyama1992": "antarctic", "baldauf_barron1991": "antarctic",
     "fenner1991": "antarctic", "arney2003": "antarctic", "bohaty2003": "antarctic",
     # winter_iwai2002 는 위에 있다 — 210 에서 원문 표로 갈아 끼웠다(시추공별 43행)
+    # Leg 188 프리즈만 · Leg 119 케르겔렌 · Leg 71 남대서양 아남극 (371)
+    "whitehead_bohaty2003": "antarctic", "thierstein1991": "antarctic",
+    "ciesielski1983": "antarctic",
     "yanagisawa1998": "npacific", "iodp346": "npacific", "fujiwara2008": "npacific",
+    # 동해 Leg 127 · 북서태평양 Leg 86·191 · 북태평양 Leg 145 (371)
+    "koizumi1992": "npacific", "koizumi_tanimura1985": "npacific",
+    "barron_gladenkov1995": "npacific", "winter2005": "npacific",
 }
 # 대 체계 → 권역. 바탕띠를 그 권역이 켜졌을 때만 낸다
 AREA_OF_SCHEME = {
@@ -43,6 +49,7 @@ AREA_OF_SCHEME = {
     "censarek-nsodz": "antarctic", "gersonde1990": "antarctic",
     "winter2002": "antarctic",      # ODP Leg 178 남극반도 (210)
     "arney2003": "antarctic", "bohaty2003": "antarctic",   # ODP Leg 183 (348)
+    "ciesielski1983": "antarctic",  # DSDP Leg 71 (371)
     "npd": "npacific",
 }
 SCHEME_LABEL = {
@@ -53,6 +60,7 @@ SCHEME_LABEL = {
     "winter2002": "Winter & Iwai 2002",
     "arney2003": "Arney et al. 2003",
     "bohaty2003": "Bohaty et al. 2003",
+    "ciesielski1983": "Ciesielski 1983",
     "npd": "NPD (Yanagisawa & Akiba 1998)",
 }
 # 출처 → 도감 키. 같은 논문의 도판이 도감 표에 있다(207). FK 가 아니다 —
@@ -67,6 +75,10 @@ ATLAS_OF_REF = {
     "fenner1991": "1991-fenner-atlantic",
     "arney2003": "2003-arney-kerguelen",
     "bohaty2003": "2003-bohaty-kerguelen",
+    # (371) — 나머지 넷은 도감에 도판이 없다
+    "ciesielski1983": "1983-ciesielski-subantarctic",
+    "koizumi_tanimura1985": "1985-koizumi-westpacific",
+    "winter2005": "2005-winter-nwpacific",
 }
 # Cody (2008) 두 모델 중 기본은 평균 — Warnock Table 2 가 그것을 인용한다
 MODELS = (("average", "평균범위"), ("total", "전범위"), ("both", "둘 다"))

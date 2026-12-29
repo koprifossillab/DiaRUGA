@@ -549,8 +549,10 @@ class ImportBiodatumsTests(DiaRUGATestCase):
         # Winter & Iwai (2002) 를 원문 표로 갈아 끼웠다**(210) — 웹 요약 28행이
         # 빠지고 시추공별 43행 · 대 12 가 들어왔다: 789 − 28 + 43 = 804.
         # **12-09 에 ODP 남극 논문 다섯이 왔다**(348) — H&M 175 · B&B 32 ·
-        # Fenner 45 · Arney 21 · Bohaty 26 = 299, 대 6 + 23: 804 + 299 = 1103
-        self.assertEqual((nr, nd, nz), (20, 1103, 100))
+        # Fenner 45 · Arney 21 · Bohaty 26 = 299, 대 6 + 23: 804 + 299 = 1103.
+        # **12-29 에 일곱이 더 왔다**(371) — Whitehead 6 · Thierstein 5 ·
+        # Ciesielski 13 · Koizumi 109 · K&T 53 · B&G 112 · Winter 16 = 314, 대 15
+        self.assertEqual((nr, nd, nz), (27, 1417, 115))
         self.assertEqual(Biodatum.objects.exclude(via="").count(), 102)
         # 원문 미대조(low) 행은 이제 없다 — 다시 생기면 누가 웹 요약을 넣은 것이다
         self.assertEqual(Biodatum.objects.filter(confidence="low").count(), 0)
@@ -566,9 +568,20 @@ class ImportBiodatumsTests(DiaRUGATestCase):
         self.assertEqual(set(fe.values_list("variant", flat=True)),
                          {"Site 699", "Site 701", "Site 704"})
         self.assertEqual(Biozone.objects.filter(scheme="bohaty2003").count(), 23)
+        # 북태평양 셋도 시추공(시추지)마다 행이 따로다 (371)
+        for key, want in (
+                ("koizumi1992", {"Hole 794A", "Hole 795A", "Hole 796A", "Hole 797B"}),
+                ("koizumi_tanimura1985", {"Hole 578", "Hole 579", "Hole 580"}),
+                ("barron_gladenkov1995", {"Site 881", "Site 882", "Site 883",
+                                          "Site 884", "Site 887"})):
+            rows = Biodatum.objects.filter(reference__key=key)
+            self.assertEqual(set(rows.values_list("variant", flat=True)), want)
+        self.assertEqual(Biozone.objects.filter(scheme="ciesielski1983").count(), 15)
         # 반입 판단(`memo`)이 참고문헌 칸에 맨 앞으로 들어간다 — 화면이 이것을 낸다
         for key in ("harwood_maruyama1992", "baldauf_barron1991", "fenner1991",
-                    "arney2003", "bohaty2003"):
+                    "arney2003", "bohaty2003", "whitehead_bohaty2003",
+                    "thierstein1991", "ciesielski1983", "koizumi1992",
+                    "koizumi_tanimura1985", "barron_gladenkov1995", "winter2005"):
             self.assertTrue(Reference.objects.get(key=key).note.startswith("반입 판단("), key)
         # 출처마다 권역이 있다 — 없으면 권역 체크박스가 그 점을 조용히 뺀다
         self.assertEqual([r["key"] for r in d["references"]
@@ -577,8 +590,8 @@ class ImportBiodatumsTests(DiaRUGATestCase):
                           if z not in bd.AREA_OF_SCHEME], [])
         # 두 번 넣어도 같다
         self.mod.put(d)
-        self.assertEqual(Biodatum.objects.count(), 1103)
-        self.assertEqual(Reference.objects.count(), 20)
+        self.assertEqual(Biodatum.objects.count(), 1417)
+        self.assertEqual(Reference.objects.count(), 27)
         # 재인용 겹침 — (모델까지) 값이 같은 것이 41. Warnock Table 2 가 Cody
         # 값을 옮긴 48행 중 42행이 연령이 같은데, 그중 LO Hemidiscus karstenii
         # 는 평균 모델이라 적고 전범위 모델 값을 옮긴 것이라 겹침이 아니다

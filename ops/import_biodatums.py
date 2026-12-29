@@ -59,6 +59,9 @@ REF_KEYS = {
     # ODP 남극 논문 다섯 — 348
     "harwood_maruyama1992", "baldauf_barron1991", "fenner1991", "arney2003",
     "bohaty2003",
+    # 새로 들어온 문헌 일곱 — 371
+    "whitehead_bohaty2003", "thierstein1991", "ciesielski1983", "koizumi1992",
+    "koizumi_tanimura1985", "barron_gladenkov1995", "winter2005",
 }
 
 KINDS = {k for k, _ in BIODATUM_KINDS}

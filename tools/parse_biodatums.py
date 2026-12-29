@@ -70,7 +70,12 @@ SRC_JSONS = (SRC_JSON, SRC_DIR / "gersonde_burckle1990.json",
              # ODP 남극 논문 다섯 (348 · 2026-12-09) — P38 도판과 같은 논문
              SRC_DIR / "harwood_maruyama1992.json", SRC_DIR / "baldauf_barron1991.json",
              SRC_DIR / "fenner1991.json", SRC_DIR / "arney2003.json",
-             SRC_DIR / "bohaty2003.json")
+             SRC_DIR / "bohaty2003.json",
+             # 새로 들어온 문헌 일곱 (371 · 2026-12-29) — 남극 셋 · 북태평양·동해 넷
+             SRC_DIR / "whitehead_bohaty2003.json", SRC_DIR / "thierstein1991.json",
+             SRC_DIR / "ciesielski1983.json", SRC_DIR / "koizumi1992.json",
+             SRC_DIR / "koizumi_tanimura1985.json",
+             SRC_DIR / "barron_gladenkov1995.json", SRC_DIR / "winter2005.json")
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "atlas" / "biodatum" / "datums.json"
 TAXON_NAMES = REPO / "taxon_names.json"
@@ -87,7 +92,11 @@ VARIANT_OF = {
 # Winter & Iwai (2002) 는 시추공마다 행이 따로다 — Site 가 variant 다 (210)
 CODE_VARIANT = {"SSODZ", "NSODZ", "Site 1095", "Site 1096", "Site 1101",
                 # Fenner (1991) 도 시추공마다 행이 따로다 (348)
-                "Site 699", "Site 701", "Site 704"}
+                "Site 699", "Site 701", "Site 704",
+                # 동해 Leg 127 · 북서태평양 Leg 86 · 북태평양 Leg 145 (371)
+                "Hole 794A", "Hole 795A", "Hole 796A", "Hole 797B",
+                "Hole 578", "Hole 579", "Hole 580",
+                "Site 881", "Site 882", "Site 883", "Site 884", "Site 887"}
 
 # 재인용 경유 — 표 전체에서 경유 문헌은 Warnock 하나뿐이다. 다른 문구가
 # `경유`·`재인용` 을 달고 나오면 멈춘다
@@ -129,7 +138,7 @@ ZONE_SCHEME = {
 # JSON 의 `zones` 가 코드를 직접 든다 — 여기 없는 코드면 멈춘다
 # (`web/viewer/biodatum.AREA_OF_SCHEME` 이 같은 목록을 권역에 맨다)
 ZONE_CODES = set(ZONE_SCHEME.values()) | {"gersonde1990", "winter2002",
-                                         "arney2003", "bohaty2003"}
+                                         "arney2003", "bohaty2003", "ciesielski1983"}
 
 EPITHET = re.compile(r"^[a-zöäüéë\-]+$")
 
