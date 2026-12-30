@@ -3743,16 +3743,22 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
     # **열은 산출 범위로 끊은 것이다** (P36). 관찰마다 그 지점의 해상도로 — 비교하는
     # 열이 서로 다른 지점이면 목표도 다를 수 있다. `goal_key` 가 `all` 이면 끊지
     # 않는다(202·204 의 셈). 셈은 `tally.cut_column` 하나 — 산출표와 같은 수다.
-    from . import microcount, tally
+    from . import manualcount, microcount, tally
     ids = [sl.id for sl in slides]
     scoped = scope_rows(slides)
+    manual = manualcount.for_slides(slides)
     n_groups = dict(Viewpoint.objects.filter(slide_id__in=ids)
                     .values_list("slide_id").annotate(n=Count("id")))
     refs = _core_refs(slides)
 
     cols = []
     for sl in slides:
-        tc = tally.cut_column(scoped[sl.id], tally.goal_for(goal_key, sl.locality))
+        goal = tally.goal_for(goal_key, sl.locality)
+        tc = tally.cut_column(scoped[sl.id], goal)
+        # 직접 입력(378)은 **목표 줄과 아래 따로 둔 묶음에만** 든다. 위의 표는 분류가
+        # 줄이라 분류를 모르는 수를 넣을 자리가 없다
+        mc = tally.add_manual(tc, manual.get(sl.id, ()), goal,
+                              manual_only=not sl.image_dir)
         cc = {k: tc[k] for k in ("n_counted", "n_frag", "frag_pct")}
         # 세는 시야 수 — 분자와 같은 범위(산출 대상 시야)다. 시야 전부를 안
         # 셌으면 열의 수가 다른 열과 같은 밀도가 아니다(P32 ③).
@@ -3762,7 +3768,10 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
                      "detected_groups": dg,
                      "n_reviewed": tc["n_reviewed"], "n_supp": tc["n_supp"],
                      "goal_label": tc["goal_label"], "goal_n": tc["goal_n"],
-                     "goal_hit": tc["goal_hit"], "reached": tc["reached"],
+                     "goal_hit": mc["goal_hit"], "reached": mc["reached"],
+                     "n_manual_goal": mc["n_manual_goal"],
+                     "n_manual": mc["n_manual"], "n_partial": mc["n_partial"],
+                     "_man": mc["per_manual"], "_part": mc["per_partial"],
                      "n_detected": tc["n_detected"],
                      **cc,
                      "per_view": (round(cc["n_counted"] / dg, 1) if dg else None),
@@ -3853,10 +3862,17 @@ def compare_slides(slugs: list[str], goal_key: str = "site") -> dict:
                          "unit": labeled["unit"] if labeled else "",
                          "cells": rcells})
 
+    man_rows = [{"name": sp,
+                 "cells": [{"n": c["_man"].get(sp, 0) + c["_part"].get(sp, 0),
+                            "part": c["_part"].get(sp, 0)} for c in cols]}
+                for sp in sorted({sp for c in cols for k in ("_man", "_part")
+                                  for sp in c[k]})]
+    man_any = any(c["n_manual"] or c["n_partial"] for c in cols)
     for c in cols:
-        del c["_per_cls"], c["_per_sp"]
+        del c["_per_cls"], c["_per_sp"], c["_man"], c["_part"]
     return {"cols": cols, "rows": rows, "extra_rows": extra,
             "unknown": unknown, "ref_rows": ref_rows,
+            "man_rows": man_rows, "man_any": man_any,
             "mc_any": any(c["mc"]["n_entered"] for c in cols),
             "mc_const": microcount.constants(),
             "n_species": sum(len(r["species"]) for r in rows + extra)}

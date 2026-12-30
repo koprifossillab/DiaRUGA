@@ -39,7 +39,7 @@ from django.db import transaction
 from django.db.models import F, Max
 from django.utils import timezone
 
-from .models import Frame, Run, Slide, Viewpoint
+from .models import Frame, ManualCount, Run, Slide, Viewpoint
 from .regroup import IDX_PARK
 
 
@@ -114,10 +114,15 @@ def _resolve_merge(slide, other_slug):
     if not (slide.sample_id and slide.sample_id == other.sample_id):
         errors.append("같은 시료의 관찰끼리만 합칠 수 있습니다 — "
                       "시료가 다르면 개체가 어느 깊이에서 왔는지가 사라집니다")
-    if (slide.um_per_pixel_override or None) != (other.um_per_pixel_override or None):
+    if other.image_dir and (slide.um_per_pixel_override or None) != (other.um_per_pixel_override or None):
         errors.append(f"사람이 적은 배율이 다릅니다 "
                       f"({slide.um_per_pixel_override} · {other.um_per_pixel_override}) "
                       f"— 같은 조건으로 찍은 관찰이 아닙니다")
+    # 사진 없는 관찰(378)은 폴더가 없다 — 사진을 받으면 그 사진이 어느 폴더에서
+    # 왔는지를 말할 행이 비어 있게 된다. 반대쪽으로 합치면 계수가 따라온다.
+    if not slide.image_dir and other.image_dir:
+        errors.append("이 관찰은 사진 없이 직접 입력한 관찰이라 사진을 받을 수 없습니다 — "
+                      f"{other.slug} 에서 이 관찰을 합치세요")
     clash = sorted(set(Frame.objects.filter(slide=slide).values_list("name", flat=True))
                    & set(Frame.objects.filter(slide=other).values_list("name", flat=True)))
     if clash:
@@ -147,6 +152,7 @@ def merge_preview(slide, other_slug) -> dict:
         "detections": sum(r["detections"] for r in rows),
         "object_reviews": sum(r["object_reviews"] for r in rows),
         "absorbed": list(other.absorbed.values_list("slug", flat=True)),
+        "manual_counts": other.manual_counts.count(),
     }
 
 
@@ -178,6 +184,9 @@ def apply_merge(slide, other_slug, source: str = "") -> dict:
     Frame.objects.filter(slide=other).update(
         slide=slide, seq=F("seq") - lo_seq + seq_base)
 
+    # 직접 입력한 계수(378)도 따라간다 — 빈 행에 남으면 산출표에서 말없이 빠진다
+    n_mc = ManualCount.objects.filter(slide=other).update(slide=slide)
+
     # 합쳐진 쪽이 이미 받아 둔 빈 행이 있으면 그것도 받는 쪽을 가리키게 한다 —
     # 사슬을 두면 어디로 갔는지 되짚는 데 여러 번 건너야 한다.
     Slide.objects.filter(merged_into=other).update(merged_into=slide)
@@ -189,7 +198,7 @@ def apply_merge(slide, other_slug, source: str = "") -> dict:
     run.status = "done"
     run.finished_at = now
     run.counts = {"viewpoints_moved": n_vp, "frames_moved": n_fr,
-                  "first_idx": vp_base}
+                  "first_idx": vp_base, "manual_counts_moved": n_mc}
     run.save()
     return {"moved": n_vp, "frames": n_fr, "first_idx": vp_base, "run_id": run.pk}
 

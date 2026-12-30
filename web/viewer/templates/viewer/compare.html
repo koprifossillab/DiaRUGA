@@ -212,7 +212,7 @@
     <tr class="sub hv" data-head="view">
       <th title="g0 부터 검토를 마친 시야를 따라가 완형이 목표에 닿는 시야까지 센다 — 그 뒤는 보충 시야">목표 · 보충 시야</th>
       {% for c in cols %}
-        <th title="목표 {{ c.goal_label }}{% if c.n_supp %} · 보충 시야 {{ c.n_supp }}개는 안 셌다{% endif %}">{% if c.goal_n %}<b>{{ c.goal_hit }}/{{ c.goal_n }}</b>{% if not c.reached %}<span class="short">미달</span>{% endif %}{% else %}<b>전체</b>{% endif %}{% if c.n_supp %}<span class="u">보충 {{ c.n_supp }}</span>{% endif %}</th>
+        <th title="목표 {{ c.goal_label }}{% if c.n_supp %} · 보충 시야 {{ c.n_supp }}개는 안 셌다{% endif %}">{% if c.goal_n %}<b>{{ c.goal_hit }}/{{ c.goal_n }}</b>{% if c.n_manual_goal %}<span class="u">직접 입력 {{ c.n_manual_goal }}</span>{% endif %}{% if not c.reached %}<span class="short">미달</span>{% endif %}{% else %}<b>전체</b>{% endif %}{% if c.n_supp %}<span class="u">보충 {{ c.n_supp }}</span>{% endif %}</th>
       {% endfor %}
     </tr>
     <tr class="sub hv" data-head="view">
@@ -291,6 +291,16 @@
         <td title="파편·미분류까지 남는 개체 전부">개체 전부</td>
         {% for c in cols %}<td>{{ c.n_detected }}<span class="pct"></span></td>{% endfor %}
       </tr>
+    {% endif %}
+    {% if man_any %}
+      {% comment %} 사진 없이 적은 계수 (378). 위의 표와 비율에는 안 든다 {% endcomment %}
+      <tr class="sec"><td colspan="{{ cols|length|add:1 }}">직접 입력 — 사진 없이 적은 개체 수 (위의 수와 비율에 안 든다)</td></tr>
+      {% for r in man_rows %}
+        <tr class="cls manrow"><td><i>{{ r.name }}</i></td>
+          {% for x in r.cells %}<td class="{% if not x.n %}zero{% endif %}"{% if x.part %} title="일부 종만 센 것 {{ x.part }}"{% endif %}>{{ x.n }}<span class="pct"></span></td>{% endfor %}</tr>
+      {% endfor %}
+      <tr class="sum"><td title="종명 없는 완형까지">직접 입력 전부</td>
+        {% for c in cols %}<td>{{ c.n_manual|add:c.n_partial }}<span class="pct"></span></td>{% endfor %}</tr>
     {% endif %}
     {% comment %}
       코어 자료의 참조값 (204). 시료 깊이에서 읽고, 그 깊이에 잰 점이 없으면

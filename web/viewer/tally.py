@@ -22,12 +22,15 @@
 - **이름은 적힌 그대로 묶는다.** 이명을 합치지 않는다(논문 이름은 그 시대의
   이름이다). 한 종명이 분류 둘에 걸쳐 있으면(`Eucampia` 와 미분류처럼) 종 줄
   하나로 더한다 — 분류는 형태로 고른 것이고 종명이 더 아래 층이다.
+- **사진 없이 적은 계수**(`ManualCount`, 378)는 `add_manual` 한 곳에서 더한다.
+  끊는 자리(`cut`)는 이 수를 안 본다 — 보충 시야가 손으로 적은 수를 따라
+  움직이면 검토하는 사람이 범위를 잡을 수 없다.
 """
 
 import math
 from collections import Counter
 
-from . import data, microcount
+from . import data, manualcount, microcount
 
 # 산출표에 아예 안 넣는 관찰 이름표 (사용자 2026-11-30). **Smear 는 SAM 으로만
 # 센 도말 관찰이라** 처리 방법이 달라 같은 깊이의 다른 관찰과 더하면 안 된다.
@@ -154,13 +157,28 @@ def merge(cols: list[dict]) -> dict:
     if cols and "goal_hit" in cols[0]:
         sc = {k: sum(c.get(k) or 0 for c in cols)
               for k in ("goal_hit", "n_reviewed", "n_scope", "n_supp", "e_n", "e_frag")}
-        gn = [c.get("goal_n") for c in cols]
+        # **사진 없는 관찰은 목표를 늘리지 않는다** (378) — 그 수는 같은 시료의
+        # 모자란 목표를 채우러 온 것이다. 그런 관찰뿐이면 목표는 하나다.
+        own = [c for c in cols if not c.get("manual_only")]
+        pool = sum(c["goal_hit"] for c in cols if c.get("manual_only"))
+        gn = [c.get("goal_n") for c in (own or cols[:1])]
         sc["goal_n"] = None if None in gn else sum(gn)
-        rs = [c.get("reached") for c in cols]
-        sc["reached"] = None if None in rs else all(rs)
+        if None in gn:
+            sc["reached"] = None
+        elif own:
+            sc["reached"] = pool >= sum(max(0, c["goal_n"] - c["goal_hit"]) for c in own)
+        else:
+            sc["reached"] = pool >= sc["goal_n"]
+        sc["manual_only"] = not own
         sc["target_pct"] = (round(100.0 * sc["goal_hit"] / sc["goal_n"], 1)
                             if sc["goal_n"] else None)
-    return {**n, **sc,
+    man = {k: sum((Counter(c.get(k) or {}) for c in cols), Counter())
+           for k in ("per_manual", "per_partial")}
+    man.update({k: sum(c.get(k) or 0 for c in cols)
+                for k in ("n_manual", "n_partial", "n_manual_goal", "n_entries")})
+    # 시야당 개체의 분자 — 직접 입력에는 나눌 시야가 없다
+    man["n_photo"] = sum(c.get("n_photo", c["n_counted"]) for c in cols)
+    return {**n, **sc, **man,
             "n_unnamed": n["n_counted"] - n["n_identified"],
             "frag_pct": (round(100.0 * n["n_frag"] / n["n_detected"], 1)
                          if n["n_detected"] else None),
@@ -267,6 +285,7 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
         })
     goal = goal_for(goal_key, loc)
     scoped = data.scope_rows(used)
+    manual = manualcount.for_slides(used)
     outcrop = loc.kind == "outcrop"
 
     # 열 — 시료마다(또는 관찰마다) 하나. 차례는 `_slide_order` 그대로라 같은
@@ -281,7 +300,8 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
 
     cols = []
     for _, sls in groups:
-        c = merge([cut_column(scoped[sl.id], goal) for sl in sls])
+        c = merge([add_manual(cut_column(scoped[sl.id], goal), manual.get(sl.id, ()),
+                              goal, manual_only=not sl.image_dir) for sl in sls])
         sm = sls[0].sample
         if outcrop or sm is None or sm.depth_cm is None:
             head = sm.code if sm else sls[0].name
@@ -298,29 +318,40 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
             "depth_cm": sm.depth_cm if sm else None,
             # 현미경 계수 (P37) — **끊은 범위와 상관없다.** 관찰에 사람이 적은
             # 수를 그대로 더한다
-            "mc": microcount.column(sls),
+            # 사진 없는 관찰은 안 적었어도 「일부」 로 안 친다 (378) — 셀 슬라이드가 없다
+            "mc": microcount.column([sl for sl in sls
+                                     if sl.image_dir or sl.mc_valves is not None]),
         })
         cols.append(c)
 
-    names = sorted({n for c in cols for n in c["per_species"]}, key=_name_key)
+    names = sorted({n for c in cols for k in ("per_species", "per_partial")
+                    for n in c[k]}, key=_name_key)
     rows, prev = [], ""
     for name in names:
         cells = []
         for c in cols:
             n = c["per_species"].get(name, 0)
-            cells.append({"n": n,
+            # 일부 종만 센 직접 입력 — 개체 수에는 들고 % 에는 안 든다
+            part = c["per_partial"].get(name, 0)
+            man = c["per_manual"].get(name, 0) + part
+            cells.append({"n": n + part, "ratio_n": n, "part": part, "man": man,
+                          "photo": n + part - man,
                           "pct": (round(100.0 * n / c["n_identified"], 1)
                                   if n and c["n_identified"] else None),
                           # 칸에서 카탈로그로 가는 길 — 관찰이 하나인 열만.
                           # 더한 열은 어느 관찰로 갈지 고를 근거가 없다
-                          "slug": c["slugs"][0] if len(c["slugs"]) == 1 else "",
+                          "slug": (c["slugs"][0] if len(c["slugs"]) == 1
+                                   and n + part > man else ""),
                           "noid": not c["n_identified"]})
         total = sum(x["n"] for x in cells)
         n_id = sum(c["n_identified"] for c in cols)
         rows.append({"name": name, "short": _short(name, prev), "cells": cells,
                      "total": total,
+                     "man": sum(x["man"] for x in cells),
+                     "part": sum(x["part"] for x in cells),
                      # 합계 열의 % — 더한 수에서 낸다(열마다의 % 를 평균하지 않는다)
-                     "total_pct": round(100.0 * total / n_id, 1) if n_id else None})
+                     "total_pct": (round(100.0 * sum(x["ratio_n"] for x in cells) / n_id, 1)
+                                   if n_id else None)})
         prev = name
         if name == data.EUCAMPIA_SPECIES:
             rows[-1]["varieties"] = _variety_rows(cols)
@@ -328,6 +359,7 @@ def locality_table(site_code: str, loc_code: str, split_obs: bool = False,
     mc_any = any(c["mc"]["n_entered"] for c in cols)
     return {"loc": loc, "site": loc.site, "is_outcrop": outcrop,
             "cols": cols, "rows": rows, "total": tot,
+            "man_any": any(c["n_entries"] for c in cols),
             "mc_any": mc_any, "mc_const": microcount.constants(),
             "split_obs": split_obs, "goal": goal, "target": goal["key"],
             "n_excluded": n_excluded, "n_obs_excluded": n_obs_excluded,
@@ -467,6 +499,72 @@ def cut_column(sc: dict, goal: dict) -> dict:
     return c
 
 
+MANUAL_CLS = "manual"        # 분류를 모르는 직접 입력 — `ClassDef` 의 열쇠가 아니다
+
+
+def add_manual(col: dict, entries, goal: dict, manual_only: bool = False) -> dict:
+    """끊은 열에 사진 없이 적은 계수를 더한다 (378). 산출표·그래프·CSV·비교가 다 여기를
+    지난다. **적은 것이 없어도 부른다** — 그래야 열의 모양이 하나다.
+
+    - 전부 센 것(`complete`)은 사진의 완형과 똑같이 종 수·동정률·% 에 든다
+    - 일부 종만 센 것은 `per_partial` 에 따로 든다 — 개체 수로만 보인다
+    - `in_goal` 이면 목표에 든다. **사진 쪽을 줄이지 않는다** — 그래서 목표를 넘을
+      수 있다(230/200). E 는 *Eucampia* 만 센다
+    - 분류는 속 이름이 분류 열쇠와 같을 때만 안다(`Chaetoceros` → CRS). 나머지는
+      `MANUAL_CLS` 다
+    """
+    counted = {c["key"] for c in data.counted_classes()}
+    per = Counter(col["per_species"])
+    pvar = Counter(col.get("per_variety") or {})
+    pcls = Counter(col.get("per_cls") or {})
+    sp_cls = {k: Counter(v) for k, v in col["species_cls"].items()}
+    man, part = Counter(), Counter()
+    n_man = n_part = n_goal = e_n = unnamed = 0
+    for e in entries:
+        rows = [(r.species, r.n) for r in e.rows.all() if r.n]
+        total = sum(n for _, n in rows) + e.n_unnamed
+        euc = sum(n for sp, n in rows if manualcount.genus(sp) == E_CLS)
+        if e.in_goal:
+            n_goal += euc if goal["mode"] == "E" else total
+        if not e.complete:
+            n_part += total
+            for sp, n in rows:
+                part[data.fold_variety(sp)] += n
+            continue
+        n_man += total
+        e_n += euc
+        unnamed += e.n_unnamed
+        for sp, n in rows:
+            name, var = data.fold_variety(sp), data.eucampia_variety(sp)
+            g = manualcount.genus(sp)
+            cls = g if g in counted else MANUAL_CLS
+            per[name] += n
+            man[name] += n
+            pcls[cls] += n
+            sp_cls.setdefault(name, Counter())[MANUAL_CLS] += n
+            if var:
+                pvar[var] += n
+    if unnamed:
+        pcls[MANUAL_CLS] += unnamed
+    n_counted = col["n_counted"] + n_man
+    n_id = col["n_identified"] + sum(man.values())
+    hit = col["goal_hit"] + n_goal
+    gn = col["goal_n"]
+    return {**col,
+            "per_species": dict(per), "per_variety": dict(pvar), "per_cls": dict(pcls),
+            "species_cls": {k: dict(v) for k, v in sp_cls.items()},
+            "n_photo": col["n_counted"], "n_counted": n_counted, "n_identified": n_id,
+            "n_unnamed": n_counted - n_id,
+            "id_pct": round(100.0 * n_id / n_counted, 1) if n_counted else None,
+            "goal_hit": hit, "e_n": col["e_n"] + e_n,
+            "reached": None if gn is None else bool(col["reached"] or hit >= gn),
+            "target_pct": round(100.0 * hit / gn, 1) if gn else None,
+            "per_manual": dict(man), "per_partial": dict(part),
+            "n_manual": n_man, "n_partial": n_part, "n_manual_goal": n_goal,
+            "n_entries": len(entries),
+            "manual_only": manual_only}
+
+
 def supplement_vps(slide) -> set:
     """시야 목록·검토 화면의 「보충」 표지 — **지점 설정의 목표로** 끊는다 (P36).
     화면에서 고른 목표가 아니다: 시야 목록에는 고르는 줄이 없고, 보충인지 아닌지가
@@ -515,6 +613,17 @@ def table_csv(t: dict, unit: str = "n") -> str:
     w.writerow(["(fragment % of detected)",
                 *[c["frag_pct"] if c["frag_pct"] is not None else "" for c in t["cols"]],
                 tot.get("frag_pct") or ""])
+    # 직접 입력 (378) — 위 수에 이미 들어 있는 것을 갈라 적는다. 언제나 개체 수다
+    if t.get("man_any"):
+        cs = t["cols"]
+        for r in t["rows"]:
+            if r["man"]:
+                w.writerow([f"({r['name']} - manual entry, included above)",
+                            *[x["man"] for x in r["cells"]], r["man"]])
+        for lab, k in (("(manual entry: all taxa counted, in %)", "n_manual"),
+                       ("(manual entry: selected taxa only, not in %)", "n_partial"),
+                       ("(manual entry: counted toward goal)", "n_manual_goal")):
+            w.writerow([lab, *[c[k] for c in cs], tot.get(k, 0)])
     # 변종은 종 줄에 이미 들어 있다 — 종 줄들 사이에 두면 받는 쪽이 두 번 더한다
     for r in t["rows"]:
         for v in r.get("varieties") or ():
@@ -826,7 +935,7 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None,
         panels.append({"title": "동정률", "italic": False,
                        "sub": f"% · {hitname}/목표" if with_tgt else "%", "kind": "pct",
                        "vals": idv, "xmax": 100, "labels": labels})
-    pv = [(round(c["n_counted"] / c["detected_groups"], 2)
+    pv = [(round(c["n_photo"] / c["detected_groups"], 2)
            if c.get("detected_groups") else None) for c in cols]
     if "pv" in show:
         panels.append({"title": "시야당 개체", "italic": False, "sub": "개/시야",
@@ -990,12 +1099,14 @@ def plot(t: dict, taxa: list[str], series_keys: list[str] | None = None,
                              + ("" if lab[3] else " 미달") + '</text>')
         o.append("</g>")
     if with_note:
+        n_man = sum(c["n_manual"] for c in cols)
         o.append(f'<text x="{LEFT}" y="{BASE - 8}" fill="#555">{escape(loc.code)} · '
                  f'% 의 분모: 종 = 종명이 붙은 개체 · 분류 항목 = 세는 개체 · 파편은 세지 않는다 · '
                  f'검토를 마친 시야만'
                  + (f' · 목표 {escape(goal.get("label", ""))} — g0 부터 검토를 마친 시야를 따라가'
                     f' {hitname} 수가 목표에 닿는 시야까지 센다(뒤는 보충 시야)' if target
                     else ' · 목표 없음 — 검토를 마친 시야 전부')
+                 + (f' · 사진 없이 직접 입력한 {n_man}개 포함' if n_man else "")
                  + "".join(f' · {escape(taxon_label(x)["name"])} = {escape(taxon_label(x)["note"])}'
                            for x in taxa if x.startswith(GRP_PREFIX) and x[len(GRP_PREFIX):] in gr)
                  + '</text>')
@@ -1066,19 +1177,25 @@ def slide_table(slide, goal_key: str = "site", sort: str = "n") -> dict:
     """
     summary = data._slide_summary(slide)
     goal = goal_for(goal_key, slide.locality)
-    col = cut_column(data.scope_rows([slide])[slide.id], goal)
+    entries = manualcount.for_slides([slide]).get(slide.id, ())
+    col = add_manual(cut_column(data.scope_rows([slide])[slide.id], goal), entries,
+                     goal, manual_only=not slide.image_dir)
     n_id, n_cnt = col["n_identified"], col["n_counted"]
     rows_by = {r["key"]: r for r in data._class_rows()}
 
     sp_rows = []
-    for name, n in col["per_species"].items():
+    for name in {**col["per_species"], **col["per_partial"]}:
+        n = col["per_species"].get(name, 0)
+        part = col["per_partial"].get(name, 0)
         by_cls = col["species_cls"].get(name, {})
         cls_keys = sorted(by_cls, key=lambda k: (-by_cls[k], k))
         sp_rows.append({
-            "name": name, "n": n,
+            "name": name, "n": n + part, "ratio_n": n, "part": part,
+            "photo": n - col["per_manual"].get(name, 0),
             "share_id": round(100.0 * n / n_id, 1) if n_id else None,
             "share_cnt": round(100.0 * n / n_cnt, 1) if n_cnt else None,
-            "cls": [{"key": k, "short": (rows_by.get(k) or {}).get("short", k),
+            "cls": [{"key": k, "short": ("직접 입력" if k == MANUAL_CLS
+                               else (rows_by.get(k) or {}).get("short", k)),
                      "color": (rows_by.get(k) or {}).get("color") or "",
                      "n": by_cls[k]} for k in cls_keys],
         })
@@ -1119,9 +1236,17 @@ def slide_table(slide, goal_key: str = "site", sort: str = "n") -> dict:
                        if counted else None),
             "share_cnt": round(100.0 * n / n_cnt, 1) if counted and n_cnt else None,
         })
+    # 분류를 모르는 직접 입력 — 이 줄이 없으면 분류를 더한 수가 완형과 안 맞는다
+    n = col["per_cls"].get(MANUAL_CLS, 0)
+    man_row = {"key": MANUAL_CLS, "label": "직접 입력 (분류 없음)", "short": "직접 입력",
+               "color": "", "n": n, "counted": True, "n_id": None, "id_pct": None,
+               "share_cnt": round(100.0 * n / n_cnt, 1) if n_cnt else None}
     cls_rows.sort(key=lambda c: (not c["counted"],
                                  rows_by[c["key"]]["sort_order"], c["key"]))
+    if n:
+        cls_rows.insert(sum(c["counted"] for c in cls_rows), man_row)
     return {
+        "entries": entries,
         "col": col, "target": goal["key"], "goal": goal, "loc": slide.locality,
         "target_pct": col["target_pct"],
         "target_bar": (min(100, round(col["target_pct"]))
@@ -1166,6 +1291,9 @@ def slide_csv(st: dict) -> str:
                  ("supplementary viewpoints", c["n_supp"]),
                  ("Eucampia whole", c["e_n"]),
                  ("Eucampia fragments", c["e_frag"]),
+                 ("manual entry: all taxa counted, in %", c["n_manual"]),
+                 ("manual entry: selected taxa only, not in %", c["n_partial"]),
+                 ("manual entry: counted toward goal", c["n_manual_goal"]),
                  ("reviewed viewpoints", st["reviewed_groups"]),
                  ("viewpoints", st["n_groups"])):
         w.writerow([f"({k})", v])

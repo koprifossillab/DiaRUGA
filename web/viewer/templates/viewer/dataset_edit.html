@@ -127,8 +127,12 @@
         시야 {{ mc_const.fov_mm2 }} mm² (FN {{ mc_const.fn|floatformat:"-1" }} ÷ {{ mc_const.obj|floatformat:"-1" }}x{% if mc_const.optovar != 1 %} × {{ mc_const.optovar }}{% endif %}).
         오차는 1/√각 수(포아송)입니다.</span>
     </fieldset>
+    {% if core and site %}
+    <p class="hint">사진 없이 센 종별 개체 수는
+      <a href="{% url 'manual_counts' site.code core.code %}?slide={{ slug }}">직접 입력</a> 에서 이 관찰에 더합니다{% if n_manual %} — 지금 {{ n_manual }}건{% endif %}.</p>
+    {% endif %}
     <div class="ro">
-      <span>폴더</span><code class="mono">{{ slide.image_dir }}</code>
+      <span>폴더</span><code class="mono">{{ slide.image_dir|default:"없음 — 직접 입력한 관찰" }}</code>
       <span>상태</span><code class="mono">{{ slide.state }}{% if slide.state_note %} · {{ slide.state_note }}{% endif %}</code>
       {% if um_per_pixel %}<span>배율</span><code class="mono">{{ um_per_pixel|floatformat:6 }} µm/px</code>{% endif %}
       <span>시야 / 사진</span><code class="mono">{{ n_viewpoints }} / {{ n_frames }}</code>

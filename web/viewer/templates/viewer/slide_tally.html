@@ -105,6 +105,10 @@
   <div class="stcard"><div class="k">종명 붙은 개체 (동정률)</div>
     <div class="v">{{ col.n_identified }}<small>{% if col.id_pct is not None %} · {{ col.id_pct }}%{% endif %}</small></div>
     <div class="meter"><i style="width:{{ col.id_pct|default:0 }}%"></i></div></div>
+  {% if entries %}
+  <div class="stcard" id="mancard"><div class="k">직접 입력 (사진 없이)</div>
+    <div class="v">{{ col.n_manual }}<small>{% if col.n_partial %} · 일부 종만 {{ col.n_partial }}{% endif %}{% if col.n_manual_goal %} · 목표에 {{ col.n_manual_goal }}{% endif %}{% if loc %} · <a href="{% url 'manual_counts' loc.site.code loc.code %}">보기</a>{% endif %}</small></div></div>
+  {% endif %}
   <div class="stcard"><div class="k">종명 없음</div>
     <div class="v">{{ col.n_unnamed }}</div></div>
   <div class="stcard"><div class="k">파편 (검출 중)</div>
@@ -124,11 +128,11 @@
       <tbody>
         {% for r in sp_rows %}
         <tr>
-          <td class="l" title="{{ r.name }}"><a href="{% url 'catalog' slug %}?q={{ r.name|urlencode }}"><i>{{ r.short }}</i></a></td>
+          <td class="l" title="{{ r.name }}">{% if r.photo %}<a href="{% url 'catalog' slug %}?q={{ r.name|urlencode }}"><i>{{ r.short }}</i></a>{% else %}<i>{{ r.short }}</i>{% endif %}</td>
           <td class="l">{% for c in r.cls %}<span class="chip" title="{{ c.key }} {{ c.n }}">{% if c.color %}<span class="sw" style="background:rgb({{ c.color }})"></span>{% endif %}{{ c.short }}{% if r.cls|length > 1 %} {{ c.n }}{% endif %}</span>{% endfor %}</td>
-          <td class="n">{{ r.n }}</td>
-          <td class="n">{{ r.share_id }}</td>
-          <td class="n">{{ r.share_cnt|default_if_none:"" }}</td>
+          <td class="n">{{ r.n }}{% if r.part %} <span class="chip" title="일부 종만 센 직접 입력 — % 에 안 든다">일부 {{ r.part }}</span>{% endif %}</td>
+          <td class="n">{% if r.ratio_n %}{{ r.share_id|default_if_none:"" }}{% endif %}</td>
+          <td class="n">{% if r.ratio_n %}{{ r.share_cnt|default_if_none:"" }}{% endif %}</td>
           <td class="bar"><i style="width:{{ r.bar }}%"></i></td>
         </tr>
         {% for v in r.varieties %}

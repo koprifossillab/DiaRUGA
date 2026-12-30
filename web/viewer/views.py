@@ -22,9 +22,9 @@ from django.views.decorators.http import require_POST
 from . import (antarctica, atlas as atlas_mod, biodatum as bd_mod, data, korea,
                ross, manage_data, offline, outcrop, regroup, thresholds as th)
 from . import observations as obs
-from . import microcount
+from . import manualcount, microcount
 from . import taxa
-from .models import (Candidate, Detection, DiatomObject,  # noqa: E501
+from .models import (Candidate, Detection, DiatomObject, ManualCount,
                      Frame, Image as ImageModel,
                      Locality,
                      ObjectReview, Run, RunBatch,
@@ -329,6 +329,9 @@ def dataset(request, slug):
         raise Http404(f"unknown dataset: {slug}")
     # 방금 무엇을 했는지. 바뀐 수를 주소에 실어 새로고침해도 남게 한다 —
     # POST 뒤에 redirect 하므로(뒤로 가기가 다시 쓰지 않게) 이 길밖에 없다.
+    sl = (Slide.objects.select_related("sample__locality__site").filter(slug=slug).first())
+    ctx["manual_entries"] = sl.manual_counts.count() if sl else 0
+    ctx["manual_loc"] = sl.locality if sl else None
     ctx["marked"] = request.GET.get("marked") or ""
     ctx["marked_n"] = request.GET.get("n") or ""
     ctx["marked_frozen"] = request.GET.get("frozen") or ""
@@ -504,6 +507,76 @@ def tally_page(request, site_code, core_code):
         return resp
     return render(request, "viewer/tally.html", {**t, "unit": unit,
                                                  **_target_ctx(request, t)})
+
+
+def manual_counts(request, site_code, core_code):
+    """사진 없이 적는 계수 (378) — 지점 하나의 입력과 목록. 읽고 쓰는 문은
+    `manualcount`, 산출표에 더하는 규칙은 `tally.add_manual`.
+
+    `?edit=<번호>` 고치기 · `?slide=<슬러그>` 그 관찰을 미리 고른다. 쓰기는 POST 다.
+    **저장이 거절되면 적은 것을 그대로 돌려준다** — 종 열 줄을 다시 적게 하지 않는다.
+    """
+    loc = (Locality.objects.select_related("site")
+           .filter(site__code=site_code, code=core_code).first())
+    if loc is None:
+        raise Http404(f"unknown locality: {site_code}/{core_code}")
+    mine = ManualCount.objects.filter(slide__sample__locality=loc)
+    p, errors = request.POST, []
+    entry_id = p.get("entry") if request.method == "POST" else request.GET.get("edit")
+    entry = None
+    if entry_id:
+        entry = mine.filter(pk=entry_id).first() if entry_id.isdigit() else None
+        if entry is None:
+            raise Http404(f"unknown entry: {entry_id}")
+    if request.method == "POST":
+        q = {}
+        if p.get("act") == "delete" and entry is not None:
+            q["done"] = "gone" if manualcount.delete(entry) else "deleted"
+        else:
+            v, errors, unknown = manualcount.parse(p)
+            if not errors:
+                try:
+                    manualcount.save(loc, v, p.get("target", ""), entry)
+                    q["done"] = "saved"
+                    q["unknown"] = unknown
+                except ValueError as e:
+                    errors.append(str(e))
+        if not errors:
+            return redirect(f"{request.path}?{urlencode(q, doseq=True)}")
+        f = {k: p.get(k, "") for k in ("target", "n_views", "n_unnamed", "complete",
+                                       "in_goal", "counted_by", "counted_on", "note")}
+        rows = [r for r in zip(p.getlist("sp"), p.getlist("n")) if any(r)]
+    elif entry is not None:
+        f = {"n_views": entry.n_views, "n_unnamed": entry.n_unnamed or "",
+             "complete": str(int(entry.complete)), "in_goal": str(int(entry.in_goal)),
+             "counted_by": entry.counted_by, "note": entry.note,
+             "counted_on": entry.counted_on.isoformat() if entry.counted_on else ""}
+        rows = [(r.species, r.n) for r in entry.rows.all()]
+    else:
+        pick = request.GET.get("slide", "")
+        f, rows = {"target": f"slide:{pick}" if pick else ""}, []
+
+    samples = []
+    for sm in sorted(loc.samples.prefetch_related("slides"),
+                     key=lambda s: (s.depth_cm is None, s.depth_cm or 0,
+                                    s.sample_no or 0, s.code)):
+        samples.append({"code": sm.code, "new": f"new:{sm.pk}",
+                        "slides": [{"v": f"slide:{sl.slug}", "slug": sl.slug,
+                                    "badge": sl.obs_badge}
+                                   for sl in sm.slides.live().order_by("obs_no", "id")]})
+    entries = []
+    for e in (mine.select_related("slide__sample").prefetch_related("rows")
+              .order_by("slide__sample__depth_cm", "slide__sample__sample_no", "id")):
+        rs = list(e.rows.all())
+        entries.append({"e": e, "rows": rs, "total": sum(r.n for r in rs) + e.n_unnamed})
+    names = {*manualcount.used_names(), *manualcount.registry_names()}
+    return render(request, "viewer/manual_counts.html", {
+        "loc": loc, "site": loc.site, "samples": samples, "entries": entries,
+        "entry": entry, "f": f, "errors": errors,
+        "rows": rows + [("", "")] * max(1, 6 - len(rows)),
+        "names": sorted(names), "done": request.GET.get("done", ""),
+        "unknown": request.GET.getlist("unknown"),
+    }, status=400 if errors else 200)
 
 
 def _target_ctx(request, t):
@@ -1296,6 +1369,7 @@ def dataset_edit(request, slug):
         "n_slides_site": (Slide.objects.live().filter(
             sample__locality__site=site).count() if site and site.pk else 0),
         "n_viewpoints": slide.viewpoints.count(),
+        "n_manual": slide.manual_counts.count(),
         "mc": microcount.column([slide]),
         "mc_const": microcount.constants(),
         "n_frames": slide.frames.count(),

@@ -295,8 +295,8 @@ docker compose run --rm pipeline python pipeline/segment_diatoms.py --slide <slu
 **자동 시험이 있다 — 고치고 나면 이것부터 돌린다** (P08 · 064).
 
 ```bash
-python web/manage.py test viewer --exclude-tag browser   # 1,473개 · 45초
-python web/manage.py test viewer                         # 1,820개 (브라우저 347개 포함, 699초)
+python web/manage.py test viewer --exclude-tag browser   # 1,496개 · 45초
+python web/manage.py test viewer                         # 1,844개 (브라우저 348개 포함, 699초)
 # 3.14 는 multiprocessing 기본이 forkserver 라 --parallel 이 깨진다. 모듈을 나눠 프로세스를 여럿 띄우는 것은
 # 된다 — 시험 DB 이름에 pid 가 들어간다 (371 · 브라우저 여섯 묶음 2분 14초)
 ```
@@ -363,7 +363,7 @@ pipeline/  group_focus_series.py → focus_stack.py → segment_diatoms.py → r
 한 줄 알려 준다.
 
 web/viewer/
-  models.py      23개 모델. 읽기 전에 파일 첫 주석부터
+  models.py      31개 모델. 읽기 전에 파일 첫 주석부터
   naming.py      폴더 이름 → 층. **규칙은 여기 하나뿐이다** (Django·cv2 를 안 부른다)
   images.py      Image 를 만드는 문 하나 — 파이프라인 넷과 regroup 이 지난다
   data.py        DB → 뷰가 쓰는 dict. **읽기 전용이라는 약속이 있다**

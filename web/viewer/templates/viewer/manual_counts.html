@@ -1,0 +1,140 @@
+{% extends "viewer/base.html" %}
+{% comment %}
+  사진 없이 적는 계수 (378). 저장하는 모양은 `models.ManualCount`, 산출표에 더하는
+  규칙은 `tally.add_manual`.
+
+  **비율·목표에 넣는지는 미리 골라 두지 않는다** — 수를 바꾸는 선택이라 기본값이
+  켜져 있으면 안 보고 저장한 것과 고른 것이 구분되지 않는다.
+{% endcomment %}
+{% block title %}{{ loc.code }} 직접 입력 · DiaRUGA{% endblock %}
+{% block subtitle %}{{ site.code }} · <a href="{% url 'core' site.code loc.code %}">{{ loc.code }}</a> · <b>직접 입력</b>{% endblock %}
+{% block content %}
+<style>
+  .mcform { border: 1px solid var(--line); border-radius: 8px; background: var(--panel);
+            padding: 14px 16px; margin: 0 0 20px; font-size: 13px; }
+  .mcform h3 { margin: 0 0 10px; font-size: 14px; }
+  .mcform .f { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 0 0 12px; }
+  .mcform .f label { display: grid; gap: 3px; }
+  .mcform fieldset { border: 1px solid var(--line); border-radius: 6px; margin: 0 0 12px; padding: 6px 12px 8px; }
+  .mcform legend { padding: 0 4px; font-weight: 600; }
+  .mcform fieldset label { display: flex; gap: 6px; align-items: baseline; margin: 3px 0; }
+  .mcform input, .mcform select, .mcform textarea, .mcform button { font: inherit; }
+  .mcform input[type=number] { width: 7em; }
+  .mcform .sprow { display: flex; gap: 8px; margin: 0 0 5px; }
+  .mcform .sprow input[name=sp] { width: 22em; max-width: 60vw; font-style: italic; }
+  .mcform textarea { width: 100%; box-sizing: border-box; }
+  .mcform .dim, .mclist .dim { color: var(--dim); }
+  .okbar, .errbar { border-radius: 6px; padding: 6px 12px; margin: 0 0 12px; font-size: 13px; }
+  .okbar { background: var(--ok-bg); color: var(--ok-fg); border: 1px solid var(--ok-line); }
+  .errbar { background: var(--err-bg); color: var(--err-fg); border: 1px solid var(--err-line); }
+  .errbar.warn { background: var(--warn-bg); color: var(--warn-fg); border-color: var(--warn-line); }
+  .mcwrap { overflow-x: auto; }
+  .mclist { border-collapse: collapse; font-size: 13px; width: 100%; }
+  .mclist th, .mclist td { text-align: left; vertical-align: top; padding: 6px 10px;
+                           border-bottom: 1px solid var(--line); text-transform: none; letter-spacing: 0; }
+  .mclist td.n { text-align: right; }
+  .mclist form { display: inline; }
+</style>
+<div class="crumb"><a href="{% url 'index' %}">데이터셋</a> /
+  <a href="{% url 'core' site.code loc.code %}">{{ loc.code }}</a> / 직접 입력</div>
+<div class="pagehead"><h2>{{ loc.code }} 직접 입력</h2>
+  <nav class="pagelinks"><a href="{% url 'tally' site.code loc.code %}">산출표</a></nav></div>
+<p class="dim" style="font-size:12.5px">뷰어에 사진이 없는 시야에서 센 종별 개체 수를 적습니다.
+  산출표·그래프·CSV 에 들어가고, 개체 카탈로그와 크기 통계에는 들어가지 않습니다.</p>
+
+{% if done == "saved" %}<div class="okbar" role="status">저장했습니다.</div>
+{% elif done == "deleted" %}<div class="okbar" role="status">지웠습니다.</div>
+{% elif done == "gone" %}<div class="okbar" role="status">지웠습니다. 이 계수만 있던 관찰도 함께 지웠습니다.</div>{% endif %}
+{% if unknown %}<div class="errbar warn" role="status">처음 쓰는 종명입니다. 철자를 확인하세요:
+  {% for u in unknown %}<i>{{ u }}</i>{% if not forloop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+{% if errors %}<div class="errbar" role="alert">저장하지 않았습니다.<br>{% for e in errors %}{{ e }}<br>{% endfor %}</div>{% endif %}
+
+<form method="post" class="mcform" id="mcform" action="{% url 'manual_counts' site.code loc.code %}">
+  {% csrf_token %}
+  <h3>{% if entry %}고치기 — {{ entry.slide.sample.code }} · <span class="mono">{{ entry.slide.slug }}</span>{% else %}새로 적기{% endif %}</h3>
+  {% if entry %}<input type="hidden" name="entry" value="{{ entry.pk }}">
+  {% else %}
+  <div class="f"><label>층준과 관찰
+    <select name="target" required>
+      <option value="">고르세요</option>
+      {% for s in samples %}<optgroup label="{{ s.code }}">
+        <option value="{{ s.new }}"{% if f.target == s.new %} selected{% endif %}>{{ s.code }} — 새 관찰로 더하기</option>
+        {% for o in s.slides %}<option value="{{ o.v }}"{% if f.target == o.v %} selected{% endif %}>{{ s.code }} — {{ o.slug }}{% if o.badge %} ({{ o.badge }}){% endif %} 에 더하기</option>{% endfor %}
+      </optgroup>{% endfor %}
+    </select>
+    <span class="dim">목록에 없는 층준은 <a href="{% url 'system_settings' %}">시스템 설정</a>에서 시료를 먼저 만듭니다.</span></label></div>
+  {% endif %}
+
+  <fieldset><legend>종별 개체 수 (완형만)</legend>
+    <div id="sprows">
+    {% for sp, n in rows %}
+      <div class="sprow"><input type="text" name="sp" value="{{ sp }}" list="mc-names" maxlength="120" placeholder="종명" aria-label="종명" autocomplete="off">
+        <input type="number" name="n" value="{{ n }}" min="0" step="1" placeholder="개체" aria-label="개체 수"></div>
+    {% endfor %}
+    </div>
+    <button type="button" id="addrow" hidden>줄 더하기</button>
+    <span class="dim"><i>F. curta</i> 처럼 줄여 적어도 하나로 정해지면 속명을 채웁니다.</span>
+    <div class="f" style="margin-top:8px"><label>종명 없는 완형
+      <input type="number" name="n_unnamed" min="0" step="1" value="{{ f.n_unnamed|default_if_none:'' }}"></label>
+      <label>센 시야 수
+      <input type="number" name="n_views" min="0" step="1" value="{{ f.n_views|default_if_none:'' }}" placeholder="모르면 비움"></label></div>
+  </fieldset>
+
+  <fieldset><legend>센 범위</legend>
+    <label><input type="radio" name="complete" value="1" required{% if f.complete == "1" %} checked{% endif %}>
+      <span>나온 종을 전부 셌다 <span class="dim">— 종 비율(%)에 넣습니다</span></span></label>
+    <label><input type="radio" name="complete" value="0"{% if f.complete == "0" %} checked{% endif %}>
+      <span>일부 종만 셌다 <span class="dim">— 개체 수로만 보이고 비율에는 넣지 않습니다</span></span></label>
+  </fieldset>
+  <fieldset><legend>산출 목표</legend>
+    <label><input type="radio" name="in_goal" value="1" required{% if f.in_goal == "1" %} checked{% endif %}>
+      <span>목표에 넣는다 <span class="dim">— 완형 200·400 을 채우는 수에 더합니다</span></span></label>
+    <label><input type="radio" name="in_goal" value="0"{% if f.in_goal == "0" %} checked{% endif %}>
+      <span>넣지 않는다 <span class="dim">— 산출표의 수에는 들고 목표 달성에는 안 듭니다</span></span></label>
+  </fieldset>
+
+  <div class="f">
+    <label>센 사람 <input type="text" name="counted_by" value="{{ f.counted_by|default_if_none:'' }}" maxlength="60"></label>
+    <label>센 날 <input type="date" name="counted_on" value="{{ f.counted_on|default_if_none:'' }}"></label>
+  </div>
+  <div class="f"><label style="flex:1">메모 <textarea name="note" rows="2">{{ f.note|default_if_none:'' }}</textarea></label></div>
+  <button type="submit" class="btn">저장</button>
+  {% if entry %}<a href="{% url 'manual_counts' site.code loc.code %}">그만두기</a>{% endif %}
+  <datalist id="mc-names">{% for x in names %}<option value="{{ x }}">{% endfor %}</datalist>
+</form>
+
+<h3>적은 것 ({{ entries|length }})</h3>
+{% if entries %}
+<div class="mcwrap"><table class="mclist" id="mclist">
+  <thead><tr><th>층준</th><th>관찰</th><th>종별 개체 수</th><th>합</th><th>시야</th><th>비율</th><th>목표</th><th>센 사람 · 날 · 메모</th><th></th></tr></thead>
+  <tbody>{% for x in entries %}
+    <tr><td>{{ x.e.slide.sample.code }}</td>
+      <td><a href="{% url 'slide_tally' x.e.slide.slug %}">{{ x.e.slide.slug }}</a>{% if not x.e.slide.image_dir %} <span class="dim">사진 없음</span>{% endif %}</td>
+      <td>{% for r in x.rows %}<i>{{ r.species }}</i> {{ r.n }}{% if not forloop.last %}<br>{% endif %}{% endfor %}{% if x.e.n_unnamed %}{% if x.rows %}<br>{% endif %}<span class="dim">종명 없음</span> {{ x.e.n_unnamed }}{% endif %}</td>
+      <td class="n">{{ x.total }}</td><td class="n">{{ x.e.n_views|default_if_none:"" }}</td>
+      <td>{% if x.e.complete %}넣음{% else %}안 넣음 <span class="dim">일부 종만</span>{% endif %}</td>
+      <td>{% if x.e.in_goal %}넣음{% else %}안 넣음{% endif %}</td>
+      <td>{{ x.e.counted_by }}{% if x.e.counted_on %} {{ x.e.counted_on|date:"Y-m-d" }}{% endif %}{% if x.e.note %}<br><span class="dim">{{ x.e.note|linebreaksbr }}</span>{% endif %}</td>
+      <td><a href="?edit={{ x.e.pk }}">고치기</a>
+        <form method="post" class="delform" action="{% url 'manual_counts' site.code loc.code %}">{% csrf_token %}<input type="hidden" name="act" value="delete"><input type="hidden" name="entry" value="{{ x.e.pk }}">
+          <button type="submit">지우기</button></form></td></tr>
+  {% endfor %}</tbody></table></div>
+{% else %}<p class="dim">아직 없습니다.</p>{% endif %}
+<script>
+(function () {
+  var box = document.getElementById('sprows'), add = document.getElementById('addrow');
+  add.hidden = false;
+  add.addEventListener('click', function () {
+    var row = box.lastElementChild.cloneNode(true);
+    row.querySelectorAll('input').forEach(function (i) { i.value = ''; i.removeAttribute('value'); });
+    box.appendChild(row);
+    row.querySelector('input').focus();
+  });
+  document.querySelectorAll('.delform').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      if (!confirm('이 계수를 지웁니다. 되돌릴 수 없습니다. 계속할까요?')) e.preventDefault();
+    });
+  });
+})();
+</script>
+{% endblock %}

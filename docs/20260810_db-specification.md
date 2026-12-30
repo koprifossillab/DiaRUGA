@@ -229,6 +229,11 @@ flowchart LR
 | `discovered_at` / `copied_at` / `processed_at` | datetime | NAS 반입 이력 |
 | `created_at` / `updated_at` | datetime | 이 칸이 생기기 전 행은 `updated_at` 이 비어 있다 |
 
+**`image_dir` 가 비어 있으면 사진 없이 직접 입력한 관찰이다** (378 · 12-30). 계수는
+`ManualCount`(관찰 `PROTECT` · 시야 수 · `complete` 비율에 넣는가 · `in_goal` 목표에
+넣는가 · 종명 없는 완형 · 센 사람/날 · 메모)와 `ManualCountRow`(종명 · 수, 한 건 안에서
+종명 유일)에 산다. 사람이 적은 것이라 재생성 불가다.
+
 **지름길 property 가 넷 있다** — `slide.locality` · `slide.site` ·
 `slide.depth_cm` · `slide.sample_kind`. 시료를 거쳐 가고, **소속이 없는 관찰에서
 터지지 않게 한 겹 막아 두었다.** 질의에는 `sample__locality__site` 로 조인한다.
@@ -645,6 +650,7 @@ reconcile 5 · export 2.
 | `0029` | `RunBatch.recipe` |
 | **`0030`** | **`ObjectLink`·`ObjectLinkMember` 테이블 둘** (P11). 있는 테이블을 안 건드려 파이프라인 이미지를 함께 안 올려도 됐다 |
 | **`0031`** | **`ObjectReview.species` · `RunBatch.code`** + 제약 둘 (105) |
+| **`0060`** | **`ManualCount`·`ManualCountRow` 테이블 둘** (378). 더하기만 해서 파이프라인 이미지는 안 굽는다. 되돌리면 적은 계수가 사라진다 |
 
 **`0022` 는 되돌릴 수 없다.** 0019~0021 은 옛 칸을 그대로 두고 곁들이기만 해서
 판을 되돌리면 옛 코드가 그대로 돌았다.

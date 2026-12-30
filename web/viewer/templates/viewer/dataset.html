@@ -63,6 +63,12 @@
     </span>
   </nav>
 </div>
+{% if manual_entries %}
+{% comment %} 사진 없이 적은 계수 (378) — 아래 숫자에는 안 들고 산출표에만 든다 {% endcomment %}
+<p class="mannote">직접 입력한 계수 <b>{{ manual_entries }}</b>건이 이 관찰에 있습니다 —
+  아래 숫자에는 안 들고 <a href="{% url 'slide_tally' slug %}">산출표</a>에 들어갑니다{% if manual_loc %} ·
+  <a href="{% url 'manual_counts' manual_loc.site.code manual_loc.code %}">보기·고치기</a>{% endif %}</p>
+{% endif %}
 <p class="dsmeta dim mono">
   {% if site %}{{ site }} · {% endif %}{% if core %}{{ core }} · {% endif %}{% if sample_kind == "outcrop" or depth_cm %}{% include "viewer/_depth.html" with sample_kind=sample_kind depth_cm=depth_cm only %}{% if um_per_pixel %} · {% endif %}{% endif %}
   {% if um_per_pixel %}{{ um_per_pixel|floatformat:4 }} µm/px{% endif %}

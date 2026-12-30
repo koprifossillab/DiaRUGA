@@ -18,6 +18,9 @@ urlpatterns = [
     # 산출표 (P34) — 문헌 출현 기록(`Occurrence`)과 섞지 않으려고 `tally` 다
     path("loc/<str:site_code>/<str:core_code>/tally/", views.tally_page,
          name="tally"),
+    # 사진 없이 적는 계수 (378)
+    path("loc/<str:site_code>/<str:core_code>/counts/", views.manual_counts,
+         name="manual_counts"),
     path("loc/<str:site_code>/<str:core_code>/tally/taxa", views.tally_taxa_save,
          name="tally_taxa_save"),
     path("loc/<str:site_code>/<str:core_code>/tally/group", views.tally_group_edit,

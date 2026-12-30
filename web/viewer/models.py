@@ -529,6 +529,65 @@ class Slide(models.Model):
         return [s for s in qs if s.base_name == base]
 
 
+class ManualCount(models.Model):
+    """사진 없이 사람이 적은 계수 한 건 (378) — 종별 수는 `ManualCountRow`.
+
+    저장하지 않은 외부 시야에서 "*F. curta* 8 · *F. separanda* 3" 을 더 봤을 때
+    적는 자리다. **가짜 시야·검출·개체를 만들지 않는다** — 카탈로그·크기 통계·학습
+    자료·보충 시야는 이 표를 안 보고, 산출표(`tally.add_manual`)만 더한다.
+
+    **관찰에 붙는다.** 기존 관찰에 더하거나, 사진 없는 관찰(`image_dir=""`)을 새로
+    만들어 붙인다. 관찰을 합치면 따라간다(`observations.apply_merge`).
+
+    고르는 것 둘은 **서로 상관없다** (사용자 2026-12-30):
+
+    - `complete` — 나온 종을 전부 셌는가. 일부 종만 센 수를 비율에 넣으면 그 종의
+      % 가 실제보다 커진다. 거짓이면 개체 수로만 보이고 비율의 분자·분모에 안 든다.
+    - `in_goal` — 산출 목표(완형 200·400)에 넣는가.
+
+    현미경 계수(`Slide.mc_*`, P37)와 다르다 — 그쪽은 1 g 당 각 수를 내는 합계 하나다.
+
+    **재생성 불가한 자료다.** 관찰을 지울 때 말없이 사라지지 않게 `PROTECT` 다.
+    """
+
+    slide = models.ForeignKey(Slide, on_delete=models.PROTECT,
+                              related_name="manual_counts")
+    # 센 시야 수. 모르면 비운다 — 0 과 다르다. 시야당 개체에는 안 쓴다
+    n_views = models.PositiveIntegerField(null=True, blank=True)
+    complete = models.BooleanField()
+    in_goal = models.BooleanField()
+    # 완형으로 셌지만 종명을 못 붙인 것
+    n_unnamed = models.PositiveIntegerField(default=0, db_default=0)
+    counted_by = models.CharField(max_length=60, blank=True, default="", db_default="")
+    counted_on = models.DateField(null=True, blank=True)
+    note = models.TextField(blank=True, default="", db_default="")
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ["slide", "id"]
+
+    def __str__(self):
+        return f"{self.slide} 직접 입력 #{self.pk}"
+
+
+class ManualCountRow(models.Model):
+    """직접 입력 한 건 안의 종 하나. 종명은 산출표가 묶는 글자 그대로다."""
+
+    entry = models.ForeignKey(ManualCount, on_delete=models.CASCADE,
+                              related_name="rows")
+    species = models.CharField(max_length=120)
+    n = models.PositiveIntegerField()
+
+    class Meta:
+        ordering = ["id"]
+        constraints = [models.UniqueConstraint(fields=["entry", "species"],
+                                               name="uniq_manual_entry_species")]
+
+    def __str__(self):
+        return f"{self.species} {self.n}"
+
+
 class Viewpoint(models.Model):
     """시야 하나 (지금까지 "그룹" 이라 부른 것).
 

@@ -49,6 +49,8 @@
   table.tly tbody.foot td { color: var(--dim); border-bottom: 0; }
   table.tly tbody.foot tr:first-child td { border-top: 2px solid var(--line); }
   table.tly tbody.foot td.sp { font-style: normal; }
+  /* 사진 없이 적은 수 (378) — 칸의 수에 이미 들어 있는 몫 */
+  table.tly .man { font-size: 10.5px; color: var(--dim); margin-left: 4px; }
   /* 동정이 하나도 없는 열 — 빈 칸이 "안 나왔다" 로 읽히면 안 된다 */
   table.tly .noid { opacity: .45; }
   .tlyempty { padding: 18px; color: var(--dim); font-size: 13px; }
@@ -94,6 +96,7 @@
        href="?target={{ target }}&obs=1{% if unit == 'pct' %}&unit=pct{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}" class="{% if split_obs %}on{% endif %}">관찰마다</a>
   </span>
   {% include "viewer/_tally_target.html" %}
+  <a href="{% url 'manual_counts' site.code loc.code %}">직접 입력</a>
   <a class="dl" href="?format=csv&target={{ target }}{% if unit == 'pct' %}&unit=pct{% endif %}{% if split_obs %}&obs=1{% endif %}{% if sel_qs %}&{{ sel_qs }}{% endif %}">CSV 내려받기</a>
 </div>
 <p class="tlynote">
@@ -122,7 +125,7 @@
     {% for r in rows %}
     <tr>
       <td class="sp" title="{{ r.name }}"><i>{{ r.short }}</i></td>
-      {% for x in r.cells %}<td class="n{% if x.noid %} noid{% endif %}">{% if x.n %}{% if x.slug %}<a href="{% url 'catalog' x.slug %}?q={{ r.name|urlencode }}" title="{{ r.name }}">{% endif %}{% if unit == 'pct' %}{{ x.pct }}{% else %}{{ x.n }}{% endif %}{% if x.slug %}</a>{% endif %}{% endif %}</td>{% endfor %}
+      {% for x in r.cells %}<td class="n{% if x.noid %} noid{% endif %}">{% if x.n %}{% if x.slug %}<a href="{% url 'catalog' x.slug %}?q={{ r.name|urlencode }}" title="{{ r.name }}">{% endif %}{% if unit == 'pct' %}{{ x.pct|default_if_none:"" }}{% else %}{{ x.n }}{% endif %}{% if x.slug %}</a>{% endif %}{% if x.man %}<span class="man" title="{% if x.photo %}사진 {{ x.photo }} + {% endif %}직접 입력 {{ x.man }}{% if x.part %} (그중 {{ x.part }} 은 일부 종만 센 것 — % 에 안 든다){% endif %}">직접 {{ x.man }}</span>{% endif %}{% endif %}</td>{% endfor %}
       <td class="tot">{% if unit == 'pct' %}{{ r.total_pct }}{% else %}{{ r.total }}{% endif %}</td>
     </tr>
     {# 변종 — 위 종 줄에 이미 들어 있는 수를 나눈 것이다(합계에 안 더한다) #}
@@ -141,9 +144,13 @@
     <tr><td class="sp">종명 붙은 개체</td>{% for c in cols %}<td class="n">{{ c.n_identified }}</td>{% endfor %}<td class="tot">{{ total.n_identified }}</td></tr>
     <tr><td class="sp">세는 개체 (파편 제외)</td>{% for c in cols %}<td class="n">{{ c.n_counted }}</td>{% endfor %}<td class="tot">{{ total.n_counted }}</td></tr>
     <tr><td class="sp">동정률 %</td>{% for c in cols %}<td class="n">{% if c.id_pct is not None %}{{ c.id_pct }}{% endif %}</td>{% endfor %}<td class="tot">{% if total.id_pct is not None %}{{ total.id_pct }}{% endif %}</td></tr>
+    {% if man_any %}
+    <tr class="manrow"><td class="sp" title="나온 종을 전부 센 직접 입력 — 위 수와 % 에 이미 들어 있다">그중 직접 입력</td>{% for c in cols %}<td class="n">{% if c.n_manual %}{{ c.n_manual }}{% endif %}</td>{% endfor %}<td class="tot">{{ total.n_manual }}</td></tr>
+    {% if total.n_partial %}<tr class="manrow"><td class="sp" title="일부 종만 센 직접 입력 — 종 칸의 개체 수에는 들고, 종명 붙은 개체·세는 개체·% 에는 안 든다">직접 입력 · 일부 종만 (% 제외)</td>{% for c in cols %}<td class="n">{% if c.n_partial %}{{ c.n_partial }}{% endif %}</td>{% endfor %}<td class="tot">{{ total.n_partial }}</td></tr>{% endif %}
+    {% endif %}
     <tr><td class="sp" title="g0 부터 검토를 마친 시야 중 산출에 든 것 — 괄호는 그 뒤의 보충 시야">산출 시야 (보충)</td>{% for c in cols %}<td class="n">{{ c.n_scope }}{% if c.n_supp %} <span class="dim">({{ c.n_supp }})</span>{% endif %}</td>{% endfor %}<td class="tot">{{ total.n_scope }}{% if total.n_supp %} <span class="dim">({{ total.n_supp }})</span>{% endif %}</td></tr>
     {% if goal.n %}
-    <tr><td class="sp" title="목표 {{ goal.label }} — 관찰을 더한 열은 관찰 수만큼 목표도 더한다">{% if goal.mode == 'E' %}Eucampia{% else %}완형{% endif %} / 목표</td>{% for c in cols %}<td class="n">{{ c.goal_hit }}/{{ c.goal_n }}{% if not c.reached %} <span class="short">미달</span>{% endif %}</td>{% endfor %}<td class="tot"></td></tr>
+    <tr><td class="sp" title="목표 {{ goal.label }} — 관찰을 더한 열은 관찰 수만큼 목표도 더한다">{% if goal.mode == 'E' %}Eucampia{% else %}완형{% endif %} / 목표</td>{% for c in cols %}<td class="n">{{ c.goal_hit }}/{{ c.goal_n }}{% if c.n_manual_goal %} <span class="man">직접 {{ c.n_manual_goal }}</span>{% endif %}{% if not c.reached %} <span class="short">미달</span>{% endif %}</td>{% endfor %}<td class="tot"></td></tr>
     <tr><td class="sp">목표 달성률 %</td>{% for c in cols %}<td class="n">{{ c.target_pct }}</td>{% endfor %}<td class="tot"></td></tr>
     {% endif %}
     {% if goal.mode == 'E' %}

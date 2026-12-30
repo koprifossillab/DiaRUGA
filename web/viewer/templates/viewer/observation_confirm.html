@@ -33,6 +33,9 @@
     목록에서 촬영 순서가 뒤집힙니다 — 순서를 지키려면
     <code class="mono">{{ preview.other.slug }}</code> 쪽에서 이 관찰을 합치세요.</p>
   {% endif %}
+  {% if preview.manual_counts %}
+  <p>직접 입력한 계수 <b>{{ preview.manual_counts }}</b>건도 이 관찰로 옮깁니다.</p>
+  {% endif %}
   {% if preview.unassigned %}
   <p class="dim">시야에 안 묶인 사진 {{ preview.unassigned }}장도 함께 옮깁니다.</p>
   {% endif %}
