@@ -296,7 +296,7 @@ docker compose run --rm pipeline python pipeline/segment_diatoms.py --slide <slu
 
 ```bash
 python web/manage.py test viewer --exclude-tag browser   # 1,473개 · 45초
-python web/manage.py test viewer                         # 1,819개 (브라우저 346개 포함, 699초)
+python web/manage.py test viewer                         # 1,820개 (브라우저 347개 포함, 699초)
 # 3.14 는 multiprocessing 기본이 forkserver 라 --parallel 이 깨진다. 모듈을 나눠 프로세스를 여럿 띄우는 것은
 # 된다 — 시험 DB 이름에 pid 가 들어간다 (371 · 브라우저 여섯 묶음 2분 14초)
 ```

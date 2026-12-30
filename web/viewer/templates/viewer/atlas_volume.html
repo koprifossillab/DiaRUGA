@@ -1,6 +1,8 @@
 {% extends "viewer/atlas_base.html" %}
 {% load viewer_extras %}
 {% block title %}{{ atlas.label }} {{ volume.label }} — Diadiction{% endblock %}
+{% comment %} 쪽 바둑판도 화면 폭을 다 쓴다 (377) {% endcomment %}
+{% block mainclass %} class="wide"{% endblock %}
 {% block subtitle %}<a href="{% url 'atlas_works' %}" data-en="Plates">도판집</a> /
   {{ atlas.label }} / <b>{{ volume.label }}</b> · {{ total }}쪽{% endblock %}
 {% block nav %}

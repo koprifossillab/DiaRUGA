@@ -53,6 +53,8 @@
   .tx td { text-align: left; padding: 8px 14px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
   .tx td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .tx .tscroll { overflow-x: auto; }
+  /* 바둑판만 넓은 화면을 다 쓴다 (377) — 표와 요약줄은 늘리면 칸 사이가 벌어져 읽기 어렵다 */
+  .tx .tscroll, .txfacts { max-width: 1168px; }
   .tx .st { font-size: 12px; padding: 1px 7px; border-radius: 5px; background: var(--panel);
             color: var(--fg2); white-space: nowrap; }
   .tx .st.synonym, .tx .st.unassessed { background: var(--warn-bg); color: var(--warn-fg); }

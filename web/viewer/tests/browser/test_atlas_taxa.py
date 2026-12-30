@@ -3,6 +3,7 @@
 - 1번 — 권역·시대를 하나만 보내거나, 고른 것을 안 남기면 실패한다
 - 3번 — 첫 화면의 바둑판이 왼쪽 목록과 따로 거르거나, 고른 것을 주소에 안
   남기면 실패한다 (368)
+- 넓은 화면 — 본문에 폭 상한을 다시 걸어 바둑판 오른쪽이 비면 실패한다 (377)
 - 2번 — 비교 화면을 빈 주소로 열 때 담은 것을 지우면 실패한다
 """
 import json
@@ -80,6 +81,21 @@ class AtlasTaxaTest(BrowserTestCase):
         self.assertIn("맞는 종이 없습니다", page.inner_text("#hmsay"))
         page.click("#hmclear")
         self.cards(page, ["Aaa korea", "Bbb polar", "Ccc north"])
+
+    def test_넓은_화면에서_바둑판이_오른쪽_끝까지_간다(self):
+        page = self.open(reverse("atlas"))
+        self.cards(page, ["Aaa korea", "Bbb polar", "Ccc north"])
+        box = """() => { const r = s => document.querySelector(s).getBoundingClientRect();
+            return {side: r('.dxside').width, right: r('#hmgrid').right,
+                    cols: getComputedStyle(document.querySelector('#hmgrid'))
+                          .gridTemplateColumns.split(' ').length}; }"""
+        page.set_viewport_size({"width": 1440, "height": 900})
+        narrow = page.evaluate(box)
+        page.set_viewport_size({"width": 2560, "height": 900})
+        wide = page.evaluate(box)
+        self.assertGreater(wide["right"], 2560 - 60, "바둑판 오른쪽이 비었다")
+        self.assertGreater(wide["cols"], narrow["cols"])
+        self.assertEqual(wide["side"], narrow["side"], "왼쪽 목차의 폭이 바뀌었다")
 
     def test_비교_메뉴는_담은_것을_들고_간다(self):
         page = self.open(reverse("atlas"))

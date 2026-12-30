@@ -43,7 +43,8 @@
   /* 분류 목록이 붙는 화면 — 왼쪽 목록은 제 안에서 구른다 */
   main.dxmain { max-width: none; padding: 0; }
   .dxcols { display: flex; align-items: flex-start; }
-  .dxbody { flex: 1 1 auto; min-width: 0; max-width: 1240px; padding: 30px 36px 70px; }
+  /* 본문은 화면 끝까지 쓴다 (377) — 바둑판이 칸을 더 놓는다. 표·글의 폭은 각자 정한다 */
+  .dxbody { flex: 1 1 auto; min-width: 0; padding: 30px 36px 70px; }
   /* 클래스 없는 단추·고르기 칸의 기본 모양 — 화면마다 다시 적지 않는다.
      `:where` 라 각 화면의 규칙이 그대로 이긴다 */
   :where(main) button:not([class]), :where(main select) {
