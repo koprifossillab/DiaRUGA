@@ -21,11 +21,11 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
 
 - [ ] **P38 답의 변종·품종 159행을 싣는다** (367) — `taxon_names` 열쇠가 종 단위라 뺐다. 판정표가 변종까지
   짚게 고치고(`AtlasEntry.infra` 는 이미 있다) 화면도 맞춘다. 판이 필요하다
-- [ ] **AlgaeBase 로 확인할 학명 15개** — PM 작업에서 나온 이름. **PM OCR 이 다 끝나면 한 번에 묻는다**(사용자 12-28):
-  1988 Kim & Park *Cocconeis schuetii* · *Licmophora juergensii* · *Navicula grevillei* · *N. grimmei* var.
-  *rostellata* · *Nitzschia cylindra* · *N. sublinearis* · *Pseudogomphonema groenlandicum* · *Thalassiosira
-  gracilis* var. *expecta* / 1988 Koizumi *Melosira distans* var. *alpigena* · var. *lirata* · *M. granulata* var.
-  *curvata* · *M. islandica* f. *curvata* / 2013 塩見 *Achnanthes hauckiana* · *Amphora ventricosa* · *Nitzschia littoralis*
+- [ ] **AlgaeBase 로 확인할 학명 — `Diadiction/temp/algaebase_todo_20261230.md`** (2026-12-30 에 냈다). 종 246 ·
+  철자 43 · 변종 196. PM 작업에서 나온 15개도 들어 있다. 12월 목록(883종)이 WoRMS 자료에 나오는 이름까지
+  "물은 것" 으로 치고 빼서 안 물은 종이 남아 있었다 — **다음에 목록을 만들 때는 `taxon_names.json` 에 있는지만
+  본다.** 이미 물었는데 「확인 필요」 로 남은 254종은 같은 자리 `algaebase_unresolved_20261230.md`
+- [ ] **이미 받은 답에서 나오는 이름 42개를 판정표에 옮긴다** — 목록은 위 파일 끝 「안 묻는 것」. 아래 둘도 여기 든다
 - [ ] **받은 답 둘을 고친 이름에 옮겨 적는다** — 대조표에 오타로만 있어 현재 학명이 안 뜬다.
   *Baxteria brunii* → *Baxteriopsis brunii* · *Stephanopyxis schulzii* → *Costopyxis schulzii*
 - [ ] **`1986-lee-sekorea` 의 크롭** — PM 에 다른 스캔만 있어 기다려도 안 끝난다. 나머지 일곱 편은 376 에서
