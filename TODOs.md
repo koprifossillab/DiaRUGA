@@ -24,7 +24,7 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
 - [ ] **AlgaeBase 로 확인할 학명 — `Diadiction/temp/algaebase_todo_20261230.md`** (2026-12-30 에 냈다). 종 246 ·
   철자 43 · 변종 196. PM 작업에서 나온 15개도 들어 있다. 12월 목록(883종)이 WoRMS 자료에 나오는 이름까지
   "물은 것" 으로 치고 빼서 안 물은 종이 남아 있었다 — **다음에 목록을 만들 때는 `taxon_names.json` 에 있는지만
-  본다.** 이미 물었는데 「확인 필요」 로 남은 254종은 같은 자리 `algaebase_unresolved_20261230.md`
+  본다.** 이미 물었는데 「확인 필요」 로 남은 254종도 그 파일 5번에 있다
 - [ ] **이미 받은 답에서 나오는 이름 42개를 판정표에 옮긴다** — 목록은 위 파일 끝 「안 묻는 것」. 아래 둘도 여기 든다
 - [ ] **받은 답 둘을 고친 이름에 옮겨 적는다** — 대조표에 오타로만 있어 현재 학명이 안 뜬다.
   *Baxteria brunii* → *Baxteriopsis brunii* · *Stephanopyxis schulzii* → *Costopyxis schulzii*
