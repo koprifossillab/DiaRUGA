@@ -23,6 +23,9 @@
 
 - **API 의 `page` 는 0부터 센다.** 화면과 MCP 는 1부터다. 그대로 쓰면 캡션
   쪽이 잘리는데 예외는 안 난다
+- **ODP 온라인판은 본문 여백에 도판의 축소 그림이 있다**(376). PM 은 그것도
+  `Plate P1` 로 읽어 상자를 낸다 — 앞쪽에 있어서 그냥 두면 거기서 잘린다.
+  `drop_thumbs` 가 버린다. 2002 Iwai 의 33장이 그렇게 배포됐었다
 - 상자는 두 겹이다 — 그림은 쪽의 천분율, 패널은 **그 그림의** 천분율
 """
 from __future__ import annotations
@@ -132,6 +135,46 @@ def rel(key: str, plate: int, fig) -> str:
 
 # ── 받기 ───────────────────────────────────────────────────────────────
 
+def drop_thumbs(figs: list[dict], loose: dict[int, list[dict]]) -> list[dict]:
+    """본문 여백의 축소 그림을 버린다 (376).
+
+    같은 도판이 다른 쪽에 네 배 넘게 크게 있으면 작은 쪽이 축소 그림이다. 큰
+    도판이 번호 없는 그림 여럿(`loose`)으로 갈려 있으면 버리기 전에 **축소
+    그림에서의 자리로 번호를 옮긴다** — 수가 같고 하나씩 짝이 맞을 때만이다.
+    """
+    def center(b, u):
+        return ((b[0] + b[2]) / 2 - u[0]) / (u[2] - u[0]), ((b[1] + b[3]) / 2 - u[1]) / (u[3] - u[1])
+
+    out = []
+    for f in figs:
+        if any(g["plate"] == f["plate"] and g["page"] != f["page"]
+               and _area(g["bbox"]) > 4 * _area(f["bbox"]) for g in figs):
+            continue
+        parts = [g for g in loose.get(f["plate"], []) if g["page"] != f["page"]]
+        if parts and len({g["page"] for g in parts}) == 1:
+            bs = [g["bbox"] for g in parts]
+            u = [min(b[0] for b in bs), min(b[1] for b in bs),
+                 max(b[2] for b in bs), max(b[3] for b in bs)]
+            if _area(u) > 4 * _area(f["bbox"]):
+                pb = [b for _, b in f["panels"]]
+                v = [min(b[0] for b in pb), min(b[1] for b in pb),
+                     max(b[2] for b in pb), max(b[3] for b in pb)]
+                hit = []
+                for _, b in f["panels"]:
+                    x, y = center(b, v)
+                    hit.append(min(range(len(bs)), key=lambda i: (center(bs[i], u)[0] - x) ** 2
+                                   + (center(bs[i], u)[1] - y) ** 2))
+                if sorted(hit) != list(range(len(bs))):
+                    raise SystemExit(f"도판 {f['plate']}: 축소 그림과 큰 도판의 짝이 안 맞는다")
+                w, h = u[2] - u[0], u[3] - u[1]
+                f = {"id": parts[0]["id"], "page": parts[0]["page"], "plate": f["plate"], "bbox": u,
+                     "panels": [[lab, [round((bs[i][0] - u[0]) * 1000 / w, 1), round((bs[i][1] - u[1]) * 1000 / h, 1),
+                                       round((bs[i][2] - u[0]) * 1000 / w, 1), round((bs[i][3] - u[1]) * 1000 / h, 1)]]
+                                for (lab, _), i in zip(f["panels"], hit)]}
+        out.append(f)
+    return out
+
+
 def fetch(key: str, sha256: str, by_id: dict[int, int] | None = None) -> int:
     """상자를 받아 적는다. `by_id`(그림 번호 → 도판)가 있으면 그 그림만 —
     PDF 가 없는 문헌은 도판 이름이 `図19` 처럼 제각각이라 번호로 짚는다."""
@@ -148,6 +191,12 @@ def fetch(key: str, sha256: str, by_id: dict[int, int] | None = None) -> int:
              "panels": [[p["label"], p["bbox_figure_1000"]] for p in f["panels"]
                         if not p["annotation"]]}
             for f in doc["figures"] if plates(f) is not None and f["panels"]]
+    loose: dict[int, list[dict]] = {}
+    for f in doc["figures"]:
+        if plates(f) is not None and not f["panels"]:
+            loose.setdefault(plates(f), []).append(
+                {"id": f["id"], "page": f["page"] + 1, "bbox": f["bbox_page_1000"]})
+    figs = drop_thumbs(figs, loose)
     if doc["state"] != "done" or not figs:
         return 0
     DATA.mkdir(parents=True, exist_ok=True)

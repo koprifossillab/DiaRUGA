@@ -23,6 +23,18 @@
 
 ## 뷰어
 
+### `v0.51.2` — 12-30 (마이그레이션 없음 · 파이프라인은 안 굽는다 · 뒤처리 `import_atlas.py`·`import_biodatums.py`)
+
+**남은 논문 7편의 크롭을 PaperMeister 상자로 바꾼다** ([376](devlog/20261230_376_pm-figure-boxes-last-7.md))
+
+- 351자리. 옆 그림과 캡션 글자가 안 들어온다
+- Iwai & Winter 2002 의 크롭 408자리가 본문 여백의 축소 그림에서 잘려 작게 뜨던 것을 바로잡는다
+
+**Kato (2024) 의 기준면을 원문 표로 갈아 끼운다** ([375](devlog/20261230_375_kato2024-original-table.md))
+
+- Warnock (2025) 을 거친 3행이 빠지고 원문 16행이 들어온다(기준면 1,430). *Thalassiosira lentiginosa* 3.47 Ma 는
+  LO 가 아니라 FO 다
+
 ### `v0.51.1` — 12-29 (마이그레이션 없음 · 파이프라인은 안 굽는다 · 뒤처리 없음)
 
 **도감의 없는 쪽으로 가던 링크 둘을 고친다** ([374](devlog/20261229_374_offline-diadiction-v2.md))

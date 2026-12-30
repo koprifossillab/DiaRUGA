@@ -28,7 +28,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig01.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig1.png"
     }
    ],
    "extra": {},
@@ -54,7 +54,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig02.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig2.png"
     }
    ],
    "extra": {},
@@ -80,7 +80,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig03.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig3.png"
     }
    ],
    "extra": {},
@@ -106,7 +106,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig04.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig4.png"
     }
    ],
    "extra": {},
@@ -132,7 +132,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig05.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig5.png"
     }
    ],
    "extra": {},
@@ -158,7 +158,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig06.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig6.png"
     }
    ],
    "extra": {},
@@ -184,7 +184,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig07.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig7.png"
     },
     {
      "plate": 1,
@@ -195,7 +195,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig08.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig8.png"
     },
     {
      "plate": 2,
@@ -206,7 +206,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig02.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig2.png"
     },
     {
      "plate": 2,
@@ -217,7 +217,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig03.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig3.png"
     },
     {
      "plate": 4,
@@ -228,7 +228,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig02.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig2.png"
     },
     {
      "plate": 4,
@@ -239,7 +239,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig03.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig3.png"
     }
    ],
    "extra": {},
@@ -265,7 +265,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig09.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig9.png"
     }
    ],
    "extra": {},
@@ -291,7 +291,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig10.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig10.png"
     },
     {
      "plate": 1,
@@ -302,7 +302,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig11.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig11.png"
     }
    ],
    "extra": {},
@@ -328,7 +328,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig12.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig12.png"
     }
    ],
    "extra": {},
@@ -354,7 +354,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig13.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig13.png"
     }
    ],
    "extra": {},
@@ -380,7 +380,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig14.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig14.png"
     }
    ],
    "extra": {},
@@ -406,7 +406,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl1_fig15.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl1_fig15.png"
     }
    ],
    "extra": {},
@@ -432,7 +432,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig01.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig1.png"
     }
    ],
    "extra": {},
@@ -458,7 +458,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig04.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig4.png"
     }
    ],
    "extra": {},
@@ -484,7 +484,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig05.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig5.png"
     },
     {
      "plate": 2,
@@ -495,7 +495,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig06.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig6.png"
     }
    ],
    "extra": {},
@@ -521,7 +521,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig07.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig7.png"
     }
    ],
    "extra": {},
@@ -547,7 +547,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig08.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig8.png"
     }
    ],
    "extra": {},
@@ -573,7 +573,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig09.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig9.png"
     },
     {
      "plate": 2,
@@ -584,7 +584,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig10.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig10.png"
     }
    ],
    "extra": {},
@@ -610,7 +610,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig11.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig11.png"
     }
    ],
    "extra": {},
@@ -636,7 +636,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl2_fig12.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl2_fig12.png"
     }
    ],
    "extra": {},
@@ -662,7 +662,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl3_fig01.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl3_fig1.png"
     }
    ],
    "extra": {},
@@ -688,7 +688,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl3_fig02.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl3_fig2.png"
     }
    ],
    "extra": {},
@@ -714,7 +714,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl3_fig03.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl3_fig3.png"
     }
    ],
    "extra": {},
@@ -740,7 +740,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl3_fig04.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl3_fig4.png"
     }
    ],
    "extra": {},
@@ -766,7 +766,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl3_fig05.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl3_fig5.png"
     }
    ],
    "extra": {},
@@ -792,7 +792,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig01.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig1.png"
     }
    ],
    "extra": {},
@@ -818,7 +818,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig04.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig4.png"
     }
    ],
    "extra": {},
@@ -844,7 +844,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig05.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig5.png"
     }
    ],
    "extra": {},
@@ -870,7 +870,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig06.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig6.png"
     }
    ],
    "extra": {},
@@ -896,7 +896,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig07.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig7.png"
     }
    ],
    "extra": {},
@@ -922,7 +922,7 @@
      "pdf_plate_page": null,
      "volume": null,
      "note": null,
-     "crop_image": "atlas/2003-arney-kerguelen/crops/pl4_fig08.png"
+     "crop_image": "atlas/2003-arney-kerguelen/pm/pl4_fig8.png"
     }
    ],
    "extra": {},

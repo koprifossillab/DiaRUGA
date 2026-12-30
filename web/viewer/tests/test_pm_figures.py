@@ -61,8 +61,40 @@ class BoxesTest(SimpleTestCase):
         fig = json.loads((pm.DATA / "x.json").read_text())["figures"][0]
         self.assertEqual((fig["page"], fig["plate"]), (49, 6))
 
+    def test_여백의_축소_그림은_버린다(self):
+        """376. ODP 온라인판은 본문 여백에 도판의 축소 그림이 있고 그것이 앞쪽에 온다
+        — 2002 Iwai 의 33장이 거기서 잘려 배포됐었다."""
+        big = {"id": 2, "page": 20, "plate": 1, "bbox": [100, 100, 900, 900], "panels": [["1", [0, 0, 9, 9]]]}
+        small = {"id": 1, "page": 3, "plate": 1, "bbox": [700, 100, 900, 300], "panels": [["1", [0, 0, 9, 9]]]}
+        self.assertEqual(pm.drop_thumbs([small, big], {}), [big])
+
+    def test_번호_없이_갈린_도판은_축소_그림의_자리로_번호를_받는다(self):
+        small = {"id": 1, "page": 3, "plate": 1, "bbox": [700, 100, 900, 300],
+                 "panels": [["1", [0, 0, 480, 1000]], ["2", [520, 0, 1000, 1000]]]}
+        # 일부러 오른쪽 그림을 앞에 둔다 — 나온 순서로 붙이면 1·2 가 뒤바뀐다
+        loose = {1: [{"id": 9, "page": 20, "bbox": [520, 100, 900, 900]},
+                     {"id": 8, "page": 20, "bbox": [100, 100, 480, 900]}]}
+        (got,) = pm.drop_thumbs([small], loose)
+        self.assertEqual((got["page"], got["bbox"]), (20, [100, 100, 900, 900]))
+        self.assertEqual(dict(got["panels"]), {"1": [0, 0, 475, 1000], "2": [525, 0, 1000, 1000]})
+        loose[1].pop()
+        with self.assertRaises(SystemExit):     # 수가 다르면 지어내지 않고 멈춘다
+            pm.drop_thumbs([small], loose)
+
 
 class IndexTest(SimpleTestCase):
+    def test_상자의_쪽이_도판의_쪽이다(self):
+        """376. 딴 쪽에서 잘린 크롭은 예외 없이 작거나 다른 그림으로 붙는다."""
+        from parse_paper_atlas import PAPER_META
+        from plate_figs import SOURCE
+        n = 0
+        for stem, m in PAPER_META.items():
+            for (pl, _), (page, _b) in pm.boxes(m["atlas_key"]).items():
+                if pl in SOURCE[stem]:
+                    n += 1
+                    self.assertEqual(page, SOURCE[stem][pl][1], (m["atlas_key"], pl))
+        self.assertGreater(n, 10000)
+
     def test_색인이_pm_크롭을_가리키면_상자가_있다(self):
         """상자 없이 `pm/` 을 가리키면 화면에 빈 그림이 뜬다."""
         n = 0

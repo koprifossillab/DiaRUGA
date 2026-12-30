@@ -28,9 +28,8 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
   *curvata* · *M. islandica* f. *curvata* / 2013 塩見 *Achnanthes hauckiana* · *Amphora ventricosa* · *Nitzschia littoralis*
 - [ ] **받은 답 둘을 고친 이름에 옮겨 적는다** — 대조표에 오타로만 있어 현재 학명이 안 뜬다.
   *Baxteria brunii* → *Baxteriopsis brunii* · *Stephanopyxis schulzii* → *Costopyxis schulzii*
-- [ ] **PM 처리가 안 끝난 논문 7편의 크롭 교체** — 2002 Olschesky · 2003 Arney · Bohaty · Maruyama ·
-  Sanfilippo · 2004 Barron · 2005 Winter. 끝나면 `tools/pm_figures.py --fetch --cut` 뒤 색인을 다시 뽑는다
-  (12편은 366 에서 끝냈다). `1986-lee-sekorea` 는 PM 에 다른 스캔만 있어 기다려도 안 끝난다
+- [ ] **`1986-lee-sekorea` 의 크롭** — PM 에 다른 스캔만 있어 기다려도 안 끝난다. 나머지 일곱 편은 376 에서
+  끝냈다
 
 ## 현미경 계수 — 전수 기준 (351 · 2026-12-11)
 
