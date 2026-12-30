@@ -189,8 +189,9 @@ def window(from_text: str, to_text: str) -> tuple[float | None, float | None]:
     return lo, hi
 
 
-# 연령 추정에 쓰는 신뢰도 — 원문을 못 본 재인용(`mid`)은 뺀다 (373). *Thalassiosira
-# lentiginosa* 는 지금도 사는데 그런 행 하나가 LO 3.47 Ma 라고 적는다
+# 연령 추정에 쓰는 신뢰도 — 원문을 못 본 재인용(`mid`)은 뺀다 (373). 옮긴
+# 쪽이 틀리는 일이 실제로 있다 — Warnock (2025) 본문이 Kato (2024) 의 *Thalassiosira
+# lentiginosa* FO 3.47 Ma 를 LO 로 적어, 지금도 사는 종이 사라진 것이 됐었다 (375)
 CHECKED = ("high", "recite")
 
 

@@ -75,7 +75,9 @@ SRC_JSONS = (SRC_JSON, SRC_DIR / "gersonde_burckle1990.json",
              SRC_DIR / "whitehead_bohaty2003.json", SRC_DIR / "thierstein1991.json",
              SRC_DIR / "ciesielski1983.json", SRC_DIR / "koizumi1992.json",
              SRC_DIR / "koizumi_tanimura1985.json",
-             SRC_DIR / "barron_gladenkov1995.json", SRC_DIR / "winter2005.json")
+             SRC_DIR / "barron_gladenkov1995.json", SRC_DIR / "winter2005.json",
+             # Warnock 경유 재인용 3행을 원문 표로 대신한다 (375 · 2026-12-30)
+             SRC_DIR / "kato2024.json")
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "atlas" / "biodatum" / "datums.json"
 TAXON_NAMES = REPO / "taxon_names.json"

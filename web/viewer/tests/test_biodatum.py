@@ -650,9 +650,17 @@ class ImportBiodatumsTests(DiaRUGATestCase):
         # **12-09 에 ODP 남극 논문 다섯이 왔다**(348) — H&M 175 · B&B 32 ·
         # Fenner 45 · Arney 21 · Bohaty 26 = 299, 대 6 + 23: 804 + 299 = 1103.
         # **12-29 에 일곱이 더 왔다**(371) — Whitehead 6 · Thierstein 5 ·
-        # Ciesielski 13 · Koizumi 109 · K&T 53 · B&G 112 · Winter 16 = 314, 대 15
-        self.assertEqual((nr, nd, nz), (27, 1417, 115))
-        self.assertEqual(Biodatum.objects.exclude(via="").count(), 102)
+        # Ciesielski 13 · Koizumi 109 · K&T 53 · B&G 112 · Winter 16 = 314, 대 15.
+        # **12-30 에 Kato (2024) 를 원문 표로 갈아 끼웠다**(375) — Warnock 경유
+        # 3행이 빠지고 16행이 들어왔다: 1417 − 3 + 16 = 1430
+        self.assertEqual((nr, nd, nz), (27, 1430, 115))
+        self.assertEqual(Biodatum.objects.exclude(via="").count(), 99)
+        # Warnock 본문이 T. lentiginosa 의 FO 를 LO 로 옮겨 적었다 — 현생종이라
+        # LO 가 남으면 사라진 종으로 읽힌다 (375)
+        kato = Biodatum.objects.filter(reference__key="kato2024")
+        self.assertEqual((kato.count(), kato.exclude(via="").count()), (16, 0))
+        self.assertEqual([(b.datum, b.age) for b in kato.filter(
+            binomial="Thalassiosira lentiginosa")], [("FO", 3.47)])
         # 원문 미대조(low) 행은 이제 없다 — 다시 생기면 누가 웹 요약을 넣은 것이다
         self.assertEqual(Biodatum.objects.filter(confidence="low").count(), 0)
         wi = Biodatum.objects.filter(reference__key="winter_iwai2002")
@@ -680,7 +688,7 @@ class ImportBiodatumsTests(DiaRUGATestCase):
         for key in ("harwood_maruyama1992", "baldauf_barron1991", "fenner1991",
                     "arney2003", "bohaty2003", "whitehead_bohaty2003",
                     "thierstein1991", "ciesielski1983", "koizumi1992",
-                    "koizumi_tanimura1985", "barron_gladenkov1995", "winter2005"):
+                    "koizumi_tanimura1985", "barron_gladenkov1995", "winter2005", "kato2024"):
             self.assertTrue(Reference.objects.get(key=key).note.startswith("반입 판단("), key)
         # 출처마다 권역이 있다 — 없으면 권역 체크박스가 그 점을 조용히 뺀다
         self.assertEqual([r["key"] for r in d["references"]
@@ -689,7 +697,7 @@ class ImportBiodatumsTests(DiaRUGATestCase):
                           if z not in bd.AREA_OF_SCHEME], [])
         # 두 번 넣어도 같다
         self.mod.put(d)
-        self.assertEqual(Biodatum.objects.count(), 1417)
+        self.assertEqual(Biodatum.objects.count(), 1430)
         self.assertEqual(Reference.objects.count(), 27)
         # 재인용 겹침 — (모델까지) 값이 같은 것이 41. Warnock Table 2 가 Cody
         # 값을 옮긴 48행 중 42행이 연령이 같은데, 그중 LO Hemidiscus karstenii

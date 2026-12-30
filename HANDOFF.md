@@ -19,7 +19,7 @@ NAS 의 `DiatomPhotos/`).
 안 정했다**([251](devlog/20261030_251_yolo5-training.md) — 4.2절) —
 **12-29 17:16 에 `v0.51.1` 을 내보냈다** (마이그레이션 없음 · 뒤처리 없음 · 사본 `manual/DiaRUGA_20261229_171547_before-v0.51.1.db` · smoke 통과 · [374](devlog/20261229_374_offline-diadiction-v2.md) **도감의 없는 쪽으로 가던 링크 둘을 고친다** — 악센트가 든 종명, 쪽이 건너뛰는 두 쪽 보기). 오프라인 도감 **`v2.0.0`** 을 NAS `Diadiction/offline/` 에 놓았다(뷰어 화면을 그대로 굽는다 · `tools/bake_offline_site.py` · 다음 갱신은 사용자가 말할 때만).
 
-그 앞 **12-29 14:54 에 `v0.51.0` 을 내보냈다** (마이그레이션 없음 · 뒤처리 없음 · 사본 `manual/DiaRUGA_20261229_145356_before-v0.51.0.db` · smoke 통과 · [372](devlog/20261229_372_biodatum-one-column-per-species.md) **기준면 그림에서 같은 종을 한 열로 합친다** · [373](devlog/20261229_373_sample-age-estimate.md) **슬라이드의 종으로 시료의 연령을 추정한다**). Kato 2024 원문을 PM 에 올렸다(OCR 대기) — 읽히면 *T. lentiginosa* LO 3.47 Ma(FO 오기로 보인다)를 확인하고 재인용 값을 원문 값으로 바꾼다.
+그 앞 **12-29 14:54 에 `v0.51.0` 을 내보냈다** (마이그레이션 없음 · 뒤처리 없음 · 사본 `manual/DiaRUGA_20261229_145356_before-v0.51.0.db` · smoke 통과 · [372](devlog/20261229_372_biodatum-one-column-per-species.md) **기준면 그림에서 같은 종을 한 열로 합친다** · [373](devlog/20261229_373_sample-age-estimate.md) **슬라이드의 종으로 시료의 연령을 추정한다**). Kato 2024 는 [375](devlog/20261230_375_kato2024-original-table.md) 에서 원문 표로 갈아 끼웠다(기준면 1,430) — **아직 판에 안 실렸다. 다음 판 배포 뒤 `import_biodatums.py` 를 돌린다.**
 
 **12-29 14:24 에 `v0.50.2` 를 내보냈다** (마이그레이션 없음 · 뒤처리 `import_biodatums.py` 끝 · 사본 `manual/DiaRUGA_20261229_142337_before-v0.50.2.db` · smoke 통과 · [371](devlog/20261229_371_biodatums-seven-papers.md) **새로 들어온 문헌 일곱의 기준면을 더한다** — 기준면 1,103 → 1,417 · 문헌 27 · 대 115). 반입 뒤 `check_db.py` 의 문제 4건은 반입 전 사본에도 같은 수로 있다.
 
