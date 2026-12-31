@@ -24521,10 +24521,10 @@
  },
  {
   "binomial": "Triceratium polyeystinorum",
-  "status": "accepted",
+  "status": "absent",
   "valid_name": "",
   "source": "worms-master-20260814",
-  "note": "그대로 유효 · algaebase_day37_1801-1845.md · (그대로 유효로 간주) · 도감 표기 오탈자(polyeystinorum→polycystinorum, c/e 오독) — 직접 검색으로 확인. AlgaeBase에 종 자체 항목 없이 변종(\"Triceratium abyssorum var. polycystinorum\")만 존재 · algaebase_day7_priority-148.md 은 AlgaeBase에 없음",
+  "note": "12-31 정정: 유효 → 없음 — Triceratium polycystinorum 의 오식이고 그 철자로도 AlgaeBase 에 종 항목이 없다 · 그대로 유효 · algaebase_day37_1801-1845.md · (그대로 유효로 간주) · 도감 표기 오탈자(polyeystinorum→polycystinorum, c/e 오독) — 직접 검색으로 확인. AlgaeBase에 종 자체 항목 없이 변종(\"Triceratium abyssorum var. polycystinorum\")만 존재 · algaebase_day7_priority-148.md 은 AlgaeBase에 없음",
   "checked": ""
  },
  {

@@ -67,5 +67,10 @@ deploy/host/dbrun.sh import_taxon_names.py --src /data3/DiaRUGA/tmp/taxon_names_
 
 - 5번의 247행 — 답이 오면 같은 파일의 다음 판으로 갈아 끼운다(누적이면 `TODO1230_ANSWERED` 만 바꾼다)
 - 변종·품종 355행 — 판정표가 변종까지 짚게 고친 뒤
-- *Triceratium polyeystinorum*(Schmidt 색인의 오식)이 「유효」 로 들어 있다. 08월 조회의 비고를 보면 종 항목 없이
-  변종만 있는데 "유효로 간주" 한 값이다. 바른 철자 쪽을 이번에 「없음」 으로 넣어 둘이 어긋난다 — 고칠지는 사람이 정한다
+
+## 뒤에 고친 것 — *Triceratium polyeystinorum*
+
+Schmidt 색인의 오식인데 「유효」 로 들어 있었다. 08월 조회의 비고를 보면 종 항목 없이 변종만 있는데 "유효로 간주" 한
+값이다. 바른 철자를 「없음」 으로 넣어 둘이 어긋났고, 사용자가 오식이 맞다고 해서 「없음」 으로 바꿨다(`FIX`).
+accepted 1,504 · absent 164. 같은 날 다시 반입했다 — `--src /data3/DiaRUGA/tmp/taxon_names_20261231b.json` ·
+사본 `manual/` 의 `before-379b`.
