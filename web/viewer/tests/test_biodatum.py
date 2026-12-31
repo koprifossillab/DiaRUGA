@@ -611,6 +611,37 @@ class TaxonNamesAnswerTests(DiaRUGATestCase):
         with self.assertRaises(SystemExit):
             self.mod.from_answered_md(path, "t")
 
+    def test_갈래마다_칸이_다른_표를_읽는다(self):
+        """12-30 목록(379) — 철자 갈래는 판정 칸이 바른 이름의 것이고, 변종은 뺀다."""
+        md = (
+            "## 1. 종\n| [x] | *Aaa bbb* | 자리 | **Ccc bbb Author** | 갱신 2020 |\n"
+            "| [ ] | *Aaa skip* | 자리 | | |\n"
+            "## 2. 철자\n"
+            "| [x] | *Aaa vali* | *Aaa valid* | 유효 | 자리 | |\n"
+            "| [x] | *Aaa oldd* | *Aaa old* | 이명 → Ddd old | 자리 | 비고 |\n"
+            "| [x] | *Aaa opne* | *Aaa open* | 확인 필요 | 자리 | |\n"
+            "| [ ] | *Cyclotella stylorum* | *Cyclotella stilorum* | 없음 | 자리 | 갱신 2020 |\n"
+            "## 3. 변종\n| [x] | *Aaa bbb var. ccc* | 자리 | AlgaeBase 에 없음 | |\n"
+            "## 5. 다시\n| [x] | *Aaa again* | 자리 | (그대로 유효) | 갱신 2026 |\n"
+        )
+        known = {"Aaa valid": {"status": "accepted", "valid_name": ""},
+                 "Aaa old": {"status": "synonym", "valid_name": "Ddd old"},
+                 "Aaa open": {"status": "unassessed", "valid_name": ""}}
+        path = self._tmp / "todo.md"
+        path.write_text(md, encoding="utf-8")
+        new, again = self.mod.from_todo1230(known, path, "t")
+        self.assertEqual({b: (r["status"], r["valid_name"]) for b, r in new.items()}, {
+            "Aaa bbb": ("synonym", "Ccc bbb Author"),
+            "Aaa vali": ("synonym", "Aaa valid"),
+            "Aaa oldd": ("synonym", "Ddd old"),
+            "Aaa opne": ("unassessed", ""),
+            # 체크를 풀어 둔 행 — 적힌 쪽이 바른 철자라 `stilorum` 으로 이으면 거꾸로다
+            "Cyclotella stylorum": ("accepted", "")})
+        self.assertEqual({b: r["status"] for b, r in again.items()}, {"Aaa again": "accepted"})
+        # 바른 이름에 판정이 없으면 조용히 넘기지 않는다
+        with self.assertRaises(SystemExit):
+            self.mod.from_todo1230({}, path, "t")
+
     def test_저장소의_taxon_names_에_기준면_답이_들어_있다(self):
         rows = {r["binomial"]: r for r in json.loads(
             (_ROOT / "taxon_names.json").read_text(encoding="utf-8"))}

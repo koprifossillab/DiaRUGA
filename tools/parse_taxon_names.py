@@ -78,6 +78,12 @@
   종 단위라 변종의 답이 종의 답을 덮는다(*Rocella gelida* 는 유효인데 var.
   *schraderi* 의 「없음」 이 앉는다). 변종까지 짚는 열쇠가 생기면 그때 싣는다
 
+- `Diadiction/names/algaebase/todo1230_answered_20261231.md` — 12-30 에 한 파일로
+  모아 낸 739행의 **1차 답**(2026-12-31 · 체크 489행 · 379). 갈래마다 표의 칸이 달라
+  `from_todo1230()` 이 따로 읽는다. 1번(종 246)·2번(철자 40)·5번(「확인 필요」 다시
+  본 것 7)만 싣고, **3·4번(변종·품종 196)은 위와 같은 이유로 안 싣는다**. 5번의
+  나머지 247행은 아직 답이 없다
+
 열쇠는 `tools/harvest_worms.binomial()` 로 정규화한다 — `var.`·`sp.`
 꼬리는 종 단위로 뭉뚱그려진다(예: `Actinocyclus ehrenbergii var.
 tenella` → `Actinocyclus ehrenbergii`). **두 소스가 같은 binomial 을
@@ -109,6 +115,7 @@ PAPER_FILLED_2002 = DIADICTION / "names/algaebase/antarctic2002_filled_20260918.
 BIODATUM_ANSWERED = DIADICTION / "names/algaebase/biodatum_answered_20260918.md"
 WEDDELL_ANSWERED = DIADICTION / "names/algaebase/weddell1990_answered_20260920.md"
 P38_FILLED = DIADICTION / "names/algaebase/p38_filled_20261228.json"
+TODO1230_ANSWERED = DIADICTION / "names/algaebase/todo1230_answered_20261231.md"
 
 # **판정을 그대로 반영하지 않는 이름** — 조회한 사람이 정리 노트에서 짚었다.
 # `Nitzschia denticuloides`: AlgaeBase 가 `N. amphibia f. frauenfeldii`(담수종의
@@ -304,6 +311,74 @@ def from_answered_md(path: Path = BIODATUM_ANSWERED,
     return out
 
 
+# **갈래 2(철자)에서 비고를 읽고 손으로 정한 것** — (판정, 현재 학명). 앞의 셋은
+# 우리 목록이 거꾸로 물은 것이다: 적힌 이름이 바른 철자이고 「이것으로 보인다」 쪽이
+# 도감 색인의 오식이라, 답한 사람이 체크를 풀고 비고에 답을 적었다
+TODO1230_BY_NOTE = {
+    "Cyclotella stylorum": ("accepted", ""),
+    "Triceratium condecorum": ("synonym", "Sheshukovia condecora (Ehrenberg) Glezer"),
+    "Triceratium polycystinorum": ("absent", ""),
+    # 바른 철자 쪽에 판정이 없어 이번에 함께 확인했다
+    "Fragilaria vaucheria": ("synonym", "Fragilaria vaucheriae (Kützing) J.B.Petersen"),
+    "Fricker lewisiana": ("synonym", "Frickea lewisiana (Greville) Heiden"),
+    # 동명이 있어 `C. kützingiana` 는 「확인 필요」 지만 이 철자가 나오는 원문은
+    # 하나뿐이고 저자가 Thwaites 다
+    "Cyclotella kutzingiana":
+        ("synonym", "Pantocsekiella kuetzingiana (Thwaites) K.T.Kiss & E.Ács"),
+}
+
+
+def from_todo1230(known: dict[str, dict], path: Path = TODO1230_ANSWERED,
+                  source: str = "todo1230-answered-20261231") -> tuple[dict, dict]:
+    """12-30 목록의 답을 읽는다 → (새 이름, 「확인 필요」 를 다시 본 것).
+
+    1·5번은 `| [x] | 이름 | 자리 | 판정 | 비고 |` 다. **2번은 `| [x] | 적힌 이름 |
+    바른 이름 | 바른 이름의 판정 | 자리 | 비고 |` 라 판정을 `known` 에서 찾는다** —
+    바른 이름이 유효면 그 이름으로, 이명이면 그 현재 학명으로 잇는다. 바른 이름이
+    「확인 필요」 면 철자만 적고 판정은 안 낸다. 3·4번은 변종이라 안 읽는다.
+    """
+    new: dict[str, dict] = {}
+    again: dict[str, dict] = {}
+    sec = ""
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            sec = line[3:4]
+            continue
+        if not re.match(r"^\|\s*\[[x ]\]\s*\|", line):
+            continue
+        mark, *cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        orig = cells[0].strip("*")
+        if sec in ("1", "5") and mark == "[x]":
+            name, _where, verdict, note = cells
+            r = _verdict(orig, verdict, note, source)
+        elif sec == "2" and (mark == "[x]" or orig in TODO1230_BY_NOTE):
+            name, right, _now, _where, note = cells
+            right = right.strip("*")
+            if orig in TODO1230_BY_NOTE:
+                status, valid_name = TODO1230_BY_NOTE[orig]
+            else:
+                k = known.get(binomial(right))
+                if k is None or k["status"] == "absent":
+                    raise SystemExit(f"바른 이름에 판정이 없다: {orig} → {right}")
+                status, valid_name = {
+                    "accepted": ("synonym", right),
+                    "synonym": ("synonym", k["valid_name"]),
+                    "unassessed": ("unassessed", ""),
+                }[k["status"]]
+            if mark == "[x]":
+                note = f"철자 교정 {orig} → {right}" + (f" · {note}" if note else "")
+            m = CHECKED_RE.search(note)
+            b = binomial(orig)
+            r = b, {"binomial": b, "status": status, "valid_name": valid_name,
+                    "source": source, "note": note, "checked": m.group(1) if m else ""}
+        else:
+            continue
+        if r is None or r[0] in new or r[0] in again:
+            raise SystemExit(f"열쇠가 없거나 겹친다: {orig}")
+        (again if sec == "5" else new)[r[0]] = r[1]
+    return new, again
+
+
 def merge(worms: dict[str, dict], paper: dict[str, dict]) -> dict[str, dict]:
     """겹치는 이름은 판정이 있는 쪽을 우선하고, 갈리면 worms_master 를 쓰되
     엇갈렸다는 사실을 note 에 남긴다."""
@@ -366,11 +441,20 @@ def main() -> int:
     # P38 ODP·DSDP 논문 도판 883종 가운데 종 행 724(12-28 · 367 — 450 을 갈아 끼운다)
     paper5 = from_paper_plates(P38_FILLED, "p38-filled-20261228", species_only=True)
     merged = merge(merged, paper5)
+    for b, row in EXTRA.items():
+        merged.setdefault(b, dict(row))
+    # 12-30 목록의 1차 답(12-31 · 379). 앞에서 물은 적이 없는 이름만 들었으므로
+    # 이미 있으면 멈춘다. 「확인 필요」 를 다시 본 것은 앞 답을 갈아 끼운다
+    new6, again6 = from_todo1230(merged)
+    if dup := sorted(set(new6) & set(merged)):
+        raise SystemExit("이미 판정이 있는 이름: " + ", ".join(dup))
+    if odd := sorted(b for b in again6 if merged.get(b, {}).get("status") != "unassessed"):
+        raise SystemExit("「확인 필요」 가 아니던 이름: " + ", ".join(odd))
+    merged.update(new6)
+    merged.update(again6)
     for b, why in {**HOLD, **REMARK}.items():
         if b in merged and why not in merged[b]["note"]:
             merged[b]["note"] = (merged[b]["note"] + " · " + why).strip(" ·")
-    for b, row in EXTRA.items():
-        merged.setdefault(b, dict(row))
 
     from collections import Counter
     c = Counter(v["status"] for v in merged.values())
@@ -378,6 +462,7 @@ def main() -> int:
     print(f"worms_master {len(worms)} · paper_plates {len(paper)} "
           f"· 겹침 {len(overlap)} · 남극2002 {len(paper2)} · 기준면 {len(paper3)} "
           f"· 웨델해 {len(paper4)} · P38 {len(paper5)} "
+          f"· 12-30 목록 {len(new6)}+{len(again6)} "
           f"· 덤 {len(EXTRA)} · 합계 {len(merged)}")
     print("  " + " · ".join(f"{k} {v}" for k, v in c.most_common()))
 
