@@ -162,13 +162,21 @@ EXTRA = {
     },
 }
 
-# **앞선 자료의 판정을 사람이 바로잡은 것** — (판정, 덧붙일 말)
+# **앞선 자료의 판정을 사람이 바로잡은 것** — (판정, 현재 학명, 덧붙일 말)
 # `Triceratium polyeystinorum`: Schmidt 색인의 오식이고 08월 조회가 종 항목이 없는데
 # "유효로 간주" 했다. 바른 철자 *polycystinorum* 도 「없음」 이다 (사용자 2026-12-31 · 379)
 FIX = {
     "Triceratium polyeystinorum":
-        ("absent", "12-31 정정: 유효 → 없음 — Triceratium polycystinorum 의 오식이고 "
+        ("absent", "", "12-31 정정: 유효 → 없음 — Triceratium polycystinorum 의 오식이고 "
                    "그 철자로도 AlgaeBase 에 종 항목이 없다"),
+    # 색인의 오식 둘 — 바른 철자의 판정이 12-31 에 나왔다
+    "Cyclotella stilorum":
+        ("synonym", "Cyclotella stylorum Brightwell",
+         "12-31 정정: 없음 → 철자 교정 Cyclotella stilorum → Cyclotella stylorum"),
+    "Triceratium condercorum":
+        ("synonym", "Sheshukovia condecora (Ehrenberg) Glezer",
+         "12-31 정정: 없음 → 철자 교정 Triceratium condercorum → "
+         "Triceratium condecorum, 그 뒤 이명"),
 }
 OUT = Path(__file__).resolve().parent.parent / "taxon_names.json"
 
@@ -465,8 +473,8 @@ def main() -> int:
         if b in merged and why not in merged[b]["note"]:
             merged[b]["note"] = (merged[b]["note"] + " · " + why).strip(" ·")
 
-    for b, (status, why) in FIX.items():
-        merged[b].update(status=status, valid_name="",
+    for b, (status, valid_name, why) in FIX.items():
+        merged[b].update(status=status, valid_name=valid_name,
                          note=(why + " · " + merged[b]["note"]).strip(" ·"))
 
     from collections import Counter

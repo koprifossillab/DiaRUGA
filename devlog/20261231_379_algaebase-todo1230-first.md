@@ -74,3 +74,7 @@ Schmidt 색인의 오식인데 「유효」 로 들어 있었다. 08월 조회�
 값이다. 바른 철자를 「없음」 으로 넣어 둘이 어긋났고, 사용자가 오식이 맞다고 해서 「없음」 으로 바꿨다(`FIX`).
 accepted 1,504 · absent 164. 같은 날 다시 반입했다 — `--src /data3/DiaRUGA/tmp/taxon_names_20261231b.json` ·
 사본 `manual/` 의 `before-379b`.
+
+같은 갈래의 오식 둘도 바른 철자로 이었다(사용자 결정). 둘 다 「없음」 이었다 — *Cyclotella stilorum* →
+*C. stylorum*(유효) · *Triceratium condercorum* → *Sheshukovia condecora*. synonym 1,201 · absent 162.
+세 번째 반입은 `--src /data3/DiaRUGA/tmp/taxon_names_20261231c.json` · 사본 `before-379c`.

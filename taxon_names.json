@@ -7841,10 +7841,10 @@
  },
  {
   "binomial": "Cyclotella stilorum",
-  "status": "absent",
-  "valid_name": "",
+  "status": "synonym",
+  "valid_name": "Cyclotella stylorum Brightwell",
   "source": "worms-master-20260814",
-  "note": "AlgaeBase 에 없다 · algaebase_day7_priority-148.md · AlgaeBase에 없음 · 검색 결과 0건",
+  "note": "12-31 정정: 없음 → 철자 교정 Cyclotella stilorum → Cyclotella stylorum · AlgaeBase 에 없다 · algaebase_day7_priority-148.md · AlgaeBase에 없음 · 검색 결과 0건",
   "checked": ""
  },
  {
@@ -24097,10 +24097,10 @@
  },
  {
   "binomial": "Triceratium condercorum",
-  "status": "absent",
-  "valid_name": "",
+  "status": "synonym",
+  "valid_name": "Sheshukovia condecora (Ehrenberg) Glezer",
   "source": "paper-plates-filled-20260831",
-  "note": "검색 결과 0건",
+  "note": "12-31 정정: 없음 → 철자 교정 Triceratium condercorum → Triceratium condecorum, 그 뒤 이명 · 검색 결과 0건",
   "checked": ""
  },
  {
