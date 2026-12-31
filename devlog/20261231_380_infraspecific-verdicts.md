@@ -52,6 +52,6 @@ synonym 170 · accepted 76 · absent 60 · unassessed 46. 종 3,138 과 합쳐 3
 
 ## 남은 것
 
-- **판이 나가야 운영에 들어간다.** 지금 이미지(`v0.52.0`)는 `infra` 를 몰라 새 JSON 을 넣으면 자기 검산에 걸려
+- **판이 나가야 운영에 들어간다.** 지금 이미지(`v0.52.0`)는 `infra` 를 몰라 새 JSON 을 넣으면 유일 제약에 걸려
   되돌린다. 배포 뒤 `import_taxon_names.py` 를 **기본 `--src` 로** 한 번 돌린다(3,490)
 - 판정이 없는 변종 다섯 — *Thalassiosira oestrupii* aff. var. *plana* 와 기본 변종 넷
