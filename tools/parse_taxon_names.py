@@ -78,10 +78,11 @@
   종 단위라 변종의 답이 종의 답을 덮는다(*Rocella gelida* 는 유효인데 var.
   *schraderi* 의 「없음」 이 앉는다). 변종까지 짚는 열쇠가 생기면 그때 싣는다
 
-- `Diadiction/names/algaebase/todo1230_answered_20261231.md` — 12-30 에 한 파일로
-  모아 낸 739행의 **1차 답**(2026-12-31 · 체크 489행 · 379). 갈래마다 표의 칸이 달라
-  `from_todo1230()` 이 1번(종 246)·2번(철자 40)·5번(「확인 필요」 다시 본 것 7)을
-  읽는다. 5번의 나머지 247행은 아직 답이 없다
+- `Diadiction/names/algaebase/todo1230_answered_20261231b.md` — 12-30 에 한 파일로
+  모아 낸 739행의 **완성본**(2026-12-31 · 체크 736행 · 381). 1차 답 489행
+  (`todo1230_answered_20261231.md` · 379)이 그대로 들어 있다. 갈래마다 표의 칸이 달라
+  `from_todo1230()` 이 1번(종 246)·2번(철자 40)·5번(「확인 필요」 다시 본 것 254)을
+  읽는다
 
 **변종·품종은 `variants()` 가 따로 싣는다** (380) — 위 두 파일의 159 + 196행. 행에
 `infra`(`var. ovata`)가 있으면 변종의 판정이고 없으면 종의 판정이다. 열쇠가
@@ -121,7 +122,7 @@ PAPER_FILLED_2002 = DIADICTION / "names/algaebase/antarctic2002_filled_20260918.
 BIODATUM_ANSWERED = DIADICTION / "names/algaebase/biodatum_answered_20260918.md"
 WEDDELL_ANSWERED = DIADICTION / "names/algaebase/weddell1990_answered_20260920.md"
 P38_FILLED = DIADICTION / "names/algaebase/p38_filled_20261228.json"
-TODO1230_ANSWERED = DIADICTION / "names/algaebase/todo1230_answered_20261231.md"
+TODO1230_ANSWERED = DIADICTION / "names/algaebase/todo1230_answered_20261231b.md"
 
 # **판정을 그대로 반영하지 않는 이름** — 조회한 사람이 정리 노트에서 짚었다.
 # `Nitzschia denticuloides`: AlgaeBase 가 `N. amphibia f. frauenfeldii`(담수종의
@@ -502,7 +503,7 @@ def main() -> int:
     merged = merge(merged, paper5)
     for b, row in EXTRA.items():
         merged.setdefault(b, dict(row))
-    # 12-30 목록의 1차 답(12-31 · 379). 앞에서 물은 적이 없는 이름만 들었으므로
+    # 12-30 목록의 답(12-31 · 379·381). 앞에서 물은 적이 없는 이름만 들었으므로
     # 이미 있으면 멈춘다. 「확인 필요」 를 다시 본 것은 앞 답을 갈아 끼운다
     new6, again6 = from_todo1230(merged)
     if dup := sorted(set(new6) & set(merged)):

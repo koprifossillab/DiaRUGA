@@ -74,11 +74,11 @@
  },
  {
   "binomial": "Achnanthes brevipes",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day1_0001-0050.md · 확인 필요 · 저자명 다른 두 분류군 혼재(H.Peragallo & M.Peragallo=유효 / C.Agardh=A. adnata 이명)",
-  "checked": "2008-03-27"
+  "status": "synonym",
+  "valid_name": "Achnanthes adnata Bory",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Hajós 1973·Schrader 1978 의 원문 저자는 Agardh — C.Agardh 쪽 답. 동명 H.Peragallo & M.Peragallo 는 유효(갱신 2019). Lee 1996 은 var. angustata(갈래 3 에 있음) · (원래 비고) 확인 필요 · algaebase_day1_0001-0050.md · 확인 필요 · 저자명 다른 두 분류군 혼재(H.Peragallo & M.Peragallo=유효 / C.Agardh=A. adnata 이명) · 확인일 2008-03-27",
+  "checked": "2026"
  },
  {
   "binomial": "Achnanthes brevipes",
@@ -325,11 +325,11 @@
  },
  {
   "binomial": "Achnanthes lata",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "미확인 · algaebase_day1_0001-0050.md · 미확인 · 검색 결과 1페이지에 정확히 일치하는 항목 없음(143건 모두 부분일치). OCR 오류 가능성 — 원문 재확인 필요",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2012 · Atlas Taf. 410 fig15~20 의 새 종(nov. spec.), Hustedt. 전에는 검색 결과 첫 쪽만 보아 못 찾음 · (원래 비고) 미확인 · algaebase_day1_0001-0050.md · 미확인 · 검색 결과 1페이지에 정확히 일치하는 항목 없음(143건 모두 부분일치). OCR 오류 가능성 — 원문 재확인 필요 · 확인일 2018-01-31",
+  "checked": "2012"
  },
  {
   "binomial": "Achnanthes laterostrata",
@@ -446,11 +446,11 @@
  },
  {
   "binomial": "Achnanthes oblongelladstr",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "미확인 · algaebase_day1_0001-0050.md · 미확인(OCR 오독) · 원문 재판독 필요",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Platessa oblongella (Østrup) C.E.Wetzel, Lange-Bertalot & Ector",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Achnanthes oblongelladstr → Achnanthes oblongella · 저자 Östr.(Østrup)가 이름에 붙은 OCR 오독. Atlas 1936년 5월분 도판 fig49~54 · (원래 비고) 미확인 · algaebase_day1_0001-0050.md · 미확인(OCR 오독) · 원문 재판독 필요",
+  "checked": "2024"
  },
  {
   "binomial": "Achnanthes oculata",
@@ -558,11 +558,11 @@
  },
  {
   "binomial": "Achnanthes tenulstriata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "미확인 · algaebase_day2_0051-0100.md · 미확인 · OCR 오타 추정 — 원문 재확인 필요",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Nupela tenuistriata (Hustedt) Metzeltin & Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Achnanthes tenulstriata → Achnanthes tenuistriata · Atlas Taf. 410 fig8·9 의 새 종(nov. spec.) · (원래 비고) 미확인 · algaebase_day2_0051-0100.md · 미확인 · OCR 오타 추정 — 원문 재확인 필요",
+  "checked": "2024"
  },
  {
   "binomial": "Achnanthes trigibba",
@@ -862,16 +862,16 @@
   "binomial": "Actinocyclus maccollumi",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2021 · 철자 교정 Actinocyclus maccollumi → Actinocyclus maccollumii · ⚠ AlgaeBase 는 깃돌말 Diploneis mollenhaueri Lange-Bertalot & Fuhrmann 의 이명으로 적음(근거 Sokolova & Gogorev 2018). 원심규조라 맞지 않아 레코드 오류로 보임 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Actinocyclus maccollumi → Actinocyclus maccollumii · ⚠ AlgaeBase 는 깃돌말 Diploneis mollenhaueri 의 이명으로 적음 — 원심규조라 레코드 오류로 보임. 이후 논문(Bohaty 2003, Whitehead & Bohaty 2003, Cody 2008)은 Actinocyclus maccollumii Harwood & Maruyama 를 그대로 씀 · (원래 비고) 갱신 2021 · 철자 교정 Actinocyclus maccollumi → Actinocyclus maccollumii · ⚠ AlgaeBase 는 깃돌말 Diploneis mollenhaueri Lange-Bertalot & Fuhrmann 의 이명으로 적음(근거 Sokolova & Gogorev 2018). 원심규조라 맞지 않아 레코드 오류로 보임 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종 · 확인일 2021",
   "checked": "2021"
  },
  {
   "binomial": "Actinocyclus maccollumii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2021 · ⚠ 09-18 기준면 조회는 Diploneis mollenhaueri 이명으로 냈으나 중심규조 → 깃돌말이라 오연결로 보여 반영하지 않았다(기준면 정리 노트 1절 · Denticulopsis maccollumii 와 같은 종일 가능성)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · ⚠ AlgaeBase 는 지금도 깃돌말 Diploneis mollenhaueri 의 이명으로 적음 — 원심규조라 레코드 오류로 보임. 이후 논문들은 이 이름을 그대로 씀 · (원래 비고) 갱신 2021 · ⚠ 09-18 기준면 조회는 Diploneis mollenhaueri 이명으로 냈으나 중심규조 → 깃돌말이라 오연결로 보여 반영하지 않았다(기준면 정리 노트 1절 · Denticulopsis maccollumii 와 같은 종일 가능성) · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -1111,10 +1111,10 @@
  },
  {
   "binomial": "Actinoptychus erinnernde",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day2_0051-0100.md · 검색 안 함 · 독일어 단어(\"떠올리게 하는\") — OCR 오독 확실, 원문 재확인 필요",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 149 설명의 독일어 문장 「an Actinoptychus erinnernde」(Actinoptychus 를 떠올리게 하는). 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day2_0051-0100.md · 검색 안 함 · 독일어 단어(\"떠올리게 하는\") — OCR 오독 확실, 원문 재확인 필요",
   "checked": ""
  },
  {
@@ -1225,8 +1225,8 @@
   "binomial": "Actinoptychus reinholdii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 격리 규조아님/격리 · (원래 비고) 원문 저자 Hajós",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 격리 규조아님/격리 · (원래 비고) 원문 저자 Hajós · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -1353,8 +1353,8 @@
   "binomial": "Ammodchium rectagulare",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "**규조 아님 — 에브리아류(Thecofilosea)** · 철자 교정 Ammodchium rectagulare → Ammodochium rectangulare · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2024",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Ammodchium rectagulare → Ammodochium rectangulare · AlgaeBase가 \"추가 조사 필요\"로 둠 · 규조 아님(에브리아류). 다시 봐도 그대로 · (원래 비고) **규조 아님 — 에브리아류(Thecofilosea)** · 철자 교정 Ammodchium rectagulare → Ammodochium rectangulare · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2024 · 확인일 2024",
   "checked": "2024"
  },
  {
@@ -1375,19 +1375,19 @@
  },
  {
   "binomial": "Amphiprora angusta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치하는 항목 없음, 가장 가까운 건 A. angustata Hendey→Entomoneis angustata",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Cymbella angusta (Gregory) Gusliakov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Amphiprora angusta → Amphora angusta · 속을 잘못 풀어 씀 — Atlas Taf. 26 의 「A. angusta Gregory」 에서 A. 는 Amphora · (원래 비고) 확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치하는 항목 없음, 가장 가까운 건 A. angustata Hendey→Entomoneis angustata",
+  "checked": "2023"
  },
  {
   "binomial": "Amphiprora arcta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. coarctata Brun→Auricula coarctata(OCR로 \"co\" 탈락 가능성)",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Amphora arcta",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Amphiprora arcta → Amphora arcta · 속을 잘못 풀어 씀 — Atlas Taf. 26 fig63 의 「A. arcta A. S.」 에서 A. 는 Amphora · (원래 비고) 확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. coarctata Brun→Auricula coarctata(OCR로 \"co\" 탈락 가능성)",
+  "checked": "2023"
  },
  {
   "binomial": "Amphiprora chinensis",
@@ -1448,11 +1448,11 @@
  },
  {
   "binomial": "Amphiprora gracilis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. elegans var. gracilis→Tropidoneis longa var. gracilis",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Amphora ovalis var. gracilis (Ehrenberg) Van Heurck",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Amphiprora gracilis → Amphora gracilis · 속을 잘못 풀어 씀 — Atlas Taf. 26 fig97(물음표)·101 의 「A. gracilis E.」 에서 A. 는 Amphora · (원래 비고) 확인 필요 · algaebase_day3_0101-0150.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. elegans var. gracilis→Tropidoneis longa var. gracilis",
+  "checked": "2021"
  },
  {
   "binomial": "Amphiprora humicola",
@@ -1808,11 +1808,11 @@
  },
  {
   "binomial": "Amphora littoralis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day4_0151-0200.md · 확인 필요 · AlgaeBase 표기는 \"litoralis\"(t 하나) → Tetramphora ostrearia. 철자 확인 필요",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Tetramphora ostrearia (Brébisson) Mereschkowsky",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Amphora littoralis → Amphora litoralis · Atlas Taf. 26 fig15, 저자 Donkin · (원래 비고) 확인 필요 · algaebase_day4_0151-0200.md · 확인 필요 · AlgaeBase 표기는 \"litoralis\"(t 하나) → Tetramphora ostrearia. 철자 확인 필요",
+  "checked": "2021"
  },
  {
   "binomial": "Amphora lyrata",
@@ -1881,19 +1881,19 @@
  },
  {
   "binomial": "Amphora normani",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day4_0151-0200.md · 확인 필요 · AlgaeBase 표기는 \"normanii\"(i 하나 더) → Halamphora normanii. 철자 확인 필요",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Halamphora normanii (Rabenhorst) Levkov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 철자 교정 Amphora normani → Amphora normanii · 도감 저자 Rabenhorst · (원래 비고) 확인 필요 · algaebase_day4_0151-0200.md · 확인 필요 · AlgaeBase 표기는 \"normanii\"(i 하나 더) → Halamphora normanii. 철자 확인 필요",
+  "checked": "2018"
  },
  {
   "binomial": "Amphora nova",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "미확인 · algaebase_day4_0151-0200.md · 미확인 · 23건 검색됐지만 정확히 \"Amphora nova\" 단독 항목 없음 — 원문이 더 긴 학명이었을 가능성(OCR 절단 의심)",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Amphora nova-caledonica",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Amphora nova → Amphora nova-caledonica · 이름이 잘린 것 — Atlas Taf. 26 fig16 의 「A. nova Caledonica Grunow」 · (원래 비고) 미확인 · algaebase_day4_0151-0200.md · 미확인 · 23건 검색됐지만 정확히 \"Amphora nova\" 단독 항목 없음 — 원문이 더 긴 학명이었을 가능성(OCR 절단 의심)",
+  "checked": "2024"
  },
  {
   "binomial": "Amphora oblonga",
@@ -2167,8 +2167,8 @@
   "binomial": "Arachnoidiscus russicus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2018",
   "checked": "2018"
  },
  {
@@ -2269,10 +2269,10 @@
  },
  {
   "binomial": "Asterolampra erinnernde",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day4_0151-0200.md · 검색 안 함 · 독일어 단어(\"떠올리게 하는\") 섞임 — OCR 오독, 원문 재확인 필요",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 144 설명의 독일어 문장 「an Asterolampra erinnernde Manschette」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day4_0151-0200.md · 검색 안 함 · 독일어 단어(\"떠올리게 하는\") 섞임 — OCR 오독, 원문 재확인 필요",
   "checked": ""
  },
  {
@@ -2327,8 +2327,8 @@
   "binomial": "Asterolampra praemarylandica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -2381,10 +2381,10 @@
  },
  {
   "binomial": "Asterolampra vielfach",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day4_0151-0200.md · 검색 안 함 · 독일어 단어(\"여러 가지의\") 섞임 — OCR 오독, 원문 재확인 필요",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — 독일어 낱말(여러 번). Atlas 색인(Taf. 1~240)에 없는 이름. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day4_0151-0200.md · 검색 안 함 · 독일어 단어(\"여러 가지의\") 섞임 — OCR 오독, 원문 재확인 필요",
   "checked": ""
  },
  {
@@ -2775,11 +2775,11 @@
  },
  {
   "binomial": "Aulacodiscus excayatus",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day5_0201-0250.md · — · #216의 OCR 오탈자로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Aulacodiscus excavatus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Aulacodiscus excayatus → Aulacodiscus excavatus · Atlas Taf. 36 fig10, 저자 A. Schmidt · (원래 비고) 안 적혀 있다 · algaebase_day5_0201-0250.md · — · #216의 OCR 오탈자로 판단, 중복 항목",
+  "checked": "2026"
  },
  {
   "binomial": "Aulacodiscus exiguus",
@@ -2799,11 +2799,11 @@
  },
  {
   "binomial": "Aulacodiscus gigan",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day5_0201-0250.md · — · #221의 OCR 절단으로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Aulacodiscus giganteus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Aulacodiscus gigan → Aulacodiscus giganteus · 이름이 잘린 것 — Atlas Taf. 162 fig2·Taf. 170 fig4, 저자 Tempère & Brun · (원래 비고) 안 적혀 있다 · algaebase_day5_0201-0250.md · — · #221의 OCR 절단으로 판단, 중복 항목",
+  "checked": "2024"
  },
  {
   "binomial": "Aulacodiscus giganteus",
@@ -2871,11 +2871,11 @@
  },
  {
   "binomial": "Aulacodiscus margarilaceus",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day5_0201-0250.md · — · #230의 OCR 오탈자로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Aulacodiscus margaritaceus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Aulacodiscus margarilaceus → Aulacodiscus margaritaceus · 저자 Ralfs. 동명 A.W.F.Schmidt 는 이 종의 이명, Hanna & Grant 와 Witt & A.W.F.Schmidt 는 추가 조사 필요. Atlas Taf. 105 fig1·4 는 Witt & A. S. 쪽 · (원래 비고) 안 적혀 있다 · algaebase_day5_0201-0250.md · — · #230의 OCR 오탈자로 판단, 중복 항목",
+  "checked": "2020"
  },
  {
   "binomial": "Aulacodiscus margaritaceus",
@@ -2887,11 +2887,11 @@
  },
  {
   "binomial": "Aulacodiscus marginatus",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day5_0201-0250.md · 확인 필요 · 정확히 일치하는 항목 없음, 가장 가까운 건 A. probabilis var. immarginatus",
-  "checked": "2017-03-08"
+  "source": "todo1230-answered-20261231",
+  "note": "Atlas Taf. 133 fig1 은 「A. marginatus Ralfs 로 이름 붙어 온 것」 이라 적고, A. Schmidt 는 새 종일 것으로 봄 · (원래 비고) 확인 필요 · algaebase_day5_0201-0250.md · 확인 필요 · 정확히 일치하는 항목 없음, 가장 가까운 건 A. probabilis var. immarginatus · 확인일 2017-03-08",
+  "checked": ""
  },
  {
   "binomial": "Aulacodiscus minimus",
@@ -3039,11 +3039,11 @@
  },
  {
   "binomial": "Aulacodiscus tubulo",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day5_0201-0250.md · — · #250의 OCR 절단으로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Aulacodiscus tubulo-crenatus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Aulacodiscus tubulo → Aulacodiscus tubulo-crenatus · 이름이 잘린 것 — Atlas Taf. 158 fig3·Taf. 162 fig1, 저자 Tempère & Brun · (원래 비고) 안 적혀 있다 · algaebase_day5_0201-0250.md · — · #250의 OCR 절단으로 판단, 중복 항목",
+  "checked": "2025"
  },
  {
   "binomial": "Aulacodiscus tubulo-crenatus",
@@ -3063,10 +3063,10 @@
  },
  {
   "binomial": "Aulacodiscus untergebracht",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day6_0251-0300.md · 검색 안 함 · 독일어 단어(\"수용된\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 36 설명의 독일어 문장 「unter Aulacodiscus untergebracht werden」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day6_0251-0300.md · 검색 안 함 · 독일어 단어(\"수용된\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -3201,8 +3201,8 @@
   "binomial": "Auliscus gleseri",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Auliscus gleseri n. sp. → Auliscus gleserae · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Auliscus gleseri → Auliscus gleserae · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Auliscus gleseri n. sp. → Auliscus gleserae · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.) · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -3351,11 +3351,11 @@
  },
  {
   "binomial": "Auliscus robustus",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day6_0251-0300.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. pruinosus var. robustus(WoRMS는 A. punctatus var. robusta를 지목 — 서로 다른 모종)",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Auliscus pruinosus var. robustus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Auliscus robustus → Auliscus pruinosus var. robustus · 종이 아니라 변종 — Atlas Taf. 149 fig1 「Auliscus pruinosus Bail. var. robusta」 · (원래 비고) 확인 필요 · algaebase_day6_0251-0300.md · 확인 필요 · 정확히 일치 없음, 가장 가까운 건 A. pruinosus var. robustus(WoRMS는 A. punctatus var. robusta를 지목 — 서로 다른 모종) · 확인일 2018-02-01",
+  "checked": "2025"
  },
  {
   "binomial": "Auliscus scaber",
@@ -3431,10 +3431,10 @@
  },
  {
   "binomial": "Auliscus vereinigt",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day6_0251-0300.md · 검색 안 함 · 독일어 단어(\"통합된\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — 독일어 낱말(합쳐진). Atlas 색인(Taf. 1~240)에 없는 이름. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day6_0251-0300.md · 검색 안 함 · 독일어 단어(\"통합된\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -3835,11 +3835,11 @@
  },
  {
   "binomial": "Biddulphia lata",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · 동명이종 2건 — (Greville) Jørgensen판은 Trigonium latum으로 변경, Grove & Sturt판은 별개. WoRMS는 Triceratium latum var. latum 지목(셋 다 다름). 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-02-01"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · Atlas Taf. 172 fig7, 저자 Grove & Sturt. 동명 (Greville) Jørgensen 은 Trigonium latum 의 이명 · (원래 비고) 확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · 동명이종 2건 — (Greville) Jørgensen판은 Trigonium latum으로 변경, Grove & Sturt판은 별개. WoRMS는 Triceratium latum var. latum 지목(셋 다 다름). 도감 저자 표기 없어 판단 보류 · 확인일 2018-02-01",
+  "checked": "2025"
  },
  {
   "binomial": "Biddulphia longicruris",
@@ -3877,9 +3877,9 @@
   "binomial": "Biddulphia nobilis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · 동명이종 2건 — (Witt) E.Jørgensen판은 Triceratium nobile로 변경, Brun판은 그대로 유효. 도감 저자 표기 없어 판단 보류",
-  "checked": "2015-06-26"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Atlas Taf. 172 fig6, 저자 Brun. 동명 (Witt) E.Jørgensen 은 Triceratium nobile 의 이명. 전에 Brun 쪽을 유효로 적었으나 지금은 추가 조사 필요 · (원래 비고) 확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · 동명이종 2건 — (Witt) E.Jørgensen판은 Triceratium nobile로 변경, Brun판은 그대로 유효. 도감 저자 표기 없어 판단 보류 · 확인일 2015-06-26",
+  "checked": "2006"
  },
  {
   "binomial": "Biddulphia ovalis",
@@ -3987,18 +3987,18 @@
  },
  {
   "binomial": "Biddulphia sinensis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · AlgaeBase에 \"sinensis\" 표기 없음, 가장 가까운 건 \"Biddulphia chinensis\" → Trieres chinensis. 철자(sinensis/chinensis) 확인 필요",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Microtheca octoceras (Ehrenberg) Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Biddulphia sinensis → Biddulphia chinensis · ⚠ 도감 저자 Greville. 전에 보았을 때는 Trieres chinensis 의 이명이었으나 AlgaeBase 가 2026 년에 바꿈 · (원래 비고) 확인 필요 · algaebase_day7_0301-0350.md · 확인 필요 · AlgaeBase에 \"sinensis\" 표기 없음, 가장 가까운 건 \"Biddulphia chinensis\" → Trieres chinensis. 철자(sinensis/chinensis) 확인 필요 · 확인일 2018-01-31",
+  "checked": "2026"
  },
  {
   "binomial": "Biddulphia sparsepunctata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -4103,16 +4103,16 @@
   "binomial": "Bogorovia praepaleacea",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 바탕 이름이 같은 Coscinodiscus praepaleaceus·Cussia praepaleacea 는 Rossiella praepaleacea (Schrader) Gersonde & Schrader 의 이명(갈래 1)이라 같은 종일 것 · (원래 비고) 갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2004",
   "checked": "2004"
  },
  {
   "binomial": "Bogorovia tatsunokuchiensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 바탕 이름이 같은 Cussia tatsunokuchiensis 는 Koizumia tatsunokuchiensis (I.Koizumi) Y.Yanagisawa 의 이명(갈래 1)이라 같은 종일 것 · (원래 비고) 갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2004",
   "checked": "2004"
  },
  {
@@ -4143,8 +4143,8 @@
   "binomial": "Brightwellia imperfecta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -4583,11 +4583,11 @@
  },
  {
   "binomial": "Campylodiscus marginatus",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day8_0351-0400.md · 확인 필요 · 동명이종 3건(Jurilj판→Iconella marginata, C.Johnston판→C. concinnus, Ehrenberg판→그대로) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Campylodiscus concinnus Greville ex Ralfs",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · ⚠ Atlas Taf. 14 fig34·35 설명에 「C. marginatus Johnst.」 로 언급될 뿐, 그 도판의 이름은 C. circumactus A. S. 동명 Jurilj 는 Iconella marginata 의 이명, Ehrenberg 는 추가 조사 필요 · (원래 비고) 확인 필요 · algaebase_day8_0351-0400.md · 확인 필요 · 동명이종 3건(Jurilj판→Iconella marginata, C.Johnston판→C. concinnus, Ehrenberg판→그대로) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Campylodiscus nofatus",
@@ -4753,8 +4753,8 @@
   "binomial": "Cannopilus schulzii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "**규조 아님 — 규질편모조류(Dictyochophyceae)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2021",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 규조 아님(규질편모조류). 다시 봐도 그대로 · (원래 비고) **규조 아님 — 규질편모조류(Dictyochophyceae)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2021 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -4801,8 +4801,8 @@
   "binomial": "Cavitatus miocenicus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · AlgaeBase 는 Synedra miocenica 를 이 이름의 이명으로 적으면서 이 이름 자체는 추가 조사 필요로 둠. 논문(Gladenkov & Barron 1995, Barron 2004)은 유효한 이름으로 씀 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -4825,8 +4825,8 @@
   "binomial": "Cerataulina praebergoni",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Cerataulina praebergoni n. sp. → Cerataulina praebergonii · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Cerataulina praebergoni → Cerataulina praebergonii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Cerataulina praebergoni n. sp. → Cerataulina praebergonii · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.) · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -4849,9 +4849,9 @@
   "binomial": "Cerataulus pacificus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day8_0351-0400.md · 확인 필요 · 동명이종 2건(M.Hajós판→Sphynctolethus hajosiae, Grunow판→Biddulphia pacifica) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · ⚠ 두 자리가 서로 다른 종이라 한 칸에 못 적음 — 1976 Hajós 는 Hajós 의 새 종: Sphynctolethus hajosiae D.M.Williams & P.A.Sims 의 이명. Schmidt Atlas Taf. 115 fig10 은 Grunow: Biddulphia pacifica (Grunow) A.Mann 의 이명 · (원래 비고) 확인 필요 · algaebase_day8_0351-0400.md · 확인 필요 · 동명이종 2건(M.Hajós판→Sphynctolethus hajosiae, Grunow판→Biddulphia pacifica) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2025"
  },
  {
   "binomial": "Cerataulus subangulatus",
@@ -4937,8 +4937,8 @@
   "binomial": "Cestodiscus peplum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -5622,10 +5622,10 @@
  },
  {
   "binomial": "Chaetoceros zwingt",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day10_0451-0500.md · 검색 안 함 · 독일어 단어(\"강요하다\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 322 설명의 독일어 문장 「Die Gattung Chaetoceros zwingt uns …」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day10_0451-0500.md · 검색 안 함 · 독일어 단어(\"강요하다\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -5648,8 +5648,8 @@
   "binomial": "Chasea ornata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -5696,16 +5696,16 @@
   "binomial": "Cladogramma jordani",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 짝: *Cladogramma jordanii* · (원래 비고) Plate 4 의 `jordanii` 와 같은 종일 것",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 짝: *Cladogramma jordanii* · (원래 비고) Plate 4 의 `jordanii` 와 같은 종일 것 · 확인일 2017",
   "checked": "2017"
  },
  {
   "binomial": "Cladogramma jordanii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Cladogramma jordanii → Cladogramma jordani · 짝: *Cladogramma jordani* · (원래 비고) Plate 20 은 `jordani` 로 찍혔다 — 같은 종일 것",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 철자 교정 Cladogramma jordanii → Cladogramma jordani · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Cladogramma jordanii → Cladogramma jordani · 짝: *Cladogramma jordani* · (원래 비고) Plate 20 은 `jordani` 로 찍혔다 — 같은 종일 것 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -5806,10 +5806,10 @@
  },
  {
   "binomial": "Cocconeis bietet",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day10_0451-0500.md · 검색 안 함 · 독일어 단어(\"제공하다\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 189 설명의 독일어 문장 「Das Genus Cocconeis bietet uns …」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day10_0451-0500.md · 검색 안 함 · 독일어 단어(\"제공하다\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -5864,9 +5864,9 @@
   "binomial": "Cocconeis campechiana",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(Grunow판, Cleve판) 모두 그대로 유효 — 도감 저자 표기 없어 어느 쪽인지 불명",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ Atlas Taf. 192 fig1 설명은 저자를 Grunow 로 적고, 뒤 색인은 Cl. 로 적음. 설명을 따라 Grunow 쪽(추가 조사 필요)으로 판정. 동명 Cleve 는 그대로 유효(갱신 2022) · (원래 비고) 확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(Grunow판, Cleve판) 모두 그대로 유효 — 도감 저자 표기 없어 어느 쪽인지 불명 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Cocconeis cincta",
@@ -5886,11 +5886,11 @@
  },
  {
   "binomial": "Cocconeis citrina",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판은 그대로, Zanon판은 Cocconeis vitellina로 변경) — Schmidt Atlas 출처이므로 전자로 추정되나 확정 아님",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Achnanthes citrina (A.Schmidt) M.Peragallo",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas Taf. 198 fig28~30, 저자 A. Schmidt. 동명 Zanon 은 Cocconeis vitellina 의 이명 · (원래 비고) 확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판은 그대로, Zanon판은 Cocconeis vitellina로 변경) — Schmidt Atlas 출처이므로 전자로 추정되나 확정 아님 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Cocconeis citronella",
@@ -6153,9 +6153,9 @@
   "binomial": "Cocconeis glacialis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판은 그대로, Cleve판은 Petroneis glacialis로 변경) — Schmidt Atlas 출처이므로 전자로 추정",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Atlas Taf. 189 fig22, 저자 A. Schmidt. 동명 Cleve 는 Petroneis glacialis 의 이명 · (원래 비고) 확인 필요 · algaebase_day10_0451-0500.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판은 그대로, Cleve판은 Petroneis glacialis로 변경) — Schmidt Atlas 출처이므로 전자로 추정 · 확인일 2017-03-14",
+  "checked": "2006"
  },
  {
   "binomial": "Cocconeis grata",
@@ -6215,10 +6215,10 @@
  },
  {
   "binomial": "Cocconeis keine",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day11_0501-0550.md · 검색 안 함 · 독일어 단어(\"아무것도 아닌\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — 독일어 낱말(하나도 없는). Atlas 색인(Taf. 1~240)에 없는 이름. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day11_0501-0550.md · 검색 안 함 · 독일어 단어(\"아무것도 아닌\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -6249,9 +6249,9 @@
   "binomial": "Cocconeis notabilis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day11_0501-0550.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판, Pantocsek판) 모두 그대로 유효",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Atlas Taf. 194 fig13, 저자 A. Schmidt. 동명 Pantocsek 은 그대로 유효(갱신 2026) · (원래 비고) 확인 필요 · algaebase_day11_0501-0550.md · 확인 필요 · 동명이종 2건(A.W.F.Schmidt판, Pantocsek판) 모두 그대로 유효 · 확인일 2017-03-14",
+  "checked": "2026"
  },
  {
   "binomial": "Cocconeis notata",
@@ -6653,8 +6653,8 @@
   "binomial": "Corona magnifica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 이명 → Phycorona magnifica 화석",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 이명 → Phycorona magnifica 화석 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -6683,11 +6683,11 @@
  },
  {
   "binomial": "Coscinodiscus anguste",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day12_0551-0600.md · — · #555의 OCR 절단으로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Thalassiosira angustilineata (A.W.F.Schmidt) G.Fryxell & Hasle",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus anguste → Coscinodiscus angustilineatus · Atlas 색인의 「anguste lineatus A. S.」(Taf. 59 fig34)가 띄어쓰기에서 잘린 것 · (원래 비고) 안 적혀 있다 · algaebase_day12_0551-0600.md · — · #555의 OCR 절단으로 판단, 중복 항목",
+  "checked": "2026"
  },
  {
   "binomial": "Coscinodiscus anguste-lineatus",
@@ -6701,8 +6701,8 @@
   "binomial": "Coscinodiscus antiquum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Coscinodiscus antiquum → Coscinodiscus antiquus · 논문 저자는 Pantocsek 로 보여 Schütt 레코드로 판정. Grunow 의 동명(Thalassiosira antiqua 의 이명)은 해당 아님 · (원래 비고) OCR `antiquum~PAKY.` — 저자 Pantocsek 일 것",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus antiquum → Coscinodiscus antiquus · 원문(Schrader 1973 도판 설명) 저자는 Pant.(Pantocsek)인데 AlgaeBase 에 Pantocsek 의 이름이 없음. 있는 것은 Schütt(추가 조사 필요)와 Grunow(→ Thalassiosira antiqua) 둘뿐 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Coscinodiscus antiquum → Coscinodiscus antiquus · 논문 저자는 Pantocsek 로 보여 Schütt 레코드로 판정. Grunow 의 동명(Thalassiosira antiqua 의 이명)은 해당 아님 · (원래 비고) OCR `antiquum~PAKY.` — 저자 Pantocsek 일 것 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -6731,11 +6731,11 @@
  },
  {
   "binomial": "Coscinodiscus armatus",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day12_0551-0600.md · 확인 필요 · 동명이종 2건(Pantocsek판→apiculiferus로 변경, Greville판은 그대로) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas 색인 저자 Greville(「armatus Grev. v.」, Taf. 57 fig4) — Greville 쪽 답. 원문은 변종 표시(v.)만 있고 변종 이름은 없음 · (원래 비고) 확인 필요 · algaebase_day12_0551-0600.md · 확인 필요 · 동명이종 2건(Pantocsek판→apiculiferus로 변경, Greville판은 그대로) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2026"
  },
  {
   "binomial": "Coscinodiscus asteromphalus",
@@ -6953,11 +6953,11 @@
  },
  {
   "binomial": "Coscinodiscus decrescens",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day12_0551-0600.md · 확인 필요 · 동명이종 2건(Grunow판은 그대로, Castracane판→minuens로 변경)",
-  "checked": "2017-03-08"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Fenner·Arney 2003·Barron 1985 의 저자는 모두 Grunow, Atlas 색인도 Grunow. Dzinoridze 1978 은 저자를 확인하지 못함 · (원래 비고) 확인 필요 · algaebase_day12_0551-0600.md · 확인 필요 · 동명이종 2건(Grunow판은 그대로, Castracane판→minuens로 변경) · 확인일 2017-03-08",
+  "checked": "2022"
  },
  {
   "binomial": "Coscinodiscus deformans",
@@ -8182,11 +8182,11 @@
  },
  {
   "binomial": "Cosmiodiscus elegans",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Greville판(→Coscinodiscus perikompsos), var. inermis판(→Actinocyclus haradae). 둘 다 재배치되었으나 목적지가 다름",
-  "checked": "2012-09-03"
+  "status": "synonym",
+  "valid_name": "Coscinodiscus perikompsos J.Rattray",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 색인 저자 Greville(Taf. 229 fig2~6?·10·11). 같은 도판 fig1·7~9 는 var. inermis (Pant.) 로 다른 답(→ Actinocyclus haradae, 전 기록) · (원래 비고) 확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Greville판(→Coscinodiscus perikompsos), var. inermis판(→Actinocyclus haradae). 둘 다 재배치되었으나 목적지가 다름 · 확인일 2012-09-03",
+  "checked": "2024"
  },
  {
   "binomial": "Cosmiodiscus fasciculatus",
@@ -8354,8 +8354,8 @@
   "binomial": "Craspedodiscus rhombicus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2017 · Coscinodiscophyceae",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2017 · Coscinodiscophyceae · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -8370,8 +8370,8 @@
   "binomial": "Craspedodiscus splendidus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -8480,11 +8480,11 @@
  },
  {
   "binomial": "Cyclotella americana",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Lindavia eriensis로 변경), Kützing판(그대로 유효)",
-  "checked": "2017-03-08"
+  "status": "synonym",
+  "valid_name": "Lindavia eriensis (Houk, Klee & H.Tanaka) Nakov, Guillory, Julius, Theriot & Alverson",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Atlas 색인 저자 Fricke(Taf. 222 fig50~52) — Fricke 쪽 답 · (원래 비고) 확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Lindavia eriensis로 변경), Kützing판(그대로 유효) · 확인일 2017-03-08",
+  "checked": "2018"
  },
  {
   "binomial": "Cyclotella antiqua",
@@ -8554,11 +8554,11 @@
  },
  {
   "binomial": "Cyclotella dubia",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Cyclostephanos dubius로 변경), Hilse판(그대로 유효)",
-  "checked": "2005-07-05"
+  "status": "synonym",
+  "valid_name": "Cyclostephanos dubius (Hustedt) Round",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · Atlas 색인 저자 Fricke(「C.? dubia Fricke」, Taf. 222 fig23·24) — Fricke 쪽 답 · (원래 비고) 확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Cyclostephanos dubius로 변경), Hilse판(그대로 유효) · 확인일 2005-07-05",
+  "checked": "2016"
  },
  {
   "binomial": "Cyclotella hispalensis",
@@ -8578,11 +8578,11 @@
  },
  {
   "binomial": "Cyclotella kützingiana",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 표는 Cyclotella kutzingiana 로 적어 왔다 · 정확히 일치하는 기본종 항목이 없고 변종만 검색됨(Cyclotella kuetzingiana var. dalaica, Cyclotella kutzingiana var. meneghiniana→Stephanocyclus meneghinianus) — AlgaeBase 기본 표기가 \"kuetzingiana\"(u→ue)일 가능성, 원문 재확인 필요",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Pantocsekiella kuetzingiana (Thwaites) K.T.Kiss & E.Ács",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Cyclotella kützingiana → Cyclotella kuetzingiana · Schrader 1978 과 한국동식물도감 모두 저자 Thwaites. 동명 Chauvin(추가 조사 필요)은 Atlas 쪽 · (원래 비고) 확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 표는 Cyclotella kutzingiana 로 적어 왔다 · 정확히 일치하는 기본종 항목이 없고 변종만 검색됨(Cyclotella kuetzingiana var. dalaica, Cyclotella kutzingiana var. meneghiniana→Stephanocyclus meneghinianus) — AlgaeBase 기본 표기가 \"kuetzingiana\"(u→ue)일 가능성, 원문 재확인 필요 · 확인일 2018-02-01",
+  "checked": "2024"
  },
  {
   "binomial": "Cyclotella litoralis",
@@ -8627,11 +8627,11 @@
  },
  {
   "binomial": "Cyclotella ovalis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Lindavia austriaca), (Kützing) Brébisson판(→Amphora ovalis, 아예 다른 속으로 재배치) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Lindavia austriaca (M.Peragallo) Nakov, Guillory, M.L.Julius, E.C.Theriot & A.J.Alverson",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas Taf. 266 fig16 의 새 종(n. sp.), Fricke — Fricke 쪽 답 · (원래 비고) 확인 필요 · algaebase_day13_0601-0650.md · 확인 필요 · 동명이종 2건 — Fricke판(→Lindavia austriaca), (Kützing) Brébisson판(→Amphora ovalis, 아예 다른 속으로 재배치) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2024"
  },
  {
   "binomial": "Cyclotella planctonica",
@@ -8824,8 +8824,8 @@
   "binomial": "Cymatosira biharensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -8910,11 +8910,11 @@
  },
  {
   "binomial": "Cymbella acuta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 4건 — (Lyngbye) C.Agardh판(그대로), Lauby판(→aculeata), (A.W.F.Schmidt) Cleve판(→Cymbopleura acuta, Schmidt Atlas 출처 원칙상 이쪽 추정)",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Cymbopleura acuta (A.W.F.Schmidt) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas Taf. 374 fig19~21 의 「C. acuta (A. S.) Cleve」 — 이 저자 쪽 답 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 4건 — (Lyngbye) C.Agardh판(그대로), Lauby판(→aculeata), (A.W.F.Schmidt) Cleve판(→Cymbopleura acuta, Schmidt Atlas 출처 원칙상 이쪽 추정) · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella acutiuscula",
@@ -8926,11 +8926,11 @@
  },
  {
   "binomial": "Cymbella aequalis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · AlgaeBase 자체에서 두 갈래 — var. grevillei 경로는 Encyonopsis aequalis(WoRMS와 일치), 그러나 bare \"Cymbella aequalis W.Smith\" 항목은 Kurtkrammeria aequalis로 별도 재배치 — 같은 저자(W.Smith)인데 AlgaeBase 내부에서도 두 가지 다른 처리가 공존",
-  "checked": "2020-11-29"
+  "status": "synonym",
+  "valid_name": "Kurtkrammeria aequalis (W.Smith) Bahls",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Atlas 색인 저자 W.Smith(Taf. 9 fig41~45, Taf. 71 fig72?). ⚠ 뒤에 나온 Atlas Taf. 379 는 같은 그림을 Cymbella obtusa 로 고쳐 적음 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · AlgaeBase 자체에서 두 갈래 — var. grevillei 경로는 Encyonopsis aequalis(WoRMS와 일치), 그러나 bare \"Cymbella aequalis W.Smith\" 항목은 Kurtkrammeria aequalis로 별도 재배치 — 같은 저자(W.Smith)인데 AlgaeBase 내부에서도 두 가지 다른 처리가 공존 · 확인일 2020-11-29",
+  "checked": "2018"
  },
  {
   "binomial": "Cymbella affinis",
@@ -9014,11 +9014,11 @@
  },
  {
   "binomial": "Cymbella cistula",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 74건의 매치 중 정확한 기본 학명 판단이 어려움 — AlgaeBase는 대략 \"(Ehrenberg) O.Kirchner\"로 그대로 유효 처리하는 것으로 보이나, WoRMS는 전혀 다른 속인 Bacillaria cistula를 지목 — 두 DB 간 큰 불일치",
-  "checked": "2018-02-01"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 도감 저자 (Hemprich) Grunow. AlgaeBase 는 (Ehrenberg) O.Kirchner 하나뿐이고 바탕이 같은 이름으로 봄 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 74건의 매치 중 정확한 기본 학명 판단이 어려움 — AlgaeBase는 대략 \"(Ehrenberg) O.Kirchner\"로 그대로 유효 처리하는 것으로 보이나, WoRMS는 전혀 다른 속인 Bacillaria cistula를 지목 — 두 DB 간 큰 불일치 · 확인일 2018-02-01",
+  "checked": "2023"
  },
  {
   "binomial": "Cymbella cistula",
@@ -9047,11 +9047,11 @@
  },
  {
   "binomial": "Cymbella cuspidata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 2건 — W.Smith판(→Cymbopleura naviculiformis), Kützing판(→Cymbopleura cuspidata) — 목적지가 다름",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Cymbopleura cuspidata (Kützing) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas(Taf. 9·374)와 도감 모두 저자 Kützing — Kützing 쪽 답 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 2건 — W.Smith판(→Cymbopleura naviculiformis), Kützing판(→Cymbopleura cuspidata) — 목적지가 다름 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella cymbiformis",
@@ -9104,27 +9104,27 @@
  },
  {
   "binomial": "Cymbella gastroides",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · (Kützing) Brébisson & Godey판은 Cymbella aspera로 재배치되나, WoRMS는 전혀 다른 속인 Frustulia gastroides를 지목 — AlgaeBase 검색 결과 어디에도 Frustulia 언급 없음, 큰 불일치",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Cymbella aspera (Ehrenberg) Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 색인도 C. aspera 와 같다고 적음(저자 Kützing) · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · (Kützing) Brébisson & Godey판은 Cymbella aspera로 재배치되나, WoRMS는 전혀 다른 속인 Frustulia gastroides를 지목 — AlgaeBase 검색 결과 어디에도 Frustulia 언급 없음, 큰 불일치 · 확인일 2018-02-01",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella gibberula",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 2건(Hustedt판, P.Fusey판) 모두 그대로 유효 — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Atlas Taf. 377 fig7 의 새 종, Hustedt. 전 기록과 달리 AlgaeBase 는 Hustedt·P.Fusey 둘 다 추가 조사 필요로 둠 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 2건(Hustedt판, P.Fusey판) 모두 그대로 유효 — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2018"
  },
  {
   "binomial": "Cymbella gracilis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 다수 동명이종 — WoRMS는 Cocconema gracile 지목하나, AlgaeBase 항목들은 각각 Encyonema gracile(→(Rabenhorst) Cleve판) 또는 그대로((Ehrenberg) Kützing판)로 갈려 정확히 일치하는 항목 없음",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Encyonema gracile Rabenhorst",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 도감 저자 (Rabenh.) Cleve — 이 저자 쪽 답. 동명 (Ehrenberg) Kützing 은 추가 조사 필요 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 다수 동명이종 — WoRMS는 Cocconema gracile 지목하나, AlgaeBase 항목들은 각각 Encyonema gracile(→(Rabenhorst) Cleve판) 또는 그대로((Ehrenberg) Kützing판)로 갈려 정확히 일치하는 항목 없음 · 확인일 2018-02-01",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella gracillima",
@@ -9200,11 +9200,11 @@
  },
  {
   "binomial": "Cymbella lanceolata",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — C.Agardh판(그대로 유효), (C.Agardh) Kirchner 재조합판(→Brebissonia lanceolata) — WoRMS는 또 다른 방향(unaccepted→Gomphonema lanceolatum) 지목, 세 갈래 모두 불일치",
-  "checked": "2005-07-08"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · Atlas 저자 Ehrenberg, 도감 저자 (Ehrenb.) Van Heurck. AlgaeBase 에는 그 저자의 이름이 없어, 흔히 쓰이는 C.Agardh 의 이름으로 봄. 동명 (C.Agardh) Kirchner 는 Brebissonia lanceolata 의 이명 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — C.Agardh판(그대로 유효), (C.Agardh) Kirchner 재조합판(→Brebissonia lanceolata) — WoRMS는 또 다른 방향(unaccepted→Gomphonema lanceolatum) 지목, 세 갈래 모두 불일치 · 확인일 2005-07-08",
+  "checked": "2021"
  },
  {
   "binomial": "Cymbella lanceolata",
@@ -9226,11 +9226,11 @@
  },
  {
   "binomial": "Cymbella lata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 105건의 매치 중 기본 종 항목이 목록에서 확인되지 않음(변종들만 검색됨) — 원문 재확인 필요",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Cymbopleura lata (Grunow ex Cleve) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas Taf. 373 fig15·16, 저자 Grunow(Cleve 인용) · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 105건의 매치 중 기본 종 항목이 목록에서 확인되지 않음(변종들만 검색됨) — 원문 재확인 필요 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella leptoceroides",
@@ -9242,19 +9242,19 @@
  },
  {
   "binomial": "Cymbella leptoceros",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — var. genuina Mayer 경로(그대로), (Ehrenberg) Kützing판(→Cymbella neoleptoceros) — WoRMS는 Cocconema leptoceros 지목, 세 방향 모두 불일치",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Cymbella neoleptoceros Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Atlas·Lee 1992 의 저자는 (Ehr.) Grunow. AlgaeBase 는 (Ehrenberg) Kützing 하나뿐이고 바탕이 같은 이름으로 봄 · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — var. genuina Mayer 경로(그대로), (Ehrenberg) Kützing판(→Cymbella neoleptoceros) — WoRMS는 Cocconema leptoceros 지목, 세 방향 모두 불일치 · 확인일 2018-02-01",
+  "checked": "2018"
  },
  {
   "binomial": "Cymbella maculata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · (Kützing) Brébisson & Godey판은 Cymbella cistula var. maculata로 재배치되나, WoRMS는 Frustulia maculata 지목(#677 gastroides와 같은 패턴)",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Cymbella cistula var. maculata (Kützing) Van Heurck",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas 색인도 C. cistula 의 변종으로 적음(저자 Kützing) · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · (Kützing) Brébisson & Godey판은 Cymbella cistula var. maculata로 재배치되나, WoRMS는 Frustulia maculata 지목(#677 gastroides와 같은 패턴) · 확인일 2018-02-01",
+  "checked": "2022"
  },
  {
   "binomial": "Cymbella malayensis",
@@ -9282,11 +9282,11 @@
  },
  {
   "binomial": "Cymbella minuta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — Hilse판(→Encyonema minutum으로 재배치), var. minuta Hilse ex Rabenhorst(별도 항목, 그대로)",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Encyonema minutum (Hilse) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Atlas·Lee 1992 모두 저자 Hilse · (원래 비고) 확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — Hilse판(→Encyonema minutum으로 재배치), var. minuta Hilse ex Rabenhorst(별도 항목, 그대로) · 확인일 2018-01-31",
+  "checked": "2020"
  },
  {
   "binomial": "Cymbella mirabilis",
@@ -9354,11 +9354,11 @@
  },
  {
   "binomial": "Cymbella procera",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Pantocsek & Greguss판(그대로), Hustedt판(→Cymbopleura procera)",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Cymbopleura procera Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · Atlas Taf. 374 fig7 의 새 종, Hustedt — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Pantocsek & Greguss판(그대로), Hustedt판(→Cymbopleura procera) · 확인일 2017-03-14",
+  "checked": "2016"
  },
  {
   "binomial": "Cymbella prostrata",
@@ -9386,19 +9386,19 @@
  },
  {
   "binomial": "Cymbella radiosa",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Héribaud판(그대로), Reichelt판(→rautenbachiae)",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Cymbella rautenbachiae Cholnoky",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas Taf. 377 fig8~10, 저자 Reichelt — Reichelt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Héribaud판(그대로), Reichelt판(→rautenbachiae) · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella scotica",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · W.Smith판은 Encyonema gracile var. scoticum으로 재배치되나 변종별 목적지가 제각각",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Encyonema gracile var. scoticum (W.Smith) Van Heurck",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · Atlas 색인 저자 W.Smith · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · W.Smith판은 Encyonema gracile var. scoticum으로 재배치되나 변종별 목적지가 제각각 · 확인일 2017-03-14",
+  "checked": "2023"
  },
  {
   "binomial": "Cymbella semicircularis",
@@ -9410,11 +9410,11 @@
  },
  {
   "binomial": "Cymbella similis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Krasske판(→Cymbopleura similis), Patrick판(→Cymbellafalsa diluviana, 완전히 다른 목적지)",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Cymbopleura similis (Krasske) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · Atlas Taf. 377 fig43~50, 저자 Krasske — Krasske 쪽 답 · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — Krasske판(→Cymbopleura similis), Patrick판(→Cymbellafalsa diluviana, 완전히 다른 목적지) · 확인일 2018-01-31",
+  "checked": "2025"
  },
  {
   "binomial": "Cymbella sinuata",
@@ -9458,11 +9458,11 @@
  },
  {
   "binomial": "Cymbella subalpina",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 다수, 목적지 제각각(Encyonopsis mendosa 등) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-08"
+  "status": "synonym",
+  "valid_name": "Encyonopsis mendosa (Van Landingham) Da Silva & Menezes",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 378 fig42~50·53, 저자 Hustedt — Hustedt 쪽 답. 동명 F.Meister 는 유효 · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 다수, 목적지 제각각(Encyonopsis mendosa 등) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-08",
+  "checked": "2026"
  },
  {
   "binomial": "Cymbella subturgida",
@@ -9515,11 +9515,11 @@
  },
  {
   "binomial": "Cymbella turgida",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — (Ehrenberg) Hassall판(→Epithemia turgida), W.Gregory판(→Encyonema elginense) — WoRMS는 또 다른 방향(Navicula turgida) 지목, 셋 다 불일치",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Encyonema elginense (Krammer) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 도감 저자 Gregory — W.Gregory 쪽 답 · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · 동명이종 2건 — (Ehrenberg) Hassall판(→Epithemia turgida), W.Gregory판(→Encyonema elginense) — WoRMS는 또 다른 방향(Navicula turgida) 지목, 셋 다 불일치 · 확인일 2018-02-01",
+  "checked": "2024"
  },
  {
   "binomial": "Cymbella turgidula",
@@ -9967,8 +9967,8 @@
   "binomial": "Denticulopsis maccollumii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2025 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2025 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2025",
   "checked": "2025"
  },
  {
@@ -10135,10 +10135,10 @@
  },
  {
   "binomial": "Diatoma cull",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day15_0701-0750.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
+  "source": "todo1230-answered-20261231",
+  "note": "원문에서 이 말을 찾지 못해 어떤 이름인지 모름. 학명으로 볼 근거가 없음 — 목록에서 빼는 것을 권함 · (원래 비고) 아직 안 찾았다 · algaebase_day15_0701-0750.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
   "checked": ""
  },
  {
@@ -10151,11 +10151,11 @@
  },
  {
   "binomial": "Diatoma hiemale",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · AlgaeBase 기본 표기는 \"hyemale\"(변형 철자)로 추정 — var. anceps 경로는 Odontidium anceps로 재배치되나, 기본종 자체의 정확한 매치는 확인 안 됨",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Odontidium hyemale (Roth) Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Diatoma hiemale → Diatoma hyemalis · ⚠ 도감에 실린 것은 종이 아니라 var. mesodon (Ehrenb.) Grunow — 그 답은 Odontidium mesodon (Ehrenberg) Kützing · (원래 비고) 확인 필요 · algaebase_day15_0701-0750.md · 확인 필요 · AlgaeBase 기본 표기는 \"hyemale\"(변형 철자)로 추정 — var. anceps 경로는 Odontidium anceps로 재배치되나, 기본종 자체의 정확한 매치는 확인 안 됨 · 확인일 2018-02-01",
+  "checked": "2023"
  },
  {
   "binomial": "Diatoma hiemale",
@@ -10168,10 +10168,10 @@
  },
  {
   "binomial": "Diatoma kund",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day15_0701-0750.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
+  "source": "todo1230-answered-20261231",
+  "note": "원문에서 이 말을 찾지 못함. 책 제목 「Atlas der Diatomaceen-Kunde」의 조각일 수 있음(추정). 학명으로 볼 근거가 없음 — 목록에서 빼는 것을 권함 · (원래 비고) 아직 안 찾았다 · algaebase_day15_0701-0750.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
   "checked": ""
  },
  {
@@ -10379,9 +10379,9 @@
   "binomial": "Diploneis microt",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day15_0701-0750.md · — · #749 microtatos의 OCR 절단으로 판단",
-  "checked": ""
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Diploneis microt → Diploneis microtatos · Atlas 색인에는 D. microtatus (Pant.) var. Christiani Gasc.(Taf. 193 fig58)만 있음. AlgaeBase 에도 종은 없고 var. christianii 만 \"추가 조사 필요\"로 있음. microtatos 행과 겹침 · (원래 비고) 안 적혀 있다 · algaebase_day15_0701-0750.md · — · #749 microtatos의 OCR 절단으로 판단",
+  "checked": "2006"
  },
  {
   "binomial": "Diploneis microtatos",
@@ -10476,8 +10476,8 @@
   "binomial": "Distephanus crux",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "**규조 아님 — 규질편모조류(Dictyochophyceae)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2012",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2012 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 규조 아님(규질편모조류). 다시 봐도 그대로 · (원래 비고) **규조 아님 — 규질편모조류(Dictyochophyceae)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2012 · 확인일 2012",
   "checked": "2012"
  },
  {
@@ -10555,19 +10555,19 @@
  },
  {
   "binomial": "Encyonema caespitosum",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · AlgaeBase 기본 표기는 \"cespitosum\"(철자 변형)으로 그대로 유효 — caespitosum/cespitosum 두 표기 혼용",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Encyonema cespitosum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Encyonema caespitosum → Encyonema cespitosum · Atlas 색인 저자 Kützing. AlgaeBase 철자는 cespitosum · (원래 비고) 확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · AlgaeBase 기본 표기는 \"cespitosum\"(철자 변형)으로 그대로 유효 — caespitosum/cespitosum 두 표기 혼용 · 확인일 2018-01-31",
+  "checked": "2025"
  },
  {
   "binomial": "Encyonema gracile",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 동명이종 2건(Rabenhorst판, Kirchner판) 모두 그대로 유효 — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 색인 저자 Rabenhorst — Rabenhorst 쪽 답 · (원래 비고) 확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 동명이종 2건(Rabenhorst판, Kirchner판) 모두 그대로 유효 — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Encyonema prostratum",
@@ -10597,8 +10597,8 @@
   "binomial": "Endictya robusta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2025 · AlgaeBase가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함. 기본명 Coscinodiscus robustus Greville, 화석",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · AlgaeBase 가 이명이라고만 하고 현재명 칸을 비워 둠(레코드 결함). 원문(Hajós 1976) 저자도 (Grev.) Hanna & Grant 로 같음 · (원래 비고) 갱신 2025 · AlgaeBase가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함. 기본명 Coscinodiscus robustus Greville, 화석 · 확인일 2025",
   "checked": "2025"
  },
  {
@@ -10676,10 +10676,10 @@
  },
  {
   "binomial": "Entopyla kinnte",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day16_0751-0800.md · 검색 안 함 · 독일어 단어(\"könnte\", 할 수 있을 것) 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 231 설명의 독일어 문장 「Die Gattung Entopyla könnte …」(Entopyla 속은 …할 수 있을 것이다). 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day16_0751-0800.md · 검색 안 함 · 독일어 단어(\"könnte\", 할 수 있을 것) 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -10767,11 +10767,11 @@
  },
  {
   "binomial": "Eucampia antarctica",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 동명이종 — (Castracane) Mangin판(그대로), (Ehrenberg) A.Mann판(→var. recta) — ⚠ WoRMS는 Neomoelleria antarctica 지목, 어느 쪽과도 불일치",
-  "checked": "2018-02-01"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Fryxell 1991·Censarek 2002 의 저자 (Castracane) Mangin — 이 저자 쪽 답. 나머지 자리는 저자를 확인하지 못함 · (원래 비고) 확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 동명이종 — (Castracane) Mangin판(그대로), (Ehrenberg) A.Mann판(→var. recta) — ⚠ WoRMS는 Neomoelleria antarctica 지목, 어느 쪽과도 불일치 · 확인일 2018-02-01",
+  "checked": "2024"
  },
  {
   "binomial": "Eucampia antarctica",
@@ -10874,11 +10874,11 @@
  },
  {
   "binomial": "Eunotia crista",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · \"crista\" 단독 항목 없음 — \"Eunotia crista-galli Cleve\"의 절단형으로 추정, 원문 재확인 필요",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Eunotia crista-galli",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Eunotia crista → Eunotia crista-galli · Atlas Taf. 382 fig48~56 의 「E. crista galli Cleve」가 띄어쓰기에서 잘린 것 · (원래 비고) 확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · \"crista\" 단독 항목 없음 — \"Eunotia crista-galli Cleve\"의 절단형으로 추정, 원문 재확인 필요",
+  "checked": "2024"
  },
  {
   "binomial": "Eunotia denticulata",
@@ -10994,11 +10994,11 @@
  },
  {
   "binomial": "Eunotia lata",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 123건의 매치 중 기본 종 항목이 명확히 확인되지 않음 — 원문 재확인 필요",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas Taf. 381 fig12 의 새 종, Hustedt(AlgaeBase 표기 Hustedt ex Simonsen) · (원래 비고) 확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 123건의 매치 중 기본 종 항목이 명확히 확인되지 않음 — 원문 재확인 필요 · 확인일 2017-03-14",
+  "checked": "2024"
  },
  {
   "binomial": "Eunotia lunaris",
@@ -11115,9 +11115,9 @@
   "binomial": "Eunotia polydentula",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day17_0801-0850.md · 확인 필요 · 동명이종 2건(Hustedt판, Tarnavschi & Jitariu판) 모두 그대로 유효",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 382 fig57~59 의 저자는 Brun 인데 AlgaeBase 에는 Hustedt 와 Tarnavschi & Jitariu 의 이름만 있고 둘 다 \"추가 조사 필요\" · (원래 비고) 확인 필요 · algaebase_day17_0801-0850.md · 확인 필요 · 동명이종 2건(Hustedt판, Tarnavschi & Jitariu판) 모두 그대로 유효 · 확인일 2018-01-31",
+  "checked": "2026"
  },
  {
   "binomial": "Eunotia praerupta",
@@ -11244,10 +11244,10 @@
  },
  {
   "binomial": "Eunotia soll",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · 절단/독일어 단어 혼입 추정 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — soll 은 독일어 낱말(…할 것이다). Eunotia 를 다룬 Atlas Taf. 273 설명에 나오는 말. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · 절단/독일어 단어 혼입 추정 — OCR 오독",
   "checked": ""
  },
  {
@@ -11445,11 +11445,11 @@
  },
  {
   "binomial": "Euodia ventri",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Actinocyclus cuneiformis (Wallich) F.Gómez, Lu Wang & Senjie Lin",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Euodia ventri → Euodia ventricosa · 잘린 이름으로 봄 — Atlas Taf. 436 설명에 Castracane 의 「Euodia ventricosa」가 나옴. ⚠ 거기서는 Hemidiscus cuneiformis 설명에 인용된 이름 · (원래 비고) 아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · OCR 절단 추정(원문 불명)",
+  "checked": "2022"
  },
  {
   "binomial": "Eupodiscus catifornicus",
@@ -11469,11 +11469,11 @@
  },
  {
   "binomial": "Eupodiscus radiatus",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day17_0801-0850.md · 확인 필요 · 동명이종 2건 — Bailey판(그대로), W.Smith판(→Ralfsiella smithii)",
-  "checked": "2005-08-29"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas Taf. 440 fig3~5, 저자 Bailey — Bailey 쪽 답 · (원래 비고) 확인 필요 · algaebase_day17_0801-0850.md · 확인 필요 · 동명이종 2건 — Bailey판(그대로), W.Smith판(→Ralfsiella smithii) · 확인일 2005-08-29",
+  "checked": "2022"
  },
  {
   "binomial": "Eurossia irregularis",
@@ -11595,10 +11595,10 @@
  },
  {
   "binomial": "Fragilaria gerechnet",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · 독일어 단어(\"계산된\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 297·299 설명의 독일어 문장 「zu Fragilaria gerechnet」(Fragilaria 로 치는). 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · 독일어 단어(\"계산된\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -11672,9 +11672,9 @@
   "binomial": "Fragilaria miocenica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 유효 · (원래 비고) 원문은 속을 따옴표로 묶었다(`\"Fragilaria\" miocenica`)",
-  "checked": "2017"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로(저자 Z.Jousé) · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS: 유효 · (원래 비고) 원문은 속을 따옴표로 묶었다(`\"Fragilaria\" miocenica`) · 확인일 2017",
+  "checked": "2026"
  },
  {
   "binomial": "Fragilaria oceanica",
@@ -11729,11 +11729,11 @@
  },
  {
   "binomial": "Fragilaria spec",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · \"spec.\"는 종 미상 표기 약어(\"sp.\"와 동일), 학명 아님",
-  "checked": "2019-02-05"
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — \"spec.\"는 종 미상 표기(sp.와 같음). Atlas Taf. 297 설명 「als Fragilaria spec. ausgegeben」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day17_0801-0850.md · 검색 안 함 · \"spec.\"는 종 미상 표기 약어(\"sp.\"와 동일), 학명 아님 · 확인일 2019-02-05",
+  "checked": ""
  },
  {
   "binomial": "Fragilaria striatula",
@@ -11804,16 +11804,16 @@
   "binomial": "Fragilariopsis bohatyi",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2018",
   "checked": "2018"
  },
  {
   "binomial": "Fragilariopsis claviceps",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -11860,8 +11860,8 @@
   "binomial": "Fragilariopsis donahuensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같음",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같음 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -11884,16 +11884,16 @@
   "binomial": "Fragilariopsis interfrigidaria",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2026",
   "checked": "2026"
  },
  {
   "binomial": "Fragilariopsis januaria",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2026 · Nitzschia januaria 로는 있으나 \"추가 조사 필요\"",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 AlgaeBase 에 없음. 바탕 이름 Nitzschia januaria Schrader 가 \"추가 조사 필요\"로 있음(갱신 2026) · (원래 비고) 갱신 2026 · Nitzschia januaria 로는 있으나 \"추가 조사 필요\" · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -11924,8 +11924,8 @@
   "binomial": "Fragilariopsis maleinterpretaria",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같음",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같음 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -12004,8 +12004,8 @@
   "binomial": "Fragilariopsis robusta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2018",
   "checked": "2018"
  },
  {
@@ -12233,8 +12233,8 @@
   "binomial": "Glyphodiscus dubiosus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2018",
   "checked": "2018"
  },
  {
@@ -12375,11 +12375,11 @@
  },
  {
   "binomial": "Gomphonema constrictum",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day18_0851-0900.md · 확인 필요 · AlgaeBase에서는 \"Gomphonema constrictum Ehrenberg\"가 괄호 없이(=그대로 유효) 노출되나, WoRMS는 unaccepted→Gomphonema truncatum 지목 — 불일치. 다수 변종은 truncatum 계열로 재배치 확인됨",
-  "checked": "2005-07-19"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Skvortzov 1936·Atlas·한국동식물도감 모두 저자 Ehrenberg — AlgaeBase 의 Ehrenberg 이름은 유효 · (원래 비고) 확인 필요 · algaebase_day18_0851-0900.md · 확인 필요 · AlgaeBase에서는 \"Gomphonema constrictum Ehrenberg\"가 괄호 없이(=그대로 유효) 노출되나, WoRMS는 unaccepted→Gomphonema truncatum 지목 — 불일치. 다수 변종은 truncatum 계열로 재배치 확인됨 · 확인일 2005-07-19",
+  "checked": "2024"
  },
  {
   "binomial": "Gomphonema constrictum",
@@ -12448,11 +12448,11 @@
  },
  {
   "binomial": "Gomphonema lanceolatum",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day18_0851-0900.md · 확인 필요 · 동명이종 3건 — C.Agardh판(→Brebissonia lanceolata), Kützing판(→Gomphonema grunowii), Ehrenberg판(→Gomphonema grunowii) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Gomphonema grunowii R.M.Patrick & Reimer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · Atlas 와 한국동식물도감의 저자 Ehrenberg — Ehrenberg 쪽 답. Skvortzov 1936 은 종이 아니라 var. insignis (Greg.) Cleve · (원래 비고) 확인 필요 · algaebase_day18_0851-0900.md · 확인 필요 · 동명이종 3건 — C.Agardh판(→Brebissonia lanceolata), Kützing판(→Gomphonema grunowii), Ehrenberg판(→Gomphonema grunowii) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2025"
  },
  {
   "binomial": "Gomphonema lanceolatum",
@@ -12822,16 +12822,16 @@
   "binomial": "Grammatophora robusta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2020 · Fragilariophyceae",
-  "checked": "2020"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 원문(Lee 1991) 저자 Ehrenberg 와 같음. 다시 봐도 그대로 · (원래 비고) AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2020 · Fragilariophyceae · 확인일 2020",
+  "checked": "2026"
  },
  {
   "binomial": "Grammatophora serpentina",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2026 · Fragilariophyceae",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ 원문(Lee 1996)은 (Ralfs) Ehrenberg 로 적음. AlgaeBase 에는 (Ralfs) Kützing(추가 조사 필요)과 Ehrenberg(유효) 둘이 있어, 바탕 저자 Ralfs 가 같은 쪽으로 적음 · (원래 비고) AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2026 · Fragilariophyceae · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -12992,18 +12992,18 @@
  },
  {
   "binomial": "Hantzschia vermochte",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"~할 수 있었다\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 345 설명의 독일어 문장 「Die Zugehörigkeit zu Hantzschia vermochte ich nicht …」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"~할 수 있었다\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
   "binomial": "Helminthopsis wornardti",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · 철자 교정 Helminthopsis wornardti → Helminthopsis wornardtii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종; OCR `womardti` 를 렌더해 `wornardti` 로 읽었다",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Helminthopsis wornardti → Helminthopsis wornardtii · 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · 철자 교정 Helminthopsis wornardti → Helminthopsis wornardtii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종; OCR `womardti` 를 렌더해 `wornardti` 로 읽었다 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -13042,8 +13042,8 @@
   "binomial": "Hemiaulus andrewsi",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -13106,8 +13106,8 @@
   "binomial": "Hemiaulus danicus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -13128,10 +13128,10 @@
  },
  {
   "binomial": "Hemiaulus eingereiht",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"편입된\") 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 142 설명의 독일어 문장 「bei Hemiaulus eingereiht werden」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"편입된\") 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -13153,18 +13153,18 @@
  },
  {
   "binomial": "Hemiaulus gerechnet",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"계산된\") 섞임 — 15일차 #730과 동일 단어 재출현",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 143 설명의 독일어 문장 「zu Hemiaulus gerechnet werden soll」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"계산된\") 섞임 — 15일차 #730과 동일 단어 재출현",
   "checked": ""
  },
  {
   "binomial": "Hemiaulus gleseri",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2021 · 철자 교정 Hemiaulus gleseri → Hemiaulus gleserae · AlgaeBase가 \"추가 조사 필요\"로 둠 · 원문 오식 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종; Gleser(Glezer)에게 바친 이름 — 원문 철자 그대로",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Hemiaulus gleseri → Hemiaulus gleserae · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · 철자 교정 Hemiaulus gleseri → Hemiaulus gleserae · AlgaeBase가 \"추가 조사 필요\"로 둠 · 원문 오식 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종; Gleser(Glezer)에게 바친 이름 — 원문 철자 그대로 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -13243,8 +13243,8 @@
   "binomial": "Hemiaulus kondai",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -13434,16 +13434,16 @@
   "binomial": "Hemiaulus pungens",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
   "binomial": "Hemiaulus reflexispinosus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -13466,17 +13466,17 @@
   "binomial": "Hemiaulus schmidti",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2006",
   "checked": "2006"
  },
  {
   "binomial": "Hemiaulus sinensis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day19_0901-0950.md · 확인 필요 · 검색 결과 \"sinensis\" 항목 없이 Hemiaulus chinensis Greville만 노출 — 라틴어 이표기(sinensis/chinensis, 둘 다 \"중국의\") 동일종 추정이나 확정 불가",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Hemiaulus chinensis",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Hemiaulus sinensis → Hemiaulus chinensis · 한국동식물도감 저자 Greville — AlgaeBase 에는 chinensis Greville 로 있음 · (원래 비고) 확인 필요 · algaebase_day19_0901-0950.md · 확인 필요 · 검색 결과 \"sinensis\" 항목 없이 Hemiaulus chinensis Greville만 노출 — 라틴어 이표기(sinensis/chinensis, 둘 다 \"중국의\") 동일종 추정이나 확정 불가 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Hemiaulus sporalis",
@@ -13602,8 +13602,8 @@
   "binomial": "Hemidiscus kastenii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2023 · Hemidiscus karstenii 로는 있으나 AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) **원문 오식으로 보임** — *Hemidiscus karstenii* 로 찾을 것. *Hemidiscus cuneiformis* 는 이미 *Actinocyclus cuneiformis* 이명 판정이라 이것도 *Actinocyclus* 쪽일 수 있다",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Hemidiscus kastenii → Hemidiscus karstenii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 원문(Censarek 2002)에는 karstenii 로 바르게 적힌 곳이 있음. 다시 봐도 그대로 · (원래 비고) 갱신 2023 · Hemidiscus karstenii 로는 있으나 AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) **원문 오식으로 보임** — *Hemidiscus karstenii* 로 찾을 것. *Hemidiscus cuneiformis* 는 이미 *Actinocyclus cuneiformis* 이명 판정이라 이것도 *Actinocyclus* 쪽일 수 있다 · 확인일 2023",
   "checked": "2023"
  },
  {
@@ -13624,11 +13624,11 @@
  },
  {
   "binomial": "Hemidiscus rotundus",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day19_0901-0950.md · 확인 필요 · 기본종 항목 없이 Hemidiscus rotundus f. gibbosus만 노출 — 기본종 자체는 AlgaeBase에 없는 것으로 추정",
-  "checked": "2017-03-10"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 437 fig6~10·Taf. 438, 저자 Janisch — AlgaeBase 에 종으로 있음 · (원래 비고) 확인 필요 · algaebase_day19_0901-0950.md · 확인 필요 · 기본종 항목 없이 Hemidiscus rotundus f. gibbosus만 노출 — 기본종 자체는 AlgaeBase에 없는 것으로 추정 · 확인일 2017-03-10",
+  "checked": "2026"
  },
  {
   "binomial": "Hemidiscus simplicissimus",
@@ -13650,8 +13650,8 @@
   "binomial": "Hemidiscus triangularus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2021 · Hemidiscus triangularis 로는 있으나 AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같은 사정 — *Actinocyclus* 쪽도 볼 것",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Hemidiscus triangularus → Hemidiscus triangularis · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · Hemidiscus triangularis 로는 있으나 AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 위와 같은 사정 — *Actinocyclus* 쪽도 볼 것 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -13698,24 +13698,24 @@
   "binomial": "Huttonia antiqua",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2019",
   "checked": "2019"
  },
  {
   "binomial": "Huttonia norwegica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종 · 확인일 2017",
   "checked": "2017"
  },
  {
   "binomial": "Huttonia punctata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -13730,8 +13730,8 @@
   "binomial": "Hyalodiscus aculeatus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -14145,10 +14145,10 @@
  },
  {
   "binomial": "Liradiscus erinnere",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"기억하다\") 섞임 — 속(Liradiscus Greville, 1865)은 실재 확인, 종소명만 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 164 fig10 설명의 독일어 문장 「an Liradiscus erinnere」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"기억하다\") 섞임 — 속(Liradiscus Greville, 1865)은 실재 확인, 종소명만 오독",
   "checked": ""
  },
  {
@@ -14188,8 +14188,8 @@
   "binomial": "Lithodesmium minisculum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2025 · Lithodesmium minusculum 로는 있으나 \"추가 조사 필요\"",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Lithodesmium minisculum → Lithodesmium minusculum · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2025 · Lithodesmium minusculum 로는 있으나 \"추가 조사 필요\" · 확인일 2025",
   "checked": "2025"
  },
  {
@@ -14715,11 +14715,11 @@
  },
  {
   "binomial": "Melosira asiatica",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day20_0951-1000.md · 확인 필요 · 동명이종 2건 — Brun판(→Truania archangelskiana), (Skvortsov) Skvortsov판(그대로 유효) — 도감 저자 표기 없어 판단 보류. WoRMS는 또 다른 속 Cyclotella asiatica 지목(13일차 Cyclotella와 연결)",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Truania archangelskiana Pantocsek",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · Atlas 색인 저자 Brun(Taf. 179 fig6) — Brun 쪽 답 · (원래 비고) 확인 필요 · algaebase_day20_0951-1000.md · 확인 필요 · 동명이종 2건 — Brun판(→Truania archangelskiana), (Skvortsov) Skvortsov판(그대로 유효) — 도감 저자 표기 없어 판단 보류. WoRMS는 또 다른 속 Cyclotella asiatica 지목(13일차 Cyclotella와 연결) · 확인일 2018-02-01",
+  "checked": "2019"
  },
  {
   "binomial": "Melosira bellicosa",
@@ -14929,11 +14929,11 @@
  },
  {
   "binomial": "Melosira hyperborea",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day21_1001-1050.md · 확인 필요 · 동명이종 2건 — Grunow판(그대로), Schütt판(→Melosira arctica) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · Atlas 저자 Grunow(Taf. 182 fig24) — Grunow 쪽 답 · (원래 비고) 확인 필요 · algaebase_day21_1001-1050.md · 확인 필요 · 동명이종 2건 — Grunow판(그대로), Schütt판(→Melosira arctica) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2021"
  },
  {
   "binomial": "Melosira ignota",
@@ -15061,11 +15061,11 @@
  },
  {
   "binomial": "Melosira nummuloides",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day21_1001-1050.md · 확인 필요 · 동명이종 2건 — C.Agardh판(그대로), (Dillwyn) Greville판(→Melosira discigera) — WoRMS 참고명 Melosira discigera와 후자가 일치",
-  "checked": "2018-02-01"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · Atlas 와 한국동식물도감((Dillw.) C.A.Agardh)의 저자 모두 Agardh — C.Agardh 쪽 답 · (원래 비고) 확인 필요 · algaebase_day21_1001-1050.md · 확인 필요 · 동명이종 2건 — C.Agardh판(그대로), (Dillwyn) Greville판(→Melosira discigera) — WoRMS 참고명 Melosira discigera와 후자가 일치 · 확인일 2018-02-01",
+  "checked": "2023"
  },
  {
   "binomial": "Melosira oamaruensis",
@@ -15313,8 +15313,8 @@
   "binomial": "Melosira vetustissima",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -15344,11 +15344,11 @@
  },
  {
   "binomial": "Meridion ciroulare",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day21_1001-1050.md · — · #1040 circulare의 OCR 오탈자로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Meridion circulare",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Meridion ciroulare → Meridion circulare · Atlas 저자 Agardh · (원래 비고) 안 적혀 있다 · algaebase_day21_1001-1050.md · — · #1040 circulare의 OCR 오탈자로 판단, 중복 항목",
+  "checked": "2023"
  },
  {
   "binomial": "Meristosolen cylindratus",
@@ -15456,11 +15456,11 @@
  },
  {
   "binomial": "Navicula acrosphaerla",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day21_1001-1050.md · — · #1044 acrosphaeria의 OCR 오탈자로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Pinnularia gibbiformis Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Navicula acrosphaerla → Navicula acrosphaeria · Atlas 저자 Brébisson — (Brébisson) Kützing 쪽 답 · (원래 비고) 안 적혀 있다 · algaebase_day21_1001-1050.md · — · #1044 acrosphaeria의 OCR 오탈자로 판단, 중복 항목",
+  "checked": "2016"
  },
  {
   "binomial": "Navicula acutissima",
@@ -15576,10 +15576,10 @@
  },
  {
   "binomial": "Navicula anfrecht",
-  "status": "unassessed",
+  "status": "absent",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "아직 안 찾았다 · algaebase_day22_1051-1100.md · 검색 안 함 · 독일어 단어 조각(\"aufrecht\"=\"똑바른\" 추정) 섞임 — OCR 오독",
+  "source": "todo1230-answered-20261231",
+  "note": "학명이 아님 — Atlas Taf. 297 fig77·78 설명의 독일어 문장 「neben Navicula aufrecht halten」. 목록에서 빼는 것이 맞음 · (원래 비고) 아직 안 찾았다 · algaebase_day22_1051-1100.md · 검색 안 함 · 독일어 단어 조각(\"aufrecht\"=\"똑바른\" 추정) 섞임 — OCR 오독",
   "checked": ""
  },
  {
@@ -15617,11 +15617,11 @@
  },
  {
   "binomial": "Navicula apioulata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day22_1051-1100.md · — · #1062 apiculata의 OCR 오탈자로 판단, 중복 항목",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Navicula apiculata",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Navicula apioulata → Navicula apiculata · Atlas 저자 Brébisson(Taf. 46 fig56) — Brébisson 쪽 답 · (원래 비고) 안 적혀 있다 · algaebase_day22_1051-1100.md · — · #1062 apiculata의 OCR 오탈자로 판단, 중복 항목",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula approximata",
@@ -15723,9 +15723,9 @@
   "binomial": "Navicula biceps",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day22_1051-1100.md · 확인 필요 · 동명이종 2건 — Bory판(그대로), Ehrenberg판(→Anomoeoneis sphaerophora var. biceps) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2015 · Atlas 에 저자가 다른 두 종이 있음: Taf. 49 fig52 는 Ehrenberg(→ Anomoeoneis sphaerophora var. biceps), Taf. 45 fig31~34·69 는 (Pinn.) Gregory(AlgaeBase 의 Navicula biceps 에는 없음). 행을 나누는 것이 좋음 · (원래 비고) 확인 필요 · algaebase_day22_1051-1100.md · 확인 필요 · 동명이종 2건 — Bory판(그대로), Ehrenberg판(→Anomoeoneis sphaerophora var. biceps) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2015"
  },
  {
   "binomial": "Navicula bicontracta",
@@ -15961,11 +15961,11 @@
  },
  {
   "binomial": "Navicula coarctata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(그대로), A.W.F.Schmidt판(→Diploneis coarctata) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Diploneis coarctata (A.W.F.Schmidt) Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas 저자 A.Schmidt(Taf. 11 fig30~32) — A.W.F.Schmidt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(그대로), A.W.F.Schmidt판(→Diploneis coarctata) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Navicula cocconelformis",
@@ -16073,11 +16073,11 @@
  },
  {
   "binomial": "Navicula constricta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 다수 — Pero판(→Navicula peroi), Grunow판(→Diploneis constricta), M.Peragallo판·Ehrenberg판(그대로) 혼재 — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Diploneis constricta Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Atlas 저자 Grunow(Taf. 12 fig63·64) — Grunow 쪽 답 · (원래 비고) 확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 다수 — Pero판(→Navicula peroi), Grunow판(→Diploneis constricta), M.Peragallo판·Ehrenberg판(그대로) 혼재 — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula contermina",
@@ -16179,11 +16179,11 @@
  },
  {
   "binomial": "Navicula decipiens",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 다수 — O'Meara·Castracane·F.Meister·A.Cleve판(모두 그대로), Cleve판(→Navicula novadecipiens) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Navicula novadecipiens Hustedt",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas Taf. 260 fig18·19 설명에 이명으로 인용된 「Navicula decipiens Cl.」(Cleve) — Cleve 쪽 답. 그 도판은 Pinnularia semiinflata var. decipiens 와 Navicula glacialis var. inaequalis 로 실림 · (원래 비고) 확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 다수 — O'Meara·Castracane·F.Meister·A.Cleve판(모두 그대로), Cleve판(→Navicula novadecipiens) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Navicula decora",
@@ -16235,11 +16235,11 @@
  },
  {
   "binomial": "Navicula demerarae",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(그대로), Grunow ex Cleve판(→Placoneis centropunctata, 종소명도 변경) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Placoneis centropunctata (Hustedt) Metzeltin & Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas 저자 Grunow(Taf. 243 fig11) — Grunow ex Cleve 쪽 답 · (원래 비고) 확인 필요 · algaebase_day23_1101-1150.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(그대로), Grunow ex Cleve판(→Placoneis centropunctata, 종소명도 변경) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2022"
  },
  {
   "binomial": "Navicula demta",
@@ -16395,11 +16395,11 @@
  },
  {
   "binomial": "Navicula elongata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Grunow판(→Caloneis elongata), Poretzky판(그대로) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Caloneis elongata (Grunow) Boyer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · Atlas 저자 Grunow(Taf. 50 fig27~29) — Grunow 쪽 답 · (원래 비고) 확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Grunow판(→Caloneis elongata), Poretzky판(그대로) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2019"
  },
  {
   "binomial": "Navicula emendata",
@@ -16435,11 +16435,11 @@
  },
  {
   "binomial": "Navicula exigua",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Dujardin판·W.Gregory판(그대로), (W.Gregory) Grunow판(→Placoneis exigua) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Placoneis exigua (W.Gregory) Mereschkovsky",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 저자 (Greg.) Grun. — (W.Gregory) Grunow 쪽 답. 한국동식물도감은 (Gregory) Müller. ⚠ AlgaeBase 의 W.Gregory 레코드(2026)는 Witkowskia exigua 의 이명이라고 해, 현재명이 그쪽으로 바뀌었을 수 있음 · (원래 비고) 확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Dujardin판·W.Gregory판(그대로), (W.Gregory) Grunow판(→Placoneis exigua) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Navicula eximia",
@@ -16653,9 +16653,9 @@
   "binomial": "Navicula granulata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Ehrenberg판(→Epithemia turgida var. granulata), Bailey판(→Petroneis baileyana), Brébisson판(→Petroneis monilifera) 등 — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas 색인에 저자가 다른 두 종이 있음: Brébisson(Taf. 6 fig15·16, → Petroneis monilifera)과 Bailey(Taf. 6 fig26·27, → Petroneis baileyana; 고쳐 찍은 설명에는 N. Baileyana Grunow). 행을 나누는 것이 좋음 · (원래 비고) 확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 동명이종 다수 — Ehrenberg판(→Epithemia turgida var. granulata), Bailey판(→Petroneis baileyana), Brébisson판(→Petroneis monilifera) 등 — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula grevillei",
@@ -16764,11 +16764,11 @@
  },
  {
   "binomial": "Navicula illustra",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 도감 표기 오탈자(illustra→illustris) 추정, 동명이종 2건 — Pantocsek판(→Lyrella illustris), Krasske판(→Navicula septataeoides) — 저자 표기 없어 판단 보류",
-  "checked": "2012-09-28"
+  "status": "synonym",
+  "valid_name": "Lyrella illustris (Pantocsek) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Navicula illustra → Navicula illustris · Atlas 저자 Pantocsek(Taf. 257 fig12), Atlas 원문도 illustra 로 적음 — Pantocsek 쪽 답 · (원래 비고) 확인 필요 · algaebase_day24_1151-1200.md · 확인 필요 · 도감 표기 오탈자(illustra→illustris) 추정, 동명이종 2건 — Pantocsek판(→Lyrella illustris), Krasske판(→Navicula septataeoides) — 저자 표기 없어 판단 보류 · 확인일 2012-09-28",
+  "checked": "2025"
  },
  {
   "binomial": "Navicula impercepta",
@@ -16862,9 +16862,9 @@
   "binomial": "Navicula interrupta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 다수, 각기 다른 목적지 — (W.Smith) Schmidt판(→Pinnularia interrupta), Kützing판(→Diploneis interrupta), Ehrenberg판(→Ulnaria ulna) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2005-07-08"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · Atlas 에 저자가 다른 두 종이 있음: Kützing(Taf. 12·69, → Diploneis interrupta)과 W.Smith(Taf. 45 fig72, → Pinnularia interrupta). 행을 나누는 것이 좋음 · (원래 비고) 확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 다수, 각기 다른 목적지 — (W.Smith) Schmidt판(→Pinnularia interrupta), Kützing판(→Diploneis interrupta), Ehrenberg판(→Ulnaria ulna) — 도감 저자 표기 없어 판단 보류 · 확인일 2005-07-08",
+  "checked": "2017"
  },
  {
   "binomial": "Navicula investigata",
@@ -16965,11 +16965,11 @@
  },
  {
   "binomial": "Navicula lacustris",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 다수 — Grunow판(→Navicula grunovii), (C.Agardh) Schütt판(→Encyonema lacustre), W.Gregory판(→Lacustriella lacustris) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2005-07-07"
+  "status": "synonym",
+  "valid_name": "Lacustriella lacustris (W.Gregory) Lange-Bertalot & Kulikovskiy",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · Atlas 저자 Gregory(Taf. 262 fig15) — W.Gregory 쪽 답. Taf. 6 fig30 은 원문에도 물음표가 붙음 · (원래 비고) 확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 다수 — Grunow판(→Navicula grunovii), (C.Agardh) Schütt판(→Encyonema lacustre), W.Gregory판(→Lacustriella lacustris) — 도감 저자 표기 없어 판단 보류 · 확인일 2005-07-07",
+  "checked": "2023"
  },
  {
   "binomial": "Navicula lambda",
@@ -17013,11 +17013,11 @@
  },
  {
   "binomial": "Navicula latissima",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 — W.Gregory판(→Petroneis latissima), Grunow판(품종형, WoRMS와 일치) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2005-07-18"
+  "status": "synonym",
+  "valid_name": "Petroneis latissima (W.Gregory) Stickle & D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas 저자 Gregory(Taf. 6 fig7) · (원래 비고) 확인 필요 · algaebase_day25_1201-1250.md · 확인 필요 · 동명이종 — W.Gregory판(→Petroneis latissima), Grunow판(품종형, WoRMS와 일치) — 도감 저자 표기 없어 판단 보류 · 확인일 2005-07-18",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula leonis",
@@ -17417,9 +17417,9 @@
   "binomial": "Navicula obtusa",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 동명이종 2건, 다른 목적지 — (Lagerstedt) Hustedt판(→Stauroneis obtusa), W.Smith판(→Caloneis hebes) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · Atlas 에 저자가 다른 두 이름이 있음: W.Smith(Taf. 263 fig11·12, → Caloneis hebes)와 Cleve(Taf. 259 fig19·20, AlgaeBase 에 Cleve 의 이름은 없음). 행을 나누는 것이 좋음 · (원래 비고) 확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 동명이종 2건, 다른 목적지 — (Lagerstedt) Hustedt판(→Stauroneis obtusa), W.Smith판(→Caloneis hebes) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2023"
  },
  {
   "binomial": "Navicula obtusangula",
@@ -17471,11 +17471,11 @@
  },
  {
   "binomial": "Navicula pachyptera",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 조합·동명이종 혼재 — Ehrenberg판(그대로 유효), (Ehrenberg) Kützing판(→Pinnularia lata) — WoRMS는 별도로 Pinnularia pachyptera 지목",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Pinnularia lata (Brébisson) W.Smith",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2012 · Atlas Taf. 45 fig5~8 의 「N. pachyptera (Pinn.) E. = N. lata」 — Pinnularia 에서 옮긴 이름이라 (Ehrenberg) Kützing 쪽 답. Ehrenberg 단독 이름은 \"추가 조사 필요\" · (원래 비고) 확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 조합·동명이종 혼재 — Ehrenberg판(그대로 유효), (Ehrenberg) Kützing판(→Pinnularia lata) — WoRMS는 별도로 Pinnularia pachyptera 지목 · 확인일 2018-02-01",
+  "checked": "2012"
  },
  {
   "binomial": "Navicula pagophila",
@@ -17623,11 +17623,11 @@
  },
  {
   "binomial": "Navicula platycephala",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 동명이종 2건 — O.Müller판(→Navicula muelleri), (Ehrenberg) Cleve & Möller판(→Pinnularia platycephala) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2012-09-05"
+  "status": "synonym",
+  "valid_name": "Navicula muelleri R.E.M.Archibald",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas 저자 O.Müller — O.Müller 쪽 답 · (원래 비고) 확인 필요 · algaebase_day26_1251-1300.md · 확인 필요 · 동명이종 2건 — O.Müller판(→Navicula muelleri), (Ehrenberg) Cleve & Möller판(→Pinnularia platycephala) — 도감 저자 표기 없어 판단 보류 · 확인일 2012-09-05",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula platystoma",
@@ -17743,11 +17743,11 @@
  },
  {
   "binomial": "Navicula punctulata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — W.Smith판(→Petroneis marina, 26일차 #1242 marina와 연결), Ehrenberg판(그대로 유효) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Petroneis marina (Ralfs) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Atlas 저자 W.Smith(Taf. 262 fig17·18) — W.Smith 쪽 답 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — W.Smith판(→Petroneis marina, 26일차 #1242 marina와 연결), Ehrenberg판(그대로 유효) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula pupula",
@@ -17795,11 +17795,11 @@
  },
  {
   "binomial": "Navicula pusilla",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 다수 — W.Smith판(→Cosmioneis pusilla), (Grunow) Krammer판(조합, 재배치 없음) — 도감 저자 표기 없어 판단 보류. ⚠ WoRMS는 unaccepted→품종형 지목 — 방향 불일치",
-  "checked": "2005-07-07"
+  "status": "synonym",
+  "valid_name": "Cosmioneis pusilla (W.Smith) D.G.Mann & Stickle",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Atlas 저자 W.Smith(Taf. 262 fig19~21, fig19 는 var. jamalinensis) — W.Smith 쪽 답 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 다수 — W.Smith판(→Cosmioneis pusilla), (Grunow) Krammer판(조합, 재배치 없음) — 도감 저자 표기 없어 판단 보류. ⚠ WoRMS는 unaccepted→품종형 지목 — 방향 불일치 · 확인일 2005-07-07",
+  "checked": "2018"
  },
  {
   "binomial": "Navicula pusio",
@@ -17892,11 +17892,11 @@
  },
  {
   "binomial": "Navicula recondita",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Torka판(그대로 유효), Hustedt판(→Mayamaea recondita) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Mayamaea recondita (Hustedt) Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Torka판(그대로 유효), Hustedt판(→Mayamaea recondita) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula regressa",
@@ -17932,11 +17932,11 @@
  },
  {
   "binomial": "Navicula retusa",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Brébisson판(→Navicula cancellata var. retusa), Lange-Bertalot & K.Bonik판(그대로 유효) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2005-09-02"
+  "status": "synonym",
+  "valid_name": "Navicula cancellata var. retusa (Brébisson) Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Atlas 는 저자를 Donkin 으로 적었으나(Taf. 46 fig45·46) 색인이 N. cancellata var. retusa 와 같다고 적어 Brébisson 쪽 답으로 봄 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Brébisson판(→Navicula cancellata var. retusa), Lange-Bertalot & K.Bonik판(그대로 유효) — 도감 저자 표기 없어 판단 보류 · 확인일 2005-09-02",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula rhynchocephala",
@@ -17957,19 +17957,19 @@
  },
  {
   "binomial": "Navicula rhynchocephaloides",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Hustedt판(그대로 유효), Frenguelli판(→Navicula rioplatensis) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2021-12-24"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 370 fig8 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 2건 — Hustedt판(그대로 유효), Frenguelli판(→Navicula rioplatensis) — 도감 저자 표기 없어 판단 보류 · 확인일 2021-12-24",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula robusta",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 다수 — Ehrenberg판(→Iconella robusta), Grunow판(→Caloneis robusta) 등 각기 다른 목적지 — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-02-24"
+  "status": "synonym",
+  "valid_name": "Caloneis robusta Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · Atlas 저자 Grunow(Taf. 50 fig1·2) — Grunow 쪽 답 · (원래 비고) 확인 필요 · algaebase_day27_1301-1350.md · 확인 필요 · 동명이종 다수 — Ehrenberg판(→Iconella robusta), Grunow판(→Caloneis robusta) 등 각기 다른 목적지 — 도감 저자 표기 없어 판단 보류 · 확인일 2017-02-24",
+  "checked": "2023"
  },
  {
   "binomial": "Navicula rostellata",
@@ -18149,11 +18149,11 @@
  },
  {
   "binomial": "Navicula simplex",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 다수 — Krasske판(→Craticula simplex), Meister판(그대로 유효) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-08"
+  "status": "synonym",
+  "valid_name": "Craticula simplex (Krasske) Levkov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Atlas 저자 Krasske — Krasske 쪽 답 · (원래 비고) 확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 다수 — Krasske판(→Craticula simplex), Meister판(그대로 유효) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-08",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula singularis",
@@ -18181,19 +18181,19 @@
  },
  {
   "binomial": "Navicula speciosa",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 2건 — A.Mann판(그대로 유효), Hustedt판(→Caloneis speciosa, 27일차 #1306 pseudoschumanniana와 같은 목적지) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Caloneis speciosa Boyer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · Atlas 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 2건 — A.Mann판(그대로 유효), Hustedt판(→Caloneis speciosa, 27일차 #1306 pseudoschumanniana와 같은 목적지) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2021"
  },
  {
   "binomial": "Navicula spectabilis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 3건 이상 — Greville판(→Navicula lyra var. spectabilis), Grunow판(→Navicula grunowii), W.Gregory판(→Lyrella spectabilis) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Navicula lyra var. spectabilis H.Peragallo",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · ⚠ Atlas 의 저자 표기가 Grev.(Taf. 2 fig31, Taf. 3 fig20·21·29)라 Greville 쪽 답. Greg. 의 오식이면 W.Gregory 쪽 답은 Lyrella spectabilis · (원래 비고) 확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 3건 이상 — Greville판(→Navicula lyra var. spectabilis), Grunow판(→Navicula grunowii), W.Gregory판(→Lyrella spectabilis) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-01-31",
+  "checked": "2023"
  },
  {
   "binomial": "Navicula sphaerophora",
@@ -18221,11 +18221,11 @@
  },
  {
   "binomial": "Navicula splendida",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 2건 — W.Gregory판(→Diploneis splendida), Ehrenberg판(→Iconella splendida) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2005-08-25"
+  "status": "synonym",
+  "valid_name": "Diploneis splendida Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · Atlas 저자 Gregory(Taf. 13 fig31~34, Taf. 174 fig9) — W.Gregory 쪽 답 · (원래 비고) 확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 2건 — W.Gregory판(→Diploneis splendida), Ehrenberg판(→Iconella splendida) — 도감 저자 표기 없어 판단 보류 · 확인일 2005-08-25",
+  "checked": "2022"
  },
  {
   "binomial": "Navicula stauroptera",
@@ -18469,11 +18469,11 @@
  },
  {
   "binomial": "Navicula trigonocephala",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 3건 이상 — (Ehrenberg) Ralfs판(→Neidium trigonocephalum), (Cleve) M.Peragallo판(→Pinnularia bihastata), Cleve판(→Rhoikoneis trigonocephala) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2018-02-01"
+  "status": "synonym",
+  "valid_name": "Rhoikoneis trigonocephala De Toni",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · Atlas 저자 Cleve — Cleve 쪽 답. 원문은 종이 아니라 var. depressa 와 f. minor(Taf. 259 fig17·18) · (원래 비고) 확인 필요 · algaebase_day28_1351-1400.md · 확인 필요 · 동명이종 3건 이상 — (Ehrenberg) Ralfs판(→Neidium trigonocephalum), (Cleve) M.Peragallo판(→Pinnularia bihastata), Cleve판(→Rhoikoneis trigonocephala) — 도감 저자 표기 없어 판단 보류 · 확인일 2018-02-01",
+  "checked": "2021"
  },
  {
   "binomial": "Navicula trinodis",
@@ -19070,11 +19070,11 @@
  },
  {
   "binomial": "Nitzschia denticuloides",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day29_1401-1450.md · 확인 필요 · 동명이종 2건 — Hustedt판(→Nitzschia amphibia f. frauenfeldii), Schrader판(→Delphineis denticuloides, 완전히 다른 속) — 도감 저자 표기 없어 판단 보류 · ⚠ 09-18 남극 논문 조회는 N. amphibia f. frauenfeldii 이명으로 냈으나 동명이의 오연결로 보여 반영하지 않았다(정리 노트 5절)",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Delphineis denticuloides (Schrader) Hendey",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Schrader 1976 이 세운 새 종 — Schrader 쪽 답. 나머지 자리는 저자를 하나씩 확인하지 않았으나 같은 남극해 화석종으로 봄 · (원래 비고) 확인 필요 · algaebase_day29_1401-1450.md · 확인 필요 · 동명이종 2건 — Hustedt판(→Nitzschia amphibia f. frauenfeldii), Schrader판(→Delphineis denticuloides, 완전히 다른 속) — 도감 저자 표기 없어 판단 보류 · ⚠ 09-18 남극 논문 조회는 N. amphibia f. frauenfeldii 이명으로 냈으나 동명이의 오연결로 보여 반영하지 않았다(정리 노트 5절) · 확인일 2018-01-31",
+  "checked": "2018"
  },
  {
   "binomial": "Nitzschia dissipata",
@@ -19289,8 +19289,8 @@
   "binomial": "Nitzschia januaria",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -19602,8 +19602,8 @@
   "binomial": "Nitzschia pseudocylindrica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종 · 확인일 2022",
   "checked": "2022"
  },
  {
@@ -19778,11 +19778,11 @@
  },
  {
   "binomial": "Nitzschia spectabilis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day30_1451-1500.md · 확인 필요 · 동명이종 2건 — (Ehrenberg) Ralfs판(→Hantzschia spectabilis), W.Smith판(그대로 유효) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2015-06-26"
+  "status": "synonym",
+  "valid_name": "Hantzschia spectabilis (Ehrenberg) Hustedt",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 한국동식물도감 저자 (Ehrenb.) Ralfs — 그쪽 답 · (원래 비고) 확인 필요 · algaebase_day30_1451-1500.md · 확인 필요 · 동명이종 2건 — (Ehrenberg) Ralfs판(→Hantzschia spectabilis), W.Smith판(그대로 유효) — 도감 저자 표기 없어 판단 보류 · 확인일 2015-06-26",
+  "checked": "2023"
  },
  {
   "binomial": "Nitzschia sublinearis",
@@ -19917,8 +19917,8 @@
   "binomial": "Odontella cornuta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2022",
   "checked": "2022"
  },
  {
@@ -19973,9 +19973,9 @@
   "binomial": "Omphalopelta punct",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day7_priority-148.md · 확인 필요 · 교정 후에도 AlgaeBase가 \"추가 조사 필요\"로 둠. 철자 교정 Omphalopelta punct → Omphalopelta punctata · 표제 Omphalopelta punctata Ehrenberg · 갱신 13 March 2006 · algaebase_day30_1451-1500.md 은 —",
-  "checked": ""
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Omphalopelta punct → Omphalopelta punctata · AlgaeBase가 \"추가 조사 필요\"로 둠 · Atlas 색인 「punctata E.」(Taf. 1 fig13?)가 잘린 것. 다시 봐도 그대로 · (원래 비고) 확인 필요 · algaebase_day7_priority-148.md · 확인 필요 · 교정 후에도 AlgaeBase가 \"추가 조사 필요\"로 둠. 철자 교정 Omphalopelta punct → Omphalopelta punctata · 표제 Omphalopelta punctata Ehrenberg · 갱신 13 March 2006 · algaebase_day30_1451-1500.md 은 —",
+  "checked": "2006"
  },
  {
   "binomial": "Omphalopelta punctata",
@@ -20079,8 +20079,8 @@
   "binomial": "Parathranium tenuipes",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "**규조 아님 — 에브리아류(Thecofilosea)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) **규조 아님 — 에브리아류(Thecofilosea)** · AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -20373,11 +20373,11 @@
  },
  {
   "binomial": "Pinnularia gracilis",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day30_1451-1500.md · 확인 필요 · 동명이종 3건 — Ehrenberg판·Heiden판(그대로 유효), Hustedt판(→Pinnularia graciloides) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Pinnularia graciloides Hustedt",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 392 fig2·3 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day30_1451-1500.md · 확인 필요 · 동명이종 3건 — Ehrenberg판·Heiden판(그대로 유효), Hustedt판(→Pinnularia graciloides) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2026"
  },
  {
   "binomial": "Pinnularia interrupta",
@@ -20604,11 +20604,11 @@
  },
  {
   "binomial": "Pinnularia parvula",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 2건 — A.Cleve판(그대로 유효), Hustedt판(→Pinnularia ranauensis) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2015-06-26"
+  "status": "synonym",
+  "valid_name": "Pinnularia ranauensis Simonsen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · Atlas 에서 Hustedt 가 세운 새 종(Ranau 호) — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 2건 — A.Cleve판(그대로 유효), Hustedt판(→Pinnularia ranauensis) — 도감 저자 표기 없어 판단 보류 · 확인일 2015-06-26",
+  "checked": "2019"
  },
  {
   "binomial": "Pinnularia paulensis",
@@ -20622,8 +20622,8 @@
   "binomial": "Pinnularia platystoma",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day7_priority-148.md · 확인 필요 · 교정 후에도 AlgaeBase가 \"추가 조사 필요\"로 둠. 철자 교정 Pinnularia platystoma → Pinnularia platysoma · 표제 Pinnularia platysoma Ehrenberg · 갱신 13 March 2006 · algaebase_day31_1501-1550.md 은 AlgaeBase에 없음",
+  "source": "todo1230-answered-20261231",
+  "note": "도감 저자 (Ehrenb.) Cleve. AlgaeBase 에 platystoma 는 없음. 후보가 셋이라 정하지 못함: Pinnularia platycephala (Ehrenberg) Cleve(저자 표기가 같음) · Navicula platystoma Ehrenberg(→ Petroplacus platystoma) · Pinnularia platysoma Ehrenberg(추가 조사 필요) · (원래 비고) 확인 필요 · algaebase_day7_priority-148.md · 확인 필요 · 교정 후에도 AlgaeBase가 \"추가 조사 필요\"로 둠. 철자 교정 Pinnularia platystoma → Pinnularia platysoma · 표제 Pinnularia platysoma Ehrenberg · 갱신 13 March 2006 · algaebase_day31_1501-1550.md 은 AlgaeBase에 없음",
   "checked": ""
  },
  {
@@ -20652,11 +20652,11 @@
  },
  {
   "binomial": "Pinnularia rivu",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day31_1501-1550.md · — · Pinnularia rivularis Hustedt의 OCR 절단(뒷부분 누락)으로 판단 — \"rivu\" 단독 검색 2건(rivularis, subrivularis)뿐임을 직접 확인, 이 구간에서 대응하는 온전한 표기 행이 따로 없어 rivularis로 직접 분류",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Pinnularia rivularis",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Pinnularia rivu → Pinnularia rivularis · Atlas Taf. 392 fig1 에서 Hustedt 가 세운 새 종 이름이 잘린 것 · (원래 비고) 안 적혀 있다 · algaebase_day31_1501-1550.md · — · Pinnularia rivularis Hustedt의 OCR 절단(뒷부분 누락)으로 판단 — \"rivu\" 단독 검색 2건(rivularis, subrivularis)뿐임을 직접 확인, 이 구간에서 대응하는 온전한 표기 행이 따로 없어 rivularis로 직접 분류",
+  "checked": "2023"
  },
  {
   "binomial": "Pinnularia robusta",
@@ -20668,11 +20668,11 @@
  },
  {
   "binomial": "Pinnularia rostellata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 3건 — Gregory판(→Navicula crucifera), Hustedt판(→Pinnularia acoricola var. rostellata), (Kützing) Rabenhorst판(→Himantidium veneris) — 도감 저자 표기 없어 판단 보류. Gregory판은 27일차 #1331 Navicula rostellata→crucifera와 동일 목적지",
-  "checked": "2018-01-31"
+  "status": "synonym",
+  "valid_name": "Pinnularia acoricola var. rostellata Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 3건 — Gregory판(→Navicula crucifera), Hustedt판(→Pinnularia acoricola var. rostellata), (Kützing) Rabenhorst판(→Himantidium veneris) — 도감 저자 표기 없어 판단 보류. Gregory판은 27일차 #1331 Navicula rostellata→crucifera와 동일 목적지 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Pinnularia semiinflata",
@@ -20781,11 +20781,11 @@
  },
  {
   "binomial": "Pinnularia tenu",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 절단형이나 원형 특정 불가 — \"tenu\" 단독 검색은 tenuis, tenuistriata 등 여러 종에 걸쳐 나타나 어느 쪽이 원래 표기였는지 확정할 수 없음(29일차 #1446 ricta와 같은 유형)",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Pinnularia tenuistriata",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Pinnularia tenu → Pinnularia tenuistriata · Atlas 에서 tenu- 로 시작하는 Pinnularia 는 Hustedt 의 새 종 tenuistriata 만 찾아 그 이름이 잘린 것으로 봄 · (원래 비고) 확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 절단형이나 원형 특정 불가 — \"tenu\" 단독 검색은 tenuis, tenuistriata 등 여러 종에 걸쳐 나타나 어느 쪽이 원래 표기였는지 확정할 수 없음(29일차 #1446 ricta와 같은 유형)",
+  "checked": "2024"
  },
  {
   "binomial": "Pinnularia tibetana",
@@ -20805,11 +20805,11 @@
  },
  {
   "binomial": "Pinnularia trigonocephala",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(→Neidium trigonocephalum), Cleve판(→Pinnularia bihastata) — 도감 저자 표기 없어 판단 보류. 27일차 #1392 Navicula trigonocephala(같은 Ehrenberg판 목적지 포함)와 연결",
-  "checked": "2015-04-21"
+  "status": "synonym",
+  "valid_name": "Pinnularia bihastata (A.Mann) F.W.Mills",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 저자 Cleve — Cleve 쪽 답 · (원래 비고) 확인 필요 · algaebase_day31_1501-1550.md · 확인 필요 · 동명이종 2건 — Ehrenberg판(→Neidium trigonocephalum), Cleve판(→Pinnularia bihastata) — 도감 저자 표기 없어 판단 보류. 27일차 #1392 Navicula trigonocephala(같은 Ehrenberg판 목적지 포함)와 연결 · 확인일 2015-04-21",
+  "checked": "2024"
  },
  {
   "binomial": "Pinnularia triumvirorum",
@@ -20903,11 +20903,11 @@
  },
  {
   "binomial": "Pleurosigma angulatnm",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day31_1501-1550.md · — · #1545 angulatum의 OCR 오탈자(m/u 오독)로 판단 — 단독 검색 0건 확인",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Pleurosigma angulatum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Pleurosigma angulatnm → Pleurosigma angulatum · Atlas 에서 찾은 자리는 Taf. 97 fig1 설명의 비교 언급(「an Pleurosigma angulatum erinnernde Sculptur」)이고 그 도판은 Trinacria kittoniana. 저자 표기 없음 · (원래 비고) 안 적혀 있다 · algaebase_day31_1501-1550.md · — · #1545 angulatum의 OCR 오탈자(m/u 오독)로 판단 — 단독 검색 0건 확인",
+  "checked": "2020"
  },
  {
   "binomial": "Pleurosigma angulatum",
@@ -20994,8 +20994,8 @@
   "binomial": "Pleurosigma planktonica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2021 · 철자 교정 Pleurosigma planktonica → Pleurosigma planktonicum · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Pleurosigma planktonica → Pleurosigma planktonicum · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · 철자 교정 Pleurosigma planktonica → Pleurosigma planktonicum · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문의 새 종 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -21075,8 +21075,8 @@
   "binomial": "Podosira polita",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -21115,8 +21115,8 @@
   "binomial": "Porodiscus elegans",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -21363,8 +21363,8 @@
   "binomial": "Pseudopodosira marginata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 종(n. sp.) · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -21411,8 +21411,8 @@
   "binomial": "Pseudopyxilla baltica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2024",
   "checked": "2024"
  },
  {
@@ -21451,24 +21451,24 @@
   "binomial": "Pseudopyxilla jouseae",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2019",
   "checked": "2019"
  },
  {
   "binomial": "Pseudopyxilla rossica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2024",
   "checked": "2024"
  },
  {
   "binomial": "Pseudopyxilla russica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Pseudopyxilla russica → Pseudopyxilla rossica · 같은 배치 Pseudopyxilla rossica 와 같은 종 — AlgaeBase 철자는 rossica",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 철자 교정 Pseudopyxilla russica → Pseudopyxilla rossica · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2024 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Pseudopyxilla russica → Pseudopyxilla rossica · 같은 배치 Pseudopyxilla rossica 와 같은 종 — AlgaeBase 철자는 rossica · 확인일 2024",
   "checked": "2024"
  },
  {
@@ -21491,8 +21491,8 @@
   "binomial": "Pseudorocella barbadensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ 규조 아님 — Dictyochophyceae(규질편모조류) · WoRMS: 유효 화석 규조아님/격리",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로. 규조 아님(규질편모조류) · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ 규조 아님 — Dictyochophyceae(규질편모조류) · WoRMS: 유효 화석 규조아님/격리 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -21515,8 +21515,8 @@
   "binomial": "Pseudostictodiscus ovetschkinii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Pseudostictodiscus ovetschkinii → Pseudostictodiscus ovetschkini",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Pseudostictodiscus ovetschkinii → Pseudostictodiscus ovetschkini · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Pseudostictodiscus ovetschkinii → Pseudostictodiscus ovetschkini · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -21531,8 +21531,8 @@
   "binomial": "Pseudotriceratium chenevieri",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -21555,8 +21555,8 @@
   "binomial": "Pseudotriceratium radiosoreticulatum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2025 · AlgaeBase 가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함 (batch03 Endictya robusta 와 같은 경우)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 다시 봐도 AlgaeBase 가 이명이라고만 하고 현재명 칸을 비워 둠(레코드 결함). 논문들은 이 이름을 그대로 씀 · (원래 비고) 갱신 2025 · AlgaeBase 가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함 (batch03 Endictya robusta 와 같은 경우) · 확인일 2025",
   "checked": "2025"
  },
  {
@@ -21579,8 +21579,8 @@
   "binomial": "Pterotheca aculeata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2017 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2017",
   "checked": "2017"
  },
  {
@@ -21740,8 +21740,8 @@
   "binomial": "Pyrgodiscus sinuatus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · AlgaeBase 저자는 H.Stradner · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · AlgaeBase 저자는 H.Stradner · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2023",
   "checked": "2023"
  },
  {
@@ -21825,16 +21825,16 @@
   "binomial": "Pyrgupyxis oligocaenica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) `n. comb.` (Jousé)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) `n. comb.` (Jousé) · 확인일 2015",
   "checked": "2015"
  },
  {
   "binomial": "Pyrgupyxis prolongata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2015",
   "checked": "2015"
  },
  {
@@ -21914,8 +21914,8 @@
   "binomial": "Pyxilla oligocaenica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 같은 배치 Pyrgupyxis oligocaenica 도 불확실",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 같은 배치 Pyrgupyxis oligocaenica 도 불확실 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -22585,8 +22585,8 @@
   "binomial": "Rhizosolenia matuyamai",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Rhizosolenia matuyamai → Rhizosolenia matuyamae",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Rhizosolenia matuyamai → Rhizosolenia matuyamae · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Rhizosolenia matuyamai → Rhizosolenia matuyamae · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -22625,8 +22625,8 @@
   "binomial": "Rhizosolenia oligocaenica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -22820,8 +22820,8 @@
   "binomial": "Riedelia altar",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · AlgaeBase 철자와 같음(Brun 의 이름) · 원문 오식 · (원래 비고) 원문 철자 그대로(인쇄 `altar` · (Brun) Schrader & Fenner)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2022 · AlgaeBase가 \"추가 조사 필요\"로 둠 · AlgaeBase 철자와 같음(Brun 의 이름) · 원문 오식 · (원래 비고) 원문 철자 그대로(인쇄 `altar` · (Brun) Schrader & Fenner) · 확인일 2022",
   "checked": "2022"
  },
  {
@@ -22836,8 +22836,8 @@
   "binomial": "Riedelia claviger",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2016 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Riedelia claviger → Riedelia clavigera · AlgaeBase 에 Williamriedelia clavigera (A.W.F.Schmidt) S.Blanco 도 따로 있음 · batch04 의 Hemiaulus claviger 는 Williamriedelia lyriformis 의 이명으로 나왔음 — 서로 맞지 않으니 확인 필요 · (원래 비고) `n. comb.` (A. Schmidt)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Riedelia claviger → Riedelia clavigera · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2016 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Riedelia claviger → Riedelia clavigera · AlgaeBase 에 Williamriedelia clavigera (A.W.F.Schmidt) S.Blanco 도 따로 있음 · batch04 의 Hemiaulus claviger 는 Williamriedelia lyriformis 의 이명으로 나왔음 — 서로 맞지 않으니 확인 필요 · (원래 비고) `n. comb.` (A. Schmidt) · 확인일 2016",
   "checked": "2016"
  },
  {
@@ -23079,16 +23079,16 @@
   "binomial": "Rouxia elongata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 새 종(sp. nov.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 새 종(sp. nov.) · 확인일 2019",
   "checked": "2019"
  },
  {
   "binomial": "Rouxia fusiformis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -23103,8 +23103,8 @@
   "binomial": "Rouxia hannae",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -23119,8 +23119,8 @@
   "binomial": "Rouxia isopolica",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -23135,8 +23135,8 @@
   "binomial": "Rouxia moholensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 원문 `Schrader`",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 원문 `Schrader` · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -23176,16 +23176,16 @@
   "binomial": "Rouxia quadrangula",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2019",
   "checked": "2019"
  },
  {
   "binomial": "Rouxia rouxioides",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 이 논문이 옮긴 조합(n. comb.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · (원래 비고) 이 논문이 옮긴 조합(n. comb.) · 확인일 2019",
   "checked": "2019"
  },
  {
@@ -23610,8 +23610,8 @@
   "binomial": "Sphynctolethus hemiauloides",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -23650,11 +23650,11 @@
  },
  {
   "binomial": "Stauroneis constr",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stauroneis constricta의 OCR 절단(뒷부분 누락) — 직접 검색으로 확인, 동명이종 2건(Ehrenberg판·Cleve판) 모두 그대로 유효",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Stauroneis constricta",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Stauroneis constr → Stauroneis constricta · Atlas 색인의 「Stauroneis constr. (E.) W. Sm.」(Taf. 26 fig35~39)가 잘린 것 — Ehrenberg 쪽 답. 동명 Cleve 는 \"추가 조사 필요\" · (원래 비고) 안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stauroneis constricta의 OCR 절단(뒷부분 누락) — 직접 검색으로 확인, 동명이종 2건(Ehrenberg판·Cleve판) 모두 그대로 유효",
+  "checked": "2021"
  },
  {
   "binomial": "Stauroneis javanica",
@@ -23692,11 +23692,11 @@
  },
  {
   "binomial": "Stauroneis signata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day33_1601-1650.md · 확인 필요 · 동명이종 2건 — Skvortzov판(→Stauroneis phoenicenteron var. signata, 변종으로 흡수), Frenguelli판(→Stauroneis catalanorum, 완전히 다른 목적지) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2021-11-02"
+  "status": "synonym",
+  "valid_name": "Stauroneis phoenicenteron var. signata F.Meister",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · Skvortzov 1936 이 새 조합 (Meister) Skv. 으로 세웠고 한국동식물도감 저자도 (Meister) Skvortzow — 그쪽 답 · (원래 비고) 확인 필요 · algaebase_day33_1601-1650.md · 확인 필요 · 동명이종 2건 — Skvortzov판(→Stauroneis phoenicenteron var. signata, 변종으로 흡수), Frenguelli판(→Stauroneis catalanorum, 완전히 다른 목적지) — 도감 저자 표기 없어 판단 보류 · 확인일 2021-11-02",
+  "checked": "2021"
  },
  {
   "binomial": "Stellarima microtrias",
@@ -23724,11 +23724,11 @@
  },
  {
   "binomial": "Stephanodiscus astraea",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day33_1601-1650.md · 확인 필요 · 동명이종 2건 — (Kützing) Grunow판(그대로 유효), (Fricke) Skabichevskij판(→Cyclostephanos mansfeldensis) — 도감 저자 표기 없어 판단 보류. ⚠ WoRMS는 또 다른 목적지 Cyclotella minutula 지목 — 삼중 불일치(지금까지 가장 복잡한 사례)",
-  "checked": "2012-09-20"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · Jousé·Mukhina 1978 과 Schrader 1978 메시니안의 저자는 (Ehr.) Grunow — AlgaeBase 의 (Kützing) Grunow 쪽 답. Schrader 1978 흑해의 도판은 var. minutula · (원래 비고) 확인 필요 · algaebase_day33_1601-1650.md · 확인 필요 · 동명이종 2건 — (Kützing) Grunow판(그대로 유효), (Fricke) Skabichevskij판(→Cyclostephanos mansfeldensis) — 도감 저자 표기 없어 판단 보류. ⚠ WoRMS는 또 다른 목적지 Cyclotella minutula 지목 — 삼중 불일치(지금까지 가장 복잡한 사례) · 확인일 2012-09-20",
+  "checked": "2020"
  },
  {
   "binomial": "Stephanodiscus astraea",
@@ -23906,8 +23906,8 @@
   "binomial": "Stephanodiscus speciosus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -23946,8 +23946,8 @@
   "binomial": "Stephanogonia poligona",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Stephanogonia poligona → Stephanogonia polygona · WoRMS: 유효 (철자? Stephanogonia polygona) 화석",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Stephanogonia poligona → Stephanogonia polygona · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Stephanogonia poligona → Stephanogonia polygona · WoRMS: 유효 (철자? Stephanogonia polygona) 화석 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -23962,8 +23962,8 @@
   "binomial": "Stephanogonia reticulata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -24066,8 +24066,8 @@
   "binomial": "Stephanopyxis grossecellulata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -24138,8 +24138,8 @@
   "binomial": "Stephanopyxis lineata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006 · Melosirophyceae",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006 · Melosirophyceae · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -24267,8 +24267,8 @@
   "binomial": "Stephanopyxis simonseni",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2025 · 철자 교정 Stephanopyxis simonseni → Stephanopyxis simonsenii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Stephanopyxis simonseni → Stephanopyxis simonsenii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2025 · 철자 교정 Stephanopyxis simonseni → Stephanopyxis simonsenii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종 · 확인일 2025",
   "checked": "2025"
  },
  {
@@ -24361,8 +24361,8 @@
   "binomial": "Stephanopyxis weyprechtii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2010 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 조합",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2010 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2010 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 조합 · 확인일 2010",
   "checked": "2010"
  },
  {
@@ -24496,19 +24496,19 @@
  },
  {
   "binomial": "Stictodiscus japo",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus japonicus Castracane의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Stictodiscus japonicus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Stictodiscus japo → Stictodiscus japonicus · Atlas Taf. 452 fig7 의 「Stictodiscus japonicus Castr.」가 잘린 것 · (원래 비고) 안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus japonicus Castracane의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
+  "checked": "2022"
  },
  {
   "binomial": "Stictodiscus kamische",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus kamischevensis Chenevière의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Stictodiscus kamischevensis",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2015 · 철자 교정 Stictodiscus kamische → Stictodiscus kamischevensis · Atlas Taf. 448 fig1~4 의 「Stictodiscus kamischevensis Chen.」이 잘린 것 · (원래 비고) 안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus kamischevensis Chenevière의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
+  "checked": "2015"
  },
  {
   "binomial": "Stictodiscus kittonianus",
@@ -24552,11 +24552,11 @@
  },
  {
   "binomial": "Stictodiscus novae",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus novaezealandiae Grunow의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
-  "checked": ""
+  "status": "synonym",
+  "valid_name": "Stictodiscus novaezealandiae",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Stictodiscus novae → Stictodiscus novaezealandiae · Atlas Taf. 443 fig7~12 의 「Stictodiscus novae zealandiae Grun.」이 띄어쓰기에서 잘린 것 · (원래 비고) 안 적혀 있다 · algaebase_day33_1601-1650.md · — · Stictodiscus novaezealandiae Grunow의 OCR 절단 — 부분 검색으로 직접 확인, 그대로 유효",
+  "checked": "2026"
  },
  {
   "binomial": "Stictodiscus novaezealandica",
@@ -24665,11 +24665,11 @@
  },
  {
   "binomial": "Surirella acuminata",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day34_1651-1700.md · 확인 필요 · 동명이종 2건 — Brébisson판(→Iconella linearis, 완전 이명화), Hustedt판(→Iconella acuminata) — 둘 다 Iconella이나 서로 다른 종으로 갈림, 도감 저자 표기 없어 판단 보류",
-  "checked": "2015-06-26"
+  "status": "synonym",
+  "valid_name": "Iconella acuminata (Hustedt) Cocquyt & R.Jahn",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · Atlas Taf. 355 fig5·6 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day34_1651-1700.md · 확인 필요 · 동명이종 2건 — Brébisson판(→Iconella linearis, 완전 이명화), Hustedt판(→Iconella acuminata) — 둘 다 Iconella이나 서로 다른 종으로 갈림, 도감 저자 표기 없어 판단 보류 · 확인일 2015-06-26",
+  "checked": "2017"
  },
  {
   "binomial": "Surirella alternans",
@@ -24787,9 +24787,9 @@
   "binomial": "Surirella constricta",
   "status": "unassessed",
   "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day34_1651-1700.md · 확인 필요 · 동명이종 3건 — (Ehrenberg)판(→Navicula constricta, 완전 이명화), W.Smith판(그대로 유효), (Grunow)판(→Iconella constricta) — 셋 다 운명이 달라 도감 저자 표기 없이는 판단 불가",
-  "checked": "2018-01-31"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · Atlas 의 그림은 종이 아니라 O.Müller 의 var. maxima(Taf. 245 fig19)와 var. africana(Taf. 246 fig12)이고, Hustedt 는 Taf. 355 설명에서 이 둘을 다른 종 S. Mülleri 로 새로 이름 붙임. 저자별 답: Ehrenberg → Navicula constricta, W.Smith → 그대로 유효 · (원래 비고) 확인 필요 · algaebase_day34_1651-1700.md · 확인 필요 · 동명이종 3건 — (Ehrenberg)판(→Navicula constricta, 완전 이명화), W.Smith판(그대로 유효), (Grunow)판(→Iconella constricta) — 셋 다 운명이 달라 도감 저자 표기 없이는 판단 불가 · 확인일 2018-01-31",
+  "checked": "2024"
  },
  {
   "binomial": "Surirella contoita",
@@ -25084,11 +25084,11 @@
  },
  {
   "binomial": "Surirella margaritifera",
-  "status": "unassessed",
-  "valid_name": "",
-  "source": "worms-master-20260814",
-  "note": "확인 필요 · algaebase_day35_1701-1750.md · 확인 필요 · 동명이종 2건 — Dujardin판(그대로 유효), Hustedt판(→Iconella submargaritifera) — 도감 저자 표기 없어 판단 보류",
-  "checked": "2017-03-14"
+  "status": "synonym",
+  "valid_name": "Iconella submargaritifera (Cocquyt & Kusber) Cocquyt & R.Jahn",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · Atlas Taf. 354 fig8 에서 Hustedt 가 세운 새 종 — Hustedt 쪽 답 · (원래 비고) 확인 필요 · algaebase_day35_1701-1750.md · 확인 필요 · 동명이종 2건 — Dujardin판(그대로 유효), Hustedt판(→Iconella submargaritifera) — 도감 저자 표기 없어 판단 보류 · 확인일 2017-03-14",
+  "checked": "2026"
  },
  {
   "binomial": "Surirella minuta",
@@ -25772,24 +25772,24 @@
   "binomial": "Thalassionema hirosakiensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2010 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassionema hirosakiensis → Thalassionema hirosakiense · batch03 의 Fragilaria hirosakiensis 는 유효 — 같은 종소명이니 기본명 관계 확인 · (원래 비고) *Thalassiothrix* 쪽일 수 있다",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2010 · 철자 교정 Thalassionema hirosakiensis → Thalassionema hirosakiense · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2010 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassionema hirosakiensis → Thalassionema hirosakiense · batch03 의 Fragilaria hirosakiensis 는 유효 — 같은 종소명이니 기본명 관계 확인 · (원래 비고) *Thalassiothrix* 쪽일 수 있다 · 확인일 2010",
   "checked": "2010"
  },
  {
   "binomial": "Thalassionema lineata",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassionema lineata → Thalassionema lineatum · 같은 배치 Thalassionema lineatum 과 같은 종 · (원래 비고) 원문 `Jouse`",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Thalassionema lineata → Thalassionema lineatum · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassionema lineata → Thalassionema lineatum · 같은 배치 Thalassionema lineatum 과 같은 종 · (원래 비고) 원문 `Jouse` · 확인일 2020",
   "checked": "2020"
  },
  {
   "binomial": "Thalassionema lineatum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -26237,11 +26237,11 @@
  },
  {
   "binomial": "Thalassiosira kolbei",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠",
-  "checked": "2004"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 전에는 \"추가 조사 필요\"였으나 2026년 갱신에서 유효로 바뀜. AlgaeBase 저자 (Jousé) Gersonde · (원래 비고) 갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2004",
+  "checked": "2026"
  },
  {
   "binomial": "Thalassiosira kozlovii",
@@ -26671,8 +26671,8 @@
   "binomial": "Thalassiosira singularis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "biodatum-answered-20260918",
-  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2021",
   "checked": "2021"
  },
  {
@@ -26696,8 +26696,8 @@
   "binomial": "Thalassiosira spumellaroides",
   "status": "unassessed",
   "valid_name": "",
-  "source": "antarctic2002-filled-20260918",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -26808,8 +26808,8 @@
   "binomial": "Thalassiosira undulosa",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -26824,16 +26824,16 @@
   "binomial": "Thalassiosira usatchevii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassiosira usatchevii → Thalassiosira usatschevii · 같은 배치 Thalassiosira usatschevii 와 같은 종 · WoRMS 후보 철자는 usachevii · 짝: *Thalassiosira usatschevii*",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Thalassiosira usatchevii → Thalassiosira usatschevii · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Thalassiosira usatchevii → Thalassiosira usatschevii · 같은 배치 Thalassiosira usatschevii 와 같은 종 · WoRMS 후보 철자는 usachevii · 짝: *Thalassiosira usatschevii* · 확인일 2020",
   "checked": "2020"
  },
  {
   "binomial": "Thalassiosira usatschevii",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 짝: *Thalassiosira usatchevii*",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 짝: *Thalassiosira usatchevii* · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -26937,8 +26937,8 @@
   "binomial": "Thalassiothrix primitiva",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 새 종(sp. nov.)",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 그 논문이 세운 이름 · (원래 비고) 새 종(sp. nov.) · 확인일 2020",
   "checked": "2020"
  },
  {
@@ -27130,16 +27130,16 @@
   "binomial": "Triceratium cheneveri",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Triceratium cheneveri → Triceratium chenevieri · 같은 배치 Triceratium chenevieri 와 같은 종 · 짝: *Triceratium chenevieri*",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Triceratium cheneveri → Triceratium chenevieri · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Triceratium cheneveri → Triceratium chenevieri · 같은 배치 Triceratium chenevieri 와 같은 종 · 짝: *Triceratium chenevieri* · 확인일 2023",
   "checked": "2023"
  },
  {
   "binomial": "Triceratium chenevieri",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · batch06 의 Pseudotriceratium chenevieri 도 \"추가 조사 필요\" — 어느 속이 맞는지 AlgaeBase 로는 정해지지 않음 · 짝: *Triceratium cheneveri*",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · batch06 의 Pseudotriceratium chenevieri 도 \"추가 조사 필요\" — 어느 속이 맞는지 AlgaeBase 로는 정해지지 않음 · 짝: *Triceratium cheneveri* · 확인일 2023",
   "checked": "2023"
  },
  {
@@ -27372,8 +27372,8 @@
   "binomial": "Triceratium groningensis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -27397,8 +27397,8 @@
   "binomial": "Triceratium idoneum",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -27679,8 +27679,8 @@
   "binomial": "Triceratium pulvinar",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2026 · AlgaeBase 가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 다시 봐도 AlgaeBase 가 이명이라고만 하고 현재명 칸을 비워 둠(레코드 결함) · (원래 비고) 갱신 2026 · AlgaeBase 가 이명으로 두지만 대상 이름이 비어 있음(\"synonym of .\") — 레코드 결함 · 확인일 2026",
   "checked": "2026"
  },
  {
@@ -28185,11 +28185,11 @@
  },
  {
   "binomial": "Xanthiopyxis globosa",
-  "status": "unassessed",
+  "status": "accepted",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
-  "checked": "2006"
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 전에는 \"추가 조사 필요\"였으나 2026년 갱신에서 유효로 바뀜. McCollum 1975·Schrader 1976·Fenner 1977·Dzinoridze 1978 의 저자는 모두 Ehrenberg — Ehrenberg 쪽 답. 동명 Laporte & Lefébure 는 \"추가 조사 필요\" · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 확인일 2006",
+  "checked": "2026"
  },
  {
   "binomial": "Xanthiopyxis granti",
@@ -28227,8 +28227,8 @@
   "binomial": "Xanthiopyxis ovalis",
   "status": "unassessed",
   "valid_name": "",
-  "source": "paper-plates-filled-20260831",
-  "note": "AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006 · Bacillariophyta classis incertae sedis",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) AlgaeBase가 \"추가 조사 필요\"로 둠 · 갱신 2006 · Bacillariophyta classis incertae sedis · 확인일 2006",
   "checked": "2006"
  },
  {
@@ -28243,8 +28243,8 @@
   "binomial": "Xanthiopyxis papillosus",
   "status": "unassessed",
   "valid_name": "",
-  "source": "p38-filled-20261228",
-  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Xanthiopyxis papillosus → Xanthiopyxis papillosa",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Xanthiopyxis papillosus → Xanthiopyxis papillosa · AlgaeBase가 \"추가 조사 필요\"로 둠 · 다시 봐도 그대로 · (원래 비고) 갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Xanthiopyxis papillosus → Xanthiopyxis papillosa · 확인일 2006",
   "checked": "2006"
  },
  {
