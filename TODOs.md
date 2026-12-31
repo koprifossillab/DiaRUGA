@@ -24,8 +24,7 @@ DB 설계는 [devlog/20260730_P02_db-schema.md](devlog/20260730_P02_db-schema.md
 - [ ] **다음 판에 `work/20261231-sclee` 를 병합한다** (379) — `taxon_names` 3,138 이 이미지에 실려야 기본 `--src` 를
   쓸 수 있다
 - [ ] **「확인 필요」 로 남은 종 247행** — 12-30 목록(739행)의 종·철자·변종 답은 12-31 에 다 왔고 5번만 7/254 다.
-  답이 오면 `names/algaebase/todo1230_answered_20261231.md` 를 새 판으로 갈아 끼운다. *Triceratium polyeystinorum* 의
-  「유효」 를 그대로 둘지도 그때 정한다. **다음에 목록을 만들 때는 `taxon_names.json` 에 있는지만 본다**
+  답이 오면 `names/algaebase/todo1230_answered_20261231.md` 를 새 판으로 갈아 끼운다. **다음에 목록을 만들 때는 `taxon_names.json` 에 있는지만 본다**
 - [ ] **이미 받은 답에서 나오는 이름 42개를 판정표에 옮긴다** — 목록은 위 파일 끝 「안 묻는 것」. 아래 둘도 여기 든다
 - [ ] **받은 답 둘을 고친 이름에 옮겨 적는다** — 대조표에 오타로만 있어 현재 학명이 안 뜬다.
   *Baxteria brunii* → *Baxteriopsis brunii* · *Stephanopyxis schulzii* → *Costopyxis schulzii*
