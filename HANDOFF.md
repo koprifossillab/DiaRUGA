@@ -35,7 +35,7 @@ NAS 의 `DiatomPhotos/`).
 
 그 앞 **12-28 18:28 에 `v0.49.0` 을 내보냈다** (마이그레이션 없음 · 뒤처리 없음 · 사본 `manual/DiaRUGA_20261228_182717_before-v0.49.0.db` · smoke 통과 · [368](devlog/20261228_368_diadiction-by-species.md) **Diadiction 을 종 중심으로** — 첫 화면이 모든 종의 바둑판, 종 쪽·속 쪽·분류 목록, 도판집 목록은 `/atlas/works/`). 슬라이드 31개 × 화면 넷, 도판집 100권, 속 451개 전부 200. `check_db` 는 배포 전과 같다. **오프라인 Diadiction 은 아직 옛 화면이다.**
 
-**12-31 13:45 AlgaeBase 로 확인한 학명 289개를 운영에 더했다** (379 · 브랜치 `work/20261231-sclee`, **main 미병합** · 사본 `manual/DiaRUGA_20261231_134444_before-379.db`) — `taxon_names` 2,849 → 3,138, 「확인 필요」 7개도 다시 정했다. **이미지 `v0.52.0` 은 2,849 짜리다 — 다음 판에 이 브랜치를 병합해 싣기 전에는 `import_taxon_names.py` 를 기본 `--src` 로 돌리지 않는다**(되돌아간다). 다시 넣을 일이 있으면 `--src /data3/DiaRUGA/tmp/taxon_names_20261231b.json`.
+**12-31 13:45 AlgaeBase 로 확인한 학명 289개를 운영에 더했다** (379 · 브랜치 `work/20261231-sclee`, **main 미병합** · 사본 `manual/DiaRUGA_20261231_134444_before-379.db`) — `taxon_names` 2,849 → 3,138, 「확인 필요」 7개도 다시 정했다. **이미지 `v0.52.0` 은 2,849 짜리다 — 다음 판에 이 브랜치를 병합해 싣기 전에는 `import_taxon_names.py` 를 기본 `--src` 로 돌리지 않는다**(되돌아간다). 다시 넣을 일이 있으면 `--src /data3/DiaRUGA/tmp/taxon_names_20261231c.json`.
 
 **12-28 16:48 AlgaeBase 답 883종 가운데 종 724개를 운영에 넣었다** ([367](devlog/20261228_367_algaebase-p38-883.md) · 사본 `manual/DiaRUGA_20261228_164742_before-367.db`) — `taxon_names` 2,576 → 2,849. `v0.49.0` 이 2,849 짜리를 싣는다.
 
