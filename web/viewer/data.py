@@ -25,6 +25,7 @@ from django.db.models import Case, Count, F, Max, Min, Prefetch, Q, When
 from django.utils import timezone
 
 from . import antarctica, catalog, korea, outcrop
+from . import infra as infra_mod
 from . import shape
 from .models import (Candidate, ClassDef, ClassGroup, CorePoint, CoreSeries, Detection,
                      DiatomObject, Frame,
@@ -6430,12 +6431,14 @@ def _occurrences_by_binomial(binomials) -> dict[str, list[dict]]:
             "authors": o.reference.authors,
             "year": o.reference.year,
             "note": o.note,
+            "source": o.source, "item_no": o.item_no,
         })
     return out
 
 
-def _taxon_names_by_binomial(binomials) -> dict[str, dict]:
-    """이명법 집합에 대한 학명 유효성 판정 (P24).
+def _taxon_names_by_binomial(binomials) -> dict[tuple, dict]:
+    """이명법 집합에 대한 학명 유효성 판정 (P24). 열쇠는 `(이명법, 종하위 표기)` —
+    종의 판정은 표기가 빈 칸이고, 그 종의 변종 판정이 함께 온다(380).
 
     **한 번에 묻는다** — `_occurrences_by_binomial()` 과 같은 자리(105 의
     "카드마다 되묻기" 를 반복하지 않는다).
@@ -6445,9 +6448,25 @@ def _taxon_names_by_binomial(binomials) -> dict[str, dict]:
     if not binomials:
         return {}
     qs = TaxonName.objects.filter(binomial__in=binomials)
-    return {t.binomial: {"status": t.status, "valid_name": t.valid_name,
-                         "note": t.note}
+    return {(t.binomial, t.infra): {"status": t.status, "valid_name": t.valid_name,
+                                    "note": t.note}
             for t in qs}
+
+
+def _verdict_of(taxa: dict, binomial: str, name: str) -> dict | None:
+    """적힌 이름 하나의 판정 — 변종이면 **변종의 판정이 먼저다** (380).
+
+    변종이 유효·이명으로 정해졌으면 그것만 낸다. 종이 다른 이름으로 바뀌었어도
+    변종은 그대로 유효일 수 있다(*Actinocyclus ingens* var. *ovalis*). 변종의
+    판정이 없거나 못 정했으면 종의 것을 내되 `of_species` 로 표시한다 — 표시가
+    없으면 변종을 확인한 것으로 읽힌다."""
+    below, key = infra_mod.read(name)
+    if key:
+        own = taxa.get((binomial, key))
+        if own and own["status"] in ("accepted", "synonym"):
+            return own
+    t = taxa.get((binomial, ""))
+    return dict(t, of_species=True) if t and below else t
 
 
 def _ref_label(ref) -> str:
@@ -6683,7 +6702,7 @@ def biodatum_chart(areas=("antarctic", "npacific"), genus="", q: str = "",
         key = key_of(r.name)
         # 합친 열의 이름은 현재 이름이다 — 논문의 이름은 점과 표가 들고 있다
         binom = key if r.name in names.merged and not split and not r.infra else r.binomial
-        t = taxa.get(binom)
+        t = _verdict_of(taxa, binom, key)
         s = by_name.setdefault(key, {
             "name": key, "binomial": binom, "genus": key.split()[0], "infra": r.infra,
             "in_atlas": False, "old": set(),
@@ -6831,7 +6850,7 @@ def _synonym_binomials(q: str) -> set[str]:
     if not q:
         return set()
     return set(TaxonName.objects.filter(
-        status="synonym", valid_name__iexact=q).values_list("binomial", flat=True))
+        status="synonym", infra="", valid_name__iexact=q).values_list("binomial", flat=True))
 
 
 def atlas_search(q: str = "", atlas_key=(), genus: str = "",
@@ -6895,9 +6914,11 @@ def _atlas_rows(page) -> list[dict]:
     datums = _biodatums_by_binomial(e.binomial for e in page)
     rows = []
     for e in page:
+        verdict = _verdict_of(taxa, e.binomial, e.name)
         rows.append({
             "name": e.name, "binomial": e.binomial, "genus": e.genus,
-            "authority": e.authority, "infra": e.infra, "item_no": e.item_no,
+            "authority": e.authority, "infra": infra_mod.shown(e.name, e.infra),
+            "item_no": e.item_no,
             "rank": e.rank,
             # **`genus_guess` 가 거짓인 것을 "확정" 이라고 쓰지 않는다** —
             # 표시가 없는데 잘못 펴진 것이 있다는 것이 119 의 요점이다.
@@ -6913,8 +6934,7 @@ def _atlas_rows(page) -> list[dict]:
             # 이명이면 현재 통용 학명을 함께 낸다 (P24). 유효/미확인이면
             # 화면이 낼 것이 없으니 안 담는다 — `occurrences` 가 없을 때
             # "출현" 줄을 안 내는 것과 같은 원칙
-            "taxon": (taxa[e.binomial] if taxa.get(e.binomial, {}).get("status") == "synonym"
-                      else None),
+            "taxon": verdict if verdict and verdict["status"] == "synonym" else None,
             # 비교에 담는 열쇠 (238) — `<도감>:<표제어>`. **`id` 도 `seq` 도
             # 안 쓴다**: 이 행은 반입마다 지우고 다시 만들고(`AtlasEntry`
             # 머리말), `seq` 는 색인에 한 줄만 끼어도 밀린다. 주소는 공유되어

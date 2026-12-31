@@ -392,7 +392,7 @@
           <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다"
                 data-en-title="AlgaeBase-verified — this name is a synonym"
                 data-en="Synonym">이명</span>
-          → <i>{{ r.taxon.valid_name }}</i>
+          {% if r.taxon.of_species %}<span class="dim" data-en="of the species">종의 판정</span> {% endif %}→ <i>{{ r.taxon.valid_name }}</i>
         </div>
       {% endif %}
       <div class="dim">{{ r.atlas.short }}{% if r.figure.label %} · {{ r.figure.label }}{% endif %}{% if r.genus_guess %} · 속명 추정{% endif %}</div>

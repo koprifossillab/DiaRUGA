@@ -40,7 +40,8 @@ from viewer.models import TaxonName                                 # noqa: E402
 # JSON 이 놓이는 자리. 저장소에서는 뿌리, 컨테이너에서는 `/app`
 SRC = APP / "taxon_names.json"
 
-FIELDS = ("binomial", "status", "valid_name", "source", "note", "checked")
+# `infra` 는 변종·품종 행에만 있다 (380)
+FIELDS = ("binomial", "infra", "status", "valid_name", "source", "note", "checked")
 
 
 def blank(v):
@@ -86,6 +87,8 @@ def main() -> int:
     c = Counter(TaxonName.objects.values_list("status", flat=True))
     print(f"학명 유효성 {got} 건")
     print("  " + " · ".join(f"{k} {v}" for k, v in c.most_common()))
+    print(f"  종 {TaxonName.objects.filter(infra='').count()} · "
+          f"변종·품종 {TaxonName.objects.exclude(infra='').count()}")
     print(f"  ✓ JSON 과 맞는다 ({args.src.name})")
     return 0
 

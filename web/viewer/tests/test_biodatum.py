@@ -611,6 +611,35 @@ class TaxonNamesAnswerTests(DiaRUGATestCase):
         with self.assertRaises(SystemExit):
             self.mod.from_answered_md(path, "t")
 
+    def test_변종의_답은_종과_따로_실린다(self):
+        rows = [r for r in json.loads(
+            (_ROOT / "taxon_names.json").read_text(encoding="utf-8"))]
+        self.assertEqual(len(rows), len({(r["binomial"], r.get("infra", "")) for r in rows}))
+        got = {(r["binomial"], r.get("infra", "")): r["status"] for r in rows}
+        self.assertEqual((got["Rocella gelida", ""], got["Rocella gelida", "var. schraderi"]),
+                         ("accepted", "absent"))
+        # 같은 종의 다른 변종으로 고쳐 적은 것은 유효가 아니다 (`arcuata` → `arcuatus`)
+        self.assertEqual(got["Coscinodiscus curvatulus", "var. arcuata"], "synonym")
+
+    def test_종하위_표기를_읽는다(self):
+        from viewer import infra
+        for name, want in {
+                "Cocconeis placentula EHRENBERG": (False, ""),
+                "Synedra ulna (NITZSCH) EHRENBERG var. oxyrhy HEURCK": (True, "var. oxyrhy"),
+                "Navicula pupula fo. rectangularis (Greg.) Grunow": (True, "f. rectangularis"),
+                "Asterolampra vulgaris v. hyalina n.v.": (True, "var. hyalina"),
+                "Navicula mutica Kutz. var. fossilis var. nov.": (True, "var. fossilis"),
+                "Eunotia monodon var. major f. bidens": (True, "var. major f. bidens"),
+                "Gomphonema acuminatum EHRENBERG var. Brebissonii (KÜTZING) CLEVE":
+                    (True, "var. brebissonii"),
+                # 이름이 안 정해진 것 — 어느 판정도 붙이지 않는다
+                "Rocella vigilans var. A": (True, ""),
+                "Actinocyclus ingens var. 1": (True, ""),
+                "Melosira moniliformis v. hispida?": (True, ""),
+                "Thalassiosira oestrupii aff. var. plana": (True, "")}.items():
+            with self.subTest(name=name):
+                self.assertEqual(infra.read(name), want)
+
     def test_갈래마다_칸이_다른_표를_읽는다(self):
         """12-30 목록(379) — 철자 갈래는 판정 칸이 바른 이름의 것이고, 변종은 뺀다."""
         md = (

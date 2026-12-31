@@ -234,7 +234,8 @@ def read_indexes(paths: list[Path], have=None,
 
 
 def read_taxa(path: Path) -> dict:
-    """학명 유효성 판정 → {이명법: {status, valid_name, note}} (P24).
+    """학명 유효성 판정 → {이명법: {status, valid_name, note}} (P24). 종만 싣는다 —
+    이 옛 화면은 변종의 판정을 모른다(380).
 
     **전부 싣는다** — 화면이 이명만 내는 것은 뷰어(`data.atlas_search`)와
     같은 규칙이고, 그 판단은 화면 몫이다. 유효·미확인도 들고 있어야 "판정이
@@ -246,7 +247,7 @@ def read_taxa(path: Path) -> dict:
     return {r["binomial"]: {"status": r.get("status") or "",
                             "valid_name": r.get("valid_name") or "",
                             "note": r.get("note") or ""}
-            for r in rows if r.get("binomial")}
+            for r in rows if r.get("binomial") and not r.get("infra")}
 
 
 def read_occurrences(paths: list[Path]) -> dict:

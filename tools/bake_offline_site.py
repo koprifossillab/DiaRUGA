@@ -411,7 +411,7 @@ def bake_data():
         "id", "name", "binomial", "genus", "atlas__key", "genus_guess", "seq"))
     assert [r[0] for r in rows] == S.entry_ids
     syn: dict[str, list] = {}
-    for n, v in TaxonName.objects.filter(status="synonym").values_list("binomial", "valid_name"):
+    for n, v in TaxonName.objects.filter(status="synonym", infra="").values_list("binomial", "valid_name"):
         syn.setdefault((v or "").lower(), []).append(n)
     secs = re.findall(r'<tr class="sec"><th [^>]*data-en="([^"]*)">([^<]*)<',
                       (REPO / "web/viewer/templates/viewer/atlas_compare.html").read_text(encoding="utf-8"))

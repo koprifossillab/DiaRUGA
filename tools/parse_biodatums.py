@@ -346,7 +346,8 @@ def recheck_list(datums: list[dict]) -> list[dict]:
     판정이 있는 이름은 뺀다(사용자 지시, 09-18)."""
     known: set[str] = set()
     if TAXON_NAMES.exists():
-        known = {t["binomial"] for t in json.loads(TAXON_NAMES.read_text(encoding="utf-8"))}
+        known = {t["binomial"] for t in json.loads(TAXON_NAMES.read_text(encoding="utf-8"))
+                 if not t.get("infra")}
     seen: dict[str, dict] = {}
     for d in datums:
         if d["binomial"] and d["binomial"] in known:

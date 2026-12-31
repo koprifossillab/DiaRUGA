@@ -34,6 +34,7 @@
     {% if datums %}<a href="#datums"><span data-en="Datums">기준면</span> <span class="n">{{ datums|length }}</span></a>{% endif %}
     {% if occurrences %}<a href="#occ"><span data-en="Occurrences">산출 기록</span> <span class="n">{{ occurrences|length }}</span></a>{% endif %}
     {% if names %}<a href="#names"><span data-en="Names">실린 이름</span> <span class="n">{{ names|length }}</span></a>{% endif %}
+    {% if moved %}<a href="#moved"><span data-en="Now other species">다른 종으로 간 변종</span> <span class="n">{{ moved|length }}</span></a>{% endif %}
     {% if works %}<a href="#lit"><span data-en="Literature">문헌</span> <span class="n">{{ works|length }}</span></a>{% endif %}
   </nav>
 
@@ -110,6 +111,17 @@
         <td{% if n.note %} title="{{ n.note }}"{% endif %}><span class="st {{ n.status }}" data-en="{{ n.status_en }}">{{ n.status_ko }}</span>{% if n.valid %} → <i>{{ n.valid }}</i>{% endif %}</td>
         <td>{{ n.works|join:" · " }}</td>
       </tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+  {% endif %}
+
+  {% if moved %}
+  <section class="txsec" id="moved">
+    <h2><span data-en="Now other species">다른 종으로 간 변종</span><span class="n">{{ moved|length }}</span></h2>
+    <p class="hint" data-en="Printed as varieties of this species; AlgaeBase places them in another.">문헌은 이 종의 변종·품종으로 적었고, AlgaeBase 는 다른 종으로 봅니다. 그림도 그쪽에 있습니다.</p>
+    <div class="tscroll"><table>
+      <thead><tr><th data-en="Name used">문헌이 적은 이름</th><th data-en="Current name">현재 이름</th></tr></thead>
+      <tbody>{% for m in moved %}<tr><td><i>{{ m.old }}</i></td><td><a href="{{ m.url }}"><i>{{ m.name }}</i></a></td></tr>{% endfor %}</tbody>
     </table></div>
   </section>
   {% endif %}

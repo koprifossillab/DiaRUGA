@@ -1,7 +1,7 @@
 """도감의 종 쪽과 분류 목록 (368).
 
 되살려서 잡히는가: `taxa._resolve` 가 이명을 안 따라가면 1·2번이, 변종의 판정을
-종의 것으로 달면 4번이, 거르개를 안 넘기면 6번이 실패한다.
+종의 것으로 달면 4번이, 변종의 이명을 안 따라가면 11번이, 거르개를 안 넘기면 6번이 실패한다.
 """
 import re
 
@@ -72,6 +72,77 @@ class TaxaTest(DiaRUGATestCase):
         self.assertEqual(got["status"], "accepted")
         self.assertEqual([(n["label"], n["status"]) for n in got["names"]],
                          [("Eucampia antarctica var. recta", "")])
+
+    # 4-2) 변종의 판정이 있으면 그것을 단다 — 종의 판정은 그대로다 (380)
+    def test_변종의_판정을_단다(self):
+        TaxonName.objects.create(binomial="Eucampia antarctica", infra="var. recta",
+                                 status="absent")
+        got = taxa.page("Eucampia antarctica")
+        self.assertEqual((got["status"], [n["status"] for n in got["names"]]),
+                         ("accepted", ["absent"]))
+
+    def _saxonica(self):
+        a = Atlas.objects.get(key="korean")
+        for seq, name in ((20, "Epithemia zebra (EHR.) KÜTZING"),
+                          (21, "Epithemia zebra (EHR.) KÜTZING form. saxonica GRUN."),
+                          (22, "Epithemia zebra (EHR.) KÜTZING var. ovata GRUN.")):
+            e = AtlasEntry.objects.create(atlas=a, seq=seq, item_no=str(seq), name=name,
+                                          binomial="Epithemia zebra", genus="Epithemia",
+                                          extra={})
+            AtlasPlacement.objects.create(entry=e, plate=1, pdf_page=1)
+        TaxonName.objects.create(binomial="Epithemia zebra", status="synonym",
+                                 valid_name="Epithemia adnata (Kützing) Brébisson")
+        TaxonName.objects.create(binomial="Epithemia zebra", infra="f. saxonica",
+                                 status="synonym", valid_name="Epithemia saxonica Kützing")
+        TaxonName.objects.create(binomial="Epithemia zebra", infra="var. ovata",
+                                 status="accepted")
+
+    # 11) 변종이 다른 종의 이명이면 그 종의 쪽으로 가고, 떠난 쪽이 그 사실을 말한다.
+    #     유효인 변종은 종을 따라간다. 이름은 `form.` 이고 `infra` 칸은 비어 있다 —
+    #     색인이 실제로 그렇다
+    def test_다른_종이_된_변종은_그_종으로_간다(self):
+        self._saxonica()
+        got = taxa.page("Epithemia saxonica")
+        self.assertEqual([n["label"] for n in got["names"]],
+                         ["Epithemia zebra form. saxonica GRUN."])
+        self.assertEqual(got["old"], ["Epithemia zebra f. saxonica"])
+        self.assertEqual(got["names"][0]["valid"], "Epithemia saxonica Kützing")
+        got = taxa.page("Epithemia zebra")
+        self.assertEqual((got["name"], got["asked"]), ("Epithemia adnata", "Epithemia zebra"))
+        self.assertEqual({n["label"] for n in got["names"]},
+                         {"Epithemia zebra", "Epithemia zebra var. ovata GRUN."})
+        self.assertEqual([(m["old"], m["name"]) for m in got["moved"]],
+                         [("Epithemia zebra f. saxonica", "Epithemia saxonica")])
+        self.assertIn(taxa.url_of("Epithemia saxonica"),
+                      self.c.get(taxa.url_of("Epithemia adnata")).content.decode())
+        # 화면 넷이 같은 종을 말한다
+        tree = {f"{g['genus']} {s['epithet']}": s["n"] for g in taxa.tree() for s in g["species"]}
+        self.assertEqual((tree["Epithemia adnata"], tree["Epithemia saxonica"]), (2, 1))
+        self.assertEqual({s[0] for s in taxa.grid()["species"]}, set(tree))
+        self.assertEqual({s["name"]: s["figs"] >= 0 for s in taxa.genus_page("Epithemia")["species"]},
+                         {"Epithemia adnata": True, "Epithemia saxonica": True})
+
+    # 12) 그 종으로 실린 것이 떠난 변종뿐이어도 쪽이 있다 — 옛 링크가 404 면 안 된다
+    def test_떠난_변종만_남은_종도_쪽이_있다(self):
+        self._saxonica()
+        AtlasEntry.objects.filter(seq__in=(20, 22), genus="Epithemia").delete()
+        r = self.c.get(taxa.url_of("Epithemia adnata"))
+        self.assertEqual((r.status_code, len(r.context["moved"])), (200, 1))
+
+    # 13) 항목 카드 — 변종의 판정이 먼저다. 유효인 변종에 종의 이명을 안 달고,
+    #     변종 판정이 없어 종의 것을 낼 때는 그렇다고 말한다
+    def test_항목_카드의_판정(self):
+        self._saxonica()
+        AtlasEntry.objects.create(atlas=Atlas.objects.get(key="korean"), seq=23,
+                                  name="Epithemia zebra var. minor", genus="Epithemia",
+                                  binomial="Epithemia zebra", extra={})
+        r = self.c.get(reverse("atlas"), {"q": "Epithemia zebra"})
+        got = {x["name"].split()[-2] if x["name"].endswith("GRUN.") else x["name"].split()[-1]:
+               x["taxon"] and (x["taxon"]["valid_name"].split()[1], x["taxon"].get("of_species", False))
+               for x in r.context["rows"]}
+        self.assertEqual(got, {"KÜTZING": ("adnata", False), "saxonica": ("saxonica", False),
+                               "ovata": None, "minor": ("adnata", True)})
+        self.assertIn("종의 판정", r.content.decode())
 
     # 5) 없는 이름은 404, 서로 이명인 판정은 멈춘다
     def test_없는_이름과_도는_판정(self):

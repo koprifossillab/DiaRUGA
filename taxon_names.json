@@ -8,6 +8,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Acanthes brevipes",
+  "infra": "var. angustata",
+  "status": "synonym",
+  "valid_name": "Achnanthes brevipes var. angustata",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Acanthes brevipes var. angustata → Achnanthes brevipes var. angustata · 원문 오식",
+  "checked": "2019"
+ },
+ {
   "binomial": "Acanthodiscus antarcticus",
   "status": "accepted",
   "valid_name": "",
@@ -70,6 +79,15 @@
   "source": "worms-master-20260814",
   "note": "확인 필요 · algaebase_day1_0001-0050.md · 확인 필요 · 저자명 다른 두 분류군 혼재(H.Peragallo & M.Peragallo=유효 / C.Agardh=A. adnata 이명)",
   "checked": "2008-03-27"
+ },
+ {
+  "binomial": "Achnanthes brevipes",
+  "infra": "var. angustata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019",
+  "checked": "2019"
  },
  {
   "binomial": "Achnanthes calcar",
@@ -280,6 +298,24 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Achnanthes lanceolata",
+  "infra": "var. dibia",
+  "status": "synonym",
+  "valid_name": "Planothidium dubium (Grunow) Round & Bukhtiyarova",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Achnanthes lanceolata var. dibia → Achnanthes lanceolata var. dubia · 변종이 종으로 올라감",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Achnanthes lanceolata",
+  "infra": "var. omissa",
+  "status": "synonym",
+  "valid_name": "Planothidium lanceolatum var. omissum (Reimer) N.A.Andresen, Stoermer & R.G.Kreis, Jr",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026",
+  "checked": "2026"
+ },
+ {
   "binomial": "Achnanthes lapponica",
   "status": "synonym",
   "valid_name": "Eucocconeis quadratarea",
@@ -310,6 +346,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day1_0001-0050.md · WoRMS 일치",
   "checked": "2005-08-17"
+ },
+ {
+  "binomial": "Achnanthes linearis",
+  "infra": "var. pusilla",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ 동명 있음: (Grunow) Cleve 는 Rossithidium pusillum (Grunow) Round & Bukhtiyarova 의 이명(갱신 2024). 도감 저자가 Grunow 라 그쪽으로 적었으나 같은 것일 수 있음",
+  "checked": "2023"
  },
  {
   "binomial": "Achnanthes longipes",
@@ -560,6 +605,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Actinella brasiliensis",
+  "infra": "var. curta",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2023"
+ },
+ {
   "binomial": "Actinocyclus actinochillus",
   "status": "synonym",
   "valid_name": "Actinocyclus actinochilus",
@@ -632,6 +686,15 @@
   "checked": ""
  },
  {
+  "binomial": "Actinocyclus ehrenbergi",
+  "infra": "var. tenella",
+  "status": "synonym",
+  "valid_name": "Actinocyclus octonarius var. tenellus (Brébisson) Hendey",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Actinocyclus ehrenbergi var. tenella → Actinocyclus ehrenbergii var. tenellus",
+  "checked": "2023"
+ },
+ {
   "binomial": "Actinocyclus ehrenbergii",
   "status": "synonym",
   "valid_name": "Actinocyclus octonarius",
@@ -640,12 +703,84 @@
   "checked": "2005-03-30"
  },
  {
+  "binomial": "Actinocyclus ehrenbergii",
+  "infra": "var. tenella",
+  "status": "synonym",
+  "valid_name": "Actinocyclus octonarius var. tenellus (Brébisson) Hendey",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Actinocyclus ehrenbergii var. tenella → Actinocyclus ehrenbergii var. tenellus · 종하위",
+  "checked": "2023"
+ },
+ {
   "binomial": "Actinocyclus ellipticus",
   "status": "accepted",
   "valid_name": "",
   "source": "biodatum-answered-20260918",
   "note": "갱신 2021",
   "checked": "2021"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "f. lanceolata",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2016 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · (원래 비고) 원문 저자 Grun / 원문 `forma lanceolata Kolbe`",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "f. lanceolatus",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2016 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Actinocyclus ellipticus f. lanceolatus → Actinocyclus ellipticus f. lanceolata · 같은 배치 f. lanceolata 와 같은 품종 · 종하위 · WoRMS: 없음",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "var. elongatus",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "var. javanica",
+  "status": "synonym",
+  "valid_name": "Actinocyclus ellipticus var. javanicus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 철자 교정 Actinocyclus ellipticus var. javanica → Actinocyclus ellipticus var. javanicus · 같은 배치 var. javanicus 와 같은 변종 · 종하위",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "var. javanicus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 종하위 · WoRMS: 없음 · (원래 비고) 원문 `var. javanicus Reinhold`",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "var. moronensis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Actinocyclus ellipticus",
+  "infra": "var. spiralis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "검색 0건 · 종하위 · (원래 비고) 원문 `(Grunow) Barron`",
+  "checked": ""
  },
  {
   "binomial": "Actinocyclus elongatus",
@@ -678,6 +813,42 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day2_0051-0100.md",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Actinocyclus ingens",
+  "infra": "f. planus",
+  "status": "synonym",
+  "valid_name": "Actinocyclus rattrayi D.M.Williams",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 종소명까지 바뀜",
+  "checked": "2024"
+ },
+ {
+  "binomial": "Actinocyclus ingens",
+  "infra": "var. nodus",
+  "status": "synonym",
+  "valid_name": "Actinocyclus rattrayi D.M.Williams",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 변종이 별개 종으로 올라가며 이름까지 바뀜 · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Actinocyclus ingens",
+  "infra": "var. ovalis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 종하위 · (원래 비고) 272 Gersonde 1990 이 세운 변종",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Actinocyclus ingens",
+  "infra": "var. planus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "변종으로는 없음. 원문 저자가 Whiting & Schrader 라 품종 Actinocyclus ingens f. planus M.C.Whiting & H.Schrader 를 가리킴 — 그것은 Actinocyclus rattrayi D.M.Williams 의 이명(갱신 2024)",
+  "checked": "2024"
  },
  {
   "binomial": "Actinocyclus karstenii",
@@ -750,6 +921,33 @@
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2026 · Coscinodiscophyceae",
   "checked": "2026"
+ },
+ {
+  "binomial": "Actinocyclus octonarius",
+  "infra": "var. crassa",
+  "status": "synonym",
+  "valid_name": "Actinocyclus crassus (W.Smith) Ralfs ex Pritchard",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Actinocyclus octonarius var. crassa → Actinocyclus octonarius var. crassus · 변종이 종으로 올라감 · 종하위 · WoRMS: 없음 · (원래 비고) 원문 저자 Ehrenberg var. crassa (W. Smith) Hustedt",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Actinocyclus octonarius",
+  "infra": "var. minuta",
+  "status": "synonym",
+  "valid_name": "Actinocyclus octonarius var. minutus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Actinocyclus octonarius var. minuta → Actinocyclus octonarius var. minutus · 종하위 · (원래 비고) 원문 저자 Ehrenberg var. minuta (Pantocsek) Hajós",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Actinocyclus octonarius",
+  "infra": "var. tenella",
+  "status": "synonym",
+  "valid_name": "Actinocyclus octonarius var. tenellus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Actinocyclus octonarius var. tenella → Actinocyclus octonarius var. tenellus",
+  "checked": "2023"
  },
  {
   "binomial": "Actinocyclus oculatus",
@@ -1232,6 +1430,15 @@
   "checked": ""
  },
  {
+  "binomial": "Amphiprora gigantea",
+  "infra": "var. sulcata",
+  "status": "synonym",
+  "valid_name": "Entomoneis gigantea var. sulcata (O'Meara) Moreno, Licea & Santoyo",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
+ },
+ {
   "binomial": "Amphiprora globulosa",
   "status": "absent",
   "valid_name": "",
@@ -1648,6 +1855,15 @@
   "checked": "2019"
  },
  {
+  "binomial": "Amphora minuta",
+  "infra": "var. interrupta",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · (원래 비고) 원문 저자 Pantocsek var. interrupta Hajós",
+  "checked": "2006"
+ },
+ {
   "binomial": "Amphora monilifera",
   "status": "accepted",
   "valid_name": "",
@@ -1718,6 +1934,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day4_0151-0200.md · (그대로 유효) · 변종·이명 43건 거느린 초대형 종",
   "checked": "2005-07-07"
+ },
+ {
+  "binomial": "Amphora ovalis",
+  "infra": "var. libyca",
+  "status": "synonym",
+  "valid_name": "Amphora libyca Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
  },
  {
   "binomial": "Amphora pediculus",
@@ -1880,11 +2105,38 @@
   "checked": "2017"
  },
  {
+  "binomial": "Ancylopyrgus reticulatus",
+  "infra": "var. elongatus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 이름",
+  "checked": "2004"
+ },
+ {
   "binomial": "Annellus californicus",
   "status": "accepted",
   "valid_name": "",
   "source": "p38-filled-20261228",
   "note": "갱신 2023 · (원래 비고) 원문 `Tempere` · 마이오세",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Annellus californicus",
+  "infra": "var. californicus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 자동명(autonym)이라 AlgaeBase 에 따로 레코드 없음 — 종 Annellus californicus Tempère 가 유효 · 종하위 · WoRMS: 없음",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Annellus californicus",
+  "infra": "var. hannai",
+  "status": "synonym",
+  "valid_name": "Annellus californicus var. hannae",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Annellus californicus var. hannai → Annellus californicus var. hannae · 그 논문이 세운 이름 · 종하위 · WoRMS: 없음 · (원래 비고) 이 논문이 새로 세운 변종(n. var.)",
   "checked": "2023"
  },
  {
@@ -2142,6 +2394,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day4_0151-0200.md · (그대로 유효)",
   "checked": "2012-09-03"
+ },
+ {
+  "binomial": "Asterolampra vulgaris",
+  "infra": "var. cellulosa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Asterolampra vulgaris",
+  "infra": "var. hyalina",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 변종(n.v.) · 원문 `v.`",
+  "checked": "2023"
  },
  {
   "binomial": "Asteromlampra affinis",
@@ -3216,6 +3486,15 @@
   "checked": "2018"
  },
  {
+  "binomial": "Azpeitia nodulifera",
+  "infra": "var. cyclopus",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Azpeitia 조합은 AlgaeBase 에 없음 — 기본명 Coscinodiscus nodulifer var. cyclopus Jousé 가 \"추가 조사 필요\"(종 Azpeitia nodulifera 는 유효) · 종하위 · WoRMS: 없음",
+  "checked": "2018"
+ },
+ {
   "binomial": "Azpeitia oligocaenica",
   "status": "synonym",
   "valid_name": "Azpeitia oligocenica",
@@ -3256,6 +3535,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Azpeitia tuberculata",
+  "infra": "var. atlantica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 없음. 바탕으로 보이는 Coscinodiscus tuberculatus var. atlantica 는 추가 조사 필요(갱신 2006)",
+  "checked": "2006"
+ },
+ {
   "binomial": "Azpeitia voluta",
   "status": "synonym",
   "valid_name": "Azpeitia vetustissima var. voluta (Baldauf) Sims",
@@ -3278,6 +3566,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day6_0251-0300.md · (그대로 유효)",
   "checked": ""
+ },
+ {
+  "binomial": "Bacteriastrum comosum",
+  "infra": "var. hispida",
+  "status": "synonym",
+  "valid_name": "Bacteriastrum comosum var. hispidum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 철자 교정 Bacteriastrum comosum var. hispida → Bacteriastrum comosum var. hispidum",
+  "checked": "2025"
  },
  {
   "binomial": "Bacteriastrum delicatulum",
@@ -3438,6 +3735,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day7_0301-0350.md · WoRMS 일치",
   "checked": "2005-07-06"
+ },
+ {
+  "binomial": "Biddulphia aurita",
+  "infra": "var. orientalis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
  },
  {
   "binomial": "Biddulphia blanda",
@@ -3776,6 +4082,24 @@
   "checked": "2004"
  },
  {
+  "binomial": "Bogorovia paleacea",
+  "infra": "var. elongata",
+  "status": "synonym",
+  "valid_name": "Rossiella elongata (J.A.Barron) Desikachary",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 변종이 종으로 올라감 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 변종(n. var.)",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Bogorovia paleacea",
+  "infra": "var. paleacea",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 자동명(autonym)이라 따로 레코드 없음 — 종 Bogorovia paleacea 가 \"추가 조사 필요\" · 종하위 · WoRMS: 없음",
+  "checked": "2004"
+ },
+ {
   "binomial": "Bogorovia praepaleacea",
   "status": "unassessed",
   "valid_name": "",
@@ -3926,6 +4250,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day7_priority-148.md · 철자 교정 Caloneis sillicula → Caloneis silicula · 표제 Caloneis silicula (Ehrenberg) Cleve · 갱신 18 December 2023",
   "checked": ""
+ },
+ {
+  "binomial": "Caloneis sillicula",
+  "infra": "var. alpina",
+  "status": "synonym",
+  "valid_name": "Caloneis silicula f. alpina (Cleve) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Caloneis sillicula var. alpina → Caloneis silicula var. alpina · 변종이 품종으로 내려감",
+  "checked": "2020"
  },
  {
   "binomial": "Calyptosporium carinatum",
@@ -4102,6 +4435,15 @@
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2020 · Bacillariophyceae",
   "checked": "2020"
+ },
+ {
+  "binomial": "Campylodiscus clypeus",
+  "infra": "var. bicostata",
+  "status": "synonym",
+  "valid_name": "Campylodiscus bicostatus W.Smith ex Roper",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · 철자 교정 Campylodiscus clypeus var. bicostata → Campylodiscus clypeus var. bicostatus · 변종이 종으로 올라감 · 종하위 · WoRMS: 이명 → Campylodiscus bicostatus · (원래 비고) 원문 저자 Ehrenberg var. bicostata (W. Smith) Hustedt",
+  "checked": "2018"
  },
  {
   "binomial": "Campylodiscus concinnus",
@@ -4616,6 +4958,24 @@
   "checked": "2025"
  },
  {
+  "binomial": "Cestodiscus pulchellus",
+  "infra": "var. maculatus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 두 DB 충돌: WoRMS 는 격리로 둠 · 종하위 · WoRMS: 격리 규조아님/격리",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Cestodiscus pulchellus",
+  "infra": "var. novazealandica",
+  "status": "synonym",
+  "valid_name": "Cestodiscus pulchellus var. novo-zealandicus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 철자 교정 Cestodiscus pulchellus var. novazealandica → Cestodiscus pulchellus var. novo-zealandicus",
+  "checked": "2026"
+ },
+ {
   "binomial": "Cestodiscus reticulatus",
   "status": "accepted",
   "valid_name": "",
@@ -4662,6 +5022,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day7_priority-148.md · 도감 표기 Chaetoceras affine · 철자 교정 Chaetoceros affine → Chaetoceros affinis · 표제 Chaetoceros affinis Lauder · 갱신 04 December 2023",
   "checked": ""
+ },
+ {
+  "binomial": "Chaetoceros affine",
+  "infra": "var. willei",
+  "status": "synonym",
+  "valid_name": "Chaetoceros willei Gran",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Chaetoceras affine var. willei → Chaetoceros affinis var. willei · 변종이 종으로 올라감",
+  "checked": "2023"
  },
  {
   "binomial": "Chaetoceros affinis",
@@ -4848,6 +5217,15 @@
   "checked": "2005-07-05"
  },
  {
+  "binomial": "Chaetoceros decipiens",
+  "infra": "f. singularis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Chaetoceras decipiens f. singularis → Chaetoceros decipiens f. singularis",
+  "checked": "2016"
+ },
+ {
   "binomial": "Chaetoceros densus",
   "status": "accepted",
   "valid_name": "",
@@ -4878,6 +5256,33 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day7_priority-148.md · 철자 교정 Chaetoceros didymum → Chaetoceros didymus · 표제 Chaetoceros didymus Ehrenberg · 갱신 08 June 2023",
   "checked": ""
+ },
+ {
+  "binomial": "Chaetoceros didymum",
+  "infra": "var. anglica",
+  "status": "synonym",
+  "valid_name": "Chaetoceros didymus var. anglicus",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Chaetoceras didymum var. anglica → Chaetoceros didymus var. anglicus",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Chaetoceros didymum",
+  "infra": "var. genuina",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Chaetoceras didymum var. genuina → Chaetoceros didymus var. genuina · 검색 0건. 기준 변종을 가리키는 옛 이름(genuina)이고 종 Chaetoceros didymus Ehrenberg 는 그대로 유효(갱신 2026)",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Chaetoceros didymum",
+  "infra": "var. protuberans",
+  "status": "synonym",
+  "valid_name": "Chaetoceros protuberans Lauder",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Chaetoceras didymum var. protuberans → Chaetoceros didymus var. protuberans · 변종이 종으로 올라감",
+  "checked": "2016"
  },
  {
   "binomial": "Chaetoceros didymus",
@@ -5568,6 +5973,15 @@
   "checked": "2005-07-07"
  },
  {
+  "binomial": "Cocconeis costata",
+  "infra": "var. antarctica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2019 · 종하위",
+  "checked": "2019"
+ },
+ {
   "binomial": "Cocconeis curvirotunda",
   "status": "synonym",
   "valid_name": "Monoalveoneis pellucida var. curvirotunda",
@@ -5864,6 +6278,15 @@
   "checked": "2018"
  },
  {
+  "binomial": "Cocconeis ornata",
+  "infra": "var. signata",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2020 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · (원래 비고) 원문 저자 Gregory var. signata Peragallo",
+  "checked": "2020"
+ },
+ {
   "binomial": "Cocconeis paniformis",
   "status": "synonym",
   "valid_name": "Cocconeis caribensis",
@@ -5912,12 +6335,39 @@
   "checked": "2005-07-07"
  },
  {
+  "binomial": "Cocconeis placentula",
+  "infra": "var. euglyрћа",
+  "status": "synonym",
+  "valid_name": "Cocconeis euglypta Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Cocconeis placentula var. eugly → Cocconeis placentula var. euglypta · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Cocconeis placentula",
+  "infra": "var. lineata",
+  "status": "synonym",
+  "valid_name": "Cocconeis lineata Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
   "binomial": "Cocconeis plancentula",
   "status": "synonym",
   "valid_name": "Cocconeis placentula",
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Cocconeis plancentula → Cocconeis placentula · 원문은 var. euglypta — 변종 행은 갈래 3 에 있음",
   "checked": ""
+ },
+ {
+  "binomial": "Cocconeis plancentula",
+  "infra": "var. euglypta",
+  "status": "synonym",
+  "valid_name": "Cocconeis euglypta Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Cocconeis plancentula var. euglypta → Cocconeis placentula var. euglypta · 원문 오식 · 변종이 종으로 올라감",
+  "checked": "2023"
  },
  {
   "binomial": "Cocconeis praecellens",
@@ -6296,6 +6746,33 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Coscinodiscus asteromphalus",
+  "infra": "var. brightwellioides",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus brightwellioides (Grunow) Pantocsek",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 변종이 종으로 올라감 · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus asteromphalus",
+  "infra": "var. hybrida",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus asteromphalus var. hybridus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus asteromphalus var. hybrida → Coscinodiscus asteromphalus var. hybridus · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus asteromphalus",
+  "infra": "var. princeps",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 종하위",
+  "checked": "2023"
+ },
+ {
   "binomial": "Coscinodiscus bathyomphalus",
   "status": "synonym",
   "valid_name": "Bacterosira bathyomphala (Cleve) Syvertsen & Hasle",
@@ -6416,6 +6893,15 @@
   "checked": "2016"
  },
  {
+  "binomial": "Coscinodiscus crenulatus",
+  "infra": "var. nodulifer",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · (원래 비고) 원문 저자 Lohm",
+  "checked": "2006"
+ },
+ {
   "binomial": "Coscinodiscus cruxii",
   "status": "accepted",
   "valid_name": "",
@@ -6430,6 +6916,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day12_0551-0600.md · (그대로 유효) · WoRMS 일치(accepted)",
   "checked": "2005-03-30"
+ },
+ {
+  "binomial": "Coscinodiscus curvatulus",
+  "infra": "var. arcuata",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus curvatulus var. arcuatus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus curvatulus var. arcuata → Coscinodiscus curvatulus var. arcuatus · 종하위 · (원래 비고) 원문 저자 Grunow var. arcuata Hajós",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus curvatulus",
+  "infra": "var. macropunctata",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus curvatulus var. macropunctatus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus curvatulus var. macropunctata → Coscinodiscus curvatulus var. macropunctatus · 종하위 · (원래 비고) 원문 저자 Grunow var. macropunctata Hajós",
+  "checked": "2026"
  },
  {
   "binomial": "Coscinodiscus debilis",
@@ -6552,12 +7056,75 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Coscinodiscus excavatus",
+  "infra": "var. quadriocellata",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus excavatus var. quadriocellatus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus excavatus var. quadriocellata → Coscinodiscus excavatus var. quadriocellatus · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus excavatus",
+  "infra": "var. semilunaris",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus excavatus",
+  "infra": "var. tuberosa",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus excavatus var. tuberosus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Coscinodiscus excavatus v. tuberosa → Coscinodiscus excavatus var. tuberosus · 종하위 · (원래 비고) 원문 `v.`",
+  "checked": "2023"
+ },
+ {
   "binomial": "Coscinodiscus excentricus",
   "status": "synonym",
   "valid_name": "Thalassiosira eccentrica",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day12_0551-0600.md · AlgaeBase 표기는 \"eccentricus\"(cc), WoRMS 일치",
   "checked": "2008-06-17"
+ },
+ {
+  "binomial": "Coscinodiscus excentricus",
+  "infra": "var. fasciculata",
+  "status": "synonym",
+  "valid_name": "Thalassiosira eccentrica var. fasciculata (Hustedt) Nizamuddin",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2017 · 이 이름 자체의 레코드는 없고, 이것을 기본명으로 한 Thalassiosira eccentrica var. fasciculata 가 유효(12-18 batch12 조회 중 확인) · 종하위",
+  "checked": "2017"
+ },
+ {
+  "binomial": "Coscinodiscus excentricus",
+  "infra": "var. jousei",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "검색 0건 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus excentricus",
+  "infra": "var. leasareolatus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "검색 0건 · 이 종의 var. l… 변종(lineatus 등) 중 비슷한 이름 없음 — 원문 확인 필요 · 원문 오식 · 종하위 · (원래 비고) 인쇄 철자 그대로(렌더해 확인)",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus excentricus",
+  "infra": "var. micropora",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · (원래 비고) 원문 저자 Ehrenberg var. micropora Grunow",
+  "checked": "2006"
  },
  {
   "binomial": "Coscinodiscus flexosus",
@@ -6590,6 +7157,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day12_0551-0600.md · (그대로 유효) · WoRMS 일치(accepted)",
   "checked": "2005-08-24"
+ },
+ {
+  "binomial": "Coscinodiscus gigas",
+  "infra": "var. diorama",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 종하위",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus gigas",
+  "infra": "var. diorma",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus gigas var. diorama",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Coscinodiscus gigas diorma → Coscinodiscus gigas var. diorama · batch10 결과를 그대로 씀 · 원문 오식 · WoRMS: 없음 · (원래 비고) 원문 철자 그대로 · 변종 표시 없이 세 낱말로 적었다(*C. gigas* var. *diorama* 로 보인다)",
+  "checked": "2026"
  },
  {
   "binomial": "Coscinodiscus granii",
@@ -6712,6 +7297,15 @@
   "checked": "2022"
  },
  {
+  "binomial": "Coscinodiscus lentiginosus",
+  "infra": "f. obovatus",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus obovatus Castracane",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · AlgaeBase 는 같은 논문(Ciesielski 1983)의 이름을 var. obovatus 로 올리고 nom. inval. 로 적음 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 꼴(n. subsp.)",
+  "checked": "2022"
+ },
+ {
   "binomial": "Coscinodiscus lewisianus",
   "status": "synonym",
   "valid_name": "Araniscus lewisianus",
@@ -6720,12 +7314,84 @@
   "checked": "2022"
  },
  {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "f. concavus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "var. levis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "var. rhomboides",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종 levis, hillabyanus, minor, moronensis, similis 만 있음 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 변종(n. var.)",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "var. robustus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종으로는 levis, hillabyanus, minor, moronensis, similis 만 있음 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "var. similis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Coscinodiscus lewisianus",
+  "infra": "var. spiralis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종 levis, hillabyanus, minor, moronensis, similis 만 있음 · 그 논문이 세운 이름 · 종하위 · WoRMS: 없음 · (원래 비고) 이 논문의 새 변종(n. var.)",
+  "checked": ""
+ },
+ {
   "binomial": "Coscinodiscus lineatus",
   "status": "synonym",
   "valid_name": "Thalassiosira leptopus",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day12_0551-0600.md",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Coscinodiscus lineatus",
+  "infra": "f. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 품종으로는 minor, polychordus 등만 있음 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus lineatus",
+  "infra": "var. ellipticus",
+  "status": "synonym",
+  "valid_name": "Thalassiosira leptopus var. elliptica (Kolbe) J.A.Barron",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 종하위 · (원래 비고) 원문 `Ehr. var. ellipticus Kolbe`",
+  "checked": "2026"
  },
  {
   "binomial": "Coscinodiscus loeblichii",
@@ -6750,6 +7416,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day12_0551-0600.md · (그대로 유효)",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Coscinodiscus marginatus",
+  "infra": "f. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종 아래로는 var. irregularis, var. sublineatus 만 있음 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus marginatus",
+  "infra": "var. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "품종 f. fossilis 로도 없음",
+  "checked": ""
  },
  {
   "binomial": "Coscinodiscus megalomma",
@@ -6816,6 +7500,24 @@
   "checked": "2022-04-10"
  },
  {
+  "binomial": "Coscinodiscus nodulifer",
+  "infra": "var. apiculata",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Coscinodiscus nodulifer",
+  "infra": "var. cyclopus",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · batch10 에서 조회한 결과를 그대로 씀 — batch10 의 Azpeitia nodulifera var. cyclopus 와 같은 변종 · 종하위",
+  "checked": "2018"
+ },
+ {
   "binomial": "Coscinodiscus normannii",
   "status": "synonym",
   "valid_name": "Actinocyclus normanii",
@@ -6856,6 +7558,15 @@
   "checked": "2005-07-05"
  },
  {
+  "binomial": "Coscinodiscus obscurus",
+  "infra": "var. minor",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
   "binomial": "Coscinodiscus occulus-iridis",
   "status": "synonym",
   "valid_name": "Coscinodiscus oculus-iridis",
@@ -6878,6 +7589,15 @@
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Coscinodiscus oculusiridis → Coscinodiscus oculus-iridis · 원문(Hajós 1976)은 var. borealis (Bailey) Cleve",
   "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus oculusiridis",
+  "infra": "var. borealis",
+  "status": "synonym",
+  "valid_name": "Coscinodiscus radiatus var. borealis Grunow",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 철자 교정 Coscinodiscus oculusiridis var. borealis → Coscinodiscus oculus-iridis var. borealis · 종하위",
+  "checked": "2021"
  },
  {
   "binomial": "Coscinodiscus oligocenicus",
@@ -7032,6 +7752,15 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Coscinodiscus radiatus",
+  "infra": "var. nodulifer",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
   "binomial": "Coscinodiscus reniformis",
   "status": "accepted",
   "valid_name": "",
@@ -7054,6 +7783,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day13_0601-0650.md · ⚠ WoRMS는 accepted(그대로)로 표기 — 불일치",
   "checked": "2012-09-03"
+ },
+ {
+  "binomial": "Coscinodiscus robustus",
+  "infra": "var. incertatus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Coscinodiscus robustus var. incertatus → Coscinodiscus robustus var. incertus · ⚠ 원문(Lee 1991 도판 해설)은 incertus Schmidt — 옮기다 생긴 오식. 두 철자 모두 없음. 종 Coscinodiscus robustus Greville 은 Endictya robusta (Greville) Hanna & Grant 의 이명(갱신 2025). Coscinodiscus incertus G.Leuduger-Fortmorel 은 저자가 다름",
+  "checked": "2025"
  },
  {
   "binomial": "Coscinodiscus rothii",
@@ -7160,6 +7898,24 @@
   "checked": "2005-03-30"
  },
  {
+  "binomial": "Coscinodiscus stellaris",
+  "infra": "var. symbolophora",
+  "status": "synonym",
+  "valid_name": "Stellarima microtrias (Ehrenberg) G.R.Hasle & P.A.Sims",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Coscinodiscus stellaris var. symbolophora → Coscinodiscus stellaris var. symbolophorus · 종소명까지 바뀜",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Coscinodiscus stellaris",
+  "infra": "var. symbolophorus",
+  "status": "synonym",
+  "valid_name": "Stellarima microtrias (Ehrenberg) G.R.Hasle & P.A.Sims",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 두 DB 충돌: WoRMS 는 격리로 둠 · 같은 배치 C. symbolophorus var. oamaruensis 와 같은 종으로 모임 · 종하위 · WoRMS: 격리 규조아님/격리",
+  "checked": "2023"
+ },
+ {
   "binomial": "Coscinodiscus stelliger",
   "status": "accepted",
   "valid_name": "",
@@ -7216,12 +7972,30 @@
   "checked": "2011-05-31"
  },
  {
+  "binomial": "Coscinodiscus symbolophorus",
+  "infra": "var. oamaruensis",
+  "status": "synonym",
+  "valid_name": "Stellarima microtrias (Ehrenberg) G.R.Hasle & P.A.Sims",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 같은 배치 C. stellaris var. symbolophorus 와 같은 종으로 모임 · 종하위",
+  "checked": "2025"
+ },
+ {
   "binomial": "Coscinodiscus tabularis",
   "status": "synonym",
   "valid_name": "Azpeitia tabularis",
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2018 · Coscinodiscophyceae",
   "checked": "2018"
+ },
+ {
+  "binomial": "Coscinodiscus tabularis",
+  "infra": "var. egregius",
+  "status": "synonym",
+  "valid_name": "Azpeitia tabularis var. egregius (Rattray) Desikachary, Gowthaman & Latha",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 종하위",
+  "checked": "2021"
  },
  {
   "binomial": "Coscinodiscus tabulatus",
@@ -7240,6 +8014,33 @@
   "checked": ""
  },
  {
+  "binomial": "Coscinodiscus temperei",
+  "infra": "f. aspinosa",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "품종 검색 0건 — 종 Coscinodiscus temperei 는 Thalassiosira temperei 의 이명 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Coscinodiscus temperei",
+  "infra": "var. delicata",
+  "status": "synonym",
+  "valid_name": "Thalassiosira brunii Akiba & Yanagisawa",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Coscinodiscus temperei var. delicata → Coscinodiscus temperei var. delicatus · batch12 결과를 그대로 씀 · 변종이 종으로 올라가며 종소명까지 바뀜 · 그 논문이 세운 이름 · 종하위 · 짝: *Coscinodiscus temperi var. delicata* · (원래 비고) 이 논문이 새로 세운 변종(n. var.)",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Coscinodiscus temperei",
+  "infra": "var. temperei",
+  "status": "synonym",
+  "valid_name": "Thalassiosira temperei (Brun) Akiba & Yanagisawa",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 자동명(autonym)이라 따로 레코드 없음 — 종 Coscinodiscus temperei 의 판정을 따름 · 짝으로 적힌 var. delicata 는 AlgaeBase 에 var. delicatus J.A.Barron 으로 있음 · 종하위 · 짝: *Coscinodiscus temperi var. delicata*",
+  "checked": "2026"
+ },
+ {
   "binomial": "Coscinodiscus temperi",
   "status": "synonym",
   "valid_name": "Thalassiosira temperei (Brun) Akiba & Yanagisawa",
@@ -7248,12 +8049,30 @@
   "checked": "2026"
  },
  {
+  "binomial": "Coscinodiscus temperi",
+  "infra": "var. delicata",
+  "status": "synonym",
+  "valid_name": "Thalassiosira brunii Akiba & Yanagisawa",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Coscinodiscus temperi var. delicata → Coscinodiscus temperei var. delicatus · 변종이 종으로 올라가며 종소명까지 바뀜 · 원문 오식 · 종하위 · 짝: *Coscinodiscus temperei var. delicata*, *Coscinodiscus temperei var. temperei* · WoRMS: 없음 · (원래 비고) 인쇄 철자 — 281 Barron 1981 은 *temperei*",
+  "checked": "2023"
+ },
+ {
   "binomial": "Coscinodiscus tuberculatus",
   "status": "synonym",
   "valid_name": "Azpeitia tuberculata (Greville) Sims",
   "source": "p38-filled-20261228",
   "note": "갱신 2017 · WoRMS: 유효",
   "checked": "2017"
+ },
+ {
+  "binomial": "Coscinodiscus tuberculatus",
+  "infra": "var. atlantica",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
  },
  {
   "binomial": "Coscinodiscus vetustissima",
@@ -7270,6 +8089,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day13_0601-0650.md · 논문 도판 조회도 같은 판정",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Coscinodiscus vetustissimus",
+  "infra": "var. javanica",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
  },
  {
   "binomial": "Coscinodiscus vetutissimus",
@@ -7310,6 +8138,15 @@
   "source": "todo1230-answered-20261231",
   "note": "갱신 2026",
   "checked": "2026"
+ },
+ {
+  "binomial": "Coscinodiscus yabei",
+  "infra": "var. ellipticus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종 레코드 없음. 종 C. yabei 는 Thalassiosira yabei 의 이명 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 변종(n. var.)",
+  "checked": ""
  },
  {
   "binomial": "Coscinodisous nodulifer",
@@ -7366,6 +8203,15 @@
   "source": "biodatum-answered-20260918",
   "note": "갱신 2023",
   "checked": "2023"
+ },
+ {
+  "binomial": "Cosmiodiscus insignis",
+  "infra": "f. triangula",
+  "status": "synonym",
+  "valid_name": "Hemidiscus triangularis D.M.Harwood & T.Maruyama",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 품종이 다른 속의 종으로 올라가며 종소명까지 바뀜 · WoRMS 는 격리로 둠 · 종하위 · WoRMS: 격리 규조아님/격리 · (원래 비고) *Thalassiosira insigna* 쪽일 수 있다",
+  "checked": "2026"
  },
  {
   "binomial": "Cosmiodiscus intersectus",
@@ -7446,6 +8292,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day13_0601-0650.md · (그대로 유효, Ehrenberg) · WoRMS 일치(accepted)",
   "checked": "2022-04-24"
+ },
+ {
+  "binomial": "Craspedodiscus elegans",
+  "infra": "var. asymmetricus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종 레코드 없음(종 C. elegans 는 유효). WoRMS 는 변종을 유효로 둠 · 그 논문이 세운 이름 · 종하위 · WoRMS: 유효 화석 · (원래 비고) 이 논문이 세운 변종(n. var.)",
+  "checked": ""
  },
  {
   "binomial": "Craspedodiscus minor",
@@ -7672,6 +8527,24 @@
   "checked": "2005-07-05"
  },
  {
+  "binomial": "Cyclotella comta",
+  "infra": "var. oligactis",
+  "status": "synonym",
+  "valid_name": "Pantocsekiella rossii (Håkansson) K.T.Kiss & E.Ács",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 종소명까지 바뀜",
+  "checked": "2024"
+ },
+ {
+  "binomial": "Cyclotella comta",
+  "infra": "var. radiosa",
+  "status": "synonym",
+  "valid_name": "Lindavia radiosa (Grunow) De Toni & Forti",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
   "binomial": "Cyclotella corona",
   "status": "accepted",
   "valid_name": "",
@@ -7726,6 +8599,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day13_0601-0650.md",
   "checked": "2005-03-30"
+ },
+ {
+  "binomial": "Cyclotella meneghiniana",
+  "infra": "var. pluripunctata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "검색 0건 · 종하위",
+  "checked": ""
  },
  {
   "binomial": "Cyclotella ocellata",
@@ -7797,6 +8679,24 @@
   "valid_name": "Lindavia servant-vildaryae (Mukhina) Nakov, Guillory, Julius, Theriot & Alverson",
   "source": "p38-filled-20261228",
   "note": "갱신 2018 · 철자 교정 Cyclotella servant-vildary → Cyclotella servant-vildaryae",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Cyclotella servant-vildary",
+  "infra": "f. robusta",
+  "status": "synonym",
+  "valid_name": "Handmannia servant-vildaryae f. robusta (Jousé & Mukhina) Khursevich & Kociolek",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · 철자 교정 Cyclotella servant-vildary f. robusta → Cyclotella servant-vildaryae f. robusta · 종하위 · WoRMS: 없음",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Cyclotella servant-vildary",
+  "infra": "var. elegans",
+  "status": "synonym",
+  "valid_name": "Lindavia servant-vildaryae var. elegans (Mukhina) Nakov, Guillory, Julius, Theriot & Alverson",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · 철자 교정 Cyclotella servant-vildary var. elegans → Cyclotella servant-vildaryae var. elegans · 같은 종의 품종(f. robusta)과 변종이 서로 다른 속(Handmannia · Lindavia)으로 감 · 종하위",
   "checked": "2018"
  },
  {
@@ -7910,6 +8810,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day14_0651-0700.md",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Cymatopleura solea",
+  "infra": "var. regula",
+  "status": "synonym",
+  "valid_name": "Surirella regula Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 변종이 종으로 올라감",
+  "checked": "2018"
  },
  {
   "binomial": "Cymatosira biharensis",
@@ -8112,6 +9021,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Cymbella cistula",
+  "infra": "var. maculata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017",
+  "checked": "2017"
+ },
+ {
   "binomial": "Cymbella cryptocephala",
   "status": "synonym",
   "valid_name": "Encyonopsis cryptocephala",
@@ -8142,6 +9060,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day14_0651-0700.md · (그대로 유효, C.Agardh)",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Cymbella cymbiformis",
+  "infra": "var. nonpunctata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018",
+  "checked": "2018"
  },
  {
   "binomial": "Cymbella delicatula",
@@ -8278,6 +9205,24 @@
   "source": "worms-master-20260814",
   "note": "확인 필요 · algaebase_day14_0651-0700.md · 확인 필요 · 동명이종 — C.Agardh판(그대로 유효), (C.Agardh) Kirchner 재조합판(→Brebissonia lanceolata) — WoRMS는 또 다른 방향(unaccepted→Gomphonema lanceolatum) 지목, 세 갈래 모두 불일치",
   "checked": "2005-07-08"
+ },
+ {
+  "binomial": "Cymbella lanceolata",
+  "infra": "var. koreana",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Cymbella lanceolata",
+  "infra": "var. pantocseki",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
  },
  {
   "binomial": "Cymbella lata",
@@ -8552,6 +9497,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Cymbella tumida",
+  "infra": "var. borealis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017",
+  "checked": "2017"
+ },
+ {
   "binomial": "Cymbella tumidula",
   "status": "accepted",
   "valid_name": "",
@@ -8696,6 +9650,15 @@
   "checked": "2023"
  },
  {
+  "binomial": "Delphineis surirella",
+  "infra": "var. australis",
+  "status": "synonym",
+  "valid_name": "Delphineis australis (P.Petit) Tsuy.Watanabe, Ji.Tanaka, G.Reid, Kumada & Nagumo",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 변종이 종으로 올라감",
+  "checked": "2026"
+ },
+ {
   "binomial": "Delphinius suriella",
   "status": "synonym",
   "valid_name": "Delphineis surirella",
@@ -8736,6 +9699,15 @@
   "checked": "2023"
  },
  {
+  "binomial": "Denticula hustedtii",
+  "infra": "var. ovata",
+  "status": "synonym",
+  "valid_name": "Denticulopsis ovata (H.-J.Schrader) Yanagisawa & Akiba",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2016 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 새 변종(var. nov.)",
+  "checked": "2016"
+ },
+ {
   "binomial": "Denticula hyalina",
   "status": "synonym",
   "valid_name": "Denticulopsis hyalina (Schrader) Simonsen",
@@ -8774,6 +9746,15 @@
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2023 · Bacillariophyceae",
   "checked": "2023"
+ },
+ {
+  "binomial": "Denticula lauta",
+  "infra": "var. ovata",
+  "status": "synonym",
+  "valid_name": "Denticulopsis lauta var. ovata (Schrader) Simonsen",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 새 변종(var. nov.)",
+  "checked": "2025"
  },
  {
   "binomial": "Denticula miocenica",
@@ -8832,11 +9813,47 @@
   "checked": "2022"
  },
  {
+  "binomial": "Denticula punctata",
+  "infra": "f. hustedtii",
+  "status": "synonym",
+  "valid_name": "Denticulopsis punctata f. hustedtii (Schrader) Simonsen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Denticula punctata",
+  "infra": "var. hustedtii",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종으로는 없음 — 같은 배치 Denticulopsis punctata f. hustedtii(유효)를 가리키는 것으로 보임 · 종 Denticula punctata 는 Crucidenticula punctata 의 이명 · 종하위",
+  "checked": ""
+ },
+ {
   "binomial": "Denticula seminae",
   "status": "synonym",
   "valid_name": "Neodenticula seminae (Simonsen & Kanaya) Akiba & Yanagisawa",
   "source": "todo1230-answered-20261231",
   "note": "갱신 2026",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Denticula seminae",
+  "infra": "f. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "품종으로는 없음. 변종 Denticula seminae var. fossilis Schrader 가 추가 조사 필요(갱신 2026)로 있음",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Denticula seminae",
+  "infra": "var. fossilis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · Neodenticula 로 옮긴 조합은 없음",
   "checked": "2026"
  },
  {
@@ -8864,12 +9881,39 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Denticulopsis dimorpha",
+  "infra": "var. areolata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026",
+  "checked": "2026"
+ },
+ {
   "binomial": "Denticulopsis hustedtii",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day15_0701-0750.md · (그대로 유효, (Simonsen ex T.Kanaya) Simonsen)",
   "checked": "2018-02-01"
+ },
+ {
+  "binomial": "Denticulopsis hustedtii",
+  "infra": "var. aspera",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Denticulopsis hustedtii",
+  "infra": "var. ovata",
+  "status": "synonym",
+  "valid_name": "Denticulopsis ovata (H.-J.Schrader) Yanagisawa & Akiba",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 변종이 종으로 올라감",
+  "checked": "2016"
  },
  {
   "binomial": "Denticulopsis hyalina",
@@ -9016,6 +10060,24 @@
   "checked": "2022"
  },
  {
+  "binomial": "Denticulopsis punctata",
+  "infra": "f. hustedtii",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 종하위 · (원래 비고) 원문 `(Schrader) Simonsen`",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Denticulopsis punctata",
+  "infra": "var. hustedtii",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종으로는 없음 — 같은 배치 Denticulopsis punctata f. hustedtii(유효)를 가리키는 것으로 보임 · 종하위",
+  "checked": ""
+ },
+ {
   "binomial": "Denticulopsis seminae",
   "status": "synonym",
   "valid_name": "Neodenticula seminae (Simonsen & Kanaya) Akiba & Yanagisawa",
@@ -9096,6 +10158,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Diatoma hiemale",
+  "infra": "var. mesodon",
+  "status": "synonym",
+  "valid_name": "Odontidium mesodon (Ehrenberg) Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Diatoma hiemale var. mesodon → Diatoma hyemalis var. mesodon · 변종이 종으로 올라감. 도감 저자는 (Ehrenberg) Grunow, AlgaeBase 는 (Ehrenberg) Kirchner",
+  "checked": "2022"
+ },
+ {
   "binomial": "Diatoma kund",
   "status": "unassessed",
   "valid_name": "",
@@ -9110,6 +10181,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day15_0701-0750.md · Diatoma vulgaris(그대로 유효) · 어미 표기차",
   "checked": "2018-06-25"
+ },
+ {
+  "binomial": "Diatoma vulgare",
+  "infra": "var. producta",
+  "status": "synonym",
+  "valid_name": "Diatoma vulgaris Bory",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Diatoma vulgare var. producta → Diatoma vulgaris var. producta · 변종이 종 자체로 합쳐짐",
+  "checked": "2022"
  },
  {
   "binomial": "Diatomella minuta",
@@ -9336,6 +10416,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Diploneis ovalis",
+  "infra": "var. oblongella",
+  "status": "synonym",
+  "valid_name": "Diploneis oblongella (Nägeli ex Kützing) A.Cleve",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Diploneis pandula",
   "status": "absent",
   "valid_name": "",
@@ -9456,6 +10545,15 @@
   "checked": ""
  },
  {
+  "binomial": "Ebriopsis antiqua",
+  "infra": "var. simplex",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "규조가 아니라 에브리아류(Lee 1991 도판 V 에 규질편모충류와 함께 실림)",
+  "checked": ""
+ },
+ {
   "binomial": "Encyonema caespitosum",
   "status": "unassessed",
   "valid_name": "",
@@ -9560,6 +10658,15 @@
   "checked": "2020"
  },
  {
+  "binomial": "Entopya australis",
+  "infra": "var. gigantea",
+  "status": "synonym",
+  "valid_name": "Entopyla australis var. gigantea",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Entopya australis var. gigantea → Entopyla australis var. gigantea · 원문 오식",
+  "checked": "2021"
+ },
+ {
   "binomial": "Entopyla australis",
   "status": "accepted",
   "valid_name": "",
@@ -9608,12 +10715,39 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Epithemia turgida",
+  "infra": "var. granulata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018",
+  "checked": "2018"
+ },
+ {
   "binomial": "Epithemia zebra",
   "status": "synonym",
   "valid_name": "Epithema adnata",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day16_0751-0800.md · 속명이 Epithemia→Epithema(단수형)로 완전히 재배치. ⚠ WoRMS는 Navicula zebra 지목 — 셋 다 불일치",
   "checked": "2018-02-01"
+ },
+ {
+  "binomial": "Epithemia zebra",
+  "infra": "var. porcellus",
+  "status": "synonym",
+  "valid_name": "Epithemia porcellus Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 변종이 종으로 올라감",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Epithemia zebra",
+  "infra": "var. saxonica",
+  "status": "synonym",
+  "valid_name": "Epithemia saxonica Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 변종이 종으로 올라감",
+  "checked": "2024"
  },
  {
   "binomial": "Ethmodiscus gazellae",
@@ -9638,6 +10772,15 @@
   "source": "worms-master-20260814",
   "note": "확인 필요 · algaebase_day16_0751-0800.md · 확인 필요 · 동명이종 — (Castracane) Mangin판(그대로), (Ehrenberg) A.Mann판(→var. recta) — ⚠ WoRMS는 Neomoelleria antarctica 지목, 어느 쪽과도 불일치",
   "checked": "2018-02-01"
+ },
+ {
+  "binomial": "Eucampia antarctica",
+  "infra": "var. recta",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2010",
+  "checked": "2010"
  },
  {
   "binomial": "Eucampia balaustium",
@@ -9688,6 +10831,15 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Eunotia arcus",
+  "infra": "var. fallax",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019",
+  "checked": "2019"
+ },
+ {
   "binomial": "Eunotia auriculata",
   "status": "accepted",
   "valid_name": "",
@@ -9702,6 +10854,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day7_priority-148.md · (그대로 유효) · 표제 Eunotia bicapitata Grunow · 갱신 02 August 2023",
   "checked": ""
+ },
+ {
+  "binomial": "Eunotia bicapitata",
+  "infra": "var. koreana",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
  },
  {
   "binomial": "Eunotia claviceps",
@@ -9872,6 +11033,60 @@
   "checked": "2005-08-26"
  },
  {
+  "binomial": "Eunotia monodon",
+  "infra": "var. asiatica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · Skvortzov 1936 이 세운 변종",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Eunotia monodon",
+  "infra": "var. korean",
+  "status": "synonym",
+  "valid_name": "Eunotia monodon var. koreana",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Eunotia monodon var. korean → Eunotia monodon var. koreana",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Eunotia monodon",
+  "infra": "var. koreana",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · Skvortzov 1936 이 세운 변종",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Eunotia monodon",
+  "infra": "var. koreana f. undulata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "Skvortzov 1936 이 세운 품종. AlgaeBase 의 Eunotia monodon var. undulata(Hustedt·Skvortzov & Noda·Berg)와 f. undulata Cholnoky 는 저자가 달라 대응시키지 않음",
+  "checked": ""
+ },
+ {
+  "binomial": "Eunotia monodon",
+  "infra": "var. major",
+  "status": "synonym",
+  "valid_name": "Eunotia major (W.Smith) Rabenhorst",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 변종이 종으로 올라감",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Eunotia monodon",
+  "infra": "var. major f. bidens",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 없음. 원문은 (W.Smith) Hust. 품종. AlgaeBase 의 Eunotia monodon f. bidens 는 Hustedt 유효(갱신 2017), Skvortzov 추가 조사 필요(갱신 2017) — 같은 것인지 확인하지 못함",
+  "checked": "2017"
+ },
+ {
   "binomial": "Eunotia papilio",
   "status": "accepted",
   "valid_name": "",
@@ -9888,6 +11103,15 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Eunotia pectinalis",
+  "infra": "var. minor",
+  "status": "synonym",
+  "valid_name": "Eunotia minor (Kützing) Grunow",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
   "binomial": "Eunotia polydentula",
   "status": "unassessed",
   "valid_name": "",
@@ -9902,6 +11126,33 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day17_0801-0850.md · (그대로 유효, Ehrenberg) · WoRMS 일치(accepted)",
   "checked": "2005-07-12"
+ },
+ {
+  "binomial": "Eunotia praerupta",
+  "infra": "var. bidens",
+  "status": "synonym",
+  "valid_name": "Eunotia bidens Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Eunotia praerupta",
+  "infra": "var. bigibba",
+  "status": "synonym",
+  "valid_name": "Eunotia bigibba Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 변종이 종으로 올라감",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Eunotia praerupta",
+  "infra": "var. inflata",
+  "status": "synonym",
+  "valid_name": "Eunotia inflata (Grunow) Nörpel-Schempp & Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 변종이 종으로 올라감",
+  "checked": "2019"
  },
  {
   "binomial": "Eunotia prolongata",
@@ -10152,6 +11403,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Eunotogramma weissii",
+  "infra": "var. producta",
+  "status": "synonym",
+  "valid_name": "Eunotogramma weissii var. productum",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 철자 교정 Eunotogramma weissii var. producta → Eunotogramma weissii var. productum · 종하위 · WoRMS: 없음",
+  "checked": "2025"
+ },
+ {
   "binomial": "Euodia capillaris",
   "status": "synonym",
   "valid_name": "Palmerina capillaris",
@@ -10224,6 +11484,15 @@
   "checked": "2021"
  },
  {
+  "binomial": "Eurossia irregularis",
+  "infra": "var. incurvatus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase 철자와 같음 · 원문 오식 · 종하위 · (원래 비고) 원문 철자는 `Eurosia` — 같은 쪽 fig1 의 `Eurossia` 로 맞췄다",
+  "checked": "2015"
+ },
+ {
   "binomial": "Fenestrella barbadensis",
   "status": "accepted",
   "valid_name": "",
@@ -10238,6 +11507,33 @@
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2021 · Fragilariophyceae",
   "checked": "2021"
+ },
+ {
+  "binomial": "Fragilaria bituminosa",
+  "infra": "var. curta",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Fragilaria bituminosa",
+  "infra": "var. elongata",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Fragilaria bituminosa",
+  "infra": "var. minor",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
  },
  {
   "binomial": "Fragilaria brevistriata",
@@ -10262,6 +11558,24 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day17_0801-0850.md · 동명이종 2건(A.Cleve판, (Ehrenberg) Grunow판) 모두 동일 목적지로 수렴",
   "checked": "2005-08-29"
+ },
+ {
+  "binomial": "Fragilaria construens",
+  "infra": "var. binodis",
+  "status": "synonym",
+  "valid_name": "Staurosira binodis (Ehrenberg) Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 동명 있음: Stockmayer 는 추가 조사 필요. 원문(Lee 1992)과 한국 도감 모두 (Ehrenberg) Grunow 로 적음",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Fragilaria construens",
+  "infra": "var. venter",
+  "status": "synonym",
+  "valid_name": "Staurosira venter (Ehrenberg) Grunow",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 변종이 종으로 올라감",
+  "checked": "2020"
  },
  {
   "binomial": "Fragilaria crotonensis",
@@ -10296,12 +11610,30 @@
   "checked": ""
  },
  {
+  "binomial": "Fragilaria harissonii",
+  "infra": "var. dubia",
+  "status": "synonym",
+  "valid_name": "Staurosirella dubia (Grunow) E.A.Morales & K.M.Manoylov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Fragilaria harissonii var. dubia → Fragilaria harrisonii var. dubia · 변종이 종으로 올라감",
+  "checked": "2022"
+ },
+ {
   "binomial": "Fragilaria harrissonii",
   "status": "synonym",
   "valid_name": "Staurosirella crux",
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Fragilaria harrissonii → Fragilaria harissonii · 오식은 맞으나 AlgaeBase 철자는 harrisonii (r 둘, s 하나). Fragilaria harrisonii (W.Smith) Grunow → Staurosirella crux (갱신 2025). 원문은 var. dubia Grunow — 변종 행은 갈래 3 에 있음",
   "checked": "2025"
+ },
+ {
+  "binomial": "Fragilaria harrissonii",
+  "infra": "var. dubia",
+  "status": "synonym",
+  "valid_name": "Staurosirella dubia (Grunow) E.A.Morales & K.M.Manoylov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Fragilaria harrissonii var. dubia → Fragilaria harrisonii var. dubia · 변종이 종으로 올라감",
+  "checked": "2022"
  },
  {
   "binomial": "Fragilaria hirosakiensis",
@@ -10318,6 +11650,15 @@
   "source": "todo1230-answered-20261231",
   "note": "갱신 2020 · 동명 있음(Pantocsek 은 Pseudostaurosira brevistriata var. inflata 의 이명). 원문(Hajós 1973)은 (Heiden) Hustedt 의 var. istvánffy — 변종까지 보면 Staurosira inflata var. istvanffyi (Pantocsek) Zalat & Nitychoruk",
   "checked": "2020"
+ },
+ {
+  "binomial": "Fragilaria inflata",
+  "infra": "var. istvanffyi",
+  "status": "synonym",
+  "valid_name": "Staurosira inflata var. istvanffyi (Pantocsek) Zalat & Nitychoruk",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022",
+  "checked": "2022"
  },
  {
   "binomial": "Fragilaria intermedia",
@@ -10360,6 +11701,33 @@
   "checked": ""
  },
  {
+  "binomial": "Fragilaria pinnate",
+  "infra": "var. elliptical",
+  "status": "synonym",
+  "valid_name": "Pseudostaurosira elliptica (Schumann) Edlund, Morales & Spaulding",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2011 · 철자 교정 Fragilaria pinnate var. elliptical → Fragilaria pinnata var. elliptica · 변종이 종으로 올라감",
+  "checked": "2011"
+ },
+ {
+  "binomial": "Fragilaria pinnate",
+  "infra": "var. minutissima",
+  "status": "synonym",
+  "valid_name": "Staurosirella pinnata var. minutissima (Grunow) Zalat & Pidek",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Fragilaria pinnate var. minutissima → Fragilaria pinnata var. minutissima",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Fragilaria pinnate",
+  "infra": "var. parallel",
+  "status": "synonym",
+  "valid_name": "Fragilaria pinnata var. parallela",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004 · 철자 교정 Fragilaria pinnate var. parallel → Fragilaria pinnata var. parallela",
+  "checked": "2004"
+ },
+ {
   "binomial": "Fragilaria spec",
   "status": "unassessed",
   "valid_name": "",
@@ -10381,6 +11749,15 @@
   "valid_name": "Fragilaria vaucheriae (Kützing) J.B.Petersen",
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Fragilaria vaucheria → Fragilaria vaucheriae · Fragilaria vaucheriae (Kützing) J.B.Petersen 그대로 유효(갱신 2023). 원문은 var. capitellata — 변종 행은 갈래 3 에 있음",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Fragilaria vaucheria",
+  "infra": "var. capitellata",
+  "status": "synonym",
+  "valid_name": "Fragilaria recapitellata Lange-Bertalot & Metzeltin",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Fragilaria vaucheria var. capitellata → Fragilaria vaucheriae var. capitellata · 변종이 종으로 올라가며 이름까지 바뀜",
   "checked": "2023"
  },
  {
@@ -10680,6 +12057,15 @@
   "checked": ""
  },
  {
+  "binomial": "Frustulia rhomboides",
+  "infra": "var. saxonica",
+  "status": "synonym",
+  "valid_name": "Frustulia saxonica Rabenhorst",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
   "binomial": "Frustulia rohmboides",
   "status": "absent",
   "valid_name": "",
@@ -10736,6 +12122,24 @@
   "checked": "2023"
  },
  {
+  "binomial": "Gladius antiquus",
+  "infra": "var. nodosus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 이름",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Gladius antiquus",
+  "infra": "var. tenuis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 이름",
+  "checked": "2004"
+ },
+ {
   "binomial": "Gladius jouseanus",
   "status": "synonym",
   "valid_name": "Gladiopsis jouseana (M.Hajós) R.Gersonde & D.M.Harwood",
@@ -10758,6 +12162,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2022 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 세운 새 종",
   "checked": "2022"
+ },
+ {
+  "binomial": "Gladius pacificus",
+  "infra": "f. minor",
+  "status": "synonym",
+  "valid_name": "Gladiopsis pacifica f. minor (M.Hajós) R.Gersonde & D.M.Harwood",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 세운 새 품종",
+  "checked": "2021"
  },
  {
   "binomial": "Gladius perfectus",
@@ -10790,6 +12203,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2022 · 그 논문이 세운 이름 · (원래 비고) 이 논문이 새로 세운 이름",
   "checked": "2022"
+ },
+ {
+  "binomial": "Gladius trispinosus",
+  "infra": "var. tenuis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 이름",
+  "checked": "2004"
  },
  {
   "binomial": "Glyphodesmis eximia",
@@ -10840,12 +12262,66 @@
   "checked": "2024-08-24"
  },
  {
+  "binomial": "Gomphonema acuminatum",
+  "infra": "var. brebissonii",
+  "status": "synonym",
+  "valid_name": "Gomphonema brebissonii Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 변종이 종으로 올라감",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Gomphonema acuminatum",
+  "infra": "var. coronata",
+  "status": "synonym",
+  "valid_name": "Gomphonema coronatum Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 철자 교정 Gomphonema acuminatum var. coronata → Gomphonema acuminatum var. coronatum · 변종이 종으로 올라감",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Gomphonema acuminatum",
+  "infra": "var. pusilla",
+  "status": "synonym",
+  "valid_name": "Gomphonema pusillum (Grunow) Kulikovskiy & Kociolek",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Gomphonema acuminatum var. pusilla → Gomphonema acuminatum var. pusillum · 변종이 종으로 올라감",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Gomphonema acuminatum",
+  "infra": "var. trigonoc",
+  "status": "synonym",
+  "valid_name": "Gomphonema trigonocephalum Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Gophonema acuminatum var. trigonoc → Gomphonema acuminatum var. trigonocephalum · 변종이 종으로 올라감",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Gomphonema acuminatum",
+  "infra": "var. turris",
+  "status": "synonym",
+  "valid_name": "Gomphonema turris Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Gomphonema affine",
   "status": "accepted",
   "valid_name": "",
   "source": "todo1230-answered-20261231",
   "note": "갱신 2026",
   "checked": "2026"
+ },
+ {
+  "binomial": "Gomphonema affine",
+  "infra": "var. insigne",
+  "status": "synonym",
+  "valid_name": "Gomphonema insigne W.Gregory",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 변종이 종으로 올라감",
+  "checked": "2016"
  },
  {
   "binomial": "Gomphonema angustatum",
@@ -10862,6 +12338,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day18_0851-0900.md · (그대로 유효, Ehrenberg) · WoRMS 일치(accepted)",
   "checked": "2005-07-12"
+ },
+ {
+  "binomial": "Gomphonema augur",
+  "infra": "var. gautieri",
+  "status": "synonym",
+  "valid_name": "Gomphonema gautieri (Van Heurck) Lange-Bertalot & Metzeltin",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Gomphonema augur",
+  "infra": "var. okamurae",
+  "status": "synonym",
+  "valid_name": "Gomphonema turris var. okamurae (Skvortzov) Y.W.Fan & W.M.Bao",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 다른 종의 변종으로 옮겨감",
+  "checked": "2016"
  },
  {
   "binomial": "Gomphonema brasiliense",
@@ -10886,6 +12380,15 @@
   "source": "worms-master-20260814",
   "note": "확인 필요 · algaebase_day18_0851-0900.md · 확인 필요 · AlgaeBase에서는 \"Gomphonema constrictum Ehrenberg\"가 괄호 없이(=그대로 유효) 노출되나, WoRMS는 unaccepted→Gomphonema truncatum 지목 — 불일치. 다수 변종은 truncatum 계열로 재배치 확인됨",
   "checked": "2005-07-19"
+ },
+ {
+  "binomial": "Gomphonema constrictum",
+  "infra": "var. capitata",
+  "status": "synonym",
+  "valid_name": "Gomphonema capitatum Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Gomphonema constrictum var. capitata → Gomphonema constrictum var. capitatum · 변종이 종으로 올라감",
+  "checked": "2021"
  },
  {
   "binomial": "Gomphonema dubravicense",
@@ -10952,12 +12455,30 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Gomphonema lanceolatum",
+  "infra": "var. insignis",
+  "status": "synonym",
+  "valid_name": "Gomphonema insigne W.Gregory",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 철자 교정 Gomphonema lanceolatum var. insignis → Gomphonema lanceolatum var. insigne · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Gomphonema longiceps",
   "status": "synonym",
   "valid_name": "Gomphonema acuminatum var. longiceps",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day7_priority-148.md · Gomphonema acuminatum var. longiceps (Ehrenberg) N.Abarca & R.Jahn · 표제 Gomphonema longiceps Ehrenberg · 갱신 05 February 2022",
   "checked": ""
+ },
+ {
+  "binomial": "Gomphonema longiceps",
+  "infra": "var. subelavata",
+  "status": "synonym",
+  "valid_name": "Gomphonema longiceps var. subclavatum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 철자 교정 Gomphonema longiceps var. subelavata → Gomphonema longiceps var. subclavatum · ⚠ 동명 있음: (Grunow) Hustedt 는 Gomphonema subclavatum (Grunow) Grunow 의 이명(갱신 2017). 도감 저자가 Grunow 라 그쪽으로 적음",
+  "checked": "2017"
  },
  {
   "binomial": "Gomphonema micropus",
@@ -11008,6 +12529,24 @@
   "checked": "2021-06-15"
  },
  {
+  "binomial": "Gomphonema parvulum",
+  "infra": "var. exilissima",
+  "status": "synonym",
+  "valid_name": "Gomphonema exilissimum (Grunow) Lange-Bertalot & E.Reichardt",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Gomphonema parvulum var. exilissima → Gomphonema parvulum var. exilissimum · 변종이 종으로 올라감",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Gomphonema parvulum",
+  "infra": "var. micropus",
+  "status": "synonym",
+  "valid_name": "Gomphonema micropus Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Gomphonema rhombicum",
   "status": "synonym",
   "valid_name": "Gomphoneis rhombica",
@@ -11040,6 +12579,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Gomphonema sphaerophorum",
+  "infra": "var. asiatica",
+  "status": "synonym",
+  "valid_name": "Gomphonema berggrenii var. asiaticum (Skvortzov) Z.X.Shi",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 다른 종의 변종으로 옮겨감",
+  "checked": "2016"
+ },
+ {
   "binomial": "Gomphonema subclavaturh",
   "status": "synonym",
   "valid_name": "Gomphonema subclavatum",
@@ -11054,6 +12602,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day18_0851-0900.md · (그대로 유효, Ehrenberg)",
   "checked": "2018-01-26"
+ },
+ {
+  "binomial": "Gomphonema subtile",
+  "infra": "var. sagitta",
+  "status": "synonym",
+  "valid_name": "Gomphonema sagitta Schumann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 변종이 종으로 올라감",
+  "checked": "2024"
  },
  {
   "binomial": "Gomphonema tropicale",
@@ -11078,6 +12635,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day7_priority-148.md · (그대로 유효) · 표제 Gomphonema vastum Hustedt · 갱신 19 February 2024",
   "checked": ""
+ },
+ {
+  "binomial": "Gomphonema vastum",
+  "infra": "var. elongata",
+  "status": "synonym",
+  "valid_name": "Gomphonema vastum var. elongatum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Gomphonema vastum var. elongata → Gomphonema vastum var. elongatum",
+  "checked": "2016"
  },
  {
   "binomial": "Gomphonema ventricosum",
@@ -11120,6 +12686,24 @@
   "checked": "2025"
  },
  {
+  "binomial": "Goniothecium odontella",
+  "infra": "var. danica",
+  "status": "synonym",
+  "valid_name": "Goniothecium danicum (Grunow) Fenner",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 변종이 종으로 올라감",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Goniothecium odontella",
+  "infra": "var. danicum",
+  "status": "synonym",
+  "valid_name": "Goniothecium danicum (Grunow) Fenner",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 철자 교정 Goniothecium odontella var. danicum → Goniothecium odontella var. danica · 변종이 종으로 올라감 · 종하위 · WoRMS: 없음",
+  "checked": "2025"
+ },
+ {
   "binomial": "Goniothecium odontells",
   "status": "synonym",
   "valid_name": "Goniothecium rogersii Ehrenberg",
@@ -11134,6 +12718,15 @@
   "source": "paper-plates-filled-20260831",
   "note": "갱신 2023 · Thalassiosirophyceae",
   "checked": "2023"
+ },
+ {
+  "binomial": "Goniothecium tenue",
+  "infra": "var. structuralis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종 검색 0건 · 종하위 · WoRMS: 없음",
+  "checked": ""
  },
  {
   "binomial": "Goniothecium tenus",
@@ -11176,6 +12769,15 @@
   "checked": "2022"
  },
  {
+  "binomial": "Grammatophora angulosa",
+  "infra": "var. islandica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020",
+  "checked": "2020"
+ },
+ {
   "binomial": "Grammatophora arcuata",
   "status": "accepted",
   "valid_name": "",
@@ -11208,6 +12810,15 @@
   "checked": "2020"
  },
  {
+  "binomial": "Grammatophora oceanica",
+  "infra": "var. macilenta",
+  "status": "synonym",
+  "valid_name": "Grammatophora macilenta W.Smith",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 변종이 종으로 올라감 · 두 DB 충돌: WoRMS 는 유효로 둠 · 종하위 · WoRMS: 유효 · (원래 비고) 원문 저자 (Ehrenberg) Grunow var. macilenta (W. Smith) Grunow",
+  "checked": "2022"
+ },
+ {
   "binomial": "Grammatophora robusta",
   "status": "unassessed",
   "valid_name": "",
@@ -11230,6 +12841,15 @@
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Grammatophora strict → Grammatophora stricta · 원문은 var. fossilis — 변종 행은 갈래 3 에 있음",
   "checked": ""
+ },
+ {
+  "binomial": "Grammatophora strict",
+  "infra": "var. fossilis",
+  "status": "synonym",
+  "valid_name": "Grammatophora parallela var. fossilis (Grunow) De Toni",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 철자 교정 Grammatophora strict var. fossilis → Grammatophora stricta var. fossilis · 원문 오식 · 다른 종의 변종으로 옮겨감",
+  "checked": "2018"
  },
  {
   "binomial": "Grammatophora stricta",
@@ -11269,6 +12889,24 @@
   "valid_name": "Sceptroneis palaeocaenica (Jousé) J.Fenner",
   "source": "todo1230-answered-20261231",
   "note": "갱신 2025 · ⚠ AlgaeBase 분류 칸은 홍조강(Florideophyceae) — 분류 칸 오류로 보임. pl11 fig11 은 원문이 var. alternans(12월 목록에서 그대로 유효)",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Grunowiella palaeocaenica",
+  "infra": "var. alternans",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2024 · ⚠ AlgaeBase 분류 칸은 홍조강(Florideophyceae)으로 돼 있음 — 저자 J.Fenner 는 맞아 분류 칸 오류로 보임. 기본 변종은 batch11 에서 Sceptroneis palaeocaenica 의 이명 · 그 논문이 세운 이름 · 종하위 · WoRMS: 없음 · (원래 비고) 새 변종(var. nov.)",
+  "checked": "2024"
+ },
+ {
+  "binomial": "Grunowiella palaeocaenica",
+  "infra": "var. palaeocaenica",
+  "status": "synonym",
+  "valid_name": "Sceptroneis palaeocaenica (Jousé) J.Fenner",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 자동명(autonym)이라 따로 레코드 없음 — 종 Grunowiella palaeocaenica 의 판정을 따름 · AlgaeBase 레코드가 같은 이름의 홍조류 속 Grunowiella 아래로 분류돼 있음(레코드 결함) · 종하위 · WoRMS: 없음 · (원래 비고) 기준 변종",
   "checked": "2025"
  },
  {
@@ -11334,6 +12972,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day19_0901-0950.md · (그대로 유효, (Ehrenberg) Grunow) · 75건 매치, 대량 변종은 여러 신설종·속으로 재배치되나 기본종은 안정",
   "checked": "2005-08-30"
+ },
+ {
+  "binomial": "Hantzschia amphioxys",
+  "infra": "var. xerophila",
+  "status": "synonym",
+  "valid_name": "Hantzschia xerophila (Grunow) Lange-Bertalot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · ⚠ AlgaeBase 가 이명이라고만 적고 현재명 칸을 비워 둠. 바탕 이름이 같은 Hantzschia xerophila (Grunow) Lange-Bertalot 이 유효(갱신 2021)라 그것으로 적음",
+  "checked": "2021"
  },
  {
   "binomial": "Hantzschia elongata",
@@ -11486,6 +13133,15 @@
   "source": "worms-master-20260814",
   "note": "아직 안 찾았다 · algaebase_day19_0901-0950.md · 검색 안 함 · 독일어 단어(\"편입된\") 섞임 — OCR 오독",
   "checked": ""
+ },
+ {
+  "binomial": "Hemiaulus elegans",
+  "infra": "var. intermedia",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
  },
  {
   "binomial": "Hemiaulus exiguus",
@@ -11664,6 +13320,24 @@
   "checked": "2022"
  },
  {
+  "binomial": "Hemiaulus peripterus",
+  "infra": "var. longispinus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종 검색 0건 — 종 Hemiaulus peripterus 는 유효 · 종하위",
+  "checked": ""
+ },
+ {
+  "binomial": "Hemiaulus peripterus",
+  "infra": "var. peripterus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 자동명(autonym)이라 따로 레코드 없음 — 종 Hemiaulus peripterus J.Fenner 가 유효 · 종하위 · WoRMS: 없음",
+  "checked": "2022"
+ },
+ {
   "binomial": "Hemiaulus polycistinorum",
   "status": "synonym",
   "valid_name": "Hemiaulus polycystinorum",
@@ -11677,6 +13351,42 @@
   "valid_name": "",
   "source": "p38-filled-20261228",
   "note": "갱신 2024 · WoRMS: 유효",
+  "checked": "2024"
+ },
+ {
+  "binomial": "Hemiaulus polycystinorum",
+  "infra": "var. brevicornis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 두 DB 충돌: WoRMS 는 격리로 둠 · 종하위 · WoRMS: 격리 규조아님/격리",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Hemiaulus polycystinorum",
+  "infra": "var. dissona",
+  "status": "synonym",
+  "valid_name": "Hemiaulus polycystinorum var. dissonus",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Hemiaulus polycystinorum var. dissona → Hemiaulus polycystinorum var. dissonus · 그 논문이 세운 이름 · 종하위 · (원래 비고) Fenner n. var.",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Hemiaulus polycystinorum",
+  "infra": "var. mesolepta",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · WoRMS 는 격리로 둠 · 종하위 · WoRMS: 격리 규조아님/격리",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Hemiaulus polycystinorum",
+  "infra": "var. polycystinorum",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2024 · 자동명(autonym)이라 따로 레코드 없음 — 종 Hemiaulus polycystinorum Ehrenberg 가 유효 · 종하위 · WoRMS: 없음",
   "checked": "2024"
  },
  {
@@ -11694,6 +13404,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2025 · 짝: *Hemiaulus polymorphorus* · WoRMS: 유효",
   "checked": "2025"
+ },
+ {
+  "binomial": "Hemiaulus polymorphus",
+  "infra": "var. charkovianus",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
  },
  {
   "binomial": "Hemiaulus porteus",
@@ -12280,6 +13999,15 @@
   "checked": "2017"
  },
  {
+  "binomial": "Kreagra forfex",
+  "infra": "f. serrata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 이름(n. f.)",
+  "checked": "2004"
+ },
+ {
   "binomial": "Kreagra tripartita",
   "status": "accepted",
   "valid_name": "",
@@ -12437,6 +14165,15 @@
   "valid_name": "",
   "source": "p38-filled-20261228",
   "note": "갱신 2019",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Lisitzinia ornata",
+  "infra": "f. pentagona",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2019 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
   "checked": "2019"
  },
  {
@@ -12936,6 +14673,15 @@
   "checked": "2021"
  },
  {
+  "binomial": "Mediaria splendida",
+  "infra": "f. tenera",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004",
+  "checked": "2004"
+ },
+ {
   "binomial": "Melosira albicans",
   "status": "accepted",
   "valid_name": "",
@@ -13048,6 +14794,33 @@
   "checked": "2005-07-04"
  },
  {
+  "binomial": "Melosira distans",
+  "infra": "var. alpigena",
+  "status": "synonym",
+  "valid_name": "Aulacoseira alpigena (Grunow) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 변종이 종으로 올라감",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Melosira distans",
+  "infra": "var. lirata",
+  "status": "synonym",
+  "valid_name": "Aulacoseira lirata (Ehrenberg) R.Ross",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 변종이 종으로 올라감. 원문(Koizumi 1988)의 저자 표기는 (Ehrenberg) Bethge, AlgaeBase 는 (Ehrenberg) VanLandingham",
+  "checked": "2024"
+ },
+ {
+  "binomial": "Melosira distans",
+  "infra": "var. ovata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018",
+  "checked": "2018"
+ },
+ {
   "binomial": "Melosira dubia",
   "status": "synonym",
   "valid_name": "Podosira dubia",
@@ -13112,6 +14885,33 @@
   "checked": "2005-07-04"
  },
  {
+  "binomial": "Melosira granulata",
+  "infra": "var. angustissima",
+  "status": "synonym",
+  "valid_name": "Aulacoseira granulata var. angustissima (O.Müller) Simonsen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Melosira granulata",
+  "infra": "var. angustissima f. curvata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 품종은 없음 — 변종 Melosira granulata var. angustissima 는 Aulacoseira granulata var. angustissima 의 이명 · 종하위 · WoRMS: 유효",
+  "checked": ""
+ },
+ {
+  "binomial": "Melosira granulata",
+  "infra": "var. curvata",
+  "status": "synonym",
+  "valid_name": "Aulacoseira granulata var. curvata (Grunow) L.Yang & Q.X.Wang",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
+ },
+ {
   "binomial": "Melosira hibschii",
   "status": "synonym",
   "valid_name": "Aulacoseira hibschii (Reichelt) Houk",
@@ -13152,12 +14952,48 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Melosira islandica",
+  "infra": "f. curvata",
+  "status": "synonym",
+  "valid_name": "Aulacoseira islandica f. curvata (O.Müller) Simonsen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Melosira islandica",
+  "infra": "subsp. helvetica",
+  "status": "synonym",
+  "valid_name": "Aulacoseira islandica (O.Müller) Simonsen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 아종이 종 자체로 합쳐짐",
+  "checked": "2026"
+ },
+ {
   "binomial": "Melosira italica",
   "status": "synonym",
   "valid_name": "Aulacoseira italica",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day21_1001-1050.md",
   "checked": "2018-01-31"
+ },
+ {
+  "binomial": "Melosira italica",
+  "infra": "subsp. subarctica",
+  "status": "synonym",
+  "valid_name": "Aulacoseira subarctica (O.Müller) E.Y.Haworth",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 아종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Melosira italica",
+  "infra": "var. varida",
+  "status": "synonym",
+  "valid_name": "Aulacoseira valida (Grunow) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Melosira italica var. varida → Melosira italica var. valida · 변종이 종으로 올라감",
+  "checked": "2019"
  },
  {
   "binomial": "Melosira laevissima",
@@ -13328,6 +15164,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Melosira praegranulata",
+  "infra": "f. curvata",
+  "status": "synonym",
+  "valid_name": "Aulacoseira praegranulata f. curvata (Jousé) Simonsen",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2016 · 종하위",
+  "checked": "2016"
+ },
+ {
   "binomial": "Melosira praeislandica",
   "status": "synonym",
   "valid_name": "Aulacoseira praeislandica (Jousé) Simonsen",
@@ -13358,6 +15203,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day21_1001-1050.md",
   "checked": "2026-01-19"
+ },
+ {
+  "binomial": "Melosira roeseana",
+  "infra": "var. epidendron",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · ⚠ 동명 있음: (Ehrenberg) Grunow 는 Orthoseira epidendron (Ehrenberg) H.Kobayasi 의 이명(갱신 2025). 도감 저자가 Grunow 만이라(인쇄 Gruner) 그쪽으로 적었으나 같은 것일 수 있음",
+  "checked": "2023"
  },
  {
   "binomial": "Melosira saturnalis",
@@ -13478,6 +15332,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day21_1001-1050.md · (그대로 유효, (Greville) C.Agardh) · WoRMS 일치(accepted)",
   "checked": "2017-10-13"
+ },
+ {
+  "binomial": "Meridion circulare",
+  "infra": "var. constricta",
+  "status": "synonym",
+  "valid_name": "Meridion constrictum Ralfs",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Meridion circulare var. constricta → Meridion circulare var. constrictum · 변종이 종으로 올라감",
+  "checked": "2023"
  },
  {
   "binomial": "Meridion ciroulare",
@@ -13726,6 +15589,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day22_1051-1100.md · ⚠ WoRMS는 Pinnularia elginensis 지목 — 같은 종소명, 다른 속",
   "checked": "2005-07-18"
+ },
+ {
+  "binomial": "Navicula anglica",
+  "infra": "var. subsalsa",
+  "status": "synonym",
+  "valid_name": "Hippodonta subsalsa (Grunow) Pomazkina & Radionova",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 변종이 종으로 올라감",
+  "checked": "2020"
  },
  {
   "binomial": "Navicula annulata",
@@ -14272,12 +16144,30 @@
   "checked": "2005-07-12"
  },
  {
+  "binomial": "Navicula cryptocephala",
+  "infra": "var. veneta",
+  "status": "synonym",
+  "valid_name": "Navicula veneta Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 변종이 종으로 올라감",
+  "checked": "2021"
+ },
+ {
   "binomial": "Navicula cuspidata",
   "status": "synonym",
   "valid_name": "Craticula cuspidata",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day23_1101-1150.md · 61건 매치, 신설 속 Craticula로",
   "checked": "2005-07-07"
+ },
+ {
+  "binomial": "Navicula cuspidata",
+  "infra": "var. ambigua",
+  "status": "synonym",
+  "valid_name": "Craticula ambigua (Ehrenberg) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 변종이 종으로 올라감",
+  "checked": "2018"
  },
  {
   "binomial": "Navicula cymbelloides",
@@ -14784,6 +16674,15 @@
   "checked": "2019"
  },
  {
+  "binomial": "Navicula grimmei",
+  "infra": "var. rostellata",
+  "status": "synonym",
+  "valid_name": "Dorofeyukea rostellata (Hustedt) Kulikovskiy & Kociolek",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
   "binomial": "Navicula guatemalensis",
   "status": "synonym",
   "valid_name": "Craticula guatemalensis",
@@ -15022,6 +16921,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day25_1201-1250.md · (그대로 유효, Grunow)",
   "checked": "2005-08-31"
+ },
+ {
+  "binomial": "Navicula kariana",
+  "infra": "var. minor f. japonica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 없음. 도감 저자가 Skvortzow 라 Navicula kariana f. japonica Skvortzov(그대로 유효, 갱신 2018)를 가리키는 것으로 보임",
+  "checked": "2018"
  },
  {
   "binomial": "Navicula koreana",
@@ -15422,6 +17330,24 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day26_1251-1300.md · 74건 매치, 신설 속. ⚠ WoRMS는 unaccepted→품종형 지목 — 방향 불일치",
   "checked": "2005-07-12"
+ },
+ {
+  "binomial": "Navicula mutica",
+  "infra": "var. chonii",
+  "status": "synonym",
+  "valid_name": "Luticola cohnii (Hilse) D.G.Mann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 철자 교정 Navicula mutica var. chonii → Navicula mutica var. cohnii · 원문도 Chonii 로 적은 오식 · 변종이 종으로 올라감",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Navicula mutica",
+  "infra": "var. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "Skvortzov 1936 이 세운 변종. 검색 0건",
+  "checked": ""
  },
  {
   "binomial": "Navicula navigans",
@@ -15832,6 +17758,42 @@
   "checked": "2005-07-18"
  },
  {
+  "binomial": "Navicula pupula",
+  "infra": "f. rectangularis",
+  "status": "synonym",
+  "valid_name": "Sellaphora rectangularis (W.Gregory) Lange-Bertalot & Metzeltin",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 품종이 종으로 올라감",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Navicula pupula",
+  "infra": "var. elliptica",
+  "status": "synonym",
+  "valid_name": "Sellaphora wummensis J.R.Johansen",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 종소명까지 바뀜",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Navicula pupula",
+  "infra": "var. koreana",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Navicula pupula",
+  "infra": "var. rectangularis",
+  "status": "synonym",
+  "valid_name": "Sellaphora rectangularis (W.Gregory) Lange-Bertalot & Metzeltin",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Navicula pusilla",
   "status": "unassessed",
   "valid_name": "",
@@ -15920,6 +17882,15 @@
   "checked": ""
  },
  {
+  "binomial": "Navicula ramosissima",
+  "infra": "f. amplia",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · 철자 교정 Navicla ramosissima f. amplia → Navicula ramosissima f. amplia · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
   "binomial": "Navicula recondita",
   "status": "unassessed",
   "valid_name": "",
@@ -15974,6 +17945,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day27_1301-1350.md · (그대로 유효, Kützing) · WoRMS 일치(accepted), 35건 매치로 기본종은 안정",
   "checked": "2005-07-13"
+ },
+ {
+  "binomial": "Navicula rhynchocephala",
+  "infra": "var. hankensis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · AlgaeBase가 \"추가 조사 필요\"로 둠 · ⚠ 도감 원문은 var. hankensis Skvortzow form. koreana Skvortzow. 품종은 따로 조회하지 않음",
+  "checked": "2026"
  },
  {
   "binomial": "Navicula rhynchocephaloides",
@@ -16688,12 +18668,39 @@
   "checked": ""
  },
  {
+  "binomial": "Navivla radiosa",
+  "infra": "var. tenella",
+  "status": "synonym",
+  "valid_name": "Navicula radiosa var. tenella",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 철자 교정 Navivla radiosa var. tenella → Navicula radiosa var. tenella · 원문 오식",
+  "checked": "2023"
+ },
+ {
   "binomial": "Neidium affine",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day29_1401-1450.md · (그대로 유효, (Ehrenberg) Pfitzer) · WoRMS 일치(accepted), 45건 매치로 대량 변종·품종 존재하나 기본종 안정",
   "checked": "2018-05-06"
+ },
+ {
+  "binomial": "Neidium affine",
+  "infra": "var. genuina f. koreana",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 없음. AlgaeBase 의 Neidium affine f. koreanum Skvortzov & Noda 는 그대로 유효(갱신 2018)이나 도감 저자는 Skvortzow 만이라 같은 것인지 확인하지 못함",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Neidium affine",
+  "infra": "var. genuina f. minor",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "이 조합은 없음. 도감 저자가 Cleve 라 Neidium affine f. minus Cleve 를 가리키는 것으로 보임(그대로 유효, 갱신 2026)",
+  "checked": "2026"
  },
  {
   "binomial": "Neidium bifurcatum",
@@ -16712,6 +18719,15 @@
   "checked": ""
  },
  {
+  "binomial": "Neidium bisulcatum",
+  "infra": "var. nipponica",
+  "status": "synonym",
+  "valid_name": "Neidium bisulcatum var. nipponicum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Neidium bisulcatum var. nipponica → Neidium bisulcatum var. nipponicum",
+  "checked": "2020"
+ },
+ {
   "binomial": "Neidium dubium",
   "status": "accepted",
   "valid_name": "",
@@ -16728,11 +18744,38 @@
   "checked": "2018-05-07"
  },
  {
+  "binomial": "Neidium iridis",
+  "infra": "var. amphigomphus",
+  "status": "synonym",
+  "valid_name": "Neidium amphigomphus (Ehrenberg) Pfitzer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 변종이 종으로 올라감",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Neidium iridis",
+  "infra": "var. ampliata",
+  "status": "synonym",
+  "valid_name": "Neidium ampliatum (Ehrenberg) Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Neidium iridis var. ampliata → Neidium iridis var. ampliatum · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
   "binomial": "Neidium preschevalski",
   "status": "absent",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "AlgaeBase 에 없다 · algaebase_day29_1401-1450.md · AlgaeBase에 없음 · 검색 0건(철자 변형 \"preschewalskii\"도 확인)",
+  "checked": ""
+ },
+ {
+  "binomial": "Neidium preschevalski",
+  "infra": "var. koreana",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "검색 0건(przewalskii, preschevalskii 로도 없음). 도감 저자 Skvortzow",
   "checked": ""
  },
  {
@@ -16782,6 +18825,24 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day29_1401-1450.md · 옛 속명 Nitzschiella(Rabenhorst 조합)가 Nitzschia로 재배치 — 도감 표기 자체가 19세기 역사적 속명",
   "checked": "2012-09-05"
+ },
+ {
+  "binomial": "Nitzchiella longissima",
+  "infra": "f. parva",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Nitzchiella longissima f. parva → Nitzschiella longissima f. parva · 이 조합은 없음. Nitzschia longissima f. parva Grunow 는 Nitzschia reversa f. parva (Grunow) Bukhtiyarova 의 이명(갱신 2020). 도감 저자는 Van Heurck",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Nitzchiella longissima",
+  "infra": "f. typica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Nitzchiella longissima f. typica → Nitzschiella longissima f. typica · 이 조합은 없음. 기준 품종을 가리키는 옛 이름(typica)이고 종 Nitzschia longissima (Brébisson ex Kützing) Grunow 는 그대로 유효(갱신 2023)",
+  "checked": "2023"
  },
  {
   "binomial": "Nitzschia acicularis",
@@ -17136,6 +19197,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Nitzschia granulata",
+  "infra": "var. hispanica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 종하위",
+  "checked": "2022"
+ },
+ {
   "binomial": "Nitzschia grossepunctata",
   "status": "accepted",
   "valid_name": "",
@@ -17400,6 +19470,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Nitzschia miocenica",
+  "infra": "var. elongata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종 검색 0건 · 종하위 · WoRMS: 없음",
+  "checked": ""
+ },
+ {
   "binomial": "Nitzschia obliquecostata",
   "status": "synonym",
   "valid_name": "Fragilariopsis obliquecostata",
@@ -17656,6 +19735,24 @@
   "checked": "2017"
  },
  {
+  "binomial": "Nitzschia sicula",
+  "infra": "var. bicuneata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2009 · 종하위",
+  "checked": "2009"
+ },
+ {
+  "binomial": "Nitzschia sicula",
+  "infra": "var. rostrata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 종하위",
+  "checked": "2023"
+ },
+ {
   "binomial": "Nitzschia sigma",
   "status": "accepted",
   "valid_name": "",
@@ -17734,6 +19831,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day30_1451-1500.md · 신설 속. 도감 표기(어미 -elle)는 정상 검색어(tryblionella)로 확인 · algaebase_day7_priority-148.md 은 AlgaeBase에 없음",
   "checked": ""
+ },
+ {
+  "binomial": "Nitzschia tryblionelle",
+  "infra": "var. victoriae",
+  "status": "synonym",
+  "valid_name": "Tryblionella victoriae Grunow",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 철자 교정 Nitzschia tryblionelle var. victoriae → Nitzschia tryblionella var. victoriae · 변종이 종으로 올라감",
+  "checked": "2018"
  },
  {
   "binomial": "Nitzschia turgidula",
@@ -17944,6 +20050,24 @@
   "checked": "2005-07-06"
  },
  {
+  "binomial": "Paralia sulcata",
+  "infra": "var. biseriata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 종하위 · (원래 비고) 원문 저자 (Ehrenberg) Cl. var. biseriata Grunow",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Paralia sulcata",
+  "infra": "var. crenulata",
+  "status": "synonym",
+  "valid_name": "Paralia crenulata (Grunow) Glezer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 변종이 종으로 올라감",
+  "checked": "2022"
+ },
+ {
   "binomial": "Parathranium californicus",
   "status": "absent",
   "valid_name": "",
@@ -18008,6 +20132,15 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Pinnularia appendiculata",
+  "infra": "var. paeninsulae-koreana",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · Skvortzov 1936 이 세운 변종",
+  "checked": "2016"
+ },
+ {
   "binomial": "Pinnularia asymmetrica",
   "status": "accepted",
   "valid_name": "",
@@ -18032,6 +20165,15 @@
   "checked": "2012-10-23"
  },
  {
+  "binomial": "Pinnularia bogotensis",
+  "infra": "var. koreana",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026",
+  "checked": "2026"
+ },
+ {
   "binomial": "Pinnularia borealis",
   "status": "accepted",
   "valid_name": "",
@@ -18054,6 +20196,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day30_1451-1500.md · Pinnularia brauniana(종내 이명) · WoRMS 일치",
   "checked": "2012-09-05"
+ },
+ {
+  "binomial": "Pinnularia braunii",
+  "infra": "var. amphicephara",
+  "status": "synonym",
+  "valid_name": "Pinnularia mayeri Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 철자 교정 Pinnularia braunii var. amphicephara → Pinnularia braunii var. amphicephala · 종소명까지 바뀜",
+  "checked": "2021"
  },
  {
   "binomial": "Pinnularia brevicostata",
@@ -18104,6 +20255,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Pinnularia distinguenda",
+  "infra": "f. angustior",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Skvortzov 1936 이 세운 품종",
+  "checked": "2018"
+ },
+ {
   "binomial": "Pinnularia divergentissima",
   "status": "accepted",
   "valid_name": "",
@@ -18144,6 +20304,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Pinnularia episcopalis",
+  "infra": "f. neogena",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Skvortzov 1936 이 세운 품종",
+  "checked": "2018"
+ },
+ {
   "binomial": "Pinnularia flexuosa",
   "status": "accepted",
   "valid_name": "",
@@ -18168,12 +20337,39 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Pinnularia gentilis",
+  "infra": "var. neogenica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · Skvortzov 1936 이 세운 변종",
+  "checked": "2018"
+ },
+ {
   "binomial": "Pinnularia gibba",
   "status": "synonym",
   "valid_name": "Rhopalodia gibba",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day30_1451-1500.md · 완전히 다른 속으로 재배치, 66건 매치. ⚠ WoRMS는 accepted(원명 그대로) 표기 — DB 갱신 시차. 24일차 #1183 Navicula gibba→Rhopalodia gibba와 연결",
   "checked": "2005-07-18"
+ },
+ {
+  "binomial": "Pinnularia gibba",
+  "infra": "var. linearis",
+  "status": "synonym",
+  "valid_name": "Pinnularia abaujensis var. linearis (Hustedt) R.M.Patrick",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 다른 종의 변종으로 옮겨감",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Pinnularia gibba",
+  "infra": "var. mesogongyla",
+  "status": "synonym",
+  "valid_name": "Pinnularia mesogongyla Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 변종이 종으로 올라감",
+  "checked": "2018"
  },
  {
   "binomial": "Pinnularia gracilis",
@@ -18192,12 +20388,30 @@
   "checked": ""
  },
  {
+  "binomial": "Pinnularia interrupta",
+  "infra": "var. koreana",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "도감 저자 Skvortzow. 검색 0건",
+  "checked": ""
+ },
+ {
   "binomial": "Pinnularia isostauron",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day30_1451-1500.md · (그대로 유효, (Ehrenberg) Cleve) · WoRMS 일치(accepted)",
   "checked": "2012-10-23"
+ },
+ {
+  "binomial": "Pinnularia isostauron",
+  "infra": "var. koreana",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018",
+  "checked": "2018"
  },
  {
   "binomial": "Pinnularia koreana",
@@ -18222,6 +20436,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day30_1451-1500.md · (그대로 유효, (Brébisson) W.Smith) · WoRMS 일치(accepted) — 저자 필터 검색으로 확인(속명 공통 접미사 \"lata\" 포함 명칭이 218건이라 일반 검색으로는 특정 불가)",
   "checked": "2007-11-21"
+ },
+ {
+  "binomial": "Pinnularia lata",
+  "infra": "var. minor",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017",
+  "checked": "2017"
  },
  {
   "binomial": "Pinnularia latevittata",
@@ -18280,6 +20503,24 @@
   "checked": "2012-10-23"
  },
  {
+  "binomial": "Pinnularia major",
+  "infra": "var. linearis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017",
+  "checked": "2017"
+ },
+ {
+  "binomial": "Pinnularia major",
+  "infra": "var. subacuta f. sabcontricta",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Pinnularia major var. subacuta f. sabcontricta → Pinnularia major var. subacuta f. subconstricta · 도감 저자 A.Mayer. 검색 0건",
+  "checked": ""
+ },
+ {
   "binomial": "Pinnularia margino-striata",
   "status": "accepted",
   "valid_name": "",
@@ -18294,6 +20535,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day31_1501-1550.md · (그대로 유효, (Ehrenberg) W.Smith)",
   "checked": "2005-07-18"
+ },
+ {
+  "binomial": "Pinnularia mesolepta",
+  "infra": "var. stauroneiformis",
+  "status": "synonym",
+  "valid_name": "Pinnularia septentrionalis Krammer",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 종소명까지 바뀜",
+  "checked": "2024"
  },
  {
   "binomial": "Pinnularia microstauron",
@@ -18334,6 +20584,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day31_1501-1550.md · (그대로 유효, (Ehrenberg) Ehrenberg)",
   "checked": "2012-09-03"
+ },
+ {
+  "binomial": "Pinnularia nobilis",
+  "infra": "var. parallela",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · Skvortzov 1936 이 세운 변종",
+  "checked": "2016"
  },
  {
   "binomial": "Pinnularia nodosa",
@@ -18472,6 +20731,15 @@
   "checked": "2005-07-18"
  },
  {
+  "binomial": "Pinnularia subcapitata",
+  "infra": "f. koreana",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
   "binomial": "Pinnularia subflexuosa",
   "status": "accepted",
   "valid_name": "",
@@ -18576,6 +20844,24 @@
   "checked": "2021-06-18"
  },
  {
+  "binomial": "Pinnularia viridis",
+  "infra": "var. fallax",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017",
+  "checked": "2017"
+ },
+ {
+  "binomial": "Pinnularia viridis",
+  "infra": "var. sudetica",
+  "status": "synonym",
+  "valid_name": "Pinnularia sudetica Hilse",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 변종이 종으로 올라감",
+  "checked": "2017"
+ },
+ {
   "binomial": "Plagiogramma quadrigibbum",
   "status": "synonym",
   "valid_name": "Plagiogramma spectabile var. quadriggibum",
@@ -18672,6 +20958,15 @@
   "checked": ""
  },
  {
+  "binomial": "Pleurosigma longum",
+  "infra": "var. inflata f. japonica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "도감 저자 Skvortzow. 변종 var. inflata 도 검색 0건",
+  "checked": ""
+ },
+ {
   "binomial": "Pleurosigma navuiculaceum",
   "status": "synonym",
   "valid_name": "Pleurosigma inflatum",
@@ -18718,6 +21013,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day7_priority-148.md · (그대로 유효) · 표제 Pleurosigma rigidum W.Smith · 갱신 22 February 2023",
   "checked": ""
+ },
+ {
+  "binomial": "Pleurosigma rigidum",
+  "infra": "var. incurvata",
+  "status": "synonym",
+  "valid_name": "Pleurosigma rigidum var. incurvatum",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2014 · 철자 교정 Pleurosigma rigidum var. incurvata → Pleurosigma rigidum var. incurvatum",
+  "checked": "2014"
  },
  {
   "binomial": "Pleurosigma salinarum",
@@ -19368,6 +21672,15 @@
   "checked": "2019"
  },
  {
+  "binomial": "Pterotheca kittoniana",
+  "infra": "var. kamtschatika",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종은 없음 — 종 Pterotheca kittoniana 는 Ktenodiscus kittonianus 의 이명 · 종하위 · WoRMS: 없음",
+  "checked": ""
+ },
+ {
   "binomial": "Pterotheca major",
   "status": "synonym",
   "valid_name": "Furtheca danica (Grunow) S.Blanco & C.E.Wetzel",
@@ -19448,6 +21761,15 @@
   "checked": "2024"
  },
  {
+  "binomial": "Pyrgupyxis caput-avis",
+  "infra": "var. gracilis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2015"
+ },
+ {
   "binomial": "Pyrgupyxis eocena",
   "status": "accepted",
   "valid_name": "",
@@ -19456,12 +21778,48 @@
   "checked": "2024"
  },
  {
+  "binomial": "Pyrgupyxis gracilis",
+  "infra": "var. buccinalis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2015"
+ },
+ {
+  "binomial": "Pyrgupyxis gracilis",
+  "infra": "var. saratoviana",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2018"
+ },
+ {
   "binomial": "Pyrgupyxis johnsoniana",
   "status": "synonym",
   "valid_name": "Pyrgupyxis henedeyi D.M.Williams",
   "source": "p38-filled-20261228",
   "note": "갱신 2024 · 종소명까지 바뀜(johnsoniana → henedeyi)",
   "checked": "2024"
+ },
+ {
+  "binomial": "Pyrgupyxis johnsoniana",
+  "infra": "var. corniculum",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "Pyrgupyxis 조합으로는 없음 — 같은 배치 Pyxilla johnsoniana var. corniculum Brun(유효)으로만 있음 · 종하위 · WoRMS: 없음",
+  "checked": ""
+ },
+ {
+  "binomial": "Pyrgupyxis johnsoniana",
+  "infra": "var. intermedia",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2015"
  },
  {
   "binomial": "Pyrgupyxis oligocaenica",
@@ -19544,11 +21902,29 @@
   "checked": "2024"
  },
  {
+  "binomial": "Pyxilla johnsoniana",
+  "infra": "var. corniculum",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 종하위 · (원래 비고) 원문은 `v.`",
+  "checked": "2022"
+ },
+ {
   "binomial": "Pyxilla oligocaenica",
   "status": "unassessed",
   "valid_name": "",
   "source": "p38-filled-20261228",
   "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 같은 배치 Pyrgupyxis oligocaenica 도 불확실",
+  "checked": "2006"
+ },
+ {
+  "binomial": "Pyxilla oligocaenica",
+  "infra": "var. tenuis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
   "checked": "2006"
  },
  {
@@ -19646,6 +22022,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day32_1551-1600.md · (그대로 유효, (Ehrenberg) Ehrenberg) · 도감 표기 \"Raphoneis\"(단축형)이나 정상 학명으로 검색 확인. 27건 매치로 대량 변종 존재하나 기본종 안정",
   "checked": "2005-03-30"
+ },
+ {
+  "binomial": "Rhaphoneis amphiceros",
+  "infra": "var. angularis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 철자 교정 Raphoneis amphiceros var. angularis → Rhaphoneis amphiceros var. angularis · 종하위 · WoRMS: 없음",
+  "checked": "2025"
  },
  {
   "binomial": "Rhaphoneis angularis",
@@ -19832,6 +22217,15 @@
   "checked": "2021"
  },
  {
+  "binomial": "Rhitzosolenia hebetata",
+  "infra": "var. hiemialus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Rhitzosolenia hebetata var. hiemialus → Rhizosolenia hebetata var. hiemalis · 변종으로는 없음. 원문 저자가 Gran 이라 품종 Rhizosolenia hebetata f. hiemalis Gran 을 가리킴 — 그것은 Rhizosolenia hebetata J.W.Bailey 의 이명(갱신 2020). 원문 철자는 hiemialis",
+  "checked": "2020"
+ },
+ {
   "binomial": "Rhitzosolenia stiliformis",
   "status": "synonym",
   "valid_name": "Rhizosolenia styliformis",
@@ -19862,6 +22256,33 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day32_1551-1600.md · 신설 속. WoRMS 일치",
   "checked": "2005-03-30"
+ },
+ {
+  "binomial": "Rhizosolenia alata",
+  "infra": "f. gracillima",
+  "status": "synonym",
+  "valid_name": "Proboscia alata (Brightwell) Sundström",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2018 · 품종이 종 자체로 합쳐짐",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Rhizosolenia alata",
+  "infra": "f. indica",
+  "status": "synonym",
+  "valid_name": "Proboscia indica (H.Peragallo) Hernández-Becerril",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 품종이 종으로 올라감. 동명 Nöthig 는 Proboscia truncata 의 이명. 도감 저자가 (Perag.) Ostenfeld 라 Peragallo 쪽으로 판정",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Rhizosolenia alata",
+  "infra": "f. inermis",
+  "status": "synonym",
+  "valid_name": "Proboscia inermis (Castracane) R.W.Jordan & Ligowski",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2022 · 품종이 다른 속의 종으로 올라감 · 종하위",
+  "checked": "2022"
  },
  {
   "binomial": "Rhizosolenia amputata",
@@ -19960,6 +22381,15 @@
   "checked": "2021"
  },
  {
+  "binomial": "Rhizosolenia curvirostris",
+  "infra": "var. inermis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위",
+  "checked": "2006"
+ },
+ {
   "binomial": "Rhizosolenia cylindrus",
   "status": "synonym",
   "valid_name": "Guinardia cylindrus",
@@ -20024,12 +22454,84 @@
   "checked": ""
  },
  {
+  "binomial": "Rhizosolenia hebatata",
+  "infra": "f. hiemalis",
+  "status": "synonym",
+  "valid_name": "Rhizosolenia hebetata J.W.Bailey",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2020 · 철자 교정 Rhizosolenia hebatata f. hiemalis → Rhizosolenia hebetata f. hiemalis · 앞 배치 결과를 그대로 씀 · 품종이 종 자체로 합쳐짐 · 원문 오식 · 종하위 · 짝: *Rhizosolenia hebetata f. bidens*, *Rhizosolenia hebetata f. hiemalis* · WoRMS: 없음 · (원래 비고) 인쇄 철자 — 통용 철자는 *hebetata* (속명 `Rhixosolenia` 는 같은 논문의 철자로 맞췄다)",
+  "checked": "2020"
+ },
+ {
   "binomial": "Rhizosolenia hebetata",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day32_1551-1600.md · (그대로 유효, J.W.Bailey)",
   "checked": "2022-04-10"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "f. bidens",
+  "status": "synonym",
+  "valid_name": "Rhizosolenia antennata (Ehrenberg) N.E.Brown",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 종하위 · 짝: *Rhizosolenia hebatata f. hiemalis*",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "f. hiemalis",
+  "status": "synonym",
+  "valid_name": "Rhizosolenia hebetata J.W.Bailey",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2020 · 품종이 종 자체로 합쳐짐 · 종하위 · 짝: *Rhizosolenia hebatata f. hiemalis* · (원래 비고) koizumi1973 목록에도 있다 / 원문 `forma hiemalis Gran`",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "f. hiemalis-spinosa",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "품종 검색 0건 · 종하위 · 짝: *Rhizosolenia hebatata f. hiemalis*",
+  "checked": ""
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "f. hiemalris",
+  "status": "synonym",
+  "valid_name": "Rhizosolenia hebetata J.W.Bailey",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 철자 교정 Rhizosolenia hebetata f. hiemalris → Rhizosolenia hebetata f. hiemalis · 품종이 종 자체로 합쳐짐 · 원문 본문은 hiemalis 로 바르게 적음",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "f. semispina",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2020 · 종하위 · 짝: *Rhizosolenia hebatata f. hiemalis*",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "var. subacuta",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2012 · 종하위",
+  "checked": "2012"
+ },
+ {
+  "binomial": "Rhizosolenia hebetata",
+  "infra": "var. volatis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "종 Rhizosolenia hebetata 는 유효 · 그 논문이 세운 이름 · 종하위 · WoRMS: 없음 · (원래 비고) 이 논문의 새 종",
+  "checked": ""
  },
  {
   "binomial": "Rhizosolenia hotaense",
@@ -20128,6 +22630,15 @@
   "checked": "2006"
  },
  {
+  "binomial": "Rhizosolenia oligocaenica",
+  "infra": "var. styliforma",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "종 Rhizosolenia oligocaenica H.-J.Schrader 만 있고 변종 레코드 없음 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 변종(fig24 가 완모식)",
+  "checked": ""
+ },
+ {
   "binomial": "Rhizosolenia oligocenica",
   "status": "unassessed",
   "valid_name": "",
@@ -20174,6 +22685,15 @@
   "source": "todo1230-answered-20261231",
   "note": "갱신 2026 · (원래 비고) 원문 `Rhizosolenia praebergonii n. sp.`",
   "checked": "2026"
+ },
+ {
+  "binomial": "Rhizosolenia praebergonii",
+  "infra": "var. robusta",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종은 없음 — 종 Rhizosolenia praebergonii Mukhina 는 유효 · 종하위",
+  "checked": ""
  },
  {
   "binomial": "Rhizosolenia robusta",
@@ -20238,6 +22758,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day32_1551-1600.md · (그대로 유효, (Ehrenberg) O.Müller) · 24일차 #1183 Navicula gibba, 30일차 #1489 Pinnularia gibba가 모두 재배치되어 도달하는 목적지가 바로 이 종 — 세 갈래 수렴",
   "checked": "2005-07-18"
+ },
+ {
+  "binomial": "Rhopalodia gibba",
+  "infra": "var. ventricosa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · (Kützing) H.Peragallo & M.Peragallo. (Kützing) Mayer 의 같은 조합은 이것의 이명",
+  "checked": "2024"
  },
  {
   "binomial": "Rhopalodia gracilis",
@@ -20352,6 +22881,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Rocella gelida",
+  "infra": "var. schraderi",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종은 없음 — 종 Rocella gelida 는 유효 · 종하위",
+  "checked": ""
+ },
+ {
   "binomial": "Rocella oligocaenica",
   "status": "absent",
   "valid_name": "",
@@ -20416,6 +22954,15 @@
   "checked": "2023"
  },
  {
+  "binomial": "Roperia tesselata",
+  "infra": "var. ovata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023",
+  "checked": "2023"
+ },
+ {
   "binomial": "Roperioa tesselate",
   "status": "synonym",
   "valid_name": "Roperia tesselata",
@@ -20462,6 +23009,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2022",
   "checked": "2022"
+ },
+ {
+  "binomial": "Rossiella paleacea",
+  "infra": "var. elongata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 조합은 없음 — batch14 의 Bogorovia paleacea var. elongata 는 Rossiella elongata (J.A.Barron) Desikachary(유효)의 이명이라 그쪽일 가능성이 큼 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 조합(n. comb.)",
+  "checked": ""
  },
  {
   "binomial": "Rossiella praepaleacea",
@@ -20608,6 +23164,15 @@
   "checked": "2026"
  },
  {
+  "binomial": "Rouxia peragalli",
+  "infra": "f. californica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "peragallii 철자로도 품종 0건 · 종하위",
+  "checked": ""
+ },
+ {
   "binomial": "Rouxia quadrangula",
   "status": "unassessed",
   "valid_name": "",
@@ -20726,6 +23291,24 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2023 · 그 논문이 세운 이름 · 짝: *Sceptroneis humunica* · (원래 비고) 이 논문의 새 종",
   "checked": "2023"
+ },
+ {
+  "binomial": "Sceptroneis humuncia",
+  "infra": "var. rondipoda",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종은 var. tridens 만 있음 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 변종(fig7 이 완모식)",
+  "checked": ""
+ },
+ {
+  "binomial": "Sceptroneis humuncia",
+  "infra": "var. tridens",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문의 새 종",
+  "checked": "2004"
  },
  {
   "binomial": "Sceptroneis humunica",
@@ -21048,6 +23631,24 @@
   "checked": "2005-07-18"
  },
  {
+  "binomial": "Stauroneis anceps",
+  "infra": "var. nobilis",
+  "status": "synonym",
+  "valid_name": "Stauroneis nobilis Schumann",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2011 · 변종이 종으로 올라감",
+  "checked": "2011"
+ },
+ {
+  "binomial": "Stauroneis anceps",
+  "infra": "var. orientalis",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021",
+  "checked": "2021"
+ },
+ {
   "binomial": "Stauroneis constr",
   "status": "unassessed",
   "valid_name": "",
@@ -21070,6 +23671,24 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day33_1601-1650.md · (그대로 유효, (Nitzsch) Ehrenberg) · 54건 매치로 대량 변종 존재하나 기본종 안정",
   "checked": "2005-07-18"
+ },
+ {
+  "binomial": "Stauroneis phoenicenteron",
+  "infra": "var. genuina",
+  "status": "synonym",
+  "valid_name": "Stauroneis phoenicenteron (Nitzsch) Ehrenberg",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 변종이 종 자체로 합쳐짐",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Stauroneis phoenicenteron",
+  "infra": "var. hankensis",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2021"
  },
  {
   "binomial": "Stauroneis signata",
@@ -21112,6 +23731,24 @@
   "checked": "2012-09-20"
  },
  {
+  "binomial": "Stephanodiscus astraea",
+  "infra": "var. intermedia",
+  "status": "synonym",
+  "valid_name": "Cyclostephanos mansfeldensis Houk, Kleen & H.Tanaka",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2018 · 철자 교정 Stephanodiscus astraea var. intermedia → Stephanodiscus astraea var. intermedius · 종소명까지 바뀜 · 종하위 · 짝: *Stephanodiscus astrea var. minutula*",
+  "checked": "2018"
+ },
+ {
+  "binomial": "Stephanodiscus astraea",
+  "infra": "var. minutula",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 종하위 · 짝: *Stephanodiscus astrea var. minutula*",
+  "checked": "2015"
+ },
+ {
   "binomial": "Stephanodiscus astrea",
   "status": "unassessed",
   "valid_name": "",
@@ -21120,12 +23757,30 @@
   "checked": "2020"
  },
  {
+  "binomial": "Stephanodiscus astrea",
+  "infra": "var. minutula",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Stephanodiscus astrea var. minutula → Stephanodiscus astraea var. minutula · 같은 배치 Stephanodiscus astraea var. minutula 와 같은 변종 · 종하위 · 짝: *Stephanodiscus astraea var. intermedia*, *Stephanodiscus astraea var. minutula* · WoRMS: 없음 · (원래 비고) 원문 저자 (Ehrenberg) Grunow var. minutula (Kutzing) Grunow",
+  "checked": "2015"
+ },
+ {
   "binomial": "Stephanodiscus astreae",
   "status": "unassessed",
   "valid_name": "",
   "source": "todo1230-answered-20261231",
   "note": "철자 교정 Stephanodiscus astreae → Stephanodiscus astraea · 원문(Schrader 1973)은 (Ehrenberg) Grunow var. minutula (Kützing) Grunow. AlgaeBase 의 Stephanodiscus astraea (Kützing) Grunow 는 그대로 유효(갱신 2020)",
   "checked": "2020"
+ },
+ {
+  "binomial": "Stephanodiscus astreae",
+  "infra": "var. minutula",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2015 · AlgaeBase가 \"추가 조사 필요\"로 둠 · 철자 교정 Stephanodiscus astreae var. minutula → Stephanodiscus astraea var. minutula · 같은 배치 Stephanodiscus astraea var. minutula 와 같은 변종 · 종하위 · 짝: *Stephanodiscus astrea var. minutula* · WoRMS: 없음",
+  "checked": "2015"
  },
  {
   "binomial": "Stephanodiscus binderianus",
@@ -21552,6 +24207,15 @@
   "checked": "2009-11-18"
  },
  {
+  "binomial": "Stephanopyxis palmeriana",
+  "infra": "f. curta",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
+ },
+ {
   "binomial": "Stephanopyxis punctata",
   "status": "accepted",
   "valid_name": "",
@@ -21632,12 +24296,66 @@
   "checked": "2025"
  },
  {
+  "binomial": "Stephanopyxis superba",
+  "infra": "var. bispinosa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 변종(n.v.)",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Stephanopyxis superba",
+  "infra": "var. trispinosa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 변종(n.v.)",
+  "checked": "2023"
+ },
+ {
   "binomial": "Stephanopyxis turris",
   "status": "synonym",
   "valid_name": "Eupyxidicula turris",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day33_1601-1650.md · 신설 속(최근 저자 조합). ⚠ WoRMS는 accepted(원명 그대로) 표기 — DB 갱신 시차. 36건 매치로 대량 변종 존재",
   "checked": "2005-03-30"
+ },
+ {
+  "binomial": "Stephanopyxis turris",
+  "infra": "var. arctica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2016 · 종하위",
+  "checked": "2016"
+ },
+ {
+  "binomial": "Stephanopyxis turris",
+  "infra": "var. cylindrus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 종하위",
+  "checked": "2023"
+ },
+ {
+  "binomial": "Stephanopyxis turris",
+  "infra": "var. intermedia",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 종하위",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Stephanopyxis turris",
+  "infra": "var. trispinosus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종에 없음(var. tri… 로는 subconstricta 만 나옴) · 종하위 · WoRMS: 없음",
+  "checked": ""
  },
  {
   "binomial": "Stephanopyxis weyprechtii",
@@ -21710,6 +24428,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day33_1601-1650.md · (그대로 유효, Greville)",
   "checked": "2009-10-06"
+ },
+ {
+  "binomial": "Stictodiscus californicus",
+  "infra": "var. nitida",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2025 · 원문 저자 Grove & Sturt 와 같음. Fenner 1977 은 Stictodiscus nitidus 를 이명으로 봄",
+  "checked": "2025"
  },
  {
   "binomial": "Stictodiscus canfusus",
@@ -21846,6 +24573,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day33_1601-1650.md · 신설 속. WoRMS는 다른 속명 Amphitetras parallela 지목",
   "checked": "2018-02-01"
+ },
+ {
+  "binomial": "Stictodiscus parallelus",
+  "infra": "var. balearica",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 조합은 검색 0건. 옛 조합 Triceratium parallelum var. balearica Grunow 가 \"추가 조사 필요\"(2006)로 있음. 종 S. parallelus 는 Pseudostictodiscus parallelus 의 이명 · 원문 오식 · 종하위 · (원래 비고) 원문 저자 (Ehrenberg) Greville var. balearica Grunow · 원문 철자 `paralellus`",
+  "checked": ""
  },
  {
   "binomial": "Stictodiscus pulcherrimus",
@@ -22144,6 +24880,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Surirella fastuosa",
+  "infra": "var. recedens",
+  "status": "synonym",
+  "valid_name": "Surirella recedens A.W.F.Schmidt",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 변종이 종으로 올라감",
+  "checked": "2021"
+ },
+ {
   "binomial": "Surirella faxa",
   "status": "absent",
   "valid_name": "",
@@ -22174,6 +24919,15 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day34_1651-1700.md · 신설 속. ⚠ WoRMS는 원속 품종형 \"Surirella gemma f. gemma\" 지목 — 방향 불일치",
   "checked": "2012-09-03"
+ },
+ {
+  "binomial": "Surirella gemma",
+  "infra": "var. ovata",
+  "status": "unassessed",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2006 · AlgaeBase가 \"추가 조사 필요\"로 둠",
+  "checked": "2006"
  },
  {
   "binomial": "Surirella gradifera",
@@ -22304,6 +25058,15 @@
   "checked": "2018-01-31"
  },
  {
+  "binomial": "Surirella linearis",
+  "infra": "var. constricta",
+  "status": "synonym",
+  "valid_name": "Iconella constricta (Grunow) Bukhtiyarova",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2024 · 변종이 종으로 올라감. 도감 저자는 (Ehrenberg) Grunow, AlgaeBase 는 Grunow",
+  "checked": "2024"
+ },
+ {
   "binomial": "Surirella manca",
   "status": "accepted",
   "valid_name": "",
@@ -22430,6 +25193,15 @@
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day35_1701-1750.md · (그대로 유효, Ehrenberg) · 41건 매치. 다수 변종이 Iconella로 개별 이동했으나(armata, tenera, splendida 등) 기본종 자체는 안정",
   "checked": "2005-07-19"
+ },
+ {
+  "binomial": "Surirella robusta",
+  "infra": "var. splendida",
+  "status": "synonym",
+  "valid_name": "Iconella splendida (Ehrenberg) Ruck & Nakov",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 변종이 종으로 올라감",
+  "checked": "2021"
  },
  {
   "binomial": "Surirella rudis",
@@ -22600,12 +25372,39 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Synedra acus",
+  "infra": "var. angustissima",
+  "status": "synonym",
+  "valid_name": "Ulnaria delicatissima var. angustissima (Grunow) Aboal & P.C.Silva",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2020 · 다른 종의 변종으로 옮겨감",
+  "checked": "2020"
+ },
+ {
+  "binomial": "Synedra acus",
+  "infra": "var. radians",
+  "status": "synonym",
+  "valid_name": "Fragilaria radians (Kützing) D.M.Williams & Round",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 변종이 종으로 올라감",
+  "checked": "2021"
+ },
+ {
   "binomial": "Synedra affinis",
   "status": "synonym",
   "valid_name": "Tabularia affinis",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day35_1701-1750.md · 신설 속(Kützing). ⚠ WoRMS는 같은 속 다른 종 Tabularia fasciculata 지목 — 경미한 불일치",
   "checked": "2005-07-20"
+ },
+ {
+  "binomial": "Synedra affinis",
+  "infra": "var. feciculata",
+  "status": "synonym",
+  "valid_name": "Synedra affinis var. fasciculata",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2016 · 철자 교정 Synedra affinis var. feciculata → Synedra affinis var. fasciculata · 도감 저자는 (Kützing) Grunow, AlgaeBase 는 (Lyngbye) Grunow",
+  "checked": "2016"
  },
  {
   "binomial": "Synedra arcus",
@@ -22672,6 +25471,15 @@
   "checked": "2021"
  },
  {
+  "binomial": "Synedra jouseana",
+  "infra": "f. linearis",
+  "status": "synonym",
+  "valid_name": "Cavitatus linearis (Sheshukova-Poretskaya) F.Akiba & Y.Yanagisawa",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 품종이 종으로 올라감. Cavitatus linearis 자체 레코드는 추가 조사 필요로 되어 있음(갈래 1)",
+  "checked": "2021"
+ },
+ {
   "binomial": "Synedra koreana",
   "status": "accepted",
   "valid_name": "",
@@ -22704,6 +25512,15 @@
   "checked": "2012-09-03"
  },
  {
+  "binomial": "Synedra pulchella",
+  "infra": "var. lanceolata",
+  "status": "synonym",
+  "valid_name": "Ctenophora pulchella var. lanceolata (O'Meara) Bukhtiyarova",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019",
+  "checked": "2019"
+ },
+ {
   "binomial": "Synedra tabulata",
   "status": "synonym",
   "valid_name": "Tabularia tabulata",
@@ -22712,12 +25529,66 @@
   "checked": "2005-07-20"
  },
  {
+  "binomial": "Synedra tabulata",
+  "infra": "var. obtusa",
+  "status": "synonym",
+  "valid_name": "Catacombas obtusa (Pantocsek) Snoeijs",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감. 동명 (Arnott ex Van Heurck) R.Ross 는 추가 조사 필요. 도감 저자가 Pantocsek 라 그쪽으로 판정",
+  "checked": "2023"
+ },
+ {
   "binomial": "Synedra ulna",
   "status": "synonym",
   "valid_name": "Ulnaria ulna",
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day36_1751-1800.md · 신설 속((Nitzsch) Ehrenberg) — 90건 매치라 저자 필터(Nitzsch)로 기본종 특정. ⚠ WoRMS는 accepted(원명 그대로) 표기 — DB 갱신 시차",
   "checked": "2005-07-20"
+ },
+ {
+  "binomial": "Synedra ulna",
+  "infra": "var. amphirhynchus",
+  "status": "synonym",
+  "valid_name": "Ulnaria amphirhynchus (Ehrenberg) Compère & Bukhtiyarova",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Synedra ulna",
+  "infra": "var. biceps",
+  "status": "synonym",
+  "valid_name": "Ulnaria biceps (Kützing) Compère",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 변종이 종으로 올라감",
+  "checked": "2022"
+ },
+ {
+  "binomial": "Synedra ulna",
+  "infra": "var. impres",
+  "status": "synonym",
+  "valid_name": "Synedra ulna var. impressa",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Synedra ulna var. impres → Synedra ulna var. impressa",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Synedra ulna",
+  "infra": "var. oxyrhy",
+  "status": "synonym",
+  "valid_name": "Ulnaria oxyrhynchus (Kützing) Aboal",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Synedra ulna var. oxyrhy → Synedra ulna var. oxyrhynchus · 변종이 종으로 올라감",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Synedra ulna",
+  "infra": "var. rames",
+  "status": "synonym",
+  "valid_name": "Ulnaria ramesii (Héribaud) T.Ohtsuka",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 철자 교정 Synedra ulna var. rames → Synedra ulna var. ramesii · 변종이 종으로 올라감",
+  "checked": "2019"
  },
  {
   "binomial": "Synedra undulata",
@@ -22736,12 +25607,30 @@
   "checked": ""
  },
  {
+  "binomial": "Synedra vaucheriae",
+  "infra": "var. truncata",
+  "status": "synonym",
+  "valid_name": "Fragilaria truncata (Greville) Van de Vijver & D.M.Williams",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2023 · 변종이 종으로 올라감",
+  "checked": "2023"
+ },
+ {
   "binomial": "Tabellaria fenestrata",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day36_1751-1800.md · (그대로 유효, (Lyngbye) Kützing) · Synedra 구간 종료, Tabellaria 시작",
   "checked": "2005-07-20"
+ },
+ {
+  "binomial": "Tabellaria fenestrata",
+  "infra": "var. intermedia",
+  "status": "synonym",
+  "valid_name": "Tabellaria flocculosa (Roth) Kützing",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2017 · 종소명까지 바뀜",
+  "checked": "2017"
  },
  {
   "binomial": "Tabellaria flocculosa",
@@ -22920,6 +25809,24 @@
   "checked": "2022-04-10"
  },
  {
+  "binomial": "Thalassionema nitzschioides",
+  "infra": "var. parva",
+  "status": "synonym",
+  "valid_name": "Thalassionema nitzschioides var. parvum",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2019 · 철자 교정 Thalassionema nitzschioides var. parva → Thalassionema nitzschioides var. parvum · 같은 이름 레코드가 둘 — Heiden & Kolbe(유효, 2019)와 Moreno-Ruiz(\"추가 조사 필요\", 2020). Heiden & Kolbe 쪽으로 적음, 원문 저자 확인 권장 · 종하위",
+  "checked": "2019"
+ },
+ {
+  "binomial": "Thalassionema nitzschioides",
+  "infra": "var. parvum",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019 · 동명 있음: Moreno-Ruiz 는 추가 조사 필요. 원문(Iwai & Winter 2002)이 Heiden 으로 적어 Heiden & Kolbe 로 판정",
+  "checked": "2019"
+ },
+ {
   "binomial": "Thalassionema nitzschoides",
   "status": "synonym",
   "valid_name": "Thalassionema nitzschioides",
@@ -22968,6 +25875,15 @@
   "checked": "2023"
  },
  {
+  "binomial": "Thalassiosira antiqua",
+  "infra": "var. septata",
+  "status": "synonym",
+  "valid_name": "Thalassiosira oestrupii (Ostenfeld) Proshkina-Lavrenko ex Hasle",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2021 · 종소명까지 바뀜. 이 종은 다시 Shionodiscus oestrupii (Ostenfeld) A.J.Alverson, S.-H.Kang & E.C.Theriot 의 이명",
+  "checked": "2021"
+ },
+ {
   "binomial": "Thalassiosira baltica",
   "status": "accepted",
   "valid_name": "",
@@ -22982,6 +25898,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2023",
   "checked": "2023"
+ },
+ {
+  "binomial": "Thalassiosira bipora",
+  "infra": "f. prima",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "품종 검색 0건 — 종 Thalassiosira bipora 는 Shionodiscus biporus 의 이명 · 종하위 · WoRMS: 없음 · (원래 비고) 품종(forma) — Shiono 의 이름",
+  "checked": ""
  },
  {
   "binomial": "Thalassiosira borealis",
@@ -23048,6 +25973,24 @@
   "checked": "2026"
  },
  {
+  "binomial": "Thalassiosira convexa",
+  "infra": "var. aspinosa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Thalassiosira convexa",
+  "infra": "var. convexa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 자동명(autonym)이라 따로 레코드 없음 — 종 Thalassiosira convexa Mukhina 가 유효 · 종하위 · WoRMS: 없음",
+  "checked": "2026"
+ },
+ {
   "binomial": "Thalassiosira curviseriata",
   "status": "accepted",
   "valid_name": "",
@@ -23096,11 +26039,38 @@
   "checked": "2025"
  },
  {
+  "binomial": "Thalassiosira eccentrica",
+  "infra": "var. jousei",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "이 종의 변종으로는 micropora, fasciculata 만 있음 · 종하위 · WoRMS: 없음",
+  "checked": ""
+ },
+ {
+  "binomial": "Thalassiosira eccentrica",
+  "infra": "var. leasareolatus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "검색 0건. 이 종의 변종은 micropora, fasciculata 만 있음 — 원문 확인 필요 · 원문 오식 · 종하위 · WoRMS: 없음 · (원래 비고) 원문 철자 그대로(인쇄 `leasareolatus` · Kanaya in Kanaya & Koizumi 1966)",
+  "checked": ""
+ },
+ {
   "binomial": "Thalassiosira eccentricus",
   "status": "absent",
   "valid_name": "",
   "source": "paper-plates-filled-20260831",
   "note": "검색 결과 0건",
+  "checked": ""
+ },
+ {
+  "binomial": "Thalassiosira eccentricus",
+  "infra": "var. leasareolatus",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "철자 교정 Thalassiosira eccentricus var. leasareolatus → Thalassiosira eccentrica var. leasareolata · 원문 저자 Kanaya. 바탕 이름 Coscinodiscus excentricus var. leasareolatus 도 검색 0건. Barron 1980 과 Fenner 1977 은 Thalassiosira pacifica Gran & Angst 와 같은 것으로 봄",
   "checked": ""
  },
  {
@@ -23176,12 +26146,30 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Thalassiosira gracilis",
+  "infra": "var. expecta",
+  "status": "synonym",
+  "valid_name": "Shionodiscus gracilis var. expectus (VanLandingham) A.J.Alverson, S.H.Kang & E.C.Theriot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2019",
+  "checked": "2019"
+ },
+ {
   "binomial": "Thalassiosira gravida",
   "status": "accepted",
   "valid_name": "",
   "source": "p38-filled-20261228",
   "note": "갱신 2021 · WoRMS: 유효",
   "checked": "2021"
+ },
+ {
+  "binomial": "Thalassiosira gravida",
+  "infra": "f. fossilis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "품종 검색 0건 · 종하위",
+  "checked": ""
  },
  {
   "binomial": "Thalassiosira grunowii",
@@ -23288,12 +26276,30 @@
   "checked": "2018-02-01"
  },
  {
+  "binomial": "Thalassiosira lentiginosa",
+  "infra": "var. ovalis",
+  "status": "absent",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "원문(Iwai & Winter 2002)은 Coscinodiscus obovatus Castracane 을 이명으로 적음 — 그 이름이 그대로 유효(갱신 2022)",
+  "checked": "2022"
+ },
+ {
   "binomial": "Thalassiosira lentignosa",
   "status": "synonym",
   "valid_name": "Thalassiosira lentiginosa",
   "source": "paper-plates-filled-20260831",
   "note": "철자 교정 Thalassiosira lentignosa → Thalassiosira lentiginosa · 그대로 유효 · 갱신 2013 · Thalassiosirophyceae",
   "checked": "2013"
+ },
+ {
+  "binomial": "Thalassiosira leptopus",
+  "infra": "var. elliptica",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · batch10 의 Coscinodiscus lineatus var. ellipticus 가 이 이름으로 감 · 종하위 · (원래 비고) OCR 의 `elliptka` 를 고쳐 적었다 / 원문 `(Kolbe) Barron`",
+  "checked": "2026"
  },
  {
   "binomial": "Thalassiosira lineata",
@@ -23400,6 +26406,24 @@
   "checked": "2026"
  },
  {
+  "binomial": "Thalassiosira nidulus",
+  "infra": "var. delicata",
+  "status": "synonym",
+  "valid_name": "Thalassiosira delicata (J.A.Barron) F.Akiba",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2026 · 변종이 종으로 올라감",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Thalassiosira nidulus",
+  "infra": "var. nidulus",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 자동명(autonym)이라 따로 레코드 없음 — batch08 에서 종 Thalassiosira nidulus 가 유효로 확인됨 · 종하위 · WoRMS: 없음",
+  "checked": "2026"
+ },
+ {
   "binomial": "Thalassiosira nordenskioeldii",
   "status": "accepted",
   "valid_name": "",
@@ -23448,12 +26472,39 @@
   "checked": "2022-04-10"
  },
  {
+  "binomial": "Thalassiosira oestrupii",
+  "infra": "var. oestrupii",
+  "status": "synonym",
+  "valid_name": "Shionodiscus oestrupii (Ostenfeld) A.J.Alverson, S.-H.Kang & E.C.Theriot",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2021 · 자동명(autonym)이라 따로 레코드 없음 — 종 Thalassiosira oestrupii 의 판정을 따름 · 종하위 · WoRMS: 없음 · (원래 비고) 자동명(종 이름과 같은 변종) — 같은 판의 var. *venrickae* 와 갈라 적은 것",
+  "checked": "2021"
+ },
+ {
+  "binomial": "Thalassiosira oestrupii",
+  "infra": "var. venrickae",
+  "status": "synonym",
+  "valid_name": "Shionodiscus oestrupii var. venrickiae (G.A.Fryxell & Hasle) A.J.Alverson, S.-H.Kang & E.C.Theriot",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2022 · 철자 교정 Thalassiosira oestrupii var. venrickae → Thalassiosira oestrupii var. venrickiae",
+  "checked": "2022"
+ },
+ {
   "binomial": "Thalassiosira oliverana",
   "status": "accepted",
   "valid_name": "",
   "source": "worms-master-20260814",
   "note": "그대로 유효 · algaebase_day36_1751-1800.md · (그대로 유효로 간주) · AlgaeBase에 종 자체 항목 없이 변종(var. sparsa)만 존재 — WoRMS도 별도 재배치 지목 없음",
   "checked": "2012-09-28"
+ },
+ {
+  "binomial": "Thalassiosira oliverana",
+  "infra": "var. sparsa",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004",
+  "checked": "2004"
  },
  {
   "binomial": "Thalassiosira opposita",
@@ -23608,6 +26659,15 @@
   "checked": "2016"
  },
  {
+  "binomial": "Thalassiosira simonsenii",
+  "infra": "var. minor",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "종 Thalassiosira simonsenii Hasle & G.Fryxell 는 유효 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 세운 변종(n. var.)",
+  "checked": ""
+ },
+ {
   "binomial": "Thalassiosira singularis",
   "status": "unassessed",
   "valid_name": "",
@@ -23622,6 +26682,15 @@
   "source": "antarctic2002-filled-20260918",
   "note": "갱신 2019",
   "checked": "2019"
+ },
+ {
+  "binomial": "Thalassiosira spinosa",
+  "infra": "var. aspinosa",
+  "status": "synonym",
+  "valid_name": "Thalassiosira spinoconvexa Akiba & Yanagisawa",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 종소명까지 바뀜 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 새 변종(var. nov.)",
+  "checked": "2026"
  },
  {
   "binomial": "Thalassiosira spumellaroides",
@@ -23856,6 +26925,15 @@
   "checked": "2005-07-20"
  },
  {
+  "binomial": "Thalassiothrix nitzschioides",
+  "infra": "var. javanica",
+  "status": "synonym",
+  "valid_name": "Thalassionema nitzschioides (Grunow) Mereschkowsky",
+  "source": "todo1230-answered-20261231",
+  "note": "갱신 2004 · 변종이 종 자체로 합쳐짐",
+  "checked": "2004"
+ },
+ {
   "binomial": "Thalassiothrix primitiva",
   "status": "unassessed",
   "valid_name": "",
@@ -23984,6 +27062,15 @@
   "checked": "2019"
  },
  {
+  "binomial": "Triceratium balearicum",
+  "infra": "var. biquadrata",
+  "status": "synonym",
+  "valid_name": "Triceratium biquadratum Janisch",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2017 · 철자 교정 Triceratium balearicum var. biquadrata → Triceratium balearicum var. biquadratum · 변종이 종으로 올라감 · 종하위 · (원래 비고) 원문 저자 Cleve and Grunow var. biquadrata (Janisch) Hustedt",
+  "checked": "2017"
+ },
+ {
   "binomial": "Triceratium barbadense",
   "status": "accepted",
   "valid_name": "",
@@ -24062,6 +27149,24 @@
   "source": "todo1230-answered-20261231",
   "note": "갱신 2022",
   "checked": "2022"
+ },
+ {
+  "binomial": "Triceratium cinnamomeum",
+  "infra": "f. quadrangulata",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "품종은 없음 — 종 Triceratium cinnamomeum 은 Cestodiscus cinnamomeus 의 이명 · 종하위 · WoRMS: 없음 · (원래 비고) 원문 `forma quadrangulata Grun.`",
+  "checked": ""
+ },
+ {
+  "binomial": "Triceratium cinnamomeum",
+  "infra": "var. minor",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "변종은 없음 — 종 Triceratium cinnamomeum 은 Cestodiscus cinnamomeus 의 이명 · 종하위 · (원래 비고) 원문 `Grev. var. minor Grunow`",
+  "checked": ""
  },
  {
   "binomial": "Triceratium circumvallatum",
@@ -24272,6 +27377,15 @@
   "checked": "2006"
  },
  {
+  "binomial": "Triceratium groningensis",
+  "infra": "f. quadrata",
+  "status": "synonym",
+  "valid_name": "Triceratium groningense f. quadratum",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 철자 교정 Triceratium groningensis f. quadrata → Triceratium groningense f. quadratum · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 품종(n.f.)",
+  "checked": "2004"
+ },
+ {
   "binomial": "Triceratium heibergii",
   "status": "unassessed",
   "valid_name": "",
@@ -24309,6 +27423,15 @@
   "valid_name": "Fenneria brachiata (Brightwell) J.Witkowski",
   "source": "p38-filled-20261228",
   "note": "갱신 2026 · 종소명까지 바뀜(inconspicuum → brachiata) · 같은 배치 Triceratium brachiatum 과 같은 종으로 모임 · WoRMS: 이명 → Fenneria brachiata 화석",
+  "checked": "2026"
+ },
+ {
+  "binomial": "Triceratium inconspicuum",
+  "infra": "var. trilobata",
+  "status": "synonym",
+  "valid_name": "Fenneria brachiata (Brightwell) J.Witkowski",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2026 · 철자 교정 Triceratium inconspicuum var. trilobata → Triceratium inconspicuum var. trilobatum · 종소명까지 바뀜 · 그 논문이 세운 이름 · 종하위 · (원래 비고) Fenner n. var.",
   "checked": "2026"
  },
  {
@@ -24464,6 +27587,15 @@
   "checked": "2025"
  },
  {
+  "binomial": "Triceratium oamaruense",
+  "infra": "var. sparsim-punctata",
+  "status": "synonym",
+  "valid_name": "Triceratium oamaruense var. sparsipunctatum",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 철자 교정 Triceratium oamaruense var. sparsim-punctata → Triceratium oamaruense var. sparsipunctatum · 두 DB 충돌: WoRMS 는 격리로 둠 · 종하위 · WoRMS: 격리 규조아님/격리",
+  "checked": "2025"
+ },
+ {
   "binomial": "Triceratium obesum",
   "status": "synonym",
   "valid_name": "Trilamina obesa",
@@ -24598,6 +27730,15 @@
   "source": "p38-filled-20261228",
   "note": "갱신 2026",
   "checked": "2026"
+ },
+ {
+  "binomial": "Triceratium schulzii",
+  "infra": "var. quadrilobata",
+  "status": "synonym",
+  "valid_name": "Triceratium schulzii var. quadrilobum",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2023 · 철자 교정 Triceratium schulzii var. quadrilobata → Triceratium schulzii var. quadrilobum · 그 논문이 세운 이름 · 종하위 · WoRMS: 없음 · (원래 비고) Fenner n. var.",
+  "checked": "2023"
  },
  {
   "binomial": "Triceratium sectum",
@@ -24806,6 +27947,33 @@
   "source": "worms-master-20260814",
   "note": "이명 → 갈아탄다 · algaebase_day37_1801-1845.md · 재배치(Heiberg → V.A.Nikolaev & D.M.Harwood). ⚠ WoRMS는 accepted 표기 — DB 갱신 시차. Trinacria 시작",
   "checked": "2012-09-03"
+ },
+ {
+  "binomial": "Trinacria excavata",
+  "infra": "f. inflata",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2004 · 그 논문이 세운 이름 · 종하위 · (원래 비고) 이 논문이 새로 세운 품종(n.f.)",
+  "checked": "2004"
+ },
+ {
+  "binomial": "Trinacria excavata",
+  "infra": "f. tetragona",
+  "status": "accepted",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "갱신 2025 · 종하위 · (원래 비고) 원문 저자 Heiberg f. tetragona Schmidt",
+  "checked": "2025"
+ },
+ {
+  "binomial": "Trinacria excavata",
+  "infra": "var. tatragona",
+  "status": "absent",
+  "valid_name": "",
+  "source": "p38-filled-20261228",
+  "note": "철자 교정 Trinacria excavata var. tatragona → Trinacria excavata var. tetragona · 변종으로는 없음. 품종 Trinacria excavata f. tetragona 는 유효(2025) · 원문 오식 · 종하위 · WoRMS: 없음 · (원래 비고) 인쇄 철자 — *tetragona* 의 오식으로 보인다",
+  "checked": ""
  },
  {
   "binomial": "Trinacria exsculpta",

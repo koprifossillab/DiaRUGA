@@ -80,9 +80,12 @@
 
 - `Diadiction/names/algaebase/todo1230_answered_20261231.md` — 12-30 에 한 파일로
   모아 낸 739행의 **1차 답**(2026-12-31 · 체크 489행 · 379). 갈래마다 표의 칸이 달라
-  `from_todo1230()` 이 따로 읽는다. 1번(종 246)·2번(철자 40)·5번(「확인 필요」 다시
-  본 것 7)만 싣고, **3·4번(변종·품종 196)은 위와 같은 이유로 안 싣는다**. 5번의
-  나머지 247행은 아직 답이 없다
+  `from_todo1230()` 이 1번(종 246)·2번(철자 40)·5번(「확인 필요」 다시 본 것 7)을
+  읽는다. 5번의 나머지 247행은 아직 답이 없다
+
+**변종·품종은 `variants()` 가 따로 싣는다** (380) — 위 두 파일의 159 + 196행. 행에
+`infra`(`var. ovata`)가 있으면 변종의 판정이고 없으면 종의 판정이다. 열쇠가
+`(binomial, infra)` 라 변종의 답이 종의 답을 안 덮는다
 
 열쇠는 `tools/harvest_worms.binomial()` 로 정규화한다 — `var.`·`sp.`
 꼬리는 종 단위로 뭉뚱그려진다(예: `Actinocyclus ehrenbergii var.
@@ -107,7 +110,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+# 변종 표기를 읽는 규칙은 뷰어와 하나다 — Django 를 안 부르는 모듈이다 (380)
+sys.path.append(str(Path(__file__).resolve().parent.parent / "web"))
 from harvest_worms import DIADICTION, binomial  # noqa: E402
+from viewer import infra  # noqa: E402
 
 WORMS_MASTER = DIADICTION / "names/worms/worms_master_20260814.tsv"
 PAPER_FILLED = DIADICTION / "names/algaebase/paper_plates_filled_20260831.json"
@@ -262,14 +268,50 @@ def _verdict(orig: str, verdict: str, note: str, source: str) -> tuple[str, dict
     }
 
 
-# 종하위 표시 하나 — `var.`·`v.`·`f.`·`subsp.`. `Coscinodiscus gigas diorma` 는
-# `var. diorama` 를 표시 없이 적은 캡션이라 손으로 짚는다
-INFRA_RE = re.compile(r"\s(?:var|v|f|subsp|ssp)\.")
-INFRA_BARE = {"Coscinodiscus gigas diorma"}
-
-
 def is_infra(orig: str) -> bool:
-    return bool(INFRA_RE.search(orig)) or orig in INFRA_BARE
+    return infra.read(orig)[0]
+
+
+# 목록을 낼 때 이름이 잘린 것 — 도감 색인의 종소명에 키릴 글자가 섞여 있어
+# (`var. euglyрћа`) 그 앞까지만 물었다. 열쇠는 색인에 적힌 대로여야 붙는다
+INFRA_AS = {"Cocconeis placentula var. eugly": "var. euglyрћа"}
+
+
+def variants() -> tuple[dict[tuple, dict], list[str]]:
+    """변종·품종의 답 — 12-28 의 159행과 12-30 목록의 3·4번 196행 (380).
+
+    → ({(이명법, 표기): 행}, 열쇠가 없어 못 실은 이름). `var.?` 처럼 이름이 안
+    정해진 것은 짚을 수 없다. 표기만 다른 같은 이름(`v.`·`var.`)은 답이 같으면
+    하나로 하고, 다르면 멈춘다."""
+    rows = [(r[0], r[2], r[3], "p38-filled-20261228")
+            for r in json.loads(P38_FILLED.read_text(encoding="utf-8")) if is_infra(r[0])]
+    sec = ""
+    for line in TODO1230_ANSWERED.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            sec = line[3:4]
+        elif sec in ("3", "4") and line.startswith("| [x]"):
+            _, name, _where, verdict, note = [
+                c.strip() for c in line.strip().strip("|").split("|")]
+            rows.append((name.strip("*"), verdict, note, "todo1230-answered-20261231"))
+    out: dict[tuple, dict] = {}
+    left = []
+    for orig, verdict, note, source in rows:
+        key = INFRA_AS.get(orig) or infra.key(orig)
+        got = _verdict(orig, verdict, note, source)
+        if not key or not got:
+            left.append(orig)
+            continue
+        b, row = got
+        # `_verdict` 는 종만 견준다 — 굵은 이름이 같은 종의 **다른 변종**이면
+        # (`var. arcuata` → `var. arcuatus`) 유효가 아니라 고쳐 적은 이름이다
+        v = verdict.strip().strip("*")
+        if verdict.strip().startswith("**") and (binomial(v), infra.key(v)) != (b, key):
+            row["status"], row["valid_name"] = "synonym", v
+        row = {"binomial": b, "infra": key, **{k: x for k, x in row.items() if k != "binomial"}}
+        prev = out.setdefault((b, key), row)
+        if (prev["status"], prev["valid_name"]) != (row["status"], row["valid_name"]):
+            raise SystemExit(f"같은 변종에 다른 판정: {b} {key}")
+    return out, left
 
 
 def from_paper_plates(path: Path = PAPER_FILLED,
@@ -477,6 +519,8 @@ def main() -> int:
         merged[b].update(status=status, valid_name=valid_name,
                          note=(why + " · " + merged[b]["note"]).strip(" ·"))
 
+    below, left = variants()
+
     from collections import Counter
     c = Counter(v["status"] for v in merged.values())
     overlap = set(worms) & set(paper)
@@ -487,10 +531,15 @@ def main() -> int:
           f"· 덤 {len(EXTRA)} · 합계 {len(merged)}")
     print("  " + " · ".join(f"{k} {v}" for k, v in c.most_common()))
 
+    cv = Counter(v["status"] for v in below.values())
+    print(f"변종·품종 {len(below)} · " + " · ".join(f"{k} {v}" for k, v in cv.most_common())
+          + f" · 열쇠가 없어 뺀 것 {len(left)}: {', '.join(left)}")
+
     if args.dry_run:
         return 0
 
-    OUT.write_text(json.dumps(sorted(merged.values(), key=lambda r: r["binomial"]),
+    OUT.write_text(json.dumps(sorted(
+        [*merged.values(), *below.values()], key=lambda r: (r["binomial"], r.get("infra", ""))),
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"→ {OUT}")
     return 0

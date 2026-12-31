@@ -120,7 +120,7 @@
       <tr>{% for r in rows %}<td>{% if r.taxon %}
         <span class="chip warnchip" title="AlgaeBase 확인 — 이 표기는 이명이다"
               data-en-title="AlgaeBase-verified — this name is a synonym" data-en="Synonym">이명</span>
-        <i>{{ r.taxon.valid_name }}</i>{% if r.taxon.note %} <span class="pnote">{{ r.taxon.note }}</span>{% endif %}
+        {% if r.taxon.of_species %}<span class="dim" data-en="of the species">종의 판정</span> {% endif %}<i>{{ r.taxon.valid_name }}</i>{% if r.taxon.note %} <span class="pnote">{{ r.taxon.note }}</span>{% endif %}
       {% else %}—{% endif %}</td>{% endfor %}</tr>
       {% endif %}
 

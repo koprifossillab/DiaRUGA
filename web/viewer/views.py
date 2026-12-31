@@ -2906,8 +2906,7 @@ def atlas_taxon(request, name):
         return redirect(taxa.url_of(got["name"]) + "?" + urlencode({"from": want}))
     came = (request.GET.get("from") or "").strip()
     # 주소에 아무 글자나 적어 넣을 수 있다 — 실제로 이 종의 옛 이름일 때만 낸다
-    got["came"] = came if came in got["old"] or came in {
-        n["binomial"] for n in got["names"]} - {got["name"]} else ""
+    got["came"] = came if came in got["old"] else ""
     return render(request, "viewer/atlas_taxon.html", {**got, **_taxa_picks()})
 
 

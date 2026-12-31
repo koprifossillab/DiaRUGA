@@ -38,7 +38,7 @@ def used_names() -> list[str]:
 
 
 def registry_names() -> list[str]:
-    return list(TaxonName.objects.values_list("binomial", flat=True))
+    return list(TaxonName.objects.filter(infra="").values_list("binomial", flat=True))
 
 
 def resolve_name(raw: str, used, registry) -> tuple[str, str]:

@@ -1782,6 +1782,12 @@ TAXON_STATUS = [
 class TaxonName(models.Model):
     """학명 하나의 AlgaeBase 유효성 판정 (P15 §8.1 · P24).
 
+    **열쇠는 `(binomial, infra)` 다** (380). `infra` 가 빈 행이 종의 판정이고,
+    `var. ovata` 처럼 찬 행은 그 변종·품종의 판정이다 — 종은 유효인데 변종은
+    다른 종의 이명인 일이 흔하다. **이름으로 찾는 질의는 `infra=""` 를 함께
+    건다**: 안 걸면 변종의 답이 종의 답으로 읽힌다. 표기를 읽는 규칙은
+    `viewer/infra.py` 하나다.
+
     **원본은 여기가 아니라 NAS 다** — `Diadiction/names/worms/
     worms_master_20260814.tsv`(도감 1,845종)·`Diadiction/temp/
     paper_plates_*_result.json`(논문 도판 캡션 학명) 류. 사람이 브라우저로
@@ -1799,7 +1805,9 @@ class TaxonName(models.Model):
     바로 맞춰 쓰려는 것이다.
     """
 
-    binomial = models.CharField(max_length=120, unique=True)
+    binomial = models.CharField(max_length=120, db_index=True)
+    # 종하위 표기 — 저자를 뺀 것(`var. ovata` · `var. major f. bidens`). 빈 칸이 종
+    infra = models.CharField(max_length=120, blank=True, default="", db_default="")
     status = models.CharField(max_length=16, choices=TAXON_STATUS)
     # synonym 일 때만 채운다 — 현재 통용 학명
     valid_name = models.CharField(max_length=120, blank=True, default="", db_default="")
@@ -1811,11 +1819,13 @@ class TaxonName(models.Model):
     checked = models.CharField(max_length=32, blank=True, default="", db_default="")
 
     class Meta:
-        ordering = ["binomial"]
+        ordering = ["binomial", "infra"]
         verbose_name_plural = "taxon names"
+        constraints = [models.UniqueConstraint(
+            fields=["binomial", "infra"], name="taxonname_unique_name")]
 
     def __str__(self):
-        return f"{self.binomial} ({self.status})"
+        return f"{self.binomial} {self.infra}".strip() + f" ({self.status})"
 
 
 # ─────────────────────────────────────────────────── 생층서 기준면 (P28)
